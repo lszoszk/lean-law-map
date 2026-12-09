@@ -1,0 +1,111 @@
+{
+ "repo": "CoyStan/lean-mexican-law",
+ "url": "https://github.com/CoyStan/lean-mexican-law",
+ "checked_at": "2026-12-09T20:53+00:00",
+ "description": "Mexican law structure and extracted citations in Lean 4 (work in progress)",
+ "homepage": "https://coystan.github.io/lean-mexican-law/ ",
+ "licence": null,
+ "created_at": "2026-12-09T01:24:55Z",
+ "pushed_at": "2026-12-09T14:51:26Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 10097,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T14:50:31Z",
+  "message": "Add complete 136-article CPEUM logical audit (499 rules, 14 findings, 600th Lean module, Bloque E)"
+ },
+ "commit_count": 9,
+ "root_files": [
+  ".gitignore",
+  "MxLaw.lean",
+  "MxLaw",
+  "README.md",
+  "data",
+  "docs",
+  "examples",
+  "faults",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "reviews",
+  "summary.json",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"MxLaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"MxLaw\"]\n\n[[lean_lib]]\nname = \"MxLaw\"\nglobs = [\"MxLaw\", \"MxLaw.Basic\", \"MxLaw.Gen.+\"]",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Mexican Law in Lean 4 > **Work in progress:** This repository is an active, evolving research project. Comments, corrections, issues, and PRs are very welcome — we plan to keep expanding both the coverage of Mexican federal and state legislation and deeper Level-2 formal analyses. > > **Visual sho",
+ "tree_truncated": false,
+ "n_files": 640,
+ "n_lean_files": 601,
+ "lean_bytes": 41823932,
+ "ext_counts": {
+  ".lean": 601,
+  ".csv": 13,
+  ".json": 11,
+  ".py": 4,
+  ".md": 3,
+  ".jsonl": 3,
+  "(none)": 2,
+  ".html": 1,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "MxLaw.lean",
+  "MxLaw/AguinaldoPtu2026.lean",
+  "MxLaw/Art54Pluris.lean",
+  "MxLaw/Basic.lean",
+  "MxLaw/BillLinter.lean",
+  "MxLaw/CffArt81_82.lean",
+  "MxLaw/CpeumAuditoria.lean",
+  "MxLaw/ErrorDeSaltoScjn.lean",
+  "MxLaw/Gen/L_aguascalientes_codigo_civil.lean",
+  "MxLaw/Gen/L_aguascalientes_codigo_de_procedimientos_civiles.lean",
+  "MxLaw/Gen/L_aguascalientes_codigo_fiscal.lean",
+  "MxLaw/Gen/L_aguascalientes_codigo_penal.lean",
+  "MxLaw/Gen/L_baja_california_codigo_civil.lean",
+  "MxLaw/Gen/L_baja_california_codigo_de_procedimientos_civiles.lean",
+  "MxLaw/Gen/L_baja_california_codigo_fiscal.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T14:51:27Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T14:18:15Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T13:24:40Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T10:28:38Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T10:00:35Z"
+  }
+ ]
+}

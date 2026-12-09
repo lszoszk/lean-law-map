@@ -1,0 +1,120 @@
+{
+ "repo": "elcomparemaquito/ley-chilena-lean",
+ "url": "https://github.com/elcomparemaquito/ley-chilena-lean",
+ "checked_at": "2026-12-09T20:54+00:00",
+ "description": "Formalizacion, verificacion y auditoria de la legislacion chilena en Lean 4 (v1.0.0)",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-09T00:22:07Z",
+ "pushed_at": "2026-12-09T01:19:53Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 1596,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T01:19:49Z",
+  "message": "docs: clean Mermaid architecture diagram without crossings or clipped labels"
+ },
+ "commit_count": 4,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "LeyChilena.lean",
+  "LeyChilena",
+  "Main.lean",
+  "README.md",
+  "benchmarks",
+  "catala",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.sharded.toml",
+  "lakefile.toml",
+  "lean-toolchain",
+  "mcp",
+  "scripts",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.14.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"ley-chilena-lean\"\nversion = \"1.0.0\"\ndefaultTargets = [\"LeyChilena\"]\n\n[[lean_lib]]\nname = \"LeyChilena\"\n\n[[lean_exe]]\nname = \"leychilena\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Ley Chilena en Lean 4 (`ley-chilena-lean`) Infraestructura abierta para la **formalización, verificación deductiva, higiene legislativa (*bill-linting*) y explicación hermenéutica del Derecho Chileno** en **Lean 4** y **Catala**. `ley-chilena-lean` une la certeza matemática de los demostradores in",
+ "tree_truncated": false,
+ "n_files": 229,
+ "n_lean_files": 153,
+ "lean_bytes": 4630723,
+ "ext_counts": {
+  ".lean": 153,
+  ".md": 26,
+  ".py": 21,
+  ".json": 8,
+  ".yml": 6,
+  "(none)": 4,
+  ".catala_en": 3,
+  ".toml": 3,
+  ".js": 2,
+  ".html": 1,
+  ".css": 1,
+  ".mjs": 1
+ },
+ "sample_lean_paths": [
+  "LeyChilena.lean",
+  "LeyChilena/Analisis/AuditoriaCompleta.lean",
+  "LeyChilena/Analisis/CasosPracticos.lean",
+  "LeyChilena/Analisis/Discordancias.lean",
+  "LeyChilena/Analisis/NuevasDiscordancias.lean",
+  "LeyChilena/Analisis/PruebasCalendario.lean",
+  "LeyChilena/Analisis/PruebasCiegas.lean",
+  "LeyChilena/Analisis/Temporalidad.lean",
+  "LeyChilena/Catalogo.lean",
+  "LeyChilena/Codigos/COT_Completo.lean",
+  "LeyChilena/Codigos/CPC_Completo.lean",
+  "LeyChilena/Codigos/CPP_Completo.lean",
+  "LeyChilena/Codigos/CodigoAeronautico_Completo.lean",
+  "LeyChilena/Codigos/CodigoAguas_Completo.lean",
+  "LeyChilena/Codigos/CodigoCivil.lean"
+ ],
+ "workflows": [
+  "Docs, Web Calculators & Release",
+  "Lean CI",
+  "Sync BCN Nightly & Radar Diario Oficial"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Sync BCN Nightly & Radar Diario Oficial",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T17:34:23Z"
+  },
+  {
+   "name": "Lean CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T01:19:55Z"
+  },
+  {
+   "name": "Docs, Web Calculators & Release",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T01:19:55Z"
+  },
+  {
+   "name": "Lean CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T01:13:55Z"
+  },
+  {
+   "name": "Docs, Web Calculators & Release",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T01:13:55Z"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "repo": "MicaelZaretsky/rflaw",
+ "url": "https://github.com/MicaelZaretsky/rflaw",
+ "checked_at": "2026-12-09T20:55+00:00",
+ "description": "Machine-verified Russian law, tax mechanism design & Citizen Shield MVP in Lean 4 (91 theorems, 0   sorry, zero-CDN web studio)",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-11-26T19:02:48Z",
+ "pushed_at": "2026-11-27T05:26:26Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 1239,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-11-27T05:26:21Z",
+  "message": "Fix all independent audit findings (RFLaw v2.0.1): strict certs, priority cycles, 2026 NK limits, 52k oracle, 81-FZ/PP761 & 5-FZ/247-FZ dates"
+ },
+ "commit_count": 4,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "00_Канон_и_ссылочная_база.md",
+  "01_Аудит_трех_работ_по_первоисточникам.md",
+  "02_Смена_парадигмы_CommonLaw_vs_Право_РФ.md",
+  "03_Экстраполяция_Lexifina_История_линтеры_и_налоги_РФ.md",
+  "04_Экстраполяция_LegalLean_IR_и_Открытая_текстура_РФ.md",
+  "05_Уроки_Kavanagh_и_Дорожная_карта_для_РФ.md",
+  "06_Эталонная_архитектура_и_прототипы_Lean4_для_РФ.md",
+  "07_Эксперимент_1_Темпоральность_и_бланкеты_РФ.md",
+  "08_Эксперимент_2_НК_РФ_Обрывы_и_ДиффОракул.md",
+  "09_Эксперимент_3_ЛГРЮЯ_IR_и_Антикоррупция_ПП96.md",
+  "10_Теория_возможности_и_пределов_верификации_права_РФ.md",
+  "11_Архитектура_и_верификация_RFLaw_v2.md",
+  "12_Доказательное_нормотворчество_RFLaw_v3.md",
+  "13_Манифест_и_теория_доказательного_права_RFLaw_v4.md",
+  "14_Правовой_Щит_Гражданина_MVP_и_Экосистема_RFLaw_v5.md",
+  "15_Журнал_эволюции_решений_и_handoff_RFLaw_v5.md",
+  "16_Прорыв_RFLaw_v1_0_Композиционная_Теория_и_Семантический_Дифф.md",
+  "17_Эссе_1_Точная_Модель_ПП761_Квадратичный_Коэффициент_K_и_Имущественный_Ценз.md",
+  "18_Эссе_2_Реальные_Законопроекты_СОЗД_Омнибусы_и_Перекрестные_Бланкеты.md",
+  "19_Эссе_3_Вечный_Битемпоральный_Семантический_Дифф_Квантификация_По_Времени.md",
+  "20_Эссе_4_Научная_Парадигма_Доказательного_Права_Критика_Рецензента_2_и_Будущее_RFLaw.md",
+  "CHANGELOG.md",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "README.md",
+  "docs",
+  "examples",
+  "lean_rf",
+  "paper",
+  "requirements.txt",
+  "tools_and_data"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# RFLaw (`v2.0.1`) — Доказательное право, механизм-дизайн, битемпоральный дифф и «Правовой Щит Гражданина» на Lean 4 > **Live Interactive Demo (GitHub Pages):** https://micaelzaretsky.github.io/rflaw/ > > **Research Paper & Reproducibility:** [`paper/rflaw_v2_arxiv.tex`](paper/rflaw_v2_arxiv.tex), [",
+ "tree_truncated": false,
+ "n_files": 174,
+ "n_lean_files": 35,
+ "lean_bytes": 528270,
+ "ext_counts": {
+  ".json": 41,
+  ".lean": 35,
+  ".rflaw": 26,
+  ".md": 24,
+  ".py": 16,
+  ".log": 15,
+  ".html": 6,
+  "(none)": 3,
+  ".yml": 2,
+  ".toml": 1,
+  ".bib": 1,
+  ".tex": 1
+ },
+ "sample_lean_paths": [
+  "lean_rf/RFLaw.lean",
+  "lean_rf/RFLaw/Audit.lean",
+  "lean_rf/RFLaw/Blanket/Amendments.lean",
+  "lean_rf/RFLaw/Blanket/CorpusFindings.lean",
+  "lean_rf/RFLaw/Blanket/CrossGraph.lean",
+  "lean_rf/RFLaw/Core/Bitemporal.lean",
+  "lean_rf/RFLaw/Core/Date.lean",
+  "lean_rf/RFLaw/Core/Hierarchy.lean",
+  "lean_rf/RFLaw/Core/Temporal.lean",
+  "lean_rf/RFLaw/Main.lean",
+  "lean_rf/RFLaw/Mechanism/JointTaxBenefit.lean",
+  "lean_rf/RFLaw/Mechanism/TaxTrilemma.lean",
+  "lean_rf/RFLaw/NKRF/NDFL.lean",
+  "lean_rf/RFLaw/NKRF/Theorems.lean",
+  "lean_rf/RFLaw/NKRF/Types.lean"
+ ],
+ "workflows": [
+  "RFLaw CI (Lean 4 + Python MVP)",
+  "Deploy RFLaw Demo to GitHub Pages"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Deploy RFLaw Demo to GitHub Pages",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-11-27T05:26:28Z"
+  },
+  {
+   "name": "RFLaw CI (Lean 4 + Python MVP)",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-11-27T05:26:28Z"
+  },
+  {
+   "name": "RFLaw CI (Lean 4 + Python MVP)",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-11-27T04:53:22Z"
+  },
+  {
+   "name": "Deploy RFLaw Demo to GitHub Pages",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-11-27T04:53:22Z"
+  },
+  {
+   "name": "RFLaw CI (Lean 4 + Python MVP)",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-11-26T19:42:52Z"
+  }
+ ]
+}

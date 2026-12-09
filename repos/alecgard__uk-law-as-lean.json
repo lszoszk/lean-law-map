@@ -1,0 +1,87 @@
+{
+ "repo": "alecgard/uk-law-as-lean",
+ "url": "https://github.com/alecgard/uk-law-as-lean",
+ "checked_at": "2026-12-09T20:53+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-08T13:47:36Z",
+ "pushed_at": "2026-12-08T19:33:16Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 1895,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-08T19:33:15Z",
+  "message": "README: note deployed viewer is a pre-review snapshot"
+ },
+ "commit_count": 18,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  ".python-version",
+  "README.md",
+  "data",
+  "docs",
+  "lean",
+  "out",
+  "pyproject.toml",
+  "scripts",
+  "src",
+  "tests",
+  "uv.lock"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# uk-law-as-lean A proof of concept: find logical errors in UK social security legislation. The pipeline extracts the structure of the legislation as data, formalises it in Lean 4, uses an LLM to extract structured rules from the prose, and then looks for contradictions and impossible pairs between ",
+ "tree_truncated": false,
+ "n_files": 39,
+ "n_lean_files": 5,
+ "lean_bytes": 4364756,
+ "ext_counts": {
+  ".py": 15,
+  ".lean": 5,
+  ".md": 4,
+  ".jsonl": 4,
+  "(none)": 3,
+  ".json": 2,
+  ".html": 2,
+  ".toml": 2,
+  ".yml": 1,
+  ".lock": 1
+ },
+ "sample_lean_paths": [
+  "lean/UkLaw.lean",
+  "lean/UkLaw/Basic.lean",
+  "lean/UkLaw/Citations.lean",
+  "lean/UkLaw/Provisions.lean",
+  "lean/UkLaw/Theorems.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-08T19:33:18Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-08T19:32:36Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-08T19:29:53Z"
+  }
+ ]
+}

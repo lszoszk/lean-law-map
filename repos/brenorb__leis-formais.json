@@ -1,0 +1,117 @@
+{
+ "repo": "brenorb/leis-formais",
+ "url": "https://github.com/brenorb/leis-formais",
+ "checked_at": "2026-12-09T20:53+00:00",
+ "description": "Formalização em Lean da Constituição e do direito federal brasileiro, com provas e fontes rastreáveis",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-08T19:30:47Z",
+ "pushed_at": "2026-12-09T00:26:45Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 993,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T00:26:43Z",
+  "message": "feat: verify legislative calendar transfers and July recess condition"
+ },
+ "commit_count": 68,
+ "root_files": [
+  ".githooks",
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "Audit.lean",
+  "LICENSE",
+  "Leis.lean",
+  "Leis",
+  "PROGRESSO.md",
+  "README.md",
+  "TestCases",
+  "Verification.lean",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "pyproject.toml",
+  "scripts",
+  "sources",
+  "tests",
+  "uv.lock"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"leis_formais\"\nversion = \"0.1.0\"\ndefaultTargets = [\"Leis\", \"verification\", \"audit\"]\n\n[[lean_lib]]\nname = \"Leis\"\n\n[[lean_lib]]\nname = \"TestCases\"\n\n[[lean_exe]]\nname = \"verification\"\nroot = \"Verification\"\n\n[[lean_exe]]\nname = \"audit\"\nroot = \"Audit\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Leis formais [![Verificação formal](https://github.com/brenorb/leis-formais/actions/workflows/verify.yml/badge.svg)](https://github.com/brenorb/leis-formais/actions/workflows/verify.yml) Formalização em Lean 4 do acervo de [ctresb/leis](https://github.com/ctresb/leis), começando pela Constituição ",
+ "tree_truncated": false,
+ "n_files": 155,
+ "n_lean_files": 105,
+ "lean_bytes": 1471009,
+ "ext_counts": {
+  ".lean": 105,
+  ".md": 26,
+  ".py": 9,
+  ".json": 6,
+  "(none)": 4,
+  ".toml": 2,
+  ".yml": 1,
+  ".htm": 1,
+  ".lock": 1
+ },
+ "sample_lean_paths": [
+  "Audit.lean",
+  "Leis.lean",
+  "Leis/Constitution/AdministrativeEntities.lean",
+  "Leis/Constitution/AdministrativeGovernance.lean",
+  "Leis/Constitution/AdministrativeImprobity.lean",
+  "Leis/Constitution/Amendment.lean",
+  "Leis/Constitution/BillProcedure.lean",
+  "Leis/Constitution/ConcurrentCompetence.lean",
+  "Leis/Constitution/ConstitutionalRemedies.lean",
+  "Leis/Constitution/CreativeEconomicRights.lean",
+  "Leis/Constitution/CriminalGuarantees.lean",
+  "Leis/Constitution/CustodyGuarantees.lean",
+  "Leis/Constitution/DisabilityPublicAccess.lean",
+  "Leis/Constitution/EC141WorkTime.lean",
+  "Leis/Constitution/FederalCongressComposition.lean"
+ ],
+ "workflows": [
+  "Verificação formal"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verificação formal",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T00:26:47Z"
+  },
+  {
+   "name": "Verificação formal",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T00:22:44Z"
+  },
+  {
+   "name": "Verificação formal",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T00:13:52Z"
+  },
+  {
+   "name": "Verificação formal",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T00:07:55Z"
+  },
+  {
+   "name": "Verificação formal",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-08T23:59:18Z"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "repo": "oldsnakenewtrik/lean-london-ont-law",
+ "url": "https://github.com/oldsnakenewtrik/lean-london-ont-law",
+ "checked_at": "2026-12-09T20:55+00:00",
+ "description": "London municipal law in Lean: laws, bi-laws and regulations turned into structured data, cross-references checked by Lean.",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-09T13:48:15Z",
+ "pushed_at": "2026-12-09T15:48:31Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 110,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T15:09:31Z",
+  "message": "Simplify audit prompt instructions"
+ },
+ "commit_count": 4,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AUDIT.md",
+  "LICENSE",
+  "LondonLaw.lean",
+  "LondonLaw",
+  "NOTICE.md",
+  "README.md",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "notes",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.33.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-london-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"LondonLaw\"]\n\n[[lean_lib]]\nname = \"LondonLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# London, Ontario law in Lean 4 [Findings and source notes](notes/) · [Every penalty citation checked](data/amps-provisions.csv) · [The exceptions](results/amps-exceptions.csv) · [Reproduce the checks](#reproduce-the-checks) · [Audit it with an AI agent](AUDIT.md) · [Corrections](notes/corrections.m",
+ "tree_truncated": false,
+ "n_files": 38,
+ "n_lean_files": 8,
+ "lean_bytes": 75814,
+ "ext_counts": {
+  ".md": 10,
+  ".csv": 9,
+  ".lean": 8,
+  "(none)": 3,
+  ".json": 3,
+  ".py": 2,
+  ".yml": 1,
+  ".toml": 1,
+  ".js": 1
+ },
+ "sample_lean_paths": [
+  "LondonLaw.lean",
+  "LondonLaw/Idling.lean",
+  "LondonLaw/Penalties/Basic.lean",
+  "LondonLaw/Penalties/Data.lean",
+  "LondonLaw/Signs.lean",
+  "LondonLaw/StaleReferences.lean",
+  "LondonLaw/Ventilation.lean",
+  "LondonLaw/YardLot.lean"
+ ],
+ "workflows": [
+  "Verify"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T15:48:45Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T15:48:34Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T15:09:34Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T14:42:29Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T14:40:55Z"
+  }
+ ]
+}

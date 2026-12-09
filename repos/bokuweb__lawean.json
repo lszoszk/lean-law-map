@@ -1,0 +1,111 @@
+{
+ "repo": "bokuweb/lawean",
+ "url": "https://github.com/bokuweb/lawean",
+ "checked_at": "2026-12-09T20:53+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-09-20T06:15:06Z",
+ "pushed_at": "2026-10-04T07:14:32Z",
+ "stars": 2,
+ "forks": 0,
+ "size_kb": 1178893,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-09-27T05:11:14Z",
+  "message": "当てる側の精度 3: 章名・附則・定義の欄・細目・表の中の号・ただし書・目次の連続置換ほか（一致 2,377 → 2,531） (#32)"
+ },
+ "commit_count": 34,
+ "root_files": [
+  ".claude",
+  ".github",
+  ".gitignore",
+  "Cargo.lock",
+  "Cargo.toml",
+  "LICENSE",
+  "README.md",
+  "crates",
+  "docs",
+  "fixtures",
+  "lean",
+  "tools"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lawean 日本法向け Legal IR と「法令コンパイラ」。 e-Gov 法令 XML を読み込み、原文構造（Source IR）と法的意味（Semantic IR）を別々に持つ中間表現へ変換し、 その上で **改正法（改め文）を patch として適用・検査**し、施行シナリオごとのリビジョンについて参照解決・矛盾検出・性質の証明を行う。 成立する法律の約 8 割は一部改正法であり、審査の負担と誤りはそこに集中している（[docs/08](docs/08-amendment.md) §1）。 ## ドキュメント | ファイル | 内容 | 状態 | |---|---|---| | ",
+ "tree_truncated": false,
+ "n_files": 499,
+ "n_lean_files": 59,
+ "lean_bytes": 4060948,
+ "ext_counts": {
+  ".rs": 138,
+  ".xml": 102,
+  ".txt": 60,
+  ".md": 59,
+  ".lean": 59,
+  ".toml": 16,
+  ".json": 15,
+  ".jsonl": 15,
+  ".py": 11,
+  ".html": 5,
+  ".js": 4,
+  "(none)": 3
+ },
+ "sample_lean_paths": [
+  "lean/Lawean.lean",
+  "lean/Lawean/Apply.lean",
+  "lean/Lawean/ArtRefsExamples.lean",
+  "lean/Lawean/Basic.lean",
+  "lean/Lawean/Cases.lean",
+  "lean/Lawean/Check.lean",
+  "lean/Lawean/Consolidate.lean",
+  "lean/Lawean/Data/Bodies_502AC0000000062_art2.lean",
+  "lean/Lawean/Data/Rev_324AC0000000108_20220617.lean",
+  "lean/Lawean/Data/Rev_324AC0000000108_20250601.lean",
+  "lean/Lawean/Data/Rev_325AC1000000100_20180620.lean",
+  "lean/Lawean/Data/Rev_325AC1000000100_20201212.lean",
+  "lean/Lawean/Data/Rev_325AC1000000100_20210602.lean",
+  "lean/Lawean/Data/Rev_327AC1000000176_20210519.lean",
+  "lean/Lawean/Data/Rev_327AC1000000176_20240525.lean"
+ ],
+ "workflows": [
+  "ci",
+  "pages"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-10-04T07:14:36Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-10-04T06:13:35Z"
+  },
+  {
+   "name": "pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-09-27T05:11:17Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-09-27T05:11:17Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-09-27T05:09:31Z"
+  }
+ ]
+}

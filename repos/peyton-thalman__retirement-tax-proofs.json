@@ -1,0 +1,136 @@
+{
+ "repo": "peyton-thalman/retirement-tax-proofs",
+ "url": "https://github.com/peyton-thalman/retirement-tax-proofs",
+ "checked_at": "2026-12-09T20:56+00:00",
+ "description": "Lean 4 proofs of where the 2026 US federal marginal rate on retirees spikes",
+ "homepage": null,
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-02T20:34:05Z",
+ "pushed_at": "2026-12-03T11:11:54Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 140,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-03T11:11:52Z",
+  "message": "The rates real retirees hit most, and five proven fixes"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".gitignore",
+  "CLIFFS.md",
+  "LICENSE",
+  "ONE-YEAR-CONVERSION.md",
+  "README.md",
+  "REFORMS.md",
+  "TaxCliffs.lean",
+  "TaxCliffs",
+  "charts",
+  "checker",
+  "engine",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"taxcliffs\"\nversion = \"0.1.0\"\ndefaultTargets = [\"TaxCliffs\"]\n\n# The planning engine's Lean package (tax rules and their proofs), in engine/\n# Mathlib comes in through it, at the version it pins.\n[[require]]\nname = \"planning\"\npath = \"engine\"\n\n[[lean_lib]]\nname = \"TaxCliffs\"",
+ "lake_deps": [
+  {
+   "name": "planning",
+   "rev": "",
+   "inputRev": null,
+   "url": null
+  },
+  {
+   "name": "mathlib",
+   "rev": "fc4f59e577fe",
+   "inputRev": "stable",
+   "url": "https://github.com/leanprover-community/mathlib4"
+  },
+  {
+   "name": "plausible",
+   "rev": "054b228ce0ac",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/plausible"
+  },
+  {
+   "name": "LeanSearchClient",
+   "rev": "4fb58e749ef3",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/LeanSearchClient"
+  },
+  {
+   "name": "importGraph",
+   "rev": "8370c640afcd",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/import-graph"
+  },
+  {
+   "name": "proofwidgets",
+   "rev": "2f0f3520daea",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/ProofWidgets4"
+  },
+  {
+   "name": "aesop",
+   "rev": "66ff77cf0c4c",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/aesop"
+  },
+  {
+   "name": "Qq",
+   "rev": "ff055a2fcc83",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/quote4"
+  },
+  {
+   "name": "batteries",
+   "rev": "b4b25a3886a1",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/batteries"
+  },
+  {
+   "name": "Cli",
+   "rev": "50810f72af76",
+   "inputRev": "v4.36.0",
+   "url": "https://github.com/leanprover/lean4-cli"
+  }
+ ],
+ "uses_mathlib": true,
+ "readme_head": "# Retirement tax proofs Machine-checked proofs, in Lean 4, of where the 2026 US federal marginal tax rate on retirees spikes because several rules act at once. This is the proof companion to the working paper *Checkable Retirement Advice* (Peyton Thalman). Every result is proven for every household ",
+ "tree_truncated": false,
+ "n_files": 62,
+ "n_lean_files": 43,
+ "lean_bytes": 388952,
+ "ext_counts": {
+  ".lean": 43,
+  ".txt": 6,
+  "(none)": 4,
+  ".md": 4,
+  ".json": 2,
+  ".toml": 2,
+  ".html": 1
+ },
+ "sample_lean_paths": [
+  "TaxCliffs.lean",
+  "TaxCliffs/Audit.lean",
+  "TaxCliffs/Basic.lean",
+  "TaxCliffs/Census.lean",
+  "TaxCliffs/General.lean",
+  "TaxCliffs/Irmaa.lean",
+  "TaxCliffs/Married.lean",
+  "TaxCliffs/Niit.lean",
+  "TaxCliffs/OneYear.lean",
+  "TaxCliffs/Reform/Bounds.lean",
+  "TaxCliffs/Reform/Engine.lean",
+  "TaxCliffs/Reform/Model.lean",
+  "TaxCliffs/Reform/Slopes.lean",
+  "TaxCliffs/Reform/Witness.lean",
+  "TaxCliffs/Retiree.lean"
+ ],
+ "workflows": [],
+ "recent_ci_runs": []
+}

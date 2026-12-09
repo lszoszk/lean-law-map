@@ -1,0 +1,123 @@
+{
+ "repo": "arniber21/ustax",
+ "url": "https://github.com/arniber21/ustax",
+ "checked_at": "2026-12-09T20:53+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-10-31T20:25:33Z",
+ "pushed_at": "2026-11-02T00:21:17Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 33129,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-11-02T00:21:14Z",
+  "message": "Docs: drop reference to removed notes"
+ },
+ "commit_count": 130,
+ "root_files": [
+  ".dockerignore",
+  ".github",
+  ".gitignore",
+  "CLAUDE.md",
+  "Dockerfile",
+  "LICENSE",
+  "Makefile",
+  "README.md",
+  "api",
+  "catala",
+  "deploy",
+  "devbox.d",
+  "devbox.json",
+  "devbox.lock",
+  "difftest",
+  "docker-compose.yml",
+  "docs",
+  "lean",
+  "oracle",
+  "rules.md",
+  "scope.md",
+  "scripts",
+  "sources",
+  "third_party",
+  "web"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# US Tax **A US federal income tax calculator for tax year 2024. The tax law is written as readable code, checked against the IRS's own engine, and the arithmetic is proved in Lean.** You answer questions about your 2024 return: filing status, household and dependents, W-2s, interest, unemployment, ",
+ "tree_truncated": false,
+ "n_files": 737,
+ "n_lean_files": 134,
+ "lean_bytes": 2001019,
+ "ext_counts": {
+  ".lean": 134,
+  ".tsx": 107,
+  ".catala_en": 81,
+  ".json": 73,
+  ".mjs": 66,
+  ".ts": 56,
+  ".png": 48,
+  ".pdf": 37,
+  ".md": 29,
+  ".html": 23,
+  ".xml": 21,
+  "(none)": 15
+ },
+ "sample_lean_paths": [
+  "docs/spike/lean/Main.lean",
+  "docs/spike/lean/Probe.lean",
+  "docs/spike/lean/Refine.lean",
+  "docs/spike/lean/Spike/RateA.lean",
+  "docs/spike/lean/Spike/RateC.lean",
+  "docs/spike/lean/Spike/Runtime.lean",
+  "lean/Main.lean",
+  "lean/ServerMain.lean",
+  "lean/UsTax.lean",
+  "lean/UsTax/Api/Bridge.lean",
+  "lean/UsTax/Api/Calculate.lean",
+  "lean/UsTax/Api/Decode.lean",
+  "lean/UsTax/Api/Error.lean",
+  "lean/UsTax/Api/Json.lean",
+  "lean/UsTax/Api/Lemmas.lean"
+ ],
+ "workflows": [
+  "ci"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-11-02T00:21:17Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-11-02T00:21:12Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-11-02T00:16:48Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-11-02T00:15:36Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-11-02T00:07:32Z"
+  }
+ ]
+}

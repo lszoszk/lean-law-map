@@ -1,0 +1,63 @@
+{
+ "repo": "williamsinitiativesltd/uk-tax-rules-checker",
+ "url": "https://github.com/williamsinitiativesltd/uk-tax-rules-checker",
+ "checked_at": "2026-12-09T20:57+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-11-26T22:20:58Z",
+ "pushed_at": "2026-12-07T20:32:33Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 95,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-07T20:32:13Z",
+  "message": "Personal allowance parser: a four-digit tax year end must be the next year, not just end in its two digits"
+ },
+ "commit_count": 6,
+ "root_files": [
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "area.py",
+  "areas",
+  "checker_formats.py",
+  "checker_inputs.py",
+  "conformance.py",
+  "legislation.py",
+  "presentation.py",
+  "ts"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# UK tax rules checker Check tax software against published test cases for three UK tax rules: the income tax personal allowance (Income Tax Act 2007 s35), the standard residential rates of Stamp Duty Land Tax and VAT bad debt relief for a supplier. Every expected answer cites the provision it rests",
+ "tree_truncated": false,
+ "n_files": 62,
+ "n_lean_files": 6,
+ "lean_bytes": 49124,
+ "ext_counts": {
+  ".py": 24,
+  ".json": 16,
+  ".ts": 6,
+  ".lean": 6,
+  "(none)": 5,
+  ".toml": 3,
+  ".md": 1,
+  ".mjs": 1
+ },
+ "sample_lean_paths": [
+  "areas/personal_allowance/lean/Main.lean",
+  "areas/personal_allowance/lean/PersonalAllowance.lean",
+  "areas/sdlt/lean/Main.lean",
+  "areas/sdlt/lean/Sdlt.lean",
+  "areas/vat_bad_debt/lean/Main.lean",
+  "areas/vat_bad_debt/lean/VatBadDebt.lean"
+ ],
+ "workflows": [],
+ "recent_ci_runs": []
+}

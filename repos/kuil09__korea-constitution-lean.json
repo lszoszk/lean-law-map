@@ -1,0 +1,113 @@
+{
+ "repo": "kuil09/korea-constitution-lean",
+ "url": "https://github.com/kuil09/korea-constitution-lean",
+ "checked_at": "2026-12-09T20:54+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-08T23:17:27Z",
+ "pushed_at": "2026-12-09T01:38:57Z",
+ "stars": 2,
+ "forks": 0,
+ "size_kb": 607,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T01:38:44Z",
+  "message": "Reclassify addenda 4, 5, and 6 as provable."
+ },
+ "commit_count": 34,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CONTRIBUTING.md",
+  "KoreaConstitution.lean",
+  "KoreaConstitution",
+  "README.md",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "scripts",
+  "source",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"korea-constitution-lean\"\ndefaultTargets = [\"KoreaConstitution\"]\n\n[[lean_lib]]\nname = \"KoreaConstitution\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# korea-constitution-lean [![CI](https://github.com/kuil09/korea-constitution-lean/actions/workflows/ci.yml/badge.svg)](https://github.com/kuil09/korea-constitution-lean/actions/workflows/ci.yml) 대한민국헌법(헌법 제10호, 1987. 10. 29. 전부개정, 1988. 2. 25. 시행) 전문, 본문 130개조, 부칙 6개조를 Lean 4로 옮긴 프로젝트입니다. 결과는 헌법 문언",
+ "tree_truncated": false,
+ "n_files": 69,
+ "n_lean_files": 35,
+ "lean_bytes": 594894,
+ "ext_counts": {
+  ".lean": 35,
+  ".py": 8,
+  ".md": 7,
+  ".yml": 4,
+  ".json": 3,
+  "(none)": 2,
+  ".csv": 2,
+  ".txt": 2,
+  ".html": 2,
+  ".toml": 1,
+  ".sh": 1,
+  ".js": 1
+ },
+ "sample_lean_paths": [
+  "KoreaConstitution.lean",
+  "KoreaConstitution/Audit.lean",
+  "KoreaConstitution/Chapters/Addenda.lean",
+  "KoreaConstitution/Chapters/Ch01General.lean",
+  "KoreaConstitution/Chapters/Ch02Rights.lean",
+  "KoreaConstitution/Chapters/Ch03Assembly.lean",
+  "KoreaConstitution/Chapters/Ch04Executive.lean",
+  "KoreaConstitution/Chapters/Ch04Executive/Administration.lean",
+  "KoreaConstitution/Chapters/Ch04Executive/Common.lean",
+  "KoreaConstitution/Chapters/Ch04Executive/President1.lean",
+  "KoreaConstitution/Chapters/Ch04Executive/President2.lean",
+  "KoreaConstitution/Chapters/Ch05Courts.lean",
+  "KoreaConstitution/Chapters/Ch06ConstitutionalCourt.lean",
+  "KoreaConstitution/Chapters/Ch07Elections.lean",
+  "KoreaConstitution/Chapters/Ch08LocalAutonomy.lean"
+ ],
+ "workflows": [
+  "CI",
+  "File review issues"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T01:39:00Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T01:34:57Z"
+  },
+  {
+   "name": "File review issues",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T01:34:57Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T01:08:27Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T01:04:46Z"
+  }
+ ]
+}

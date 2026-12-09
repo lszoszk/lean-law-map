@@ -1,0 +1,97 @@
+{
+ "repo": "mehdievaltimes/legalean",
+ "url": "https://github.com/mehdievaltimes/legalean",
+ "checked_at": "2026-12-09T20:55+00:00",
+ "description": "Turns statutory excerpts into deontic-logic rules and proves conflicts between them with the Lean 4 kernel — not a heuristic",
+ "homepage": "https://mehdievaltimes.github.io/legalean/",
+ "licence": "MIT",
+ "created_at": "2026-09-06T20:10:20Z",
+ "pushed_at": "2026-09-07T20:53:57Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 2415,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "master",
+ "last_commit": {
+  "date": "2026-09-07T20:53:55Z",
+  "message": "Add S.C. Act 69 § 5, the first pair with a condition on both sides"
+ },
+ "commit_count": 32,
+ "root_files": [
+  ".env.example",
+  ".github",
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "check_conflicts.py",
+  "docs",
+  "lean",
+  "requirements.txt",
+  "src",
+  "statutes",
+  "tests"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Legalean [![CI](https://github.com/mehdievaltimes/legalean/actions/workflows/ci.yml/badge.svg)](https://github.com/mehdievaltimes/legalean/actions/workflows/ci.yml) [![Lean 4](https://img.shields.io/badge/Lean-4-2E2E2E)](lean/lean-toolchain) [![Python 3.10+](https://img.shields.io/badge/Python-3.1",
+ "tree_truncated": false,
+ "n_files": 52,
+ "n_lean_files": 2,
+ "lean_bytes": 4500,
+ "ext_counts": {
+  ".md": 25,
+  ".py": 12,
+  "(none)": 5,
+  ".html": 2,
+  ".lean": 2,
+  ".example": 1,
+  ".yml": 1,
+  ".png": 1,
+  ".json": 1,
+  ".toml": 1,
+  ".txt": 1
+ },
+ "sample_lean_paths": [
+  "lean/Legalean/Deontic.lean",
+  "lean/Legalean/Smoke.lean"
+ ],
+ "workflows": [
+  "CI",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-09-07T20:53:59Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-09-07T20:53:58Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-09-07T20:53:14Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-09-07T20:36:46Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-09-07T20:36:45Z"
+  }
+ ]
+}

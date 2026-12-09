@@ -1,0 +1,122 @@
+{
+ "repo": "saientropy/lean-indian-law",
+ "url": "https://github.com/saientropy/lean-indian-law",
+ "checked_at": "2026-12-09T20:56+00:00",
+ "description": "Indian law in force (Constitution, Central Acts, State Acts, Subordinate Legislation & Constitutional Loophole Analysis) formally verified in Lean 4",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-08T02:19:07Z",
+ "pushed_at": "2026-12-09T06:01:42Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 111031,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T06:01:40Z",
+  "message": "Add visible 50-jurisdiction directory, fix everyday search relevance (110 Lean checks), and add free grounded on-device local AI"
+ },
+ "commit_count": 9,
+ "root_files": [
+  ".gitignore",
+  "BasicStructure.lean",
+  "BasicStructure",
+  "BillLint.lean",
+  "BillLint",
+  "IndianLaw.lean",
+  "IndianLaw",
+  "LICENSE",
+  "README.md",
+  "REPORT.md",
+  "REPRODUCE.md",
+  "States.lean",
+  "States",
+  "data",
+  "docs",
+  "examples",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tests",
+  "tools",
+  "visualisations"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.35.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-indian-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"IndianLaw\", \"BasicStructure\"]\n\n[[lean_lib]]\nname = \"IndianLaw\"\n\n[[lean_lib]]\nname = \"States\"\n\n[[lean_lib]]\nname = \"BasicStructure\"\n\n[[lean_lib]]\nname = \"BillLint\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# `lean-indian-law` **The law of the Republic of India formalized and machine-checked in [Lean 4](https://lean-lang.org/) (`v4.35.0`) — zero `sorry`, zero `native_decide`, zero custom axioms.** `lean-indian-law` formalizes the **Constitution of India** (through the 106th Amendment Act, 2023), all **",
+ "tree_truncated": false,
+ "n_files": 2400,
+ "n_lean_files": 2145,
+ "lean_bytes": 184020544,
+ "ext_counts": {
+  ".lean": 2145,
+  ".json": 67,
+  ".csv": 59,
+  ".gz": 51,
+  ".py": 27,
+  ".jsonl": 11,
+  ".md": 8,
+  ".js": 6,
+  ".png": 5,
+  "(none)": 4,
+  ".html": 3,
+  ".svg": 3
+ },
+ "sample_lean_paths": [
+  "BasicStructure.lean",
+  "BasicStructure/Kernel/Meta.lean",
+  "BasicStructure/Kernel/Semantics.lean",
+  "BasicStructure/Kernel/Syntax.lean",
+  "BasicStructure/Loophole.lean",
+  "BasicStructure/Readings/Constitution1950.lean",
+  "BasicStructure/Readings/Constitution1971.lean",
+  "BasicStructure/Readings/Constitution1976.lean",
+  "BasicStructure/Readings/Constitution2026.lean",
+  "BasicStructure/Readings/Holdings.lean",
+  "BasicStructure/Theory.lean",
+  "BillLint.lean",
+  "BillLint/DpdpAct2023.lean",
+  "BillLint/DraftBill2026.lean",
+  "BillLint/RevisedBill2026.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T06:01:44Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T04:35:25Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T03:21:59Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T02:17:38Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T01:57:33Z"
+  }
+ ]
+}

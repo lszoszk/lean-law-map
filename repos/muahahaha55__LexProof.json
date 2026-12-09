@@ -1,0 +1,116 @@
+{
+ "repo": "muahahaha55/LexProof",
+ "url": "https://github.com/muahahaha55/LexProof",
+ "checked_at": "2026-12-09T20:55+00:00",
+ "description": "Project building a knowledge-reasoning system in Lean 4 to verify logic and correctness of legal texts (Project \"Khóa luận tốt nghiệp\")",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-10-22T06:24:28Z",
+ "pushed_at": "2026-12-09T20:06:14Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 55711,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-11-27T10:35:03Z",
+  "message": "docs: project report and slides, phase 2 plan"
+ },
+ "commit_count": 114,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CLAUDE.md",
+  "LexProof.lean",
+  "LexProof",
+  "Main.lean",
+  "README.md",
+  "ci",
+  "data",
+  "docs",
+  "eval",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "pipeline",
+  "reports",
+  "review"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.35.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"LexProof\"\nversion = \"0.1.0\"\ndefaultTargets = [\"lexproof\"]\n\n[[lean_lib]]\nname = \"LexProof\"\n\n[[lean_exe]]\nname = \"lexproof\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# LexProof LexProof kiểm **tính nhất quán logic trong một văn bản luật tiếng Việt** (Level 1) bằng Lean 4. Văn bản thử nghiệm: Luật Phòng, chống tác hại của rượu, bia số 44/2019/QH14 (36 điều). > **Không phải tư vấn pháp lý.** Kết quả là công cụ hỗ trợ người đọc luật. Hệ thống không nói hành vi nào ",
+ "tree_truncated": false,
+ "n_files": 372,
+ "n_lean_files": 117,
+ "lean_bytes": 1510912,
+ "ext_counts": {
+  ".lean": 117,
+  ".md": 110,
+  ".py": 58,
+  ".json": 36,
+  ".txt": 22,
+  "(none)": 8,
+  ".pdf": 6,
+  ".tex": 4,
+  ".csv": 4,
+  ".tsv": 3,
+  ".sh": 2,
+  ".yml": 1
+ },
+ "sample_lean_paths": [
+  "LexProof.lean",
+  "LexProof/Basic.lean",
+  "LexProof/Cert/Audit.lean",
+  "LexProof/Core/AtomTable.lean",
+  "LexProof/Core/ClauseRef.lean",
+  "LexProof/Core/Finite.lean",
+  "LexProof/Core/Norm.lean",
+  "LexProof/Core/NumericBands.lean",
+  "LexProof/Core/Render.lean",
+  "LexProof/Laws/AlcoholSale.lean",
+  "LexProof/Laws/AlcoholSaleBands.lean",
+  "LexProof/Laws/AlcoholSaleCases.lean",
+  "LexProof/Laws/AlcoholSaleRefs.lean",
+  "LexProof/Laws/Article10.lean",
+  "LexProof/Laws/Article12.lean"
+ ],
+ "workflows": [
+  "Lean Action CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T20:06:17Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T16:48:37Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T11:59:11Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T09:00:36Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T07:25:38Z"
+  }
+ ]
+}

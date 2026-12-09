@@ -1,0 +1,61 @@
+{
+ "repo": "pragyaangaur/BNS-Lean-Check",
+ "url": "https://github.com/pragyaangaur/BNS-Lean-Check",
+ "checked_at": "2026-12-09T20:56+00:00",
+ "description": "The Bharatiya Nyaya Sanhita, 2023 in Lean 4: 2,278 kernel-checked statements on every cross-reference, punishment and definition, and nine drafting defects found",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-08T08:07:01Z",
+ "pushed_at": "2026-12-08T18:03:33Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 431,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-08T18:03:31Z",
+  "message": "docs: link the full report on Zenodo"
+ },
+ "commit_count": 26,
+ "root_files": [
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "data",
+  "lean",
+  "run_pilot.sh",
+  "scripts"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# BNS Lean Check [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24983275.svg)](https://doi.org/10.5281/zenodo.24983275) A formal model of the Bharatiya Nyaya Sanhita, 2023 (Act No. 45 of 2023), India's criminal code, in the Lean 4 proof assistant, and a machine-checked review of its text for dr",
+ "tree_truncated": false,
+ "n_files": 55,
+ "n_lean_files": 8,
+ "lean_bytes": 874365,
+ "ext_counts": {
+  ".txt": 20,
+  ".py": 11,
+  ".json": 10,
+  ".lean": 8,
+  "(none)": 3,
+  ".md": 1,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "lean/IndiaCode.lean",
+  "lean/IndiaCode/Basic.lean",
+  "lean/IndiaCode/Bns/Checks.lean",
+  "lean/IndiaCode/Bns/Definitions.lean",
+  "lean/IndiaCode/Bns/Refs.lean",
+  "lean/IndiaCode/Bns/Rules.lean",
+  "lean/IndiaCode/Bns/Sections.lean",
+  "lean/IndiaCode/Bns/Structure.lean"
+ ],
+ "workflows": [],
+ "recent_ci_runs": []
+}

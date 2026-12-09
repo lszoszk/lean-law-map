@@ -1,0 +1,117 @@
+{
+ "repo": "PabloPC05/lean-ley-espanola",
+ "url": "https://github.com/PabloPC05/lean-ley-espanola",
+ "checked_at": "2026-12-09T20:55+00:00",
+ "description": "Formalización de la legislación española en Lean 4, empezando por la Constitución Española",
+ "homepage": null,
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-08T13:32:13Z",
+ "pushed_at": "2026-12-09T12:03:47Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 5915,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T12:03:19Z",
+  "message": "auditoria: el informe del IRPF integrado, regenerado"
+ },
+ "commit_count": 159,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "CLAUDE.md",
+  "LICENSE",
+  "LeyEspanola.lean",
+  "LeyEspanola",
+  "README.md",
+  "assets",
+  "auditoria",
+  "fuentes",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "redaccion",
+  "revision",
+  "scripts",
+  "web-src"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"LeyEspanola\"\ndefaultTargets = [\"LeyEspanola\"]\n\n[[lean_lib]]\nname = \"LeyEspanola\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<img src=\"assets/icon.svg\" width=\"64\" height=\"64\" alt=\"\"> # Lean - Ley española Formalización de la legislación española en Lean 4, empezando por la Constitución. ## Estado de la Constitución - Los 425 apartados citados: 389 formalizados y 36 marcados «no formalizado» con su motivo. - 1.026 teoremas",
+ "tree_truncated": false,
+ "n_files": 142,
+ "n_lean_files": 68,
+ "lean_bytes": 4482636,
+ "ext_counts": {
+  ".lean": 68,
+  ".md": 38,
+  ".py": 9,
+  ".tsv": 8,
+  "(none)": 3,
+  ".sh": 3,
+  ".woff2": 3,
+  ".svg": 2,
+  ".txt": 2,
+  ".yml": 1,
+  ".json": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "LeyEspanola.lean",
+  "LeyEspanola/CE/Disposiciones.lean",
+  "LeyEspanola/CE/Estructura.lean",
+  "LeyEspanola/CE/Flujos.lean",
+  "LeyEspanola/CE/Integracion.lean",
+  "LeyEspanola/CE/Remisiones.lean",
+  "LeyEspanola/CE/TituloI/Capitulo1.lean",
+  "LeyEspanola/CE/TituloI/Capitulo2.lean",
+  "LeyEspanola/CE/TituloI/Capitulo3.lean",
+  "LeyEspanola/CE/TituloI/Capitulo4.lean",
+  "LeyEspanola/CE/TituloI/Capitulo5.lean",
+  "LeyEspanola/CE/TituloII.lean",
+  "LeyEspanola/CE/TituloIII/Camaras.lean",
+  "LeyEspanola/CE/TituloIII/Leyes.lean",
+  "LeyEspanola/CE/TituloIII/Tratados.lean"
+ ],
+ "workflows": [
+  "CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T12:03:50Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T08:44:45Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T08:44:45Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T08:18:07Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T08:18:07Z"
+  }
+ ]
+}

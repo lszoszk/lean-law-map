@@ -1,0 +1,114 @@
+{
+ "repo": "takanotaiga/jp-law-verification-",
+ "url": "https://github.com/takanotaiga/jp-law-verification-",
+ "checked_at": "2026-12-09T20:56+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-08T14:53:41Z",
+ "pushed_at": "2026-12-09T11:16:14Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 31483,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T11:16:11Z",
+  "message": "Publish 4,993 additional historical address certificates"
+ },
+ "commit_count": 152,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "GOALS.md",
+  "JPVerify.lean",
+  "JPVerify",
+  "Makefile",
+  "README.md",
+  "evidence",
+  "jplaw",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "requirements-census.txt",
+  "research",
+  "tests"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.19.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"JPVerify\"\nversion = \"0.1.0\"\ndefaultTargets = [\"JPVerify\"]\n\n[[lean_lib]]\nname = \"JPVerify\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Japanese law verification in Lean 4 This repository indexes the e-Gov bulk XML archive and supplements it with the e-Gov API v2 inventory for a specified date. It runs structural and citation analysis across every acquired revision, preserves provenance, exports review candidates, and generates re",
+ "tree_truncated": false,
+ "n_files": 1204,
+ "n_lean_files": 291,
+ "lean_bytes": 37135506,
+ "ext_counts": {
+  ".json": 544,
+  ".py": 331,
+  ".lean": 291,
+  ".md": 10,
+  ".pdf": 10,
+  ".gz": 5,
+  "(none)": 3,
+  ".log": 2,
+  ".yml": 1,
+  ".html": 1,
+  ".jsonl": 1,
+  ".sql": 1
+ },
+ "sample_lean_paths": [
+  "JPVerify.lean",
+  "JPVerify/AmendmentCalendar.lean",
+  "JPVerify/AmendmentScope.lean",
+  "JPVerify/ArchivalCitation.lean",
+  "JPVerify/ArticleTextHistory.lean",
+  "JPVerify/BondAdministration.lean",
+  "JPVerify/BondDelegation.lean",
+  "JPVerify/CivilEstateRole.lean",
+  "JPVerify/CivilExecutionTransition.lean",
+  "JPVerify/CivilMortgagePriority.lean",
+  "JPVerify/CivilTransition.lean",
+  "JPVerify/CommencementSchedule.lean",
+  "JPVerify/Core.lean",
+  "JPVerify/CountedReference.lean",
+  "JPVerify/CurrencyPaymentBasis.lean"
+ ],
+ "workflows": [
+  "Verify"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T11:16:16Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T11:13:59Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T10:57:40Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T10:47:42Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T10:42:06Z"
+  }
+ ]
+}

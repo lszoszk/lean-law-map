@@ -4,7 +4,7 @@ A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://
 
 **Browse it: <https://lszoszk.github.io/lean-law-map/>** (map, filters, search, one panel per project, and the synthesis).
 
-**Last update: 9 December 2026.** 36 entries, 12 countries, 26 repositories, 44 X threads.
+**Last update: 9 December 2026.** 85 entries, 27 countries, 76 repositories, 44 X threads.
 
 ## Where to start
 
@@ -27,6 +27,6 @@ A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://
 
 ## Sources and limits
 
-The entries come from public X posts and public GitHub repositories, found by keyword search, so the map is a sample and not a census. X content is stored as post URLs, authors, dates, counters and short notes in my own words. Country shapes on the map are from Natural Earth (public domain).
+The entries come from public X posts and public GitHub repositories, found by keyword and language search on both, and cross-checked against the [Legalese list of legal formalisations](https://github.com/legalese/legal-formalization-resources). The map is still a sample and not a census: most new projects appear on GitHub without any post. X content is stored as post URLs, authors, dates, counters and short notes in my own words. Country shapes on the map are from Natural Earth (public domain).
 
 Corrections are welcome: open an issue.

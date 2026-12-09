@@ -1,0 +1,118 @@
+{
+ "repo": "thecharter/charter",
+ "url": "https://github.com/thecharter/charter",
+ "checked_at": "2026-12-09T20:56+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-10-15T07:50:52Z",
+ "pushed_at": "2026-11-19T08:20:43Z",
+ "stars": 4,
+ "forks": 2,
+ "size_kb": 8037,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-11-19T08:20:41Z",
+  "message": "Open letter: name all five kinds of eFLINT divergence the tolerance manifest records; rebuild the PDF"
+ },
+ "commit_count": 122,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "CLAUDE.md",
+  "Examples",
+  "HANDOFF.md",
+  "LICENSE",
+  "README.md",
+  "benchmarks",
+  "docs",
+  "editors",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "lib",
+  "sdk",
+  "src",
+  "test",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.24.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"charter\"\nversion = \"1.0.0\"\ndefaultTargets = [\"Charter\", \"charter\", \"charter-server\"]\n\n# The Charter language: compiler, semantics, standard library, projections, and CLI (src/Charter/).\n[[lean_lib]]\nname = \"Charter\"\nsrcDir = \"src\"\n# Charter.Prove.Kernel imports the elaborator; the generated project imports it, the executable never does.\nroots = [\"Charter\", \"Charter.Prove.Kernel\"]\n\n# Standalone `charter` compiler & verifier executable (zero linked application companions).\n[[lean_exe]]\nname = \"charter\"\nroot = \"Main\"\nsrcDir = \"src\"\n\n# Operator-blind `charter-server` runtime executable (links Core, Eval, Artifact, Server ONLY).\n[[lean_exe]]\nname = \"charter-server\"\nroot = \"Server\"\nsrcDir = \"src\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Charter — An Institutional Specification & Verification Language **Charter** is a domain-specific language, evaluator, and Lean 4 proof toolchain for formalizing **institutions**: constitutions, governance protocols, commercial contracts, charters, and statutory or regulatory rules. An institution",
+ "tree_truncated": false,
+ "n_files": 881,
+ "n_lean_files": 105,
+ "lean_bytes": 1978789,
+ "ext_counts": {
+  ".eflint": 337,
+  ".charter": 208,
+  ".md": 156,
+  ".lean": 105,
+  ".lock": 20,
+  ".sh": 17,
+  "(none)": 16,
+  ".json": 9,
+  ".pdf": 4,
+  ".yml": 1,
+  ".js": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "src/Charter.lean",
+  "src/Charter/Artifact/Cert.lean",
+  "src/Charter/Artifact/Format.lean",
+  "src/Charter/Artifact/Hash.lean",
+  "src/Charter/Artifact/Runtime.lean",
+  "src/Charter/Cli/Analyze.lean",
+  "src/Charter/Cli/Approve.lean",
+  "src/Charter/Cli/Build.lean",
+  "src/Charter/Cli/Bundle.lean",
+  "src/Charter/Cli/Diff.lean",
+  "src/Charter/Cli/Doc.lean",
+  "src/Charter/Cli/Doctor.lean",
+  "src/Charter/Cli/Explain.lean",
+  "src/Charter/Cli/Explore.lean",
+  "src/Charter/Cli/Fmt.lean"
+ ],
+ "workflows": [
+  "Differential Target Verification"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Differential Target Verification",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-11-19T08:20:45Z"
+  },
+  {
+   "name": "Differential Target Verification",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-11-19T08:06:04Z"
+  },
+  {
+   "name": "Differential Target Verification",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-11-19T05:10:19Z"
+  },
+  {
+   "name": "Differential Target Verification",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-11-19T05:03:08Z"
+  },
+  {
+   "name": "Differential Target Verification",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-11-19T04:23:50Z"
+  }
+ ]
+}

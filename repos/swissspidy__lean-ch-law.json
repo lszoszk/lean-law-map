@@ -1,0 +1,112 @@
+{
+ "repo": "swissspidy/lean-ch-law",
+ "url": "https://github.com/swissspidy/lean-ch-law",
+ "checked_at": "2026-12-09T20:56+00:00",
+ "description": null,
+ "homepage": "https://swissspidy.github.io/lean-ch-law/",
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-08T10:41:18Z",
+ "pushed_at": "2026-12-09T20:42:51Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 13451,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T17:26:13Z",
+  "message": "Address CodeRabbit's final review of #23 (#25)"
+ },
+ "commit_count": 11,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "ChLaw.lean",
+  "ChLaw",
+  "LICENSE",
+  "README.md",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tests",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"ChLaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"ChLaw\"]\n\n[[lean_lib]]\nname = \"ChLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# `lean-ch-law` — Formally Detecting Logical & Structural Errors in Swiss Federal Law **Interactive Explorer (GitHub Pages):** https://swissspidy.github.io/lean-ch-law/ A **Lean 4.36.0** formalization and multi-layer audit of **2,128 active Swiss federal enactments** (*Bundesgesetze* + *Verordnungen",
+ "tree_truncated": false,
+ "n_files": 214,
+ "n_lean_files": 172,
+ "lean_bytes": 26685362,
+ "ext_counts": {
+  ".lean": 172,
+  ".py": 21,
+  ".json": 10,
+  "(none)": 3,
+  ".yml": 2,
+  ".csv": 2,
+  ".md": 1,
+  ".html": 1,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "ChLaw.lean",
+  "ChLaw/Acts/ParityLangs.lean",
+  "ChLaw/Acts/Sr10.lean",
+  "ChLaw/Acts/Sr11.lean",
+  "ChLaw/Acts/Sr12.lean",
+  "ChLaw/Acts/Sr13.lean",
+  "ChLaw/Acts/Sr14.lean",
+  "ChLaw/Acts/Sr15.lean",
+  "ChLaw/Acts/Sr16.lean",
+  "ChLaw/Acts/Sr17.lean",
+  "ChLaw/Acts/Sr19.lean",
+  "ChLaw/Acts/Sr21.lean",
+  "ChLaw/Acts/Sr22.lean",
+  "ChLaw/Acts/Sr23.lean",
+  "ChLaw/Acts/Sr24.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Deploy Interactive Explorer to GitHub Pages"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T20:42:59Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T20:42:54Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T19:48:02Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T19:47:58Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T19:38:10Z"
+  }
+ ]
+}

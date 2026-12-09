@@ -1,0 +1,61 @@
+{
+ "repo": "ok-co/pllex",
+ "url": "https://github.com/ok-co/pllex",
+ "checked_at": "2026-12-09T20:55+00:00",
+ "description": "Formalising Polish law in Lean 4",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-08T16:41:49Z",
+ "pushed_at": "2026-12-08T18:53:59Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 242,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-08T18:32:53Z",
+  "message": "Kodeks pracy Claude pilot: results, parser fix, report"
+ },
+ "commit_count": 1,
+ "root_files": [
+  ".gitignore",
+  "README.md",
+  "REPORT.md",
+  "lean",
+  "logs",
+  "pyproject.toml",
+  "results",
+  "sample",
+  "scripts",
+  "src",
+  "tests"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# pllex A Lean 4 layer for Polish statutes, on top of [Lexifina's corpus of Polish law](https://github.com/lexifina/poland-law) (part of [global-law](https://github.com/lexifina/global-law)). Lexifina publishes one file per article, checked word by word against the Sejm's texts, with one commit per ",
+ "tree_truncated": false,
+ "n_files": 83,
+ "n_lean_files": 4,
+ "lean_bytes": 283671,
+ "ext_counts": {
+  ".json": 38,
+  ".py": 22,
+  ".txt": 9,
+  ".lean": 4,
+  "(none)": 3,
+  ".jsonl": 3,
+  ".md": 2,
+  ".toml": 2
+ },
+ "sample_lean_paths": [
+  "lean/PlLex.lean",
+  "lean/PlLex/Basic.lean",
+  "lean/PlLex/Check.lean",
+  "lean/PlLex/Generated/Kp.lean"
+ ],
+ "workflows": [],
+ "recent_ci_runs": []
+}

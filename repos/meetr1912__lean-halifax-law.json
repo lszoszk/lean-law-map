@@ -1,0 +1,119 @@
+{
+ "repo": "meetr1912/lean-halifax-law",
+ "url": "https://github.com/meetr1912/lean-halifax-law",
+ "checked_at": "2026-12-09T20:55+00:00",
+ "description": "Halifax Regional Municipality law in Lean 4: a reproducible audit of the Municipality's by-law catalogue and charter, with kernel-checked proofs for selected rules.",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-09T00:24:31Z",
+ "pushed_at": "2026-12-09T20:51:53Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 797,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T20:51:51Z",
+  "message": "Show the proved conflicts in the published report"
+ },
+ "commit_count": 40,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "HalifaxLaw.lean",
+  "HalifaxLaw",
+  "LICENSE",
+  "NOTICE.md",
+  "README.md",
+  "automation",
+  "charts",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "notes",
+  "prompts",
+  "results",
+  "site",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.33.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-halifax-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"HalifaxLaw\"]\n\n[[lean_lib]]\nname = \"HalifaxLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Halifax law in Lean 4 [![Verify](https://github.com/meetr1912/lean-halifax-law/actions/workflows/check.yml/badge.svg)](https://github.com/meetr1912/lean-halifax-law/actions/workflows/check.yml) [![Report](https://img.shields.io/badge/report-meetr1912.github.io-14303b)](https://meetr1912.github.io/",
+ "tree_truncated": false,
+ "n_files": 161,
+ "n_lean_files": 17,
+ "lean_bytes": 122781,
+ "ext_counts": {
+  ".md": 48,
+  ".py": 27,
+  ".csv": 26,
+  ".html": 21,
+  ".lean": 17,
+  ".json": 9,
+  ".svg": 5,
+  "(none)": 4,
+  ".yml": 2,
+  ".txt": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "HalifaxLaw.lean",
+  "HalifaxLaw/AnimalControl.lean",
+  "HalifaxLaw/Articles.lean",
+  "HalifaxLaw/Axioms.lean",
+  "HalifaxLaw/Bilingual.lean",
+  "HalifaxLaw/BillLint.lean",
+  "HalifaxLaw/Catalogue/Basic.lean",
+  "HalifaxLaw/Catalogue/Snapshot.lean",
+  "HalifaxLaw/Charter.lean",
+  "HalifaxLaw/CharterLinks.lean",
+  "HalifaxLaw/Conflicts.lean",
+  "HalifaxLaw/CrossReferences.lean",
+  "HalifaxLaw/Governance.lean",
+  "HalifaxLaw/Noise.lean",
+  "HalifaxLaw/ResidentialOccupancy.lean"
+ ],
+ "workflows": [
+  "Verify",
+  "Pages"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T20:51:56Z"
+  },
+  {
+   "name": "Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T20:51:55Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T20:27:29Z"
+  },
+  {
+   "name": "Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T20:27:29Z"
+  },
+  {
+   "name": "Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T19:58:28Z"
+  }
+ ]
+}

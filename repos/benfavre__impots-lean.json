@@ -1,0 +1,110 @@
+{
+ "repo": "benfavre/impots-lean",
+ "url": "https://github.com/benfavre/impots-lean",
+ "checked_at": "2026-12-09T20:53+00:00",
+ "description": "Formal verification of French tax law in Lean 4 (23 simulators, 304 theorems, 0 sorry) — https://impots.dev",
+ "homepage": "https://impots.dev",
+ "licence": "MIT",
+ "created_at": "2026-12-08T13:55:53Z",
+ "pushed_at": "2026-12-09T13:57:38Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 2783,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T13:57:35Z",
+  "message": "feat: add Form 2042 assistant, Lean 4 Retirement & CSG cliff simulator, 100-country ranker, 60s diagnostic, lazy JSON loading & E2E suite"
+ },
+ "commit_count": 47,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "REPORT.md",
+  "examples",
+  "lean",
+  "report.html",
+  "scripts",
+  "site",
+  "web"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# ImpotsLean — Formal Verification of French Tax Law in Lean 4 Live portal: **[https://impots.dev/](https://impots.dev/)** End-to-end formal verification, statutory defect auditing with per-law Git provenance, full **9,182-document BOFiP** doctrine cross-checking, **23 formalized 2026 French tax dom",
+ "tree_truncated": false,
+ "n_files": 314,
+ "n_lean_files": 82,
+ "lean_bytes": 2322330,
+ "ext_counts": {
+  ".astro": 91,
+  ".lean": 82,
+  ".ts": 36,
+  ".svelte": 32,
+  ".py": 24,
+  ".json": 18,
+  ".webp": 10,
+  "(none)": 5,
+  ".yml": 2,
+  ".md": 2,
+  ".html": 2,
+  ".txt": 2
+ },
+ "sample_lean_paths": [
+  "lean/ImpotsLean.lean",
+  "lean/ImpotsLean/Checks/CorpusVerification.lean",
+  "lean/ImpotsLean/Checks/DefectProofs.lean",
+  "lean/ImpotsLean/Checks/FuzzRunner.lean",
+  "lean/ImpotsLean/Core.lean",
+  "lean/ImpotsLean/Corpus/All.lean",
+  "lean/ImpotsLean/Corpus/CGI.lean",
+  "lean/ImpotsLean/Corpus/CGIAnnexe1.lean",
+  "lean/ImpotsLean/Corpus/CGIAnnexe2.lean",
+  "lean/ImpotsLean/Corpus/CGIAnnexe3.lean",
+  "lean/ImpotsLean/Corpus/CGIAnnexe4.lean",
+  "lean/ImpotsLean/Corpus/CIBS.lean",
+  "lean/ImpotsLean/Corpus/CrossRefs.lean",
+  "lean/ImpotsLean/Corpus/LPF.lean",
+  "lean/ImpotsLean/Linter/PLFLinter.lean"
+ ],
+ "workflows": [
+  "Verify Lean 4 Proofs & Build impots.dev",
+  "Verify Lean 4 Proofs, Tests & Site Build"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify Lean 4 Proofs & Build impots.dev",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T13:57:40Z"
+  },
+  {
+   "name": "Verify Lean 4 Proofs, Tests & Site Build",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T13:57:40Z"
+  },
+  {
+   "name": "Verify Lean 4 Proofs & Build impots.dev",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T12:43:03Z"
+  },
+  {
+   "name": "Verify Lean 4 Proofs, Tests & Site Build",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T12:43:03Z"
+  },
+  {
+   "name": "Verify Lean 4 Proofs & Build impots.dev",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T12:24:33Z"
+  }
+ ]
+}

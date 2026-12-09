@@ -1,0 +1,105 @@
+{
+ "repo": "nicolasburtey/el-salvador-laws",
+ "url": "https://github.com/nicolasburtey/el-salvador-laws",
+ "checked_at": "2026-12-09T20:55+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-09T12:04:07Z",
+ "pushed_at": "2026-12-09T13:14:20Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 174578,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T13:14:18Z",
+  "message": "feat(explorer): add ES/EN bilingual selector with browser language auto-detection"
+ },
+ "commit_count": 7,
+ "root_files": [
+  ".envrc",
+  ".gitignore",
+  "EsLaw.lean",
+  "EsLaw",
+  "EsLawNational.lean",
+  "EsLawNational",
+  "Makefile",
+  "NATIONAL_REPORT.md",
+  "README.md",
+  "REPORT.md",
+  "docs",
+  "flake.lock",
+  "flake.nix",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "laws",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": null,
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"EsLaw\"\ndefaultTargets = [\"EsLaw\", \"EsLawNational\"]\n\n[[lean_lib]]\nname = \"EsLaw\"\n\n[[lean_lib]]\nname = \"EsLawNational\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# `law-es` — Formal Verification of El Salvador Law in Lean 4 Applying the formal statutory verification methodology of [Lexifina (`lexifina/lean-us-law`)](https://lexifina.com/blog/logical-errors-in-us-law) to **El Salvador's entire national body of *Vigente* legislation** (with deep semantic verif",
+ "tree_truncated": false,
+ "n_files": 2450,
+ "n_lean_files": 215,
+ "lean_bytes": 9043789,
+ "ext_counts": {
+  ".txt": 1094,
+  ".pdf": 1093,
+  ".lean": 215,
+  ".json": 18,
+  ".py": 12,
+  "(none)": 4,
+  ".md": 3,
+  ".csv": 3,
+  ".js": 2,
+  ".html": 1,
+  ".css": 1,
+  ".lock": 1
+ },
+ "sample_lean_paths": [
+  "EsLaw.lean",
+  "EsLaw/BillLint/LBArt10Repeal.lean",
+  "EsLaw/Faults.lean",
+  "EsLaw/Faults/Mechanical.lean",
+  "EsLaw/Faults/Outdated.lean",
+  "EsLaw/Kernel/Basic.lean",
+  "EsLaw/Kernel/Fault.lean",
+  "EsLaw/Kernel/Hohfeld.lean",
+  "EsLaw/Kernel/Norm.lean",
+  "EsLaw/Laws/CN.lean",
+  "EsLaw/Laws/LAEVC.lean",
+  "EsLaw/Laws/LAF.lean",
+  "EsLaw/Laws/LAFT.lean",
+  "EsLaw/Laws/LB.lean",
+  "EsLaw/Laws/LBCSAC.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T13:14:21Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T13:06:56Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T12:49:34Z"
+  }
+ ]
+}

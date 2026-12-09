@@ -1,0 +1,120 @@
+{
+ "repo": "GustavFredrikson/lean-swedish-law",
+ "url": "https://github.com/GustavFredrikson/lean-swedish-law",
+ "checked_at": "2026-12-09T20:54+00:00",
+ "description": "Swedish statutes (SFS) in Lean 4: structure, cross-references and machine-checked faults",
+ "homepage": "https://gustavfredrikson.se/lean-swedish-law/",
+ "licence": "CC0-1.0",
+ "created_at": "2026-12-08T13:06:31Z",
+ "pushed_at": "2026-12-09T14:09:13Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 9940,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T13:46:09Z",
+  "message": "Add complementary constitutional audits for förordningar (#16)"
+ },
+ "commit_count": 12,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "BEMYNDIGANDE.md",
+  "CONSTITUTIONAL_AUDIT.md",
+  "LICENSE",
+  "README.md",
+  "REPORT.md",
+  "REPRODUCE.md",
+  "SOURCE_COMMIT",
+  "SweLaw.lean",
+  "SweLaw",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.35.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"SweLaw\"\ndefaultTargets = [\"SweLaw\"]\n\n[[lean_lib]]\nname = \"SweLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-swedish-law The Swedish statute book (Svensk författningssamling, SFS) as Lean 4 code, so that a proof checker can verify what the statutes say about each other. The first use is a check that every cross-reference in Swedish law still points at law in force. It finds **919 references to repea",
+ "tree_truncated": false,
+ "n_files": 477,
+ "n_lean_files": 413,
+ "lean_bytes": 32624166,
+ "ext_counts": {
+  ".lean": 413,
+  ".py": 16,
+  ".csv": 12,
+  ".json": 10,
+  ".md": 7,
+  ".js": 5,
+  "(none)": 4,
+  ".yml": 3,
+  ".html": 2,
+  ".jsonl": 2,
+  ".toml": 1,
+  ".mjs": 1
+ },
+ "sample_lean_paths": [
+  "SweLaw.lean",
+  "SweLaw/D/D0.lean",
+  "SweLaw/D/D1.lean",
+  "SweLaw/D/D10.lean",
+  "SweLaw/D/D11.lean",
+  "SweLaw/D/D2.lean",
+  "SweLaw/D/D3.lean",
+  "SweLaw/D/D4.lean",
+  "SweLaw/D/D5.lean",
+  "SweLaw/D/D6.lean",
+  "SweLaw/D/D7.lean",
+  "SweLaw/D/D8.lean",
+  "SweLaw/D/D9.lean",
+  "SweLaw/Defs.lean",
+  "SweLaw/F/F0.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Deploy Web Explorer to GitHub Pages",
+  "Weekly SFS Sync",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T14:09:31Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T13:46:12Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T12:30:41Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T12:21:06Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T11:56:24Z"
+  }
+ ]
+}

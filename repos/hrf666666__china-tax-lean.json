@@ -1,0 +1,127 @@
+{
+ "repo": "hrf666666/china-tax-lean",
+ "url": "https://github.com/hrf666666/china-tax-lean",
+ "checked_at": "2026-12-09T20:54+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-11-27T13:28:40Z",
+ "pushed_at": "2026-11-30T06:05:13Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 40,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-11-30T06:05:12Z",
+  "message": "feat: complete versioned China tax system validation"
+ },
+ "commit_count": 4,
+ "root_files": [
+  ".gitignore",
+  "ChinaTax.lean",
+  "ChinaTax",
+  "ChinaTaxTest.lean",
+  "LEGAL_SCOPE.md",
+  "LICENSE",
+  "README.md",
+  "TaxSystemTest.lean",
+  "VALIDATION_RECEIPT.md",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"china_tax_lean\"\nversion = \"0.1.0\"\ndefaultTargets = [\"ChinaTax\"]\n\n[[require]]\nname = \"mathlib\"\ngit = \"https://github.com/leanprover-community/mathlib4.git\"\nrev = \"v4.36.0\"\n\n[[lean_lib]]\nname = \"ChinaTax\"",
+ "lake_deps": [
+  {
+   "name": "mathlib",
+   "rev": "fc4f59e577fe",
+   "inputRev": "v4.36.0",
+   "url": "https://github.com/leanprover-community/mathlib4.git"
+  },
+  {
+   "name": "plausible",
+   "rev": "054b228ce0ac",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/plausible"
+  },
+  {
+   "name": "LeanSearchClient",
+   "rev": "4fb58e749ef3",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/LeanSearchClient"
+  },
+  {
+   "name": "importGraph",
+   "rev": "8370c640afcd",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/import-graph"
+  },
+  {
+   "name": "proofwidgets",
+   "rev": "2f0f3520daea",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/ProofWidgets4"
+  },
+  {
+   "name": "aesop",
+   "rev": "66ff77cf0c4c",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/aesop"
+  },
+  {
+   "name": "Qq",
+   "rev": "ff055a2fcc83",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/quote4"
+  },
+  {
+   "name": "batteries",
+   "rev": "b4b25a3886a1",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/batteries"
+  },
+  {
+   "name": "Cli",
+   "rev": "50810f72af76",
+   "inputRev": "v4.36.0",
+   "url": "https://github.com/leanprover/lean4-cli"
+  }
+ ],
+ "uses_mathlib": true,
+ "readme_head": "# China Tax Lean 中国大陆税制与税务流程的 Lean 4 机器检查项目。 ## 覆盖范围 ### 个人所得税 - 工资薪金、劳务报酬、稿酬、特许权使用费等收入分类； - 社会保险、住房公积金、专项附加扣除和其他扣除的证据/重复扣除门； - 综合所得年度计税、累计预扣、预缴税额抵算、补税和退税。 ### 企业所得税 - 应纳税所得额和标准税率； - 小型微利企业资格参数； - 研发费用加计扣除证据门； - 亏损结转和资产计税基础折旧。 ### 增值税与发票 - 一般/小规模纳税人资格； - 进项抵扣与进项转出； - 出口零税率、免税和按率计税参数； - 期末留抵退税上限； - 含",
+ "tree_truncated": false,
+ "n_files": 26,
+ "n_lean_files": 16,
+ "lean_bytes": 27104,
+ "ext_counts": {
+  ".lean": 16,
+  ".md": 5,
+  "(none)": 3,
+  ".json": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "ChinaTax.lean",
+  "ChinaTax/EnterpriseIncomeTax.lean",
+  "ChinaTax/EnterpriseIncomeTaxTest.lean",
+  "ChinaTax/IndividualIncomeTax.lean",
+  "ChinaTax/IndividualIncomeTaxTest.lean",
+  "ChinaTax/Invoice.lean",
+  "ChinaTax/OtherTaxes.lean",
+  "ChinaTax/OtherTaxesTest.lean",
+  "ChinaTax/TaxAdministration.lean",
+  "ChinaTax/TaxAdministrationTest.lean",
+  "ChinaTax/TaxCore.lean",
+  "ChinaTax/TaxCoreTest.lean",
+  "ChinaTax/ValueAddedTax.lean",
+  "ChinaTax/ValueAddedTaxTest.lean",
+  "ChinaTaxTest.lean"
+ ],
+ "workflows": [],
+ "recent_ci_runs": []
+}

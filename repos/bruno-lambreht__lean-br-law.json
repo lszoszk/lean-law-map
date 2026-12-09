@@ -1,0 +1,122 @@
+{
+ "repo": "bruno-lambreht/lean-br-law",
+ "url": "https://github.com/bruno-lambreht/lean-br-law",
+ "checked_at": "2026-12-09T20:53+00:00",
+ "description": "Verificacao formal da legislacao federal brasileira em Lean 4 + linter ao vivo de PLs da Camara (PlLint)",
+ "homepage": "https://bruno-lambreht.github.io/lean-br-law/",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-08T18:27:31Z",
+ "pushed_at": "2026-12-09T03:20:40Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 23667,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T03:20:35Z",
+  "message": "Add 26 federal regulatory decrees (CFR), STF binding precedent audit, and cross-act citation precision guard"
+ },
+ "commit_count": 10,
+ "root_files": [
+  ".env.example",
+  ".gitignore",
+  "BrLaw.lean",
+  "BrLaw",
+  "ClausulasPetreas.lean",
+  "ClausulasPetreas",
+  "LICENSE",
+  "PlLint.lean",
+  "PlLint",
+  "README.md",
+  "REPORT.md",
+  "REPRODUCE.md",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "pyproject.toml",
+  "results",
+  "src",
+  "tests",
+  "tools",
+  "uv.lock"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean_br_law\"\nversion = \"0.2.0\"\ndefaultTargets = [\"BrLaw\", \"PlLint\", \"ClausulasPetreas\"]\n\n[[lean_lib]]\nname = \"BrLaw\"\n\n[[lean_lib]]\nname = \"PlLint\"\n\n[[lean_lib]]\nname = \"ClausulasPetreas\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# `lean-br-law` — Verificação Formal das Leis Brasileiras em Lean 4 [![Página Editorial](https://img.shields.io/badge/Página_Editorial-GitHub_Pages-184e3d?style=flat-square)](https://bruno-lambreht.github.io/lean-br-law/) [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-171614?style=flat-square)]",
+ "tree_truncated": false,
+ "n_files": 888,
+ "n_lean_files": 800,
+ "lean_bytes": 18225561,
+ "ext_counts": {
+  ".lean": 800,
+  ".py": 48,
+  ".csv": 9,
+  ".md": 6,
+  ".json": 5,
+  "(none)": 3,
+  ".jsonl": 3,
+  ".js": 2,
+  ".toml": 2,
+  ".example": 1,
+  ".html": 1,
+  ".png": 1
+ },
+ "sample_lean_paths": [
+  "BrLaw.lean",
+  "BrLaw/Acts.lean",
+  "BrLaw/Acts/AbusoAutoridade.lean",
+  "BrLaw/Acts/AcaoCivilPublica.lean",
+  "BrLaw/Acts/AcaoPopular.lean",
+  "BrLaw/Acts/AlienacaoParental.lean",
+  "BrLaw/Acts/BeneficiosPrevidencia.lean",
+  "BrLaw/Acts/CeAc1989.lean",
+  "BrLaw/Acts/CeAl1989.lean",
+  "BrLaw/Acts/CeAm1989.lean",
+  "BrLaw/Acts/CeAp1991.lean",
+  "BrLaw/Acts/CeBa1989.lean",
+  "BrLaw/Acts/CeCe1989.lean",
+  "BrLaw/Acts/CeEs1989.lean",
+  "BrLaw/Acts/CeGo1989.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T03:20:41Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T00:46:13Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T00:42:03Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T00:15:35Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-08T22:30:45Z"
+  }
+ ]
+}

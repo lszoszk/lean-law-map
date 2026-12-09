@@ -12,8 +12,123 @@
   "geo": "{lat, lon, place, iso3} of the jurisdiction's capital or city, for the map; null when the entry is not tied to one jurisdiction (frameworks, logic, global projects, commentary)",
   "replication.ci": "green (a Lean build passes in GitHub Actions) | failing | none (repo without Lean CI) | no_repo | na (commentary, non-Lean comparator)",
   "short": "optional short label for the map; default is the title up to its first bracket",
-  "audit": "figures as the project reports them (README), not re-run: units + unit, refs_checked (cross-references examined), faults_proved (faults the project says Lean proves; may include extraction artefacts), confirmed (faults the project says are genuine after triage or official check), faults_read (faults found by LLM or human reading only), basis, note"
+  "audit": "figures as the project reports them (README), not re-run: units + unit, refs_checked (cross-references examined), faults_proved (faults the project says Lean proves; may include extraction artefacts), confirmed (faults the project says are genuine after triage or official check), faults_read (faults found by LLM or human reading only), basis, note",
+  "techniques": "list of {id, evidence}: techniques from the top-level 'techniques' vocabulary that the project implements (README or code), with a short note on where"
  },
+ "techniques": [
+  {
+   "id": "ref-resolve",
+   "family": "Structure and references",
+   "name": "Cross-references resolve",
+   "what": "Every cross-reference is parsed and Lean checks that it names a provision that exists; failures are listed as faults.",
+   "ihrl": "Citation audits of treaty-body documents, resolutions and reports: does each cited paragraph, article or document exist?"
+  },
+  {
+   "id": "in-force",
+   "family": "Structure and references",
+   "name": "Status in time of the target",
+   "what": "Checks that a reference points at law in force on the date that matters, not at repealed, expired or not-yet-in-force provisions.",
+   "ihrl": "Treaty status, entry into force and withdrawal; references to superseded general comments or resolutions."
+  },
+  {
+   "id": "numbering",
+   "family": "Structure and references",
+   "name": "Numbering and labels",
+   "what": "Proves duplicate labels, gaps or broken sequences in the numbering of provisions or instruments.",
+   "ihrl": "Paragraph numbering of resolutions and outcome documents; renumbered drafts in travaux préparatoires."
+  },
+  {
+   "id": "multilingual",
+   "family": "Structure and references",
+   "name": "Language versions compared",
+   "what": "Two or more official language versions are aligned and their structure, references or content compared.",
+   "ihrl": "Treaties authentic in several languages (VCLT art. 33); UN documents in six official languages."
+  },
+  {
+   "id": "source-fidelity",
+   "family": "Structure and references",
+   "name": "Fidelity to the source text",
+   "what": "The text is kept verbatim or hash-pinned to an official source, and the model is tied to it (e.g. a proof that slices recompose the source).",
+   "ihrl": "Showing that a formal model quotes the authentic text of a treaty or decision, not a paraphrase."
+  },
+  {
+   "id": "versions",
+   "family": "Structure and references",
+   "name": "Point-in-time versions and amendments",
+   "what": "Law is held as dated versions; amendments, substitutions or deemed readings are applied to produce the text in force on a date.",
+   "ihrl": "Treaties with amending protocols, reservations and objections over time; consolidated texts of instruments."
+  },
+  {
+   "id": "calc-properties",
+   "family": "Executable rules",
+   "name": "Properties of calculators for all inputs",
+   "what": "Executable rules (tax, benefits, fines, deadlines) with theorems over every input: monotonicity, no cliffs, conservation of totals.",
+   "ihrl": "Thresholds in social security, minimum wage or benefit rules read against non-retrogression and minimum core obligations."
+  },
+  {
+   "id": "differential",
+   "family": "Executable rules",
+   "name": "Checked against an independent implementation",
+   "what": "Results are compared with another calculator, official tables, published examples or golden cases.",
+   "ihrl": "Comparing a formal model of an indicator or eligibility rule with official statistics or a state's own calculator."
+  },
+  {
+   "id": "procedure",
+   "family": "Executable rules",
+   "name": "Procedures, votes and deadlines",
+   "what": "Models organs, quorums, majorities, procedural steps or deadline counting and proves properties of them.",
+   "ihrl": "Treaty-body and Council procedures, admissibility deadlines, election and voting rules of international organs."
+  },
+  {
+   "id": "deontic-types",
+   "family": "Legal reasoning",
+   "name": "Typed norms (duties, permissions, powers)",
+   "what": "Norms are typed as obligations, prohibitions, permissions, powers or Hohfeldian relations rather than as strings or numbers.",
+   "ihrl": "State obligations to respect, protect and fulfil; duty-bearers and rights-holders as typed parties."
+  },
+  {
+   "id": "open-texture",
+   "family": "Legal reasoning",
+   "name": "Open terms as explicit parameters",
+   "what": "Vague or evaluative terms are left as opaque predicates, assumptions or enumerated readings, and results show which reading decides the outcome.",
+   "ihrl": "Proportionality, necessity, 'reasonable' or 'progressive' realisation: showing which interpretation drives a conclusion."
+  },
+  {
+   "id": "three-valued",
+   "family": "Legal reasoning",
+   "name": "Explicit 'unknown' verdicts",
+   "what": "Verdicts include unknown, undetermined or unresolved, so missing facts or open readings are never treated as false.",
+   "ihrl": "Separating 'no violation' from 'not enough information' in compliance assessments."
+  },
+  {
+   "id": "defeasibility",
+   "family": "Legal reasoning",
+   "name": "Exceptions and defeasibility",
+   "what": "General rules with exceptions, defeaters or priority between rules are modelled explicitly.",
+   "ihrl": "Derogations, limitation clauses and lex specialis between regimes."
+  },
+  {
+   "id": "conflicts",
+   "family": "Legal reasoning",
+   "name": "Conflicts between provisions",
+   "what": "Lean derives or rules out contradictions, collisions or preemption between two or more provisions.",
+   "ihrl": "Conflicts between treaty obligations, or between a treaty and domestic law."
+  },
+  {
+   "id": "proved-vs-read",
+   "family": "Trust and evidence",
+   "name": "Proved and read findings kept apart",
+   "what": "Findings the kernel proves are separated from candidates, LLM or human readings and hand-checked samples.",
+   "ihrl": "Labelling which findings in a legal-data audit are mechanical certainties and which are interpretive judgements."
+  },
+  {
+   "id": "llm-extraction",
+   "family": "Trust and evidence",
+   "name": "Model-assisted extraction checked against the text",
+   "what": "An LLM or parser extracts rules or structure, and the extraction is tied back to verified offsets or quotes in the source.",
+   "ihrl": "Extracting obligations or recommendations from long UN documents with a check that each item is in the text."
+  }
+ ],
  "updated": "2026-12-09",
  "entries": [
   {
@@ -149,7 +264,29 @@
     "faults_read": 31512,
     "basis": "README results table (Dec 2026 release)",
     "note": "Refs total not stated. 7,577 mechanical faults excluded. Read count includes wording faults; 1,516 are logic."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Kernel-proved theorems that cited sections exist in title indexes"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Repealed and not-in-force provisions flagged; references to them proved failing"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Generated Rules layer: typed Norm (duty, prohibition, permission...)"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Faults labelled proved, mechanical or reading; second reading noted not a proof"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "Reading-found faults quote the words they rest on"
+    }
+   ]
   },
   {
    "id": "lexifina-global-law",
@@ -213,7 +350,17 @@
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null,
-   "short": "Lexifina global-law"
+   "short": "Lexifina global-law",
+   "techniques": [
+    {
+     "id": "in-force",
+     "evidence": "tools read In-force date of every commit"
+    },
+    {
+     "id": "versions",
+     "evidence": "each commit is a law taking effect; law returned for any date"
+    }
+   ]
   },
   {
    "id": "lexifina-tax-models",
@@ -271,7 +418,21 @@
     "unit": "country tax models",
     "basis": "README",
     "note": "Executable models only; fault counts are held in sibling repositories, not stated here."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Drafting-fault search includes dead references in tax laws"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Executable models of 202 countries' tax systems with proofs over inputs"
+    },
+    {
+     "id": "differential",
+     "evidence": "Official tax calculators run against the models; mistakes found"
+    }
+   ]
   },
   {
    "id": "canada-federal",
@@ -418,7 +579,17 @@
     "faults_proved": 5763,
     "basis": "README, corrected figures of 8 Dec 2026",
     "note": "Proved = 132 dangling refs + 5,631 undefined-term refs (local scope). Duplicates and divergences are executable only."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Per-instrument theorems prove exact lists of unresolved references by decide"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "README labels checks done in code, not Lean, apart from proofs"
+    }
+   ]
   },
   {
    "id": "ontario",
@@ -507,7 +678,29 @@
     "confirmed": 60,
     "basis": "README, results (fetched 2026-12-08)",
     "note": "Proved = 12,178 internal + 12,566 external unresolved + 1,132 definition references; README: mostly extraction artefacts, roughly 60 internal rows genuine."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "193,502 extracted references checked; unresolved ones proved as faults"
+    },
+    {
+     "id": "in-force",
+     "evidence": "references to repealed Acts and not-yet-in-force blocks flagged"
+    },
+    {
+     "id": "numbering",
+     "evidence": "duplicate section designations listed per instrument"
+    },
+    {
+     "id": "multilingual",
+     "evidence": "English and French structure and references compared; divergences listed"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Lean-proved fault lists kept apart from hand-judged extraction precision"
+    }
+   ]
   },
   {
    "id": "quebec",
@@ -596,7 +789,29 @@
     "faults_read": 519,
     "basis": "README and REPORT headline figures",
     "note": "Found by reading = 460 L1 (two blind readings) + 59 L2; a further 1,706 L1 come from the official record, in neither field."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Kernel-proved L1 errors cover cross-reference faults, bills linted"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Repealed and never-in-force references and spent deadlines flagged"
+    },
+    {
+     "id": "multilingual",
+     "evidence": "French text basis; English version compared, 1,752 bilingual discrepancies"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "Rule kernel has first-class unknown abstention"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Separates kernel-proved, official-record and blind-read errors"
+    }
+   ]
   },
   {
    "id": "montreal",
@@ -668,7 +883,25 @@
     "unit": "catalogue records",
     "basis": "README, catalogue export of 7 Dec 2026",
     "note": "No corpus-wide reference or fault counts stated; Lean covers selected provisions only."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Kernel inventories of article references in housing, traffic, water bylaws"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Council voting model: two-thirds of members versus votes cast"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "Watering model compares alternative readings of an article"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Proves no fine amount satisfies both overlapping penalty clauses"
+    }
+   ]
   },
   {
    "id": "macau",
@@ -756,7 +989,25 @@
     "faults_proved": 210,
     "basis": "README and results/counts.json",
     "note": "Proved = 210 bilingual cross-reference mismatch locations; counts.json also lists 1,707 dangling internal refs. Earlier map note said 129,913 articles."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "cross-reference checks over 3,481 instruments"
+    },
+    {
+     "id": "numbering",
+     "evidence": "article numbering compared across language versions"
+    },
+    {
+     "id": "multilingual",
+     "evidence": "Chinese and Portuguese records compared; 210 differing reference locations"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "literal readings of subsidy article modelled; outcome depends on language"
+    }
+   ]
   },
   {
    "id": "china-lean-cn-law",
@@ -819,7 +1070,29 @@
     "refs_checked": 90,
     "basis": "README, pilot phase v0.1 (6 texts)",
     "note": "90 internal references all proved valid; 11 key findings (5 drafting, 3 gaps, 3 deliberate) not split into proved/read; later interpretations uncounted."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "90 internal cross-references proved valid"
+    },
+    {
+     "id": "numbering",
+     "evidence": "Kernel proves 284 articles numbered consecutively"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "Verbatim corpus locked by SHA-256 fingerprints"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Typed threshold rules expose cliffs such as one yuan more salary"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "Reserved zones for terms like serious circumstances left undecided"
+    }
+   ]
   },
   {
    "id": "china-law-lean-atlas",
@@ -876,7 +1149,17 @@
     "unit": "articles",
     "basis": "README, snapshot of 26 Nov 2026",
     "note": "Four laws; Lean checks article-pair conditions, not faults."
-   }
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "Official text snapshots with checksums and quoted source passages"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Lean checks whether two articles' conditions imply, exclude or co-occur"
+    }
+   ]
   },
   {
    "id": "brazil-criminal",
@@ -951,7 +1234,37 @@
     "faults_read": 59,
     "basis": "README and results/faults.csv",
     "note": "96 faults in total (77 in the law, 19 compilation only); 18 more are mechanical, not Lean-proved. 296 citations inside corpus."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "every cross-reference resolved; kernel proves those pointing nowhere"
+    },
+    {
+     "id": "in-force",
+     "evidence": "citations of revoked or vetoed provisions proved"
+    },
+    {
+     "id": "numbering",
+     "evidence": "numbering checked in Lean; numbering faults listed"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "page SHA-256 recorded; kernel proves rules quote words exactly"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "duplicate procurement crimes with different penalties proved in Lean"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "faults split into mechanical versus found by reading"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "Haiku and Opus encode rules; kernel checks quotes and units"
+    }
+   ]
   },
   {
    "id": "brazil-civil",
@@ -1011,7 +1324,29 @@
     "faults_read": 36,
     "basis": "README, counts generated from official page",
     "note": "44 faults in the Code: 8 with kernel-proved evidence, 36 by quote-checked two-reader review; 330 citations read."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Kernel proves which cross-references in articles point nowhere"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Each article carries in-force, revoked or vetoed status"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Rules typed as duties, prohibitions, permissions, definitions, invalidities"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Conflicting definitions and rules proved over a model"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "Two readers extract rules; faults checked against enacted text"
+    }
+   ]
   },
   {
    "id": "brazil-seferu",
@@ -1071,7 +1406,13 @@
     "lon": -47.88,
     "place": "Brazil",
     "iso3": "BRA"
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Dangling-reference audit (summary only, no repo)"
+    }
+   ]
   },
   {
    "id": "indonesia",
@@ -1137,7 +1478,21 @@
     "lon": 106.85,
     "place": "Indonesia",
     "iso3": "IDN"
-   }
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "official sources pinned with SHA-256 digests"
+    },
+    {
+     "id": "versions",
+     "evidence": "overlapping statute versions resolve to noMatch, one or ambiguous"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "explicit Unknown/Abstention when facts, scope or readings missing"
+    }
+   ]
   },
   {
    "id": "austria",
@@ -1228,7 +1583,17 @@
     "unit": "provisions",
     "basis": "Map notes (README states no counts)",
     "note": "units rounded, taken from map notes, not stated in README; modelling project, no corpus-wide fault count."
-   }
+   },
+   "techniques": [
+    {
+     "id": "deontic-types",
+     "evidence": "Hand/LLM models of conditions and ownership-transfer theorems per topic"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "Discretion and court interpretation left as parameters"
+    }
+   ]
   },
   {
    "id": "japan-jp-law-lean",
@@ -1288,7 +1653,13 @@
     "confirmed": 231,
     "basis": "README, run of 2026-12-10",
     "note": "63,524 dangling references are extraction candidates; 231 confirmed real by two AI readings. Proof uses native_decide."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Generated Lean Bool checker via native_decide for article, paragraph, item references"
+    }
+   ]
   },
   {
    "id": "japan-law-jp-lean",
@@ -1347,7 +1718,17 @@
     "faults_proved": 18,
     "basis": "README results table, snapshot 2026-12-09",
     "note": "Units = 12,383 main + 13,416 supplementary articles. Proved = 12 deemed-reading mismatches, 4 norm contradictions, 2 missing refs; 20,952 raw candidates excluded."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "deemed-reading quoted phrases proved absent from cited article"
+    },
+    {
+     "id": "versions",
+     "evidence": "Proves mismatches in deemed-reading (yomikae) substitution clauses"
+    }
+   ]
   },
   {
    "id": "japan-anno",
@@ -1458,7 +1839,17 @@
     "lon": 139.69,
     "place": "Japan",
     "iso3": "JPN"
-   }
+   },
+   "techniques": [
+    {
+     "id": "differential",
+     "evidence": "Implementation kept next to an independent formal spec with soundness theorems"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "Four-valued Verdict separates established, unknown, contradiction; unknown never false"
+    }
+   ]
   },
   {
    "id": "poland-sobczak",
@@ -1534,7 +1925,25 @@
     "faults_read": 70,
     "basis": "README, state of 2026-11-05 (AI analysis counter as of 2026-12-09)",
     "note": "Found by reading = 70 AI-flagged problems in 21 of 1,176 acts, no lawyer review; 12,868 doubtful dead refs not counted."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "each cross-reference becomes theorem; 585 dead references listed"
+    },
+    {
+     "id": "in-force",
+     "evidence": "acts carry status; references to repealed targets reported"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "AI findings flagged unreviewed, kept apart from Lean results"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "Claude analyses acts with quote checking against source"
+    }
+   ]
   },
   {
    "id": "poland-polishlawlean",
@@ -1585,7 +1994,21 @@
     "lon": 21.01,
     "place": "Poland",
     "iso3": "POL"
-   }
+   },
+   "techniques": [
+    {
+     "id": "procedure",
+     "evidence": "Decidable prerequisites and deadlines such as six-month rule as Bool predicates"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "Vague concepts and discretion marked via VaguePL and opaque propositions"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "LegalRule with Defeats for constitutional and doctrinal defeaters"
+    }
+   ]
   },
   {
    "id": "legallean",
@@ -1633,7 +2056,21 @@
    "reuse": "Most reusable conceptual vocabulary for human-rights law: obligations (respect/protect/fulfil) as Deontic, limitation clauses as defeaters, vague standards as FormalisationBoundary. MIT.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
-   "geo": null
+   "geo": null,
+   "techniques": [
+    {
+     "id": "deontic-types",
+     "evidence": "Deontic type: permitted, prohibited, obligatory"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "FormalisationBoundary and Vague types encode Hart's open texture"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "LegalRule with defeasibility metadata and DefeasiblyHolds entailment"
+    }
+   ]
   },
   {
    "id": "wales",
@@ -1697,7 +2134,25 @@
     "faults_proved": 21,
     "basis": "README (data to 9 December 2026)",
     "note": "References checked = 9,410 resolving + 11 faulty. Proved = 11 dead references + 10 EN/CY contradictions."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "unresolved references listed by checks and proved"
+    },
+    {
+     "id": "in-force",
+     "evidence": "references to repealed provisions among eleven faults"
+    },
+    {
+     "id": "multilingual",
+     "evidence": "ten English-Welsh contradictions proved from enacted texts"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "theorems on model, faults hand-checked against official print"
+    }
+   ]
   },
   {
    "id": "hungary",
@@ -1757,7 +2212,25 @@
     "faults_read": 415,
     "basis": "README, corpus fetched 2026-12-08",
     "note": "References checked = 215,653 proved + 103,010 reference faults; Found by reading = 191 + 224 confirmed readings; 102,330 proved faults screened as likely not slips."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Kernel proves references name provisions that exist"
+    },
+    {
+     "id": "in-force",
+     "evidence": "References checked to name provisions in force"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Proved faults separated from model and blind reading layers"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "Language-model reads of twelve Acts, checked by programs"
+    }
+   ]
   },
   {
    "id": "us-food-law",
@@ -1808,7 +2281,21 @@
     "lon": -77.04,
     "place": "United States",
     "iso3": "USA"
-   }
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "eCFR snapshot stored with SHA-256 hashes in manifest"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Decidable classification functions with theorems on obligations over typed inputs"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "Open-textured exclusion is a user-supplied flag, flagged in output"
+    }
+   ]
   },
   {
    "id": "us-tax-351",
@@ -1918,7 +2405,13 @@
     "lon": 77.21,
     "place": "India",
     "iso3": "IND"
-   }
+   },
+   "techniques": [
+    {
+     "id": "calc-properties",
+     "evidence": "Proved tax non-monotonic, then monotonic after the fix"
+    }
+   ]
   },
   {
    "id": "unfccc-decisions",
@@ -2034,7 +2527,13 @@
    "reuse": "The formal base for reasoning about obligations (e.g. conflicting state obligations); no licence, so cite rather than copy.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
-   "geo": null
+   "geo": null,
+   "techniques": [
+    {
+     "id": "deontic-types",
+     "evidence": "proves properties of a deontic logic embedded in Lean"
+    }
+   ]
   },
   {
    "id": "contract-law-student",
@@ -2080,7 +2579,21 @@
    "reuse": "Teaching example (Lean vs SMT on the same rule).",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
-   "geo": null
+   "geo": null,
+   "techniques": [
+    {
+     "id": "differential",
+     "evidence": "Same theorems rerun in Z3 for comparison"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Contract doctrine encoded as types and theorems"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Proves void and voidable, performance and breach mutually exclusive"
+    }
+   ]
   },
   {
    "id": "catala",
@@ -2580,7 +3093,29 @@
     "faults_proved": 337,
     "basis": "README, Dec 2026",
     "note": "Proved = 229 reference faults + 77 duplicate labels + 31 numbering gaps; README also cites 26,562 sound refs."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Kernel proves each dangling reference fault on parsed article trees"
+    },
+    {
+     "id": "in-force",
+     "evidence": "References to missing, deleted or not-yet-in-force targets flagged"
+    },
+    {
+     "id": "numbering",
+     "evidence": "77 duplicate labels and 31 numbering gaps proved"
+    },
+    {
+     "id": "versions",
+     "evidence": "Bill linting applies amendment instructions and reruns checks before and after"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Lean-proved structural faults kept apart from AI-read logic suspects"
+    }
+   ]
   },
   {
    "id": "japan-lawean",
@@ -2639,7 +3174,17 @@
     "unit": "amendment units (benchmark)",
     "basis": "README",
     "note": "Benchmark size, not a corpus count; no fault totals stated."
-   }
+   },
+   "techniques": [
+    {
+     "id": "versions",
+     "evidence": "amendments parsed and applied to statute XML to consolidate"
+    },
+    {
+     "id": "differential",
+     "evidence": "consolidation checked against real e-Gov revisions in Lean"
+    }
+   ]
   },
   {
    "id": "law-dsl-delaware",
@@ -2692,7 +3237,25 @@
     "lon": -75.52,
     "place": "Dover, Delaware",
     "iso3": "USA"
-   }
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "Bill text kept verbatim with definitions sharing a single body"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Norms typed as must, may, power with evidence conditions"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "Open questions kept as branches; reading choices flagged"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "Legal-English parser reads operative sentences into typed readings"
+    }
+   ]
   },
   {
    "id": "uk-tax-household",
@@ -2745,7 +3308,17 @@
     "lon": -0.13,
     "place": "London",
     "iso3": "GBR"
-   }
+   },
+   "techniques": [
+    {
+     "id": "calc-properties",
+     "evidence": "Income tax monotone and cliff map proved for any rates and thresholds"
+    },
+    {
+     "id": "differential",
+     "evidence": "Golden cases and CI harness comparing with PolicyEngine UK"
+    }
+   ]
   },
   {
    "id": "brazil-leandro",
@@ -2798,7 +3371,17 @@
     "lon": -47.88,
     "place": "Brasilia",
     "iso3": "BRA"
-   }
+   },
+   "techniques": [
+    {
+     "id": "open-texture",
+     "evidence": "premises labelled interpretive, kept explicit in theorems"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "premises tagged textual, interpretive or institutional; unused hypotheses rejected"
+    }
+   ]
   },
   {
    "id": "korea-constitution",
@@ -2857,7 +3440,29 @@
     "unit": "articles (plus 6 supplementary)",
     "basis": "README",
     "note": "Theorem counts are on the stats page, not in README; no fault count."
-   }
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "Generated text layer checked against official source text"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Typed quorums, dates, appointment and delegation structures"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "Proportionality and dignity as opaque predicates with hypotheses"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Consistency theorems across articles, incompatible outcomes"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Open-text articles classed apart from provable ones"
+    }
+   ]
   },
   {
    "id": "halifax",
@@ -2915,7 +3520,25 @@
     "unit": "catalogue entries",
     "basis": "README, snapshot of 2026-12-08",
     "note": "No corpus-wide counts; kernel-proved findings are individual (12 number collisions, doubled s. 79A)."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Kernel checks that references in a frozen snapshot resolve"
+    },
+    {
+     "id": "numbering",
+     "evidence": "Duplicate by-law numbers and Charter's repeated section 79A proved"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Exact boundary theorems for temperatures, leash and length limits"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Council voting denominators and winter parking date window proved"
+    }
+   ]
   },
   {
    "id": "municipal-london-ont",
@@ -2977,7 +3600,21 @@
     "faults_read": 43,
     "basis": "README",
     "note": "Found by reading = 34 wrong-paragraph citations + 9 wording mismatches, read by hand; 4 weaker cases excluded."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "penalty citations checked against printed sections"
+    },
+    {
+     "id": "in-force",
+     "evidence": "citations of repealed by-laws found"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "wrong-paragraph citations read by hand or AI, not Lean"
+    }
+   ]
   },
   {
    "id": "india-bns",
@@ -3037,7 +3674,29 @@
     "faults_read": 3,
     "basis": "README results and findings",
     "note": "9 drafting defects: findings 1-6 from machine checks, 7-9 from reading; 260 cross-reference theorems, reference total not stated."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "260 theorems check every internal reference target exists"
+    },
+    {
+     "id": "numbering",
+     "evidence": "Labels and section sequence 1 to 358 proved"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "Text compared word by word with Gazette and India Code"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Generated minimum-not-above-maximum theorems for punishment clauses"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Findings 1-6 machine-checked, 7-9 from reading"
+    }
+   ]
   },
   {
    "id": "korea-labour-ext",
@@ -3090,7 +3749,25 @@
     "lon": 126.98,
     "place": "Seoul",
     "iso3": "KOR"
-   }
+   },
+   "techniques": [
+    {
+     "id": "versions",
+     "evidence": "Version type picks latest rule effective on or before date"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "Evaluative requirements as assumptions bounded by case-law patterns"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "Kleene Verdict with undetermined; monotonicity theorem when evidence is added"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Treaty and statute ranking with prevails_total ordering theorem"
+    }
+   ]
   },
   {
    "id": "charter-institutions",
@@ -3138,7 +3815,33 @@
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "README claims are not independently run.",
-   "geo": null
+   "geo": null,
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "rules bound to verbatim clauses; SHA-256 span reconstruction checked"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Time, Duration, expiry and Due within deadlines evaluated"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Hohfeldian Power, Duty and Immunity as first-class constructs"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "Open facts and four-valued Evidenced findings"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "Default, Exception, Priority and Conflict constructs"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "assurance levels proved, decided, checked, assumed kept distinct"
+    }
+   ]
   },
   {
    "id": "germany-federal",
@@ -3199,7 +3902,25 @@
     "faults_proved": 4828,
     "basis": "README, data fetched 2026-12-09",
     "note": "Proved faults are on the parsed law; independent sample judged 64-87% real. Hand-read verdicts cover samples only."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Kernel proves parsed references point at missing targets"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Kernel proves references to repealed provisions"
+    },
+    {
+     "id": "numbering",
+     "evidence": "Duplicate designations in one law proved"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Proved faults separated from hand-read sample precision"
+    }
+   ]
   },
   {
    "id": "mexico",
@@ -3261,7 +3982,21 @@
     "confirmed": 127,
     "basis": "README, sections 1 and 3",
     "note": "127 confirmed defects flagged by Lean and verified against official sources; Lean flagged 1,114 candidates. 9,022 fraction checks not added."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Structure and citation index over 587 laws, kernel-checked"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Per-fraction repeal check over 9,022 fraction citations"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Standalone modules prove universally quantified theorems, e.g. workweek transition"
+    }
+   ]
   },
   {
    "id": "sweden",
@@ -3326,7 +4061,25 @@
     "faults_proved": 919,
     "basis": "README (pilot release 8 December 2026)",
     "note": "Unproved candidates are kept separate and not counted; no language model used."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "references to paragraphs checked; kernel proves each fault"
+    },
+    {
+     "id": "in-force",
+     "evidence": "proved references to repealed or expired law in force acts"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "holiday act entitlement and rounding properties proved"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "proved faults, unproved candidates and hand-checked samples separated"
+    }
+   ]
   },
   {
    "id": "norway",
@@ -3388,7 +4141,25 @@
     "faults_read": 198,
     "basis": "REPORT.md and results/precision.md, 2026-12-09",
     "note": "References checked = 181,308 + 6,508; Found by reading = medium issues confirmed by a free model's two readings, unreviewed by people."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Kernel checks resolved references and broken ones"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Outdated bodies and invalid legal-basis references flagged"
+    },
+    {
+     "id": "numbering",
+     "evidence": "Numbering faults listed among mechanical issues"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Mechanical findings separated from AI reading with precision note"
+    }
+   ]
   },
   {
    "id": "switzerland-federal",
@@ -3452,7 +4223,25 @@
     "faults_proved": 658,
     "basis": "README, Fedlex snapshot 2026-12-08",
     "note": "52,023 references proved valid (total checked not stated); 146 extracted and 50 mechanical findings not proved."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Ref.all_sound proves 52,023 cross-references point to existing articles"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Inactive and not-yet-in-force targets modelled; refToInactive faults proved"
+    },
+    {
+     "id": "multilingual",
+     "evidence": "Three official language versions compared for structure and numbers"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Evidence.check rejects heuristics; mismatches reported, not proved"
+    }
+   ]
   },
   {
    "id": "us-ca-tax-trinkle",
@@ -3515,7 +4304,21 @@
     "unit": "section versions",
     "basis": "README (progress of 2 December 2026)",
     "note": "Calculator project; no proved or read fault count. 0 of 9,284 versions externally reviewed."
-   }
+   },
+   "techniques": [
+    {
+     "id": "versions",
+     "evidence": "tax-year statute versions each modelled"
+    },
+    {
+     "id": "differential",
+     "evidence": "disagreements with other engines traced back to statute"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "recomputation witnesses versus AI review and missing human sign-off"
+    }
+   ]
   },
   {
    "id": "ustax-2024",
@@ -3568,7 +4371,21 @@
     "lon": -77.04,
     "place": "United States",
     "iso3": "USA"
-   }
+   },
+   "techniques": [
+    {
+     "id": "calc-properties",
+     "evidence": "Proofs for all inputs, e.g. never both refund and balance due"
+    },
+    {
+     "id": "differential",
+     "evidence": "Compared with IRS Direct File; 33 candidate divergences"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "README separates proved, verified, tested and trusted"
+    }
+   ]
   },
   {
    "id": "brazil-leis-formais",
@@ -3626,7 +4443,17 @@
     "units": 424,
     "unit": "articles",
     "basis": "README"
-   }
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "Constitution kept as literal slices with proof of per-section counts, hashed manifest"
+    },
+    {
+     "id": "procedure",
+     "evidence": "BillProcedure module models passage of bills between houses"
+    }
+   ]
   },
   {
    "id": "chile",
@@ -3685,7 +4512,25 @@
     "unit": "norms",
     "basis": "README",
     "note": "22,811 = norms in structural-level manifest; only 313 critical articles sealed for deep modelling. No fault counts."
-   }
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "313 articles SHA-256 sealed against official BCN XML"
+    },
+    {
+     "id": "differential",
+     "evidence": "1,000 vectors compared Lean against Catala/JS engine"
+    },
+    {
+     "id": "procedure",
+     "evidence": "deadline counting decision procedures"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "general rule, exceptions and consequence as defeasible rule type"
+    }
+   ]
   },
   {
    "id": "china-criminal-formalization",
@@ -3796,7 +4641,21 @@
     "lon": -77.04,
     "place": "United States",
     "iso3": "USA"
-   }
+   },
+   "techniques": [
+    {
+     "id": "deontic-types",
+     "evidence": "Rules typed allowed, prohibited, required"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Lean derives contradiction from exclusion or field-preemption axioms"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "Python extracts rule as allowed, prohibited or required"
+    }
+   ]
   },
   {
    "id": "vietnam-lexproof",
@@ -3855,7 +4714,29 @@
     "unit": "articles",
     "basis": "README",
     "note": "Only 15 of the 36 articles of Law 44/2019 are coded (77 norms)."
-   }
+   },
+   "techniques": [
+    {
+     "id": "deontic-types",
+     "evidence": "Prohibition, obligation, permission norms with conditions and exceptions"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "Open concepts are parameters the system does not decide"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "Result is conflict, consistent on coded part, or unknown"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Lean checks conflict, entailment and drafting faults across 77 norms"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Reviewer-checked candidate conflicts kept apart from kernel verdicts"
+    }
+   ]
   },
   {
    "id": "france-cotisations",
@@ -3908,7 +4789,17 @@
     "lon": 2.35,
     "place": "France",
     "iso3": "FRA"
-   }
+   },
+   "techniques": [
+    {
+     "id": "calc-properties",
+     "evidence": "universally quantified payroll invariants: conservation, zero above ceiling"
+    },
+    {
+     "id": "differential",
+     "evidence": "official numerical examples checked with native_decide"
+    }
+   ]
   },
   {
    "id": "uk-social-security",
@@ -3967,7 +4858,21 @@
     "unit": "provisions in four instruments",
     "basis": "out/stage2_report.md, 2026-12-08",
     "note": "README says earlier citation counts are superseded; stage 2 report lists 81 citation rows, 10 broken cases, not used."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Kernel theorem that every citation resolves"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Kernel-checked theorems separate from LLM-judge reviewed samples"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "DeepSeek extracts rules with verified text offsets"
+    }
+   ]
   },
   {
    "id": "argentina-tax",
@@ -4024,7 +4929,21 @@
     "faults_proved": 26,
     "basis": "README and ArLegal/FINDINGS.md",
     "note": "Certified dead refs: 7 in six tax statutes, 19 in corpus clone. 61 ambiguous cases not certified."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "ArLegal certifies dead references between tax statutes"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Theorems on no cliffs, monotone tax, exact indexation, category cliffs"
+    },
+    {
+     "id": "differential",
+     "evidence": "Models checked against published ARCA tables and INDEC index"
+    }
+   ]
   },
   {
    "id": "brazil-br-law",
@@ -4085,7 +5004,21 @@
     "faults_read": 19,
     "basis": "README headline table",
     "note": "18,700 references proved sound (total checked not stated); 4,462 faults verified in total, about 1,049 mechanical or court-based and not Lean-proved."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "fault certificates for references proved in Lean"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "extracted Hohfeldian norm layer with coverage checks"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "conflicting figures, rules and definitions detected"
+    }
+   ]
   },
   {
    "id": "canada-federal-lean-law",
@@ -4145,7 +5078,29 @@
     "refs_checked": 451066,
     "basis": "README, frozen 2026-12-08 corpus",
     "note": "451,066 extracted references; 283,441 target certificates; 4,921 review candidates not confirmed errors."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Importer resolves references, exports Lean reference-target certificates"
+    },
+    {
+     "id": "multilingual",
+     "evidence": "Bilingual corpus; English/French mismatch in Income Tax Act"
+    },
+    {
+     "id": "versions",
+     "evidence": "Amendment simulator and bill amendment lint"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Small kernel models duties, permissions and powers"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "README says review candidates are not confirmed errors"
+    }
+   ]
   },
   {
    "id": "us-tax-craneq",
@@ -4198,7 +5153,17 @@
     "lon": -77.04,
     "place": "Washington, D.C.",
     "iso3": "USA"
-   }
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "Provision pinned to hashed source manifest for 26 USC 7703"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "Missing evidence yields unresolved time and finding"
+    }
+   ]
   },
   {
    "id": "korea-formalizelaw-kr",
@@ -4257,7 +5222,29 @@
     "faults_proved": 28,
     "basis": "README (reference date 2026-11-30)",
     "note": "103 statutes; 28 Lean kernel certificates in cross-statute audit. Capital-markets audit (2,909 articles) not added."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Lean certificates for dead references"
+    },
+    {
+     "id": "in-force",
+     "evidence": "sunset and repealed references certified"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "tax formulas with monotonicity and cliff theorems"
+    },
+    {
+     "id": "differential",
+     "evidence": "harness compares Python and Lean outputs"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "only subset of 354 candidates certified"
+    }
+   ]
   },
   {
    "id": "eu-ai-act-gdpr",
@@ -4305,7 +5292,17 @@
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Check the 'admissible readings' definition (V and A true) as a modelling choice before citing it.",
-   "geo": null
+   "geo": null,
+   "techniques": [
+    {
+     "id": "open-texture",
+     "evidence": "16 readings of four interpretive questions parametrise open points"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Proves no admissible reading leaves a collision of two provisions"
+    }
+   ]
   },
   {
    "id": "turkey-lean-turkish-law",
@@ -4370,7 +5367,33 @@
     "refs_checked": 37986,
     "basis": "README and results/summary.json",
     "note": "No proved/read fault split stated; summary.json lists 1,246 core broken anomalies, not labelled proved."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Citation graph with exact fault-list equality theorems"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Stale-reference and repeal-impact analysis, annulment evaluator"
+    },
+    {
+     "id": "versions",
+     "evidence": "Time-of-offence applicability for juvenile reductions under amendments"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Calculator theorems for tax brackets, intestate shares, leave"
+    },
+    {
+     "id": "differential",
+     "evidence": "Golden vectors run by the lake exe golden command"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Procedural deadline engines with judicial recess and holidays"
+    }
+   ]
   },
   {
    "id": "el-salvador",
@@ -4431,7 +5454,29 @@
     "confirmed": 206,
     "basis": "README (national corpus)",
     "note": "7,467 references proved sound (total checked not stated); 532 kernel-proved structural faults, 206 confirmed genuine after triage."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "7,467 cross-references proved sound in kernel"
+    },
+    {
+     "id": "in-force",
+     "evidence": "repealed-law findings and repeal bill linter"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "typed Hohfeld Norm kernel for a few rules"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Hohfeldian semantic conflict theorems across national laws"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "532 kernel faults triaged to 206 judged genuine"
+    }
+   ]
   },
   {
    "id": "spain-constitution",
@@ -4492,7 +5537,21 @@
     "faults_proved": 7,
     "basis": "README",
     "note": "3,437 internal references checked across 18 norms; 7 drafting errors certified by theorem; 7 gaps and 8 frictions are interpretive, not faults."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Seven internal-reference errors certified by theorems"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Votes, organs, procedures and succession as decidable rules"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "26 interpretive criteria parametrise where text is silent"
+    }
+   ]
   },
   {
    "id": "india-lean-indian-law",
@@ -4554,7 +5613,33 @@
     "faults_read": 643,
     "basis": "README results table",
     "note": "Total 21,766 faults; 1,172 mechanical, neither proved nor read."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "151,779 live cross-references proved via kernel"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Outdated faults: repealed, omitted or struck-down provisions cited"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Art. 368 coalition conditions and anti-defection, Kesavananda contrast"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Hohfeldian rules for Central Acts"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Each fault labelled proved, mechanical or reading"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "Extracted norms quote-verified against official text"
+    }
+   ]
   },
   {
    "id": "japan-jp-law-verification",
@@ -4607,7 +5692,33 @@
     "lon": 139.69,
     "place": "Tokyo",
     "iso3": "JPN"
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "citation candidates with Lean certificates for selected claims"
+    },
+    {
+     "id": "in-force",
+     "evidence": "cessation audit compares history labels around repeal boundaries"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "e-Gov archive pinned by SHA-256 manifest"
+    },
+    {
+     "id": "versions",
+     "evidence": "sentences indexed across revisions and editions"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "duties, prohibitions, permissions, rights, powers typed with validity windows"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "grades separate structure, review and Lean-proved status"
+    }
+   ]
   },
   {
    "id": "uk-tax-rules-checker",
@@ -4660,7 +5771,21 @@
     "lon": -0.13,
     "place": "London",
     "iso3": "GBR"
-   }
+   },
+   "techniques": [
+    {
+     "id": "versions",
+     "evidence": "Allowance modelled over time under substitutions and modifications"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Lean models of taper and 60 percent band"
+    },
+    {
+     "id": "differential",
+     "evidence": "Two reference calculators agree; conformance checker tests other software"
+    }
+   ]
   },
   {
    "id": "toronto",
@@ -4719,7 +5844,25 @@
     "unit": "chapters",
     "basis": "README and AUDIT.md, capture of 9 Dec 2026",
     "note": "AUDIT.md lists six findings (discrepancies, candidates) with no proved/read split."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Audit lists citations that do not lead to the expected rule"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "Chapter PDF words compiled to Lean values keeping pages and labels"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "Rules modelled over explicit facts and a stated interpretation"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "README: build proves stated result only, not meaning or contradiction"
+    }
+   ]
   },
   {
    "id": "spain-et",
@@ -4779,7 +5922,29 @@
     "faults_proved": 1,
     "basis": "README (research pilot)",
     "note": "125 ET articles compile; 438 apartados extracted. One proved conflict (art. 52 a)) from sampled anomaly search."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "dead references detected"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "norms with deontic modality extracted"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "Bool reading per vague phrase; verdicts quantify over readings"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "pipeline finds conflicts and dead rules"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "LLM extracts atoms; spans must appear verbatim in source"
+    }
+   ]
   },
   {
    "id": "france-impots",
@@ -4838,7 +6003,25 @@
     "unit": "articles",
     "basis": "README headline claims",
     "note": "240 dangling and 60 circular references reported, not stated as Lean-proved; 304 theorems concern calculators."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Audit of dangling and circular references in article corpus"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Git-traced references to repealed articles"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "23 calculators with theorems on cliffs and marginal rates"
+    },
+    {
+     "id": "differential",
+     "evidence": "Differential fuzzers compare calculators across 23 domains"
+    }
+   ]
   },
   {
    "id": "australia-federal",
@@ -4899,7 +6082,29 @@
     "faults_read": 12,
     "basis": "README results table",
     "note": "Total 530; 17 mechanical. 28 tax-Act loopholes counted separately."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Theorems that every reference names an existing provision"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Same theorems require the target to be in force"
+    },
+    {
+     "id": "numbering",
+     "evidence": "Numbering family: two subdivisions sharing one designation"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Generated Rules layer of typed Norm for the Constitution"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Results separate proved faults (proved.csv) from other bases"
+    }
+   ]
   },
   {
    "id": "deontic-flecart",
@@ -4947,7 +6152,21 @@
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "No licence file. Not examined whether the engine itself is proved sound in Lean.",
-   "geo": null
+   "geo": null,
+   "techniques": [
+    {
+     "id": "deontic-types",
+     "evidence": "directed Hohfeldian obligations, permissions, compensatory duties"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "defeaters and superiority between rules"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "unresolved conflicts reported when no priority stated"
+    }
+   ]
   },
   {
    "id": "russia-rflaw",
@@ -5000,7 +6219,25 @@
     "lon": 37.62,
     "place": "Moscow",
     "iso3": "RUS"
-   }
+   },
+   "techniques": [
+    {
+     "id": "versions",
+     "evidence": "ValidDate type for five temporal regimes"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Universal theorems on cliffs, e.g. VAT at one rouble above limit"
+    },
+    {
+     "id": "differential",
+     "evidence": "Golden FNS cases and 52,000 differential checks"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Amendment-collision graph and blanket-reference graph"
+    }
+   ]
   },
   {
    "id": "china-tax",
@@ -5053,7 +6290,13 @@
     "lon": 116.41,
     "place": "Beijing",
     "iso3": "CHN"
-   }
+   },
+   "techniques": [
+    {
+     "id": "procedure",
+     "evidence": "Invoice, filing and dispute state machines in TaxAdministration"
+    }
+   ]
   },
   {
    "id": "tollens",
@@ -5106,7 +6349,17 @@
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Not statute-based, so it sits outside the strict ladder. Level-2 premise grading is partial per the README.",
-   "geo": null
+   "geo": null,
+   "techniques": [
+    {
+     "id": "open-texture",
+     "evidence": "Interpretive readings are named premises in the theorems that need them"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "premises tagged by kind; machine checks versus faithfulness of reading stated"
+    }
+   ]
   },
   {
    "id": "poland-pllex",
@@ -5159,7 +6412,21 @@
     "lon": 21.01,
     "place": "Warsaw",
     "iso3": "POL"
-   }
+   },
+   "techniques": [
+    {
+     "id": "deontic-types",
+     "evidence": "Rule structure with deontic kind, actors, conditions, deadlines"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Lean predicate flags obligation and prohibition on same actor and condition"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "LLM pilot fills rules for Kodeks pracy"
+    }
+   ]
   },
   {
    "id": "us-retirement-cliffs",
@@ -5212,7 +6479,17 @@
     "lon": -77.04,
     "place": "Washington, DC",
     "iso3": "USA"
-   }
+   },
+   "techniques": [
+    {
+     "id": "calc-properties",
+     "evidence": "Marginal-rate cliffs proved for every household in a region, exact fractions"
+    },
+    {
+     "id": "differential",
+     "evidence": "Lean engine compared with separate TypeScript engine on 7,000 households"
+    }
+   ]
   },
   {
    "id": "india-dhaal",
@@ -5265,7 +6542,13 @@
     "lon": 77.21,
     "place": "New Delhi",
     "iso3": "IND"
-   }
+   },
+   "techniques": [
+    {
+     "id": "calc-properties",
+     "evidence": "cliff-free schedule theorems for all incomes, Lipschitz argument"
+    }
+   ]
   },
   {
    "id": "hungary-fundamental-law",
@@ -5324,7 +6607,25 @@
     "unit": "articles",
     "basis": "README",
     "note": "763 provisions, 141 cross-references, 248 theorems; 82 findings, 40 collisions, 14 structural issues are model results, not fault counts."
-   }
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "Census counts cross-references; collision search reports structural issues"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "Generated census tied to hand model by matching theorems"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Majorities, quorums and deadlines for decisions modelled"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "Models what follows when the text is silent"
+    }
+   ]
   }
  ]
 }

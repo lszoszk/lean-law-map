@@ -74,15 +74,33 @@ header { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 34px; 
 .grpbar { display: flex; align-items: center; gap: 8px; margin: 10px 0 6px; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 tr.cgrp th { text-align: left; font-weight: 600; padding-top: 14px; border-bottom: 1px solid var(--line); }
 tr.cgrp th .sub { font-weight: 400; color: var(--muted); margin-left: 6px; }
-.tech-fam { margin: 18px 0 4px; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
-.tech { border-top: 1px solid var(--line); padding: 10px 0 12px; display: grid; grid-template-columns: minmax(200px, 1fr) 3fr; gap: 6px 18px; }
-.tech h3 { margin: 0; font-size: 15px; }
-.tech h3 .sub { display: block; font-weight: 400; font-size: 12.5px; color: var(--muted); margin-top: 2px; }
-.tech p { margin: 0 0 6px; font-size: 13.5px; max-width: 80ch; }
-.tech p.ihrl { color: var(--ink-2); }
-.tech .chips { display: flex; flex-wrap: wrap; gap: 5px; }
-.tech .chip { cursor: pointer; font-size: 12.5px; padding: 2px 9px; }
-@media (max-width: 700px) { .tech { grid-template-columns: 1fr; } }
+.tech-fam { margin: 16px 0 2px; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.tech-fam:first-child { margin-top: 6px; }
+.trow { border-top: 1px solid var(--line); }
+.thead { all: unset; box-sizing: border-box; width: 100%; cursor: pointer; display: grid; grid-template-columns: 14px minmax(200px, 320px) 120px 28px 1fr; gap: 12px; align-items: center; padding: 8px 4px; }
+.thead:hover { background: var(--accent-soft, rgba(53,96,232,.06)); }
+.thead:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.thead .caret { color: var(--muted); transition: transform .15s; font-size: 11px; }
+.thead[aria-expanded="true"] .caret { transform: rotate(90deg); }
+.thead .tname { font-weight: 600; font-size: 14px; }
+.thead .tbar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+.thead .tbar span { display: block; height: 100%; background: var(--accent); border-radius: 4px; }
+.thead .tn { font-variant-numeric: tabular-nums; font-size: 13px; text-align: right; }
+.thead[aria-expanded="true"] .twhat { visibility: hidden; }
+.thead .twhat { color: var(--muted); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tbody { padding: 2px 4px 14px 30px; }
+.tbody p { margin: 0 0 6px; font-size: 13.5px; max-width: 85ch; }
+.tbody p.ihrl { color: var(--ink-2); }
+.tmeta { display: flex; gap: 12px; align-items: center; font-size: 12.5px; color: var(--muted); margin: 8px 0 6px; }
+.tmeta button { all: unset; cursor: pointer; color: var(--accent); font-weight: 600; }
+.tmeta button:hover { text-decoration: underline; }
+.tproj { list-style: none; margin: 0; padding: 0; columns: 2 340px; column-gap: 28px; }
+.tproj li { break-inside: avoid; padding: 3px 0; font-size: 13px; line-height: 1.35; }
+.tproj li button { all: unset; cursor: pointer; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
+.tproj li button:hover { color: var(--accent); }
+.tproj li .ev { display: block; color: var(--muted); font-size: 12.5px; padding-left: 16px; }
+.tmore { all: unset; cursor: pointer; color: var(--accent); font-size: 12.5px; font-weight: 600; margin-top: 4px; display: inline-block; }
+@media (max-width: 760px) { .thead { grid-template-columns: 14px 1fr 70px 28px; } .thead .twhat { display: none; } }
 .tfoot-note { color: var(--muted); font-size: 13px; margin: 8px 0 0; max-width: 90ch; }
 .chip { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--line); background: var(--surface); border-radius: 999px;
   padding: 3px 11px 3px 8px; cursor: pointer; font-size: 13px; }
@@ -473,7 +491,7 @@ const CI = {
 };
 const RMAX = 34, RMIN = 5;
 const state = { metric: 'attention', sel: null, routes: new Set(Object.keys(ROUTES)), tab: 'projects', q: '', place: '', level: '', ci: '', tech: '',
-  sort: { projects: { k: 'attention', dir: -1 }, threads: { k: 'likes', dir: -1 }, github: { k: 'stars', dir: -1 }, audits: { k: 'refs', dir: -1 } }, group: false };
+  sort: { projects: { k: 'attention', dir: -1 }, threads: { k: 'likes', dir: -1 }, github: { k: 'stars', dir: -1 }, audits: { k: 'refs', dir: -1 } }, group: false, techOpen: new Set(), techAll: new Set() };
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -673,17 +691,24 @@ const COLS = {
 const POSTS = E.flatMap(e => e.posts.map(p => ({ ...p, e })));
 function renderTech() {
   const vis = E.filter(visible), fams = [...new Set(TECH.map(t => t.family))];
+  const users = t => vis.filter(e => e.tech.some(x => x.id === t.id)).sort((a, b) => (b.sc ? b.sc.attention : 0) - (a.sc ? a.sc.attention : 0));
+  const max = Math.max(1, ...TECH.map(t => users(t).length));
   const first = es => { const d = es.map(e => e.repo && e.repo.created).filter(Boolean).sort()[0]; return d ? String(d).slice(0, 7) : null; };
   $('tablewrap').innerHTML = fams.map(f => `<div class="tech-fam">${esc(f)}</div>` + TECH.filter(t => t.family === f).map(t => {
-    const es = vis.filter(e => e.tech.some(x => x.id === t.id)).sort((a, b) => (b.sc ? b.sc.attention : 0) - (a.sc ? a.sc.attention : 0));
-    const fd = first(es);
-    return `<section class="tech" id="t-${t.id}"><h3>${esc(t.name)}<span class="sub">${es.length} ${es.length === 1 ? 'project' : 'projects'}${fd ? ' · earliest repository ' + fd : ''}</span></h3>` +
-      `<div><p>${esc(t.what)}</p><p class="ihrl"><b>International and human-rights law:</b> ${esc(t.ihrl)}</p><div class="chips">` +
-      es.map(e => { const ev = (e.tech.find(x => x.id === t.id) || {}).evidence || ''; return `<button type="button" class="chip" data-id="${e.id}" title="${esc(ev)}"><span class="dot" style="${dotStyle(e)}"></span>${esc(e.short)}</button>`; }).join('') +
-      `</div></div></section>`;
+    const es = users(t), open = state.techOpen.has(t.id), all = state.techAll.has(t.id), fd = first(es), shown = all ? es : es.slice(0, 10);
+    return `<div class="trow" id="t-${t.id}"><button type="button" class="thead" data-topen="${t.id}" aria-expanded="${open}" aria-controls="tb-${t.id}">` +
+      `<span class="caret" aria-hidden="true">▶</span><span class="tname">${esc(t.name)}</span>` +
+      `<span class="tbar" aria-hidden="true"><span style="width:${Math.round(100 * es.length / max)}%"></span></span><span class="tn">${es.length}</span>` +
+      `<span class="twhat">${esc(t.what)}</span></button>` +
+      `<div class="tbody" id="tb-${t.id}"${open ? '' : ' hidden'}><p>${esc(t.what)}</p><p class="ihrl"><b>International and human-rights law:</b> ${esc(t.ihrl)}</p>` +
+      `<div class="tmeta"><span>${es.length} ${es.length === 1 ? 'project' : 'projects'}${fd ? ' · earliest repository ' + fd : ''}</span>` +
+      (es.length ? `<button type="button" data-tfilter="${t.id}">Show them on the map →</button>` : '') + `</div>` +
+      `<ul class="tproj">${shown.map(e => `<li><button type="button" data-id="${e.id}"><span class="dot" style="${dotStyle(e)}"></span>${esc(e.short)}</button>` +
+        `<span class="ev">${esc((e.tech.find(x => x.id === t.id) || {}).evidence || '')}</span></li>`).join('')}</ul>` +
+      (es.length > shown.length ? `<button type="button" class="tmore" data-tall="${t.id}">Show all ${es.length}</button>` : '') + `</div></div>`;
   }).join('')).join('');
   document.querySelectorAll('.tabs [role=tab]').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === 'tech'));
-  $('tabnote').textContent = `${TECH.length} techniques · ${vis.filter(e => e.tech.length).length} projects tagged · tags come from each project's README and code; hover a project for the evidence`;
+  $('tabnote').textContent = `${TECH.length} techniques · ${vis.filter(e => e.tech.length).length} projects tagged from their README and code · open a technique for projects and evidence`;
 }
 function renderTable() {
   if (state.tab === 'tech') return renderTech();
@@ -763,7 +788,12 @@ $('tablewrap').addEventListener('click', ev => {
   const sb = ev.target.closest('[data-sort]');
   if (sb) { const s = state.sort[state.tab]; if (s.k === sb.dataset.sort) s.dir *= -1; else { s.k = sb.dataset.sort; s.dir = COLS[state.tab].find(c => c.k === s.k).n ? -1 : 1; } renderTable(); return; }
   if (ev.target.closest('a')) return;
-  const tr = ev.target.closest('tr[data-id], .tech .chip[data-id]'); if (tr) select(tr.dataset.id);
+  const to = ev.target.closest('[data-topen]');
+  if (to) { const id = to.dataset.topen; state.techOpen.has(id) ? state.techOpen.delete(id) : state.techOpen.add(id); renderTech(); return; }
+  const ta = ev.target.closest('[data-tall]'); if (ta) { state.techAll.add(ta.dataset.tall); renderTech(); return; }
+  const tf = ev.target.closest('[data-tfilter]');
+  if (tf) { state.tech = tf.dataset.tfilter; state.tab = 'projects'; refilter(); $('map').scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
+  const tr = ev.target.closest('tr[data-id], .tproj [data-id]'); if (tr) select(tr.dataset.id);
 });
 document.querySelector('.tabs').addEventListener('click', ev => { const b = ev.target.closest('[data-tab]'); if (b) { state.tab = b.dataset.tab; renderTable(); } });
 $('metric').addEventListener('click', ev => {

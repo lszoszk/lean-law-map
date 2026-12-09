@@ -131,7 +131,7 @@
     "poland-sobczak",
     "unfccc-decisions"
    ],
-   "reuse_for_lsz": "Template for a 'reference layer' over UN treaty-body documents (does every cited article/paragraph exist?). CC0, so code can be copied freely. Too big to run; copy the design, not the repo.",
+   "reuse": "Template for a reference layer over any citation-heavy corpus, e.g. UN treaty-body documents: does every cited article or paragraph exist? CC0, so the code can be copied freely. Too big to run on a laptop; copy the design, not the repo.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -200,7 +200,7 @@
    "derived_projects": [
     "us-tax-351"
    ],
-   "reuse_for_lsz": "The 'law as git history, one commit per instrument on its date' idea fits UN-HRDB versioning (e.g., general comments, reporting guidelines) better than Lean does.",
+   "reuse": "The idea of law as git history, one commit per instrument on its date, suits versioned document collections (e.g. general comments, reporting guidelines) at least as well as Lean does.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null,
@@ -252,7 +252,7 @@
     "summary": "Executable tax models with a composer that chains entities, payments and years across countries; search for loopholes, drafting faults and mistakes in official tax calculators."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Low: human-rights law is rarely arithmetic.",
+   "reuse": "Low outside tax and benefits: most other law, human-rights law included, is rarely arithmetic.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null,
@@ -387,7 +387,7 @@
     "ontario",
     "macau"
    ],
-   "reuse_for_lsz": "Best readable template for a Lean reference layer: CaLaw/Basic.lean is short and documented; MIT; CI shows how to run Lean in GitHub Actions without a local install. The 'precomputed position' trick avoids memory blow-ups on large corpora.",
+   "reuse": "Best readable template for a Lean reference layer: CaLaw/Basic.lean is short and documented; MIT; CI shows how to run Lean in GitHub Actions without a local install. The 'precomputed position' trick avoids memory blow-ups on large corpora.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -467,7 +467,7 @@
     "summary": "Same design as canada-federal."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Same as canada-federal.",
+   "reuse": "Same as canada-federal.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -547,7 +547,7 @@
     "summary": "Modelled on lexifina/lean-us-law. Uses Bommarito's levels in its own report: 2,811 'L1' errors (645 kernel-proved, 1,706 from the official record, 460 confirmed by two blind readings) and 59 'L2' boundary/comparator faults over 77,601 typed quantities. Bill lint of six bills. Contains 23 .catala_en files, i.e. mixes in Catala for some rules."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Interesting mix of Lean (references) and Catala (rules); no licence, so read only.",
+   "reuse": "Interesting mix of Lean (references) and Catala (rules); no licence, so read only.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -613,7 +613,7 @@
     "summary": "Python checks every record and link; Lean encodes selected provisions (e.g., two fine ranges for the same motorcycle offence). Honest scope statement: no case found where obeying one binding rule forces breaking another. Has a 'what Lean proves' note."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Good model of honest reporting: notes/proof-coverage.md says exactly what Lean proves and what Python found.",
+   "reuse": "Good model of honest reporting: notes/proof-coverage.md says exactly what Lean proves and what Python found.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -693,7 +693,7 @@
     "summary": "Reference and numbering checks across both language versions, then Lean case models for specific legal readings (e.g., a recycling subsidy)."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Bilingual comparison is analogous to comparing UN language versions (EN/FR/ES) of treaty-body texts.",
+   "reuse": "Bilingual comparison is analogous to comparing the language versions (EN/FR/ES) of UN or treaty texts.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -749,7 +749,7 @@
     "summary": "Four layers: tamper-evident corpus, normative skeleton (numbering and references proved), typed rules for thresholds and ordering (finds 'cliffs' such as one yuan more salary), and explicit reserved zones for open-texture terms ('serious circumstances', 'reasonable period') that the machine must not decide."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Explicit 'reserved for human judgment' zones are a pattern worth copying.",
+   "reuse": "Explicit 'reserved for human judgment' zones are a pattern worth copying.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -800,7 +800,7 @@
     "summary": "Pre-wave project. Choose any two articles and Lean checks whether their conditions imply, exclude or can co-occur; local website shows links between articles."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Pairwise 'can both apply?' checks resemble overlap questions between treaty obligations; no licence.",
+   "reuse": "Pairwise 'can both apply?' checks resemble overlap questions between treaty obligations; no licence.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -866,7 +866,7 @@
     "summary": "Lexifina-style reference layer; in addition the kernel reads each penalty from the words and computes consequences (prescription, small-claims court, suspension of proceedings, non-prosecution agreement, pre-trial detention). Rules typed by one reader and checked by a second."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Penalty-to-consequence computation shows how a route-A corpus can grow a small route-B layer.",
+   "reuse": "Penalty-to-consequence computation shows how a route-A corpus can grow a small route-B layer.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -917,7 +917,7 @@
     "summary": "Same template; typed rules (duties, prohibitions, permissions, definitions, invalidities) by two readers; each fault checked against the enacted text."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "'Law or implementation?' section: each fault verified against the enacted text, which matches his citation-audit practice.",
+   "reuse": "'Law or implementation?' section: each fault is verified against the enacted text before it is reported, which is the right practice for any automated citation or consistency audit.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -976,7 +976,7 @@
     "summary": "Dangling-reference audit; details to read."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Low.",
+   "reuse": "Low.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Read the seferu.com write-up; check for a repo.",
@@ -1043,7 +1043,7 @@
     "summary": "Bounded, deterministic rules anchored to promulgated sources, tested on boundary cases, returning explicit Unknown when facts, scope or readings are missing. Cites Bommarito's levels; also holds .l4 files (L4 legal DSL)."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Design principles (pin official sources; 'a green build is not legal authority'; explicit Unknown) are directly reusable in his own tools.",
+   "reuse": "Design principles (pin official sources; 'a green build is not legal authority'; explicit Unknown) are directly reusable in other legal-data tools.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1128,7 +1128,7 @@
     "summary": "Hand/LLM-written semantic models per topic: predicates for conditions (e.g., unworthiness to inherit under §§ 539–542 ABGB) and theorems about properties ('a non-owner cannot transfer ownership except under § 367 ABGB'). Discretion and court interpretation are parameters, not decided. Models deliberately simplified, with a strong disclaimer. Started 3 Dec, before the Lexifina wave."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Closest to what a human-rights lawyer would call formalisation: rules with conditions and exceptions, case law cited per rule, discretion as parameter. Apache-2.0. Good model for encoding, e.g., limitation clauses with 'necessary in a democratic society' as a parameter.",
+   "reuse": "Closest to what a human-rights lawyer would call formalisation: rules with conditions and exceptions, case law cited per rule, discretion as a parameter. Apache-2.0. Good model for encoding, e.g., limitation clauses with 'necessary in a democratic society' as a parameter.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1179,7 +1179,7 @@
     "summary": "Python extracts explicit, range and relative references (前条, 同項...) and generates Lean files whose Bool checker is evaluated by native_decide (so the trusted base includes the compiler)."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Resolution of relative references ('the preceding paragraph') is the hard part of reference extraction; the parser is worth reading.",
+   "reuse": "Resolution of relative references ('the preceding paragraph') is the hard part of reference extraction; the parser is worth reading.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1230,7 +1230,7 @@
     "summary": "'Same idea as lexifina (data generated, kernel hand-written)'; proves mismatches in deemed-reading clauses (読み替え) with native_decide."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Low.",
+   "reuse": "Low.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1289,7 +1289,7 @@
     "summary": "Copy of the US experiment; notable because the author is a legislator."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Signal that legislators take this up; watch for a repo.",
+   "reuse": "Signal that legislators take this up; watch for a repo.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Check for a public Lean repo.",
@@ -1341,7 +1341,7 @@
     "summary": "Pre-wave PoC. Residency as a four-valued Verdict (established / unknown / contradiction / ...); unknown is never treated as false. An implementation and an independent formal spec, with soundness and consistency theorems. Explicit disclaimer that Lean proves only propositions inside the model."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "The many-valued verdict (unknown ≠ false) and spec-vs-implementation split are good patterns for any legal checker.",
+   "reuse": "The many-valued verdict (unknown ≠ false) and the split between specification and implementation are good patterns for any legal checker.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1395,7 +1395,7 @@
     "summary": "Lexifina-style structural layer; the author himself says Python finds the same thing."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Direct relevance (Polish law); his own admission that Lean added nothing over Python is the key data point. Possible contact.",
+   "reuse": "The only full Polish corpus; the author's own remark that Lean added nothing over Python is the key data point for route A.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Watch for a repo.",
@@ -1447,7 +1447,7 @@
     "summary": "Pre-wave. Decidable formal prerequisites (enforceable title, standing, deadlines such as the 6-month rule in art. 598^20 k.p.c.) as Bool predicates; vague concepts (pojęcia nieostre, VaguePL) and judicial discretion marked as explicit open texture; zero sorry, standard axioms only."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Only Polish project with real semantic encoding and a Polish vocabulary for open texture. Small; a possible Polish collaborator.",
+   "reuse": "Only Polish project with real semantic encoding, and a Polish vocabulary for open texture. Small.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1500,7 +1500,7 @@
    "derived_projects": [
     "poland-polishlawlean"
    ],
-   "reuse_for_lsz": "Most reusable conceptual vocabulary for human-rights law: obligations (respect/protect/fulfil) as Deontic, limitation clauses as defeaters, vague standards as FormalisationBoundary. MIT.",
+   "reuse": "Most reusable conceptual vocabulary for human-rights law: obligations (respect/protect/fulfil) as Deontic, limitation clauses as defeaters, vague standards as FormalisationBoundary. MIT.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null
@@ -1551,7 +1551,7 @@
     "summary": "Reference layer, bilingual contradictions proved from both enacted texts, and one rule-level theorem (a landlord's break clause cannot end an ordinary contract before term, except for tenancies starting 30/31 August). Includes negative controls: false claims that must fail."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Negative controls are the single best practice to copy: they show the checker can say no.",
+   "reuse": "Negative controls are the single best practice to copy: they show the checker can say no.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1602,7 +1602,7 @@
     "summary": "Modelled on lexifina/lean-us-law 'without its Gödel part'; LLM read layers for logic and wording faults in twelve core Acts."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Low.",
+   "reuse": "Low.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1653,7 +1653,7 @@
     "summary": "Every rule is a decidable Lean function over typed records (pH and water activity as scaled integers); the same functions back a JSON CLI and the proofs."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Low.",
+   "reuse": "Low.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1704,7 +1704,7 @@
     "summary": "Clause-by-clause executable model with a CLI evaluator and mutation tests; proposes a submodule architecture for global-law."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Low.",
+   "reuse": "Low.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1763,7 +1763,7 @@
     "summary": "Pre-wave. Proved that Indian tax is not monotonic (at 51 lakh, take-home pay is Rs 4,000 lower than at 50 lakh; up to Rs 36,416 near 2 crore) because marginal relief excludes cess; proved monotonicity after the fix."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Clean example of what a Lean proof adds over testing: a property (monotonicity, fairness) proved for all inputs.",
+   "reuse": "Clean example of what a Lean proof adds over testing: a property (monotonicity, fairness) proved for all inputs.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1817,7 +1817,7 @@
     "summary": "Reference layer over decisions of treaty bodies (COP/CMP/CMA)."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "HIGH: the only international-law corpus seen so far, and structurally the same problem as his citation audit of treaty-body general comments. Worth contacting or watching for code.",
+   "reuse": "High for international law: the only international-law corpus seen so far, and structurally the same problem as a citation audit of treaty-body documents (decisions citing earlier decisions). Worth watching for code.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Watch for a repo; check his later posts.",
@@ -1879,7 +1879,7 @@
     "summary": "Proves properties of a deontic logic itself, not of any statute. The only 'deontic logic embedded in Lean' found so far with real proofs."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "If he wants to reason about obligations (e.g., conflicting state obligations), this is the formal base; no licence, so cite rather than copy.",
+   "reuse": "The formal base for reasoning about obligations (e.g. conflicting state obligations); no licence, so cite rather than copy.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null
@@ -1925,7 +1925,7 @@
     "summary": "Hand-encoded doctrine as types and theorems, compared with Z3 in Python."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Teaching example (Lean vs SMT on the same rule).",
+   "reuse": "Teaching example (Lean vs SMT on the same rule).",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null
@@ -2005,7 +2005,7 @@
     "summary": "Default logic built into the language (exceptions override general rules), code interleaved with the statute text; the established 'rules as code' route that the Lean wave mostly ignores. lean-qc-law mixes in .catala_en files."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "If he ever needs executable rules, Catala's default-logic model of exceptions is more mature than any Lean project here.",
+   "reuse": "For executable rules, Catala's default-logic model of exceptions is more mature than any Lean project here.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -2049,7 +2049,7 @@
     "summary": "Rules as solver constraints: sat/unsat/unknown, with replay of models. Reports negative results honestly: a $3,000 vs $300,000 unit bug that passed LLM review and formal checks; compiled rules matched the answer key less often (68.3%) than a direct LLM reading (93.1%) on the Title 3 pilot."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "His five-level ladder is the best frame for the synthesis and for teaching; the pre-registered benchmark is a model for evaluating any formalisation.",
+   "reuse": "The five-level ladder is the best frame for comparing projects and for teaching; the pre-registered benchmark is a model for evaluating any formalisation.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -2099,7 +2099,7 @@
     "summary": "L0 official text and provenance; L1 outline and cross-reference graph (Lexifina's proved core); L2 typed quantities, dates, definitions; L3 executable rules and solver checks (Catala, French tax compiler); L4 facts, judgment and legal weight (no compiler). Four targets to align on: official versioned sources; open lawyer-reviewed rule libraries with boundary tests; honest 'unknown'; rules for contestability and the weight of machine output. Drafts with Riehl, Katz, Hartung: 'Formalizing Law', 'Is Law a Verifiable Domain for AI?', 'Verifiable Law'."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Adopt as the classification frame (used in this log).",
+   "reuse": "Adopted as the classification frame of this log.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null
@@ -2209,7 +2209,7 @@
     "summary": "Mainstream technical critique of route A; consistent with what the code shows (CaLaw/Basic.lean, Lexifina's Norm strings)."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Use as the counter-position when presenting the topic.",
+   "reuse": "The counter-position to put next to the enthusiasm.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null
@@ -2254,7 +2254,7 @@
     "summary": "Proposes the UDHR as the root axiom, constitutional rights as derived axioms, and every statute and judgment checked for consistency; a public, Mathlib-style library built by volunteers with AI doing most formalising; example: M.P. Sharma / Kharak Singh vs later privacy cases before Puttaswamy."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Directly in his field: a human-rights-as-axioms claim that an IHRL scholar can test or critique (indivisibility, limitation clauses, margin of appreciation are not axiomatic).",
+   "reuse": "A human-rights-as-axioms claim that international human-rights law scholarship can test: indivisibility, limitation clauses and the margin of appreciation are not axiomatic.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null
@@ -2364,7 +2364,7 @@
     "summary": "Pointers to alternatives the Lean wave mostly ignores: deontic/paraconsistent logics, institutional grammar, L4, Catala."
    },
    "derived_projects": [],
-   "reuse_for_lsz": "Institutional Grammar (who may/must do what under which conditions) fits treaty obligations and could be a lighter alternative to Lean.",
+   "reuse": "Institutional Grammar (who may/must do what under which conditions) fits treaty obligations and could be a lighter alternative to Lean.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null

@@ -70,17 +70,17 @@ Good practices worth copying whatever the route:
 
 No human-rights treaty, UN treaty-body document, regional human-rights court decision or EU legal act has been formalised in Lean, as far as this run shows. The nearest is David Dao's 953 UNFCCC decisions (route A, no code published). That niche is open.
 
-## What Łukasz could reuse
+## What is reusable for international and human-rights law
 
-1. **A Lean certificate for the general-comment citation audit (route A, L1). Feasible now, modest value.**
-   - Generate Lean data from UN-HRDB: each GC as paragraphs plus citations (treaty article, GC paragraph, document symbol). Prove per document that every cited target exists, and prove the failures.
+1. **A Lean certificate for a citation audit of treaty-body documents (route A, L1). Feasible now, modest value.**
+   - Generate Lean data from a corpus of general comments: each as paragraphs plus citations (treaty article, paragraph, document symbol). Prove per document that every cited target exists, and prove the failures.
    - Copy the design of `richardsondx/lean-canadian-law` (MIT, short `CaLaw/Basic.lean`, CI green) or Lexifina (CC0). Add Wales-style negative controls and a Montréal-style "what Lean proves" note.
-   - Run Lean only in GitHub Actions, never on the Mac.
-   - Caveat: most errors in the audit were content errors (wrong paragraph, wrong document, misquotation). Lean would certify only that targets exist. The gain is a publishable, independently re-checkable artefact, not new findings: Python already finds them, as Sobczak says.
-2. **Watch or contact David Dao (UNFCCC decisions).** Same problem shape (decisions of treaty bodies citing each other), and the only international-law corpus so far.
+   - Run Lean in GitHub Actions; no local install is needed.
+   - Caveat: the typical errors in such audits are content errors (wrong paragraph, wrong document, misquotation). Lean would certify only that targets exist. The gain is a publishable, independently re-checkable artefact, not new findings: plain scripts already find them, as Sobczak says.
+2. **Watch David Dao's UNFCCC decisions.** Same problem shape (decisions of treaty bodies citing each other), and the only international-law corpus so far.
 3. **A small semantic pilot (route C) would be the research contribution.** For example: admissibility time limits, or a limitation clause with "necessary in a democratic society" as an explicit parameter. Use LegalLean's `Deontic` and `FormalisationBoundary` types (MIT) and Austria's pattern of discretion as a parameter with case law per rule (Apache-2.0). PolishLawLean shows how to build on LegalLean and already has Polish names for vague concepts.
-4. **Bommarito's ladder (L0–L4) as an analytic frame** for writing and teaching: the human–AI collaboration chapter, the AI-and-law map. **Matthan's "UDHR as root axiom" (Mint, 9 Dec)** is a claim an IHRL scholar is well placed to answer: indivisibility, limitations and margin of appreciation are not axiomatic.
-5. **Do not** copy lexifina/lean-us-law wholesale (about 30 GB of memory to build). Do not present LLM-found "contradictions" as proved: his own two-step verification is already the right practice.
+4. **Bommarito's ladder (L0–L4) as an analytic frame** for writing and teaching about AI and law. **Matthan's "UDHR as root axiom" (Mint, 9 Dec)** is a claim that international human-rights law scholarship is well placed to answer: indivisibility, limitations and the margin of appreciation are not axiomatic.
+5. **Do not** copy lexifina/lean-us-law wholesale (about 30 GB of memory to build). Do not present LLM-found "contradictions" as proved: verify each against the source text first.
 
 ## Watch list for next runs
 

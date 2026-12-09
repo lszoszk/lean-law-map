@@ -11,7 +11,7 @@ A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://
 | File | What |
 |---|---|
 | [SYNTHESIS.md](SYNTHESIS.md) | The short answer: which routes exist, where projects converge and diverge, what is missing, what is reusable. Rewritten at each update. |
-| [index.html](index.html) | The site itself, one self-contained page (no trackers, no external code or fonts), generated from `log.json` and `SYNTHESIS.md`. |
+| [index.html](index.html) | The site itself, one self-contained page (no external UI libraries or fonts; uses cookie-free GoatCounter and opt-in Google Analytics), generated from `log.json` and `SYNTHESIS.md`. |
 | [LOG.md](LOG.md) | One section per project, grouped by route. Generated from `log.json`. |
 | [log.json](log.json) | The data: one entry per project, with the schema at the top. |
 | `repos/` | One JSON per inspected repository: licence, last commit, Lean toolchain, dependencies, file counts, CI results, and a short excerpt of the README. |
@@ -24,7 +24,7 @@ A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://
 - **Popularity**: each X thread carries replies, reposts, likes, bookmarks and views as shown on the thread's page; each repository carries stars, forks, watchers, open issues, commits and contributors. An entry's X figure on the map is the sum over the threads logged for it.
 - **Scores** (0–100) size the circles by default. *Uptake* (GitHub) weighs forks and contributors twice, stars once and watchers half; *Buzz* (X) weighs reposts twice, bookmarks and likes once, replies and views half. Each counter is log-scaled against a cap, as in the [OpenSSF criticality score](https://github.com/ossf/criticality_score), so no single counter dominates. *Attention* = 65% Uptake + 35% Buzz: taking up code costs more than a click, and stars can be bought. The page footer gives the caps.
 - **How fast it grew**: a cumulative line of projects by the date their repository was created (or their first post), from September 2026, with a hover for the projects added each day. It follows the filters, so it can show, for example, when one technique took off.
-- **Techniques tab**: 16 techniques in four families (structure and references, executable rules, legal reasoning, trust and evidence), each with what it does, why it matters for international and human-rights law, and the projects that use it (75 tagged from their README and code; hover a project for the evidence). A technique filter sits under "More filters".
+- **Techniques tab**: 16 techniques in four families (structure and references, executable rules, legal reasoning, trust and evidence), each with what it does, why it matters for international and human-rights law, and the projects that use it (75 tagged from their README and code; hover a project for the evidence). A technique filter sits on the main filter bar.
 - **Faults tab** (audits of 47 entries): corpus size, cross-references checked, faults the project says Lean proves, faults it confirmed as genuine, and faults found only by reading, copied from each project's README and not re-run. The rate per 1,000 references is given only for route A. It mostly reflects how each project parses and counts (Hungary's 326 and Ontario's 134 are largely extraction artefacts, by the projects' own account), not the quality of the law. Grouping by country shows the range of rates, never a total, because several projects cover the same law.
 - **Licence** is read from the repository's LICENSE file.
 

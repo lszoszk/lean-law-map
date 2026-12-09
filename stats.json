@@ -1,0 +1,143 @@
+{
+ "checked": "2026-12-09T23:49:04Z",
+ "entries": {
+  "canada-federal-lean-law": {
+   "c": {
+    "commits": 17,
+    "contributors": 1,
+    "forks": 0,
+    "issues": 0,
+    "last": "2026-12-09",
+    "stars": 0,
+    "watchers": 0
+   },
+   "t": "2026-12-09T23:49:04Z"
+  },
+  "deontic-kjos-hanssen": {
+   "c": {
+    "commits": 52,
+    "contributors": 1,
+    "forks": 0,
+    "issues": 1,
+    "last": "2026-06-07",
+    "stars": 2,
+    "watchers": 1
+   },
+   "t": "2026-12-09T23:49:04Z"
+  },
+  "indonesia": {
+   "c": {
+    "commits": 26,
+    "contributors": 1,
+    "forks": 1,
+    "issues": 0,
+    "last": "2026-12-09",
+    "stars": 7,
+    "watchers": 0
+   },
+   "ci": "green",
+   "t": "2026-12-09T23:49:04Z"
+  },
+  "korea-labour-ext": {
+   "c": {
+    "commits": 2,
+    "contributors": 1,
+    "forks": 0,
+    "issues": 0,
+    "last": "2026-09-10",
+    "stars": 1,
+    "watchers": 0
+   },
+   "t": "2026-12-09T23:49:04Z"
+  },
+  "legalean-preemption": {
+   "c": {
+    "commits": 32,
+    "contributors": 1,
+    "forks": 0,
+    "issues": 0,
+    "last": "2026-09-07",
+    "stars": 0,
+    "watchers": 0
+   },
+   "ci": "green",
+   "t": "2026-12-09T23:49:04Z"
+  },
+  "lexifina-us-law": {
+   "c": {
+    "commits": 99,
+    "contributors": 1,
+    "forks": 26,
+    "issues": 1,
+    "last": "2026-12-09",
+    "stars": 284,
+    "watchers": 3
+   },
+   "t": "2026-12-09T23:49:04Z"
+  },
+  "montreal": {
+   "c": {
+    "commits": 54,
+    "contributors": 1,
+    "forks": 0,
+    "issues": 0,
+    "last": "2026-12-09",
+    "stars": 7,
+    "watchers": 0
+   },
+   "t": "2026-12-09T23:49:04Z"
+  },
+  "poland-polishlawlean": {
+   "c": {
+    "commits": 2,
+    "contributors": 1,
+    "forks": 0,
+    "issues": 0,
+    "last": "2026-11-13",
+    "stars": 0,
+    "watchers": 0
+   },
+   "ci": "green",
+   "t": "2026-12-09T23:49:04Z"
+  },
+  "spain-constitution": {
+   "c": {
+    "commits": 159,
+    "contributors": 2,
+    "forks": 0,
+    "issues": 0,
+    "last": "2026-12-09",
+    "stars": 0,
+    "watchers": 0
+   },
+   "ci": "green",
+   "t": "2026-12-09T23:49:04Z"
+  },
+  "switzerland-federal": {
+   "c": {
+    "commits": 12,
+    "contributors": 1,
+    "forks": 0,
+    "issues": 1,
+    "last": "2026-12-09",
+    "stars": 1,
+    "watchers": 0
+   },
+   "ci": "green",
+   "t": "2026-12-09T23:49:04Z"
+  },
+  "uk-tax-household": {
+   "c": {
+    "commits": 125,
+    "contributors": 1,
+    "forks": 0,
+    "issues": 0,
+    "last": "2026-11-28",
+    "stars": 0,
+    "watchers": 0
+   },
+   "ci": "green",
+   "t": "2026-12-09T23:49:04Z"
+  }
+ }
+}

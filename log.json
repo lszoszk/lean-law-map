@@ -11,7 +11,8 @@
   "repo.stars/forks/watchers/open_issues/commits/contributors/stats_checked": "GitHub counters, read from the GitHub API",
   "geo": "{lat, lon, place, iso3} of the jurisdiction's capital or city, for the map; null when the entry is not tied to one jurisdiction (frameworks, logic, global projects, commentary)",
   "replication.ci": "green (a Lean build passes in GitHub Actions) | failing | none (repo without Lean CI) | no_repo | na (commentary, non-Lean comparator)",
-  "short": "optional short label for the map; default is the title up to its first bracket"
+  "short": "optional short label for the map; default is the title up to its first bracket",
+  "audit": "figures as the project reports them (README), not re-run: units + unit, refs_checked (cross-references examined), faults_proved (faults the project says Lean proves; may include extraction artefacts), confirmed (faults the project says are genuine after triage or official check), faults_read (faults found by LLM or human reading only), basis, note"
  },
  "updated": "2026-12-09",
  "entries": [
@@ -140,7 +141,15 @@
     "place": "United States",
     "iso3": "USA"
    },
-   "short": "Lexifina, US law"
+   "short": "Lexifina, US law",
+   "audit": {
+    "units": 3235128,
+    "unit": "provisions",
+    "faults_proved": 26199,
+    "faults_read": 31512,
+    "basis": "README results table (Dec 2026 release)",
+    "note": "Refs total not stated. 7,577 mechanical faults excluded. Read count includes wording faults; 1,516 are logic."
+   }
   },
   {
    "id": "lexifina-global-law",
@@ -256,7 +265,13 @@
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null,
-   "short": "Lexifina tax models"
+   "short": "Lexifina tax models",
+   "audit": {
+    "units": 202,
+    "unit": "country tax models",
+    "basis": "README",
+    "note": "Executable models only; fault counts are held in sibling repositories, not stated here."
+   }
   },
   {
    "id": "canada-federal",
@@ -395,6 +410,14 @@
     "lon": -75.7,
     "place": "Canada",
     "iso3": "CAN"
+   },
+   "audit": {
+    "units": 269084,
+    "unit": "sections",
+    "refs_checked": 186888,
+    "faults_proved": 5763,
+    "basis": "README, corrected figures of 8 Dec 2026",
+    "note": "Proved = 132 dangling refs + 5,631 undefined-term refs (local scope). Duplicates and divergences are executable only."
    }
   },
   {
@@ -475,6 +498,15 @@
     "lon": -79.38,
     "place": "Ontario",
     "iso3": "CAN"
+   },
+   "audit": {
+    "units": 136170,
+    "unit": "sections",
+    "refs_checked": 193502,
+    "faults_proved": 25876,
+    "confirmed": 60,
+    "basis": "README, results (fetched 2026-12-08)",
+    "note": "Proved = 12,178 internal + 12,566 external unresolved + 1,132 definition references; README: mostly extraction artefacts, roughly 60 internal rows genuine."
    }
   },
   {
@@ -555,6 +587,15 @@
     "lon": -71.21,
     "place": "Quebec",
     "iso3": "CAN"
+   },
+   "audit": {
+    "units": 210421,
+    "unit": "articles (117,372 statutes + 93,049 regulations)",
+    "refs_checked": 181034,
+    "faults_proved": 645,
+    "faults_read": 519,
+    "basis": "README and REPORT headline figures",
+    "note": "Found by reading = 460 L1 (two blind readings) + 59 L2; a further 1,706 L1 come from the official record, in neither field."
    }
   },
   {
@@ -621,6 +662,12 @@
     "lon": -73.57,
     "place": "Montréal",
     "iso3": "CAN"
+   },
+   "audit": {
+    "units": 29962,
+    "unit": "catalogue records",
+    "basis": "README, catalogue export of 7 Dec 2026",
+    "note": "No corpus-wide reference or fault counts stated; Lean covers selected provisions only."
    }
   },
   {
@@ -701,6 +748,14 @@
     "lon": 113.54,
     "place": "Macau",
     "iso3": "CHN"
+   },
+   "audit": {
+    "units": 130462,
+    "unit": "articles",
+    "refs_checked": 73556,
+    "faults_proved": 210,
+    "basis": "README and results/counts.json",
+    "note": "Proved = 210 bilingual cross-reference mismatch locations; counts.json also lists 1,707 dangling internal refs. Earlier map note said 129,913 articles."
    }
   },
   {
@@ -757,6 +812,13 @@
     "lon": 116.4,
     "place": "China",
     "iso3": "CHN"
+   },
+   "audit": {
+    "units": 284,
+    "unit": "articles",
+    "refs_checked": 90,
+    "basis": "README, pilot phase v0.1 (6 texts)",
+    "note": "90 internal references all proved valid; 11 key findings (5 drafting, 3 gaps, 3 deliberate) not split into proved/read; later interpretations uncounted."
    }
   },
   {
@@ -808,6 +870,12 @@
     "lon": 116.4,
     "place": "China",
     "iso3": "CHN"
+   },
+   "audit": {
+    "units": 1380,
+    "unit": "articles",
+    "basis": "README, snapshot of 26 Nov 2026",
+    "note": "Four laws; Lean checks article-pair conditions, not faults."
    }
   },
   {
@@ -874,6 +942,15 @@
     "lon": -47.88,
     "place": "Brazil",
     "iso3": "BRA"
+   },
+   "audit": {
+    "units": 651,
+    "unit": "articles",
+    "refs_checked": 296,
+    "faults_proved": 19,
+    "faults_read": 59,
+    "basis": "README and results/faults.csv",
+    "note": "96 faults in total (77 in the law, 19 compilation only); 18 more are mechanical, not Lean-proved. 296 citations inside corpus."
    }
   },
   {
@@ -925,6 +1002,15 @@
     "lon": -47.88,
     "place": "Brazil",
     "iso3": "BRA"
+   },
+   "audit": {
+    "units": 2092,
+    "unit": "articles",
+    "refs_checked": 330,
+    "faults_proved": 8,
+    "faults_read": 36,
+    "basis": "README, counts generated from official page",
+    "note": "44 faults in the Code: 8 with kernel-proved evidence, 36 by quote-checked two-reader review; 330 citations read."
    }
   },
   {
@@ -1136,6 +1222,12 @@
     "lon": 16.37,
     "place": "Austria",
     "iso3": "AUT"
+   },
+   "audit": {
+    "units": 3500,
+    "unit": "provisions",
+    "basis": "Map notes (README states no counts)",
+    "note": "units rounded, taken from map notes, not stated in README; modelling project, no corpus-wide fault count."
    }
   },
   {
@@ -1187,6 +1279,15 @@
     "lon": 139.69,
     "place": "Japan",
     "iso3": "JPN"
+   },
+   "audit": {
+    "units": 9582,
+    "unit": "instruments",
+    "refs_checked": 1202757,
+    "faults_proved": 63524,
+    "confirmed": 231,
+    "basis": "README, run of 2026-12-10",
+    "note": "63,524 dangling references are extraction candidates; 231 confirmed real by two AI readings. Proof uses native_decide."
    }
   },
   {
@@ -1238,6 +1339,14 @@
     "lon": 139.69,
     "place": "Japan",
     "iso3": "JPN"
+   },
+   "audit": {
+    "units": 25799,
+    "unit": "articles",
+    "refs_checked": 148134,
+    "faults_proved": 18,
+    "basis": "README results table, snapshot 2026-12-09",
+    "note": "Units = 12,383 main + 13,416 supplementary articles. Proved = 12 deemed-reading mismatches, 4 norm contradictions, 2 missing refs; 20,952 raw candidates excluded."
    }
   },
   {
@@ -1416,6 +1525,15 @@
     "lon": 21.01,
     "place": "Poland",
     "iso3": "POL"
+   },
+   "audit": {
+    "units": 576885,
+    "unit": "units",
+    "refs_checked": 393659,
+    "faults_proved": 585,
+    "faults_read": 70,
+    "basis": "README, state of 2026-11-05 (AI analysis counter as of 2026-12-09)",
+    "note": "Found by reading = 70 AI-flagged problems in 21 of 1,176 acts, no lawyer review; 12,868 doubtful dead refs not counted."
    }
   },
   {
@@ -1571,6 +1689,14 @@
     "lon": -3.18,
     "place": "Wales",
     "iso3": "GBR"
+   },
+   "audit": {
+    "units": 100,
+    "unit": "instruments",
+    "refs_checked": 9421,
+    "faults_proved": 21,
+    "basis": "README (data to 9 December 2026)",
+    "note": "References checked = 9,410 resolving + 11 faulty. Proved = 11 dead references + 10 EN/CY contradictions."
    }
   },
   {
@@ -1622,6 +1748,15 @@
     "lon": 19.04,
     "place": "Hungary",
     "iso3": "HUN"
+   },
+   "audit": {
+    "units": 907510,
+    "unit": "top-level units (§, cikk, annexes, headings) in 5,470 Acts",
+    "refs_checked": 318663,
+    "faults_proved": 103794,
+    "faults_read": 415,
+    "basis": "README, corpus fetched 2026-12-08",
+    "note": "References checked = 215,653 proved + 103,010 reference faults; Found by reading = 191 + 224 confirmed readings; 102,330 proved faults screened as likely not slips."
    }
   },
   {
@@ -1833,7 +1968,12 @@
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Watch for a repo; check his later posts.",
-   "geo": null
+   "geo": null,
+   "audit": {
+    "units": 953,
+    "unit": "decisions",
+    "basis": "input notes only (no repo)"
+   }
   },
   {
    "id": "deontic-kjos-hanssen",
@@ -2432,6 +2572,14 @@
     "lon": 44.79,
     "place": "Tbilisi",
     "iso3": "GEO"
+   },
+   "audit": {
+    "units": 507,
+    "unit": "acts",
+    "refs_checked": 22136,
+    "faults_proved": 337,
+    "basis": "README, Dec 2026",
+    "note": "Proved = 229 reference faults + 77 duplicate labels + 31 numbering gaps; README also cites 26,562 sound refs."
    }
   },
   {
@@ -2485,6 +2633,12 @@
     "lon": 139.69,
     "place": "Tokyo",
     "iso3": "JPN"
+   },
+   "audit": {
+    "units": 3620,
+    "unit": "amendment units (benchmark)",
+    "basis": "README",
+    "note": "Benchmark size, not a corpus count; no fault totals stated."
    }
   },
   {
@@ -2697,6 +2851,12 @@
     "lon": 126.98,
     "place": "Seoul",
     "iso3": "KOR"
+   },
+   "audit": {
+    "units": 130,
+    "unit": "articles (plus 6 supplementary)",
+    "basis": "README",
+    "note": "Theorem counts are on the stats page, not in README; no fault count."
    }
   },
   {
@@ -2749,6 +2909,12 @@
     "lon": -63.57,
     "place": "Halifax",
     "iso3": "CAN"
+   },
+   "audit": {
+    "units": 334,
+    "unit": "catalogue entries",
+    "basis": "README, snapshot of 2026-12-08",
+    "note": "No corpus-wide counts; kernel-proved findings are individual (12 number collisions, doubled s. 79A)."
    }
   },
   {
@@ -2802,6 +2968,15 @@
     "lon": -81.25,
     "place": "London, Ontario",
     "iso3": "CAN"
+   },
+   "audit": {
+    "units": 1050,
+    "unit": "provision citations",
+    "refs_checked": 1050,
+    "faults_proved": 28,
+    "faults_read": 43,
+    "basis": "README",
+    "note": "Found by reading = 34 wrong-paragraph citations + 9 wording mismatches, read by hand; 4 weaker cases excluded."
    }
   },
   {
@@ -2854,6 +3029,14 @@
     "lon": 77.21,
     "place": "New Delhi",
     "iso3": "IND"
+   },
+   "audit": {
+    "units": 358,
+    "unit": "sections",
+    "faults_proved": 6,
+    "faults_read": 3,
+    "basis": "README results and findings",
+    "note": "9 drafting defects: findings 1-6 from machine checks, 7-9 from reading; 260 cross-reference theorems, reference total not stated."
    }
   },
   {
@@ -3008,6 +3191,14 @@
     "lon": 13.405,
     "place": "Germany",
     "iso3": "DEU"
+   },
+   "audit": {
+    "units": 109342,
+    "unit": "units (§§, Artikel, Anlagen, Anhänge, Eingangsformeln) in 6,153 instruments",
+    "refs_checked": 452305,
+    "faults_proved": 4828,
+    "basis": "README, data fetched 2026-12-09",
+    "note": "Proved faults are on the parsed law; independent sample judged 64-87% real. Hand-read verdicts cover samples only."
    }
   },
   {
@@ -3061,6 +3252,15 @@
     "lon": -99.13,
     "place": "Mexico",
     "iso3": "MEX"
+   },
+   "audit": {
+    "units": 208151,
+    "unit": "articles",
+    "refs_checked": 50141,
+    "faults_proved": 127,
+    "confirmed": 127,
+    "basis": "README, sections 1 and 3",
+    "note": "127 confirmed defects flagged by Lean and verified against official sources; Lean flagged 1,114 candidates. 9,022 fraction checks not added."
    }
   },
   {
@@ -3118,6 +3318,14 @@
     "lon": 18.07,
     "place": "Sweden",
     "iso3": "SWE"
+   },
+   "audit": {
+    "units": 11437,
+    "unit": "acts",
+    "refs_checked": 85002,
+    "faults_proved": 919,
+    "basis": "README (pilot release 8 December 2026)",
+    "note": "Unproved candidates are kept separate and not counted; no language model used."
    }
   },
   {
@@ -3171,6 +3379,15 @@
     "lon": 10.75,
     "place": "Norway",
     "iso3": "NOR"
+   },
+   "audit": {
+    "units": 95788,
+    "unit": "paragrafs (5,933 documents)",
+    "refs_checked": 187816,
+    "faults_proved": 5453,
+    "faults_read": 198,
+    "basis": "REPORT.md and results/precision.md, 2026-12-09",
+    "note": "References checked = 181,308 + 6,508; Found by reading = medium issues confirmed by a free model's two readings, unreviewed by people."
    }
   },
   {
@@ -3228,6 +3445,13 @@
     "lon": 7.45,
     "place": "Switzerland",
     "iso3": "CHE"
+   },
+   "audit": {
+    "units": 2128,
+    "unit": "acts",
+    "faults_proved": 658,
+    "basis": "README, Fedlex snapshot 2026-12-08",
+    "note": "52,023 references proved valid (total checked not stated); 146 extracted and 50 mechanical findings not proved."
    }
   },
   {
@@ -3285,6 +3509,12 @@
     "lon": -77.04,
     "place": "United States / California",
     "iso3": "USA"
+   },
+   "audit": {
+    "units": 9284,
+    "unit": "section versions",
+    "basis": "README (progress of 2 December 2026)",
+    "note": "Calculator project; no proved or read fault count. 0 of 9,284 versions externally reviewed."
    }
   },
   {
@@ -3391,6 +3621,11 @@
     "lon": -47.88,
     "place": "Brazil",
     "iso3": "BRA"
+   },
+   "audit": {
+    "units": 424,
+    "unit": "articles",
+    "basis": "README"
    }
   },
   {
@@ -3444,6 +3679,12 @@
     "lon": -70.67,
     "place": "Chile",
     "iso3": "CHL"
+   },
+   "audit": {
+    "units": 22811,
+    "unit": "norms",
+    "basis": "README",
+    "note": "22,811 = norms in structural-level manifest; only 313 critical articles sealed for deep modelling. No fault counts."
    }
   },
   {
@@ -3608,6 +3849,12 @@
     "lon": 105.85,
     "place": "Vietnam",
     "iso3": "VNM"
+   },
+   "audit": {
+    "units": 15,
+    "unit": "articles",
+    "basis": "README",
+    "note": "Only 15 of the 36 articles of Law 44/2019 are coded (77 norms)."
    }
   },
   {
@@ -3714,6 +3961,12 @@
     "lon": -0.13,
     "place": "London",
     "iso3": "GBR"
+   },
+   "audit": {
+    "units": 13811,
+    "unit": "provisions in four instruments",
+    "basis": "out/stage2_report.md, 2026-12-08",
+    "note": "README says earlier citation counts are superseded; stage 2 report lists 81 citation rows, 10 broken cases, not used."
    }
   },
   {
@@ -3766,6 +4019,11 @@
     "lon": -58.38,
     "place": "Buenos Aires",
     "iso3": "ARG"
+   },
+   "audit": {
+    "faults_proved": 26,
+    "basis": "README and ArLegal/FINDINGS.md",
+    "note": "Certified dead refs: 7 in six tax statutes, 19 in corpus clone. 61 ambiguous cases not certified."
    }
   },
   {
@@ -3819,6 +4077,14 @@
     "lon": -47.88,
     "place": "Brasilia",
     "iso3": "BRA"
+   },
+   "audit": {
+    "units": 183624,
+    "unit": "provisions",
+    "faults_proved": 3394,
+    "faults_read": 19,
+    "basis": "README headline table",
+    "note": "18,700 references proved sound (total checked not stated); 4,462 faults verified in total, about 1,049 mechanical or court-based and not Lean-proved."
    }
   },
   {
@@ -3872,6 +4138,13 @@
     "lon": -75.7,
     "place": "Ottawa",
     "iso3": "CAN"
+   },
+   "audit": {
+    "units": 5877,
+    "unit": "instruments",
+    "refs_checked": 451066,
+    "basis": "README, frozen 2026-12-08 corpus",
+    "note": "451,066 extracted references; 283,441 target certificates; 4,921 review candidates not confirmed errors."
    }
   },
   {
@@ -3977,6 +4250,13 @@
     "lon": 126.98,
     "place": "Seoul",
     "iso3": "KOR"
+   },
+   "audit": {
+    "units": 12740,
+    "unit": "articles",
+    "faults_proved": 28,
+    "basis": "README (reference date 2026-11-30)",
+    "note": "103 statutes; 28 Lean kernel certificates in cross-statute audit. Capital-markets audit (2,909 articles) not added."
    }
   },
   {
@@ -4083,6 +4363,13 @@
     "lon": 32.86,
     "place": "Ankara",
     "iso3": "TUR"
+   },
+   "audit": {
+    "units": 35025,
+    "unit": "articles",
+    "refs_checked": 37986,
+    "basis": "README and results/summary.json",
+    "note": "No proved/read fault split stated; summary.json lists 1,246 core broken anomalies, not labelled proved."
    }
   },
   {
@@ -4136,6 +4423,14 @@
     "lon": -89.22,
     "place": "San Salvador",
     "iso3": "SLV"
+   },
+   "audit": {
+    "units": 40477,
+    "unit": "articles",
+    "faults_proved": 532,
+    "confirmed": 206,
+    "basis": "README (national corpus)",
+    "note": "7,467 references proved sound (total checked not stated); 532 kernel-proved structural faults, 206 confirmed genuine after triage."
    }
   },
   {
@@ -4189,6 +4484,14 @@
     "lon": -3.7,
     "place": "Madrid",
     "iso3": "ESP"
+   },
+   "audit": {
+    "units": 425,
+    "unit": "cited paragraphs (apartados); 389 formalised",
+    "refs_checked": 3437,
+    "faults_proved": 7,
+    "basis": "README",
+    "note": "3,437 internal references checked across 18 norms; 7 drafting errors certified by theorem; 7 gaps and 8 frictions are interpretive, not faults."
    }
   },
   {
@@ -4242,6 +4545,15 @@
     "lon": 77.21,
     "place": "New Delhi",
     "iso3": "IND"
+   },
+   "audit": {
+    "units": 323672,
+    "unit": "sections",
+    "refs_checked": 321847,
+    "faults_proved": 19951,
+    "faults_read": 643,
+    "basis": "README results table",
+    "note": "Total 21,766 faults; 1,172 mechanical, neither proved nor read."
    }
   },
   {
@@ -4401,6 +4713,12 @@
     "lon": -79.38,
     "place": "Toronto",
     "iso3": "CAN"
+   },
+   "audit": {
+    "units": 128,
+    "unit": "chapters",
+    "basis": "README and AUDIT.md, capture of 9 Dec 2026",
+    "note": "AUDIT.md lists six findings (discrepancies, candidates) with no proved/read split."
    }
   },
   {
@@ -4454,6 +4772,13 @@
     "lon": -3.7,
     "place": "Madrid",
     "iso3": "ESP"
+   },
+   "audit": {
+    "units": 125,
+    "unit": "articles",
+    "faults_proved": 1,
+    "basis": "README (research pilot)",
+    "note": "125 ET articles compile; 438 apartados extracted. One proved conflict (art. 52 a)) from sampled anomaly search."
    }
   },
   {
@@ -4507,6 +4832,12 @@
     "lon": 2.35,
     "place": "Paris",
     "iso3": "FRA"
+   },
+   "audit": {
+    "units": 7439,
+    "unit": "articles",
+    "basis": "README headline claims",
+    "note": "240 dangling and 60 circular references reported, not stated as Lean-proved; 304 theorems concern calculators."
    }
   },
   {
@@ -4560,6 +4891,14 @@
     "lon": 149.13,
     "place": "Canberra",
     "iso3": "AUS"
+   },
+   "audit": {
+    "units": 170985,
+    "unit": "units",
+    "faults_proved": 501,
+    "faults_read": 12,
+    "basis": "README results table",
+    "note": "Total 530; 17 mechanical. 28 tax-Act loopholes counted separately."
    }
   },
   {
@@ -4979,6 +5318,12 @@
     "lon": 19.04,
     "place": "Budapest",
     "iso3": "HUN"
+   },
+   "audit": {
+    "units": 147,
+    "unit": "articles",
+    "basis": "README",
+    "note": "763 provisions, 141 cross-references, 248 theorems; 82 findings, 40 collisions, 14 structural issues are model results, not fault counts."
    }
   }
  ]

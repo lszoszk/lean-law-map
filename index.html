@@ -390,7 +390,7 @@ const ROUTES = {
   B: { name: 'Executable rules', desc: 'Rules written as functions, with theorems about their outcomes' },
   C: { name: 'Reasoning frameworks', desc: 'Types for deontic, defeasible and open-textured reasoning' },
   D: { name: 'Logic metatheory', desc: 'Deontic logic itself, not a statute' },
-  E: { name: 'Reference points (not Lean)', desc: 'A few established approaches outside Lean, such as Catala, for comparison; not a survey and not ranked by Attention' },
+  E: { name: 'Reference points (not Lean)', desc: 'Approaches outside Lean, such as Catala, added only when a source compares them directly with work in Lean; not a survey and not ranked by Attention' },
   V: { name: 'Commentary', desc: 'Vision and critique, no code' }
 };
 /* Scores, 0–100. Each counter c is log-normalised against a cap T, min(1, log(1 + c) / log(1 + T)),
@@ -709,7 +709,7 @@ window.addEventListener('hashchange', route);
 $('foot').innerHTML = `<b>Scores.</b> Uptake (GitHub) weighs forks ×2, contributors ×2, stars ×1 and watchers ×0.5; Buzz (X) weighs reposts ×2, bookmarks ×1, likes ×1, replies ×0.5 and views ×0.5. ` +
   `Each counter is log-scaled against a cap (100 forks, 20 contributors, 1,000 stars, 50 watchers; 1,000 reposts, 2,000 bookmarks, 10,000 likes, 300 replies, 1M views), ` +
   `as in Rob Pike's criticality score for open-source projects, so a counter past its cap adds nothing more. Attention = 65% Uptake + 35% Buzz. ` +
-  `Commits are shown but not scored, because some repositories generate them by script. An entry without a repository has Uptake 0; one without a logged thread has Buzz 0. Reference points outside Lean (route E) are drawn as outlines and get no Attention score.<br>` +
+  `Commits are shown but not scored, because some repositories generate them by script. An entry without a repository has Uptake 0; one without a logged thread has Buzz 0. Reference points outside Lean (route E) are drawn as outlines and get no Attention score; one is added only when a source compares it directly with work in Lean.<br>` +
   `X counters are read from each thread's own page and GitHub counters from the GitHub API; both were last read on ${esc(D.updated)}. ` +
   `An entry's X figure is the sum over the threads logged for it, and a thread is logged once, under the entry it is mainly about. ` +
   `"Build" reports what GitHub Actions shows; nothing was built locally. Country shapes: Natural Earth, public domain. Projection: Equal Earth.`;

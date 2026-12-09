@@ -22,6 +22,7 @@ A map of who formalises law, legal rules or legal reasoning in [Lean](https://le
 - **Level** is the highest rung actually proved in Lean on Bommarito's ladder: L0 source text, L1 outline and cross-references, L2 typed quantities, dates and definitions, L3 executable rules, L4 judgment and legal weight.
 - **Replication** says what can be read without building: the pinned Lean toolchain, the use of Mathlib, the build instructions and what GitHub Actions reports. Nothing here was built locally. `replication.ci` is `green`, `failing`, `none` (repository without a Lean build in CI), `no_repo` or `na`.
 - **Popularity**: each X thread carries replies, reposts, likes, bookmarks and views as shown on the thread's page; each repository carries stars, forks, watchers, open issues, commits and contributors. An entry's X figure on the map is the sum over the threads logged for it.
+- **Scores** (0–100) size the circles by default. *Uptake* (GitHub) weighs forks and contributors twice, stars once and watchers half; *Buzz* (X) weighs reposts twice, bookmarks and likes once, replies and views half. Each counter is log-scaled against a cap, as in the [OpenSSF criticality score](https://github.com/ossf/criticality_score), so no single counter dominates. *Attention* = 65% Uptake + 35% Buzz: taking up code costs more than a click, and stars can be bought. The page footer gives the caps.
 - **Licence** is read from the repository's LICENSE file.
 
 ## Sources and limits

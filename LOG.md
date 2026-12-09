@@ -36,8 +36,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [David Dao: 953 UNFCCC decisions (COP/CMP/CMA) in Lean](#unfccc-decisions) | International (UN climate regime) | A | L1 | none found |  | unknown | n/a |
 | [Deontic logic: classification for contrary-to-duty obligatio](#deontic-kjos-hanssen) | n/a (logic) | D | n/a (logic, not law) | [repo](https://github.com/bjoernkjoshanssen/deontic) | none (no LICENSE file) | v4.27.0-rc1 | CI 'Compile blueprint': success |
 | [MATH 157 final project: contract law in Lean vs Z3](#contract-law-student) | Common-law contract doctrine (generic) | C | L3 (toy) | [repo](https://github.com/samarthg123/math157-finalproject-law-lean) | none | not pinned | no CI |
-| [Catala (not Lean): DSL for law with formal semantics](#catala) | France (tax code, used in production), o | E | L3 | [repo](https://github.com/CatalaLang/catala) | Apache-2.0 | n/a (OCaml) | active |
-| [Axeyum (not Lean): SMT solver stack for compiled statutes](#axeyum-bommarito) | United States (CFAA 18 U.S.C. § 1030; Ti | E | L3 | none found |  | n/a (Rust; includes a small Le | n/a |
+| [Catala: a programming language for law, with formal semantic](#catala) | France (tax code, used in production), o | E | L3 | [repo](https://github.com/CatalaLang/catala) | Apache-2.0 | n/a (OCaml) | active |
+| [Axeyum: an SMT solver stack for compiled statutes](#axeyum-bommarito) | United States (CFAA 18 U.S.C. § 1030; Ti | E | L3 | none found |  | n/a (Rust; includes a small Le | n/a |
 | [Bommarito: five levels of 'compiling the law' (L0–L4)](#commentary-bommarito-levels) | n/a | V | n/a | — |  |  |  |
 | [Maaz: the Lean law 'formalizations' are slop and hype](#commentary-maaz) | n/a | V | n/a | — |  |  |  |
 | [Rahul Matthan: 'A Lean for Law' (Mint, Ex Machina 506)](#commentary-matthan) | India (examples) | V | aims at L4 | — |  |  |  |
@@ -457,10 +457,10 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@kjoshanssen, 2026-12-06](https://x.com/kjoshanssen/status/2129637242125894056) – Google DeepMind also formalised his classification result for deontic logic, which he had formalised in Lean himself.
 - First seen 2026-12-09, last checked 2026-12-09.
 
-## E. Non-Lean comparators
+## E. Other formal languages (not Lean)
 
 <a id="catala"></a>
-### Catala (not Lean): DSL for law with formal semantics
+### Catala: a programming language for law, with formal semantics
 
 - **Who:** Inria / Denis Merigoux and team
 - **Jurisdiction / domain:** France (tax code, used in production), others – Tax and benefit rules (literate programming next to statute text)
@@ -475,7 +475,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - First seen 2026-12-09, last checked 2026-12-09.
 
 <a id="axeyum-bommarito"></a>
-### Axeyum (not Lean): SMT solver stack for compiled statutes
+### Axeyum: an SMT solver stack for compiled statutes
 
 - **Who:** Michael Bommarito (@mjbommar)
 - **Jurisdiction / domain:** United States (CFAA 18 U.S.C. § 1030; Titles 1–5 pilot) – Executable statutory rules checked by SAT/SMT (QF_BV)

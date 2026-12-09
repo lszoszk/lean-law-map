@@ -141,6 +141,8 @@ header { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 34px; 
 .info summary::-webkit-details-marker { display: none; }
 .info summary::before { content: "▶"; font-size: 9px; color: var(--muted); }
 .info details[open] > summary::before { content: "▼"; }
+.info details.sub { border-top: 0; padding-top: 8px; }
+.info details.sub > summary { font-weight: 400; color: var(--muted); }
 .goal { font: 400 12.5px/1.65 var(--f-mono); overflow-wrap: anywhere; }
 .goal .hn { color: var(--hyp); font-weight: 600; }
 .goal .ts { margin-top: 4px; }
@@ -234,8 +236,8 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 95ch; }
       <span>Filter</span>
       <input type="search" id="f-q" placeholder="Search projects, people, notes" aria-label="Search">
       <select id="f-place" aria-label="Jurisdiction"></select>
-      <select id="f-level" aria-label="Level"></select>
-      <select id="f-ci" aria-label="Build status"></select>
+      <button type="button" class="reset" id="f-more" aria-expanded="false" aria-controls="f-extra">More filters</button>
+      <span id="f-extra" class="ctl" hidden><select id="f-level" aria-label="Level"></select><select id="f-ci" aria-label="Build status"></select></span>
       <button type="button" class="reset" id="f-reset" hidden>Clear filters</button>
       <span class="count" id="f-count"></span>
     </div>
@@ -420,9 +422,7 @@ for (const e of E) {
 const METRICS = [
   { k: 'attention', label: 'Attention', src: 'Score', long: 'Attention score: 65% Uptake + 35% Buzz' },
   { k: 'uptake', label: 'Uptake', src: 'Score', long: 'Uptake score (GitHub)' },
-  { k: 'buzz', label: 'Buzz', src: 'Score', long: 'Buzz score (X)' },
-  { k: 'likes', label: 'Likes', src: 'X' }, { k: 'reposts', label: 'Reposts', src: 'X' }, { k: 'views', label: 'Views', src: 'X' },
-  { k: 'stars', label: 'Stars', src: 'GitHub' }, { k: 'forks', label: 'Forks', src: 'GitHub' }, { k: 'commits', label: 'Commits', src: 'GitHub' }
+  { k: 'buzz', label: 'Buzz', src: 'Score', long: 'Buzz score (X)' }
 ];
 const CI = {
   green: { t: 'CI green', i: '✓', long: 'goals accomplished', tail: 'a Lean build passes in GitHub Actions' },
@@ -462,12 +462,8 @@ function renderThm() {
 
 /* controls */
 function renderControls() {
-  let h = '', src = '';
-  for (const m of METRICS) {
-    if (m.src !== src) { src = m.src; h += `<span class="grp">${src}</span>`; }
-    h += `<button type="button" data-k="${m.k}" aria-pressed="${state.metric === m.k}">${m.label}</button>`;
-  }
-  $('metric').innerHTML = h;
+  $('metric').innerHTML = METRICS.map(m =>
+    `<button type="button" data-k="${m.k}" aria-pressed="${state.metric === m.k}" title="${esc(m.long)}">${m.label}</button>`).join('');
   $('routes').innerHTML = Object.entries(ROUTES).map(([k, r]) => {
     const n = E.filter(e => routesOf(e).includes(k)).length;
     return `<button type="button" class="chip" data-r="${k}" aria-pressed="${state.routes.has(k)}" title="${esc(r.desc)}">` +
@@ -585,13 +581,14 @@ function renderInfo() {
       (e.rep.builds ? ` ${esc(e.rep.builds)}` : '') + `</span></div></details>` +
     `<details open><summary>Popularity</summary><div class="stats">` +
       `<div class="src">Scores, 0–100</div>` + (e.ref ? `<div class="stat"><small>Attention</small><b>ref.</b></div>` : stat('Attention', e.sc.attention)) + stat('Uptake (GitHub)', e.sc.uptake) + stat('Buzz (X)', e.sc.buzz) +
+    `</div><details class="sub"><summary>Counters behind the scores</summary><div class="stats">` +
       `<div class="src">X, sum over ${e.posts.length} logged ${e.posts.length === 1 ? 'thread' : 'threads'}</div>` +
       (e.posts.length ? stat('Likes', e.x.likes) + stat('Reposts', e.x.reposts) + stat('Views', e.x.views) + stat('Replies', e.x.replies) + stat('Bookmarks', e.x.bookmarks)
         : `<div class="prose" style="grid-column:1/-1;margin:0">Found on GitHub only; no X thread in the log.</div>`) +
       `<div class="src">GitHub</div>` +
       (r ? stat('Stars', r.stars) + stat('Forks', r.forks) + stat('Watchers', r.watchers) + stat('Commits', r.commits) + stat('Contributors', r.contributors) + stat('Open issues', r.issues)
         : `<div class="prose" style="grid-column:1/-1;margin:0">No public repository${e.todo ? '. ' + esc(e.todo) : ''}.</div>`) +
-    `</div></details>` +
+    `</div></details></details>` +
     (e.posts.length ? `<details open><summary>X threads (${e.posts.length})</summary><ul class="threads">${threads}</ul></details>` : '') +
     `<details open><summary>Messages</summary>` +
       (e.summary ? `<p class="prose"><b>Approach.</b> ${esc(e.summary)}</p>` : '') +
@@ -606,15 +603,12 @@ const COLS = {
   projects: [
     { k: 'title', label: 'Project', get: e => e.title }, { k: 'jur', label: 'Jurisdiction', get: e => e.jur }, { k: 'route', label: 'Route', get: e => e.route },
     { k: 'attention', label: 'Attention', n: 1, g: 'Score' }, { k: 'uptake', label: 'Uptake', n: 1, g: 'Score' }, { k: 'buzz', label: 'Buzz', n: 1, g: 'Score' },
-    { k: 'likes', label: 'Likes', n: 1, g: 'X' }, { k: 'reposts', label: 'Reposts', n: 1, g: 'X' }, { k: 'views', label: 'Views', n: 1, g: 'X' },
-    { k: 'stars', label: 'Stars', n: 1, g: 'GitHub' }, { k: 'forks', label: 'Forks', n: 1, g: 'GitHub' }, { k: 'commits', label: 'Commits', n: 1, g: 'GitHub' },
-    { k: 'last', label: 'Last commit', g: 'GitHub', get: e => e.repo ? e.repo.last : null }, { k: 'ci', label: 'Build', get: e => e.rep.ci }
+    { k: 'ci', label: 'Build', get: e => e.rep.ci }
   ],
   threads: [
     { k: 'date', label: 'Date', get: p => p.date }, { k: 'author', label: 'Author', get: p => p.author }, { k: 'entry', label: 'Project', get: p => p.e.short },
     { k: 'note', label: 'What it says', get: p => p.note },
-    { k: 'likes', label: 'Likes', n: 1 }, { k: 'reposts', label: 'Reposts', n: 1 }, { k: 'replies', label: 'Replies', n: 1 }, { k: 'bookmarks', label: 'Bookmarks', n: 1 },
-    { k: 'views', label: 'Views', n: 1 }, { k: 'url', label: 'Thread', nosort: 1 }
+    { k: 'likes', label: 'Likes', n: 1 }, { k: 'reposts', label: 'Reposts', n: 1 }, { k: 'views', label: 'Views', n: 1 }, { k: 'url', label: 'Thread', nosort: 1 }
   ]
 };
 const POSTS = E.flatMap(e => e.posts.map(p => ({ ...p, e })));
@@ -630,7 +624,7 @@ function renderTable() {
   const th = c => c.nosort ? `<th>${c.label}</th>` :
     `<th class="${c.n ? 'n' : ''}"${s.k === c.k ? ` aria-sort="${s.dir < 0 ? 'descending' : 'ascending'}"` : ''}><button type="button" data-sort="${c.k}">${c.label}${s.k === c.k ? (s.dir < 0 ? ' ↓' : ' ↑') : ''}</button></th>`;
   let grp = '';
-  if (tab === 'projects') grp = `<tr class="grp"><th colspan="3"></th><th colspan="3" class="n">Scores, 0–100</th><th colspan="3" class="n">X, sum over the entry's threads</th><th colspan="4" class="n">GitHub</th><th></th></tr>`;
+  if (tab === 'projects') grp = `<tr class="grp"><th colspan="3"></th><th colspan="3" class="n">Scores, 0–100</th><th></th></tr>`;
   const route = e => `<span class="rt"><span class="dot" style="${dotStyle(e)}"></span>${esc(e.route)}</span>`;
   const body = rows.map(x => {
     if (tab === 'projects') {
@@ -639,14 +633,12 @@ function renderTable() {
         (e.repo ? ` · <a href="${esc(e.repo.url)}" target="_blank" rel="noopener">repo ↗</a>` : '') + `</span></td>` +
         `<td>${esc(e.jur)}</td><td title="${esc(routeText(e))}">${route(e)}</td>` +
         `<td class="n">${e.ref ? '<span title="Reference point, not ranked">ref.</span>' : '<b>' + e.sc.attention + '</b>'}</td><td class="n">${e.sc.uptake}</td><td class="n">${e.sc.buzz}</td>` +
-        (e.posts.length ? `<td class="n">${full(e.x.likes)}</td><td class="n">${full(e.x.reposts)}</td><td class="n">${full(e.x.views)}</td>` : `<td class="n">—</td><td class="n">—</td><td class="n">—</td>`) +
-        `<td class="n">${full(e.repo && e.repo.stars)}</td><td class="n">${full(e.repo && e.repo.forks)}</td><td class="n">${full(e.repo && e.repo.commits)}</td>` +
-        `<td class="n">${esc(e.repo && e.repo.last || '—')}</td><td><span class="pill s-${esc(e.rep.ci)}"><span class="ic">${ci.i === 'sorry' ? '!' : ci.i}</span>${ci.t}</span></td></tr>`;
+        `<td><span class="pill s-${esc(e.rep.ci)}"><span class="ic">${ci.i === 'sorry' ? '!' : ci.i}</span>${ci.t}</span></td></tr>`;
     }
     const p = x, m = p.m || {};
     return `<tr data-id="${p.e.id}" class="${p.e.id === state.sel ? 'sel' : ''}"><td class="n" style="text-align:left">${esc(p.date)}</td><td>${esc(p.author)}</td>` +
       `<td><span class="rt"><span class="dot" style="${dotStyle(p.e)}"></span>${esc(p.e.short)}</span></td><td class="note">${esc(p.note)}</td>` +
-      ['likes', 'reposts', 'replies', 'bookmarks', 'views'].map(k => `<td class="n">${full(m[k])}</td>`).join('') +
+      ['likes', 'reposts', 'views'].map(k => `<td class="n">${full(m[k])}</td>`).join('') +
       `<td><a href="${esc(p.url)}" target="_blank" rel="noopener">open ↗</a></td></tr>`;
   }).join('');
   $('tablewrap').innerHTML = `<table><thead>${grp}<tr>${cols.map(th).join('')}</tr></thead><tbody>${body}</tbody></table>`;
@@ -674,6 +666,9 @@ $('routes').addEventListener('click', ev => {
   renderControls(); refilter();
 });
 
+function showMore(open) {
+  $('f-extra').hidden = !open; $('f-more').setAttribute('aria-expanded', open); $('f-more').hidden = open;
+}
 function renderFilters() {
   const opt = (v, t, cur) => `<option value="${esc(v)}"${v === cur ? ' selected' : ''}>${esc(t)}</option>`;
   const places = [...new Set(E.filter(e => e.place).map(e => e.place))].sort();
@@ -681,11 +676,13 @@ function renderFilters() {
   $('f-level').innerHTML = opt('', 'All levels', state.level) + ['0', '1', '2', '3', '4'].map(l => opt(l, 'Level L' + l, state.level)).join('');
   $('f-ci').innerHTML = opt('', 'Any build status', state.ci) + Object.entries(CI).map(([k, c]) => opt(k, c.t, state.ci)).join('');
   const on = state.q || state.place || state.level || state.ci || state.routes.size < Object.keys(ROUTES).length;
+  if (state.level || state.ci) showMore(true);
   $('f-reset').hidden = !on;
   $('f-count').textContent = on ? `${E.filter(visible).length} of ${E.length} entries` : '';
 }
 function refilter() { renderFilters(); renderMap(); renderTable(); }
 $('f-q').addEventListener('input', ev => { state.q = ev.target.value.trim().toLowerCase(); refilter(); });
+$('f-more').addEventListener('click', () => { showMore(true); $('f-level').focus(); });
 for (const [id, k] of [['f-place', 'place'], ['f-level', 'level'], ['f-ci', 'ci']]) $(id).addEventListener('change', ev => { state[k] = ev.target.value; refilter(); });
 $('f-reset').addEventListener('click', () => { Object.assign(state, { q: '', place: '', level: '', ci: '', routes: new Set(Object.keys(ROUTES)) }); $('f-q').value = ''; renderControls(); refilter(); });
 function route() {

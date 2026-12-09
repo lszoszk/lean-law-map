@@ -1,9 +1,9 @@
 {
- "about": "Cumulative log of projects that formalise law, legal rules or legal reasoning in Lean 4 and in other formal languages such as Catala (plus key commentary), found by scanning X and GitHub. One entry per project; posts about the same project are merged into that entry. LOG.md is generated from this file.",
+ "about": "Cumulative log of projects that formalise law, legal rules or legal reasoning in Lean 4 (plus a few non-Lean reference points such as Catala, and key commentary), found by scanning X and GitHub. One entry per project; posts about the same project are merged into that entry. LOG.md is generated from this file.",
  "schema": {
   "id": "stable kebab-case key; never reuse or rename",
-  "kind": "project | framework | logic | other_language | commentary",
-  "route": "A structural-reference layer (Lexifina template) | B executable rule models with property proofs | C legal-reasoning framework (deontic, defeasible, explicit open texture) | D logic metatheory | E other formal language (not Lean) | V vision or critique",
+  "kind": "project | framework | logic | reference | commentary",
+  "route": "A structural-reference layer (Lexifina template) | B executable rule models with property proofs | C legal-reasoning framework (deontic, defeasible, explicit open texture) | D logic metatheory | E reference point outside Lean (hand-picked, not a survey) | V vision or critique",
   "bommarito_level": "highest rung actually proved in Lean, on Bommarito's ladder: L0 source text, L1 outline and cross-references, L2 typed quantities/dates/definitions, L3 executable rules and solver checks, L4 judgment and legal weight (not checkable)",
   "repo.licence": "as read from the LICENSE file (GitHub's own detection says NOASSERTION for several MIT ones)",
   "replication.builds": "what can be said without installing Lean: CI result on GitHub, or the author's stated build cost; nothing was built locally",
@@ -1932,7 +1932,7 @@
   },
   {
    "id": "catala",
-   "kind": "other_language",
+   "kind": "reference",
    "title": "Catala: a programming language for law, with formal semantics",
    "who": "Inria / Denis Merigoux and team",
    "jurisdiction": "France (tax code, used in production), others",
@@ -2017,7 +2017,7 @@
   },
   {
    "id": "axeyum-bommarito",
-   "kind": "other_language",
+   "kind": "reference",
    "title": "Axeyum: an SMT solver stack for compiled statutes",
    "who": "Michael Bommarito (@mjbommar)",
    "jurisdiction": "United States (CFAA 18 U.S.C. § 1030; Titles 1–5 pilot)",

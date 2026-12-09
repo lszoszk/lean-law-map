@@ -1,6 +1,6 @@
 # lean-law-map
 
-A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://lean-lang.org) and in other formal languages such as [Catala](https://catala-lang.org): which jurisdiction and corpus, what code is published, whether it can be replicated, which approach it takes, and how much attention it gets on X and GitHub.
+A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://lean-lang.org): which jurisdiction and corpus, what code is published, whether it can be replicated, which approach it takes, and how much attention it gets on X and GitHub. A few established approaches outside Lean, such as [Catala](https://catala-lang.org), are kept as reference points; they are not a survey of that wider field.
 
 **Browse it: <https://lszoszk.github.io/lean-law-map/>** (map, filters, search, one panel per project, and the synthesis).
 
@@ -18,7 +18,7 @@ A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://
 
 ## How to read an entry
 
-- **Route** is the approach. A: a structural reference layer (sections and cross-references as Lean data, the kernel checks that references resolve). B: executable rule models with proofs about outcomes. C: legal-reasoning frameworks (deontic, defeasible, open texture). D: logic metatheory. E: other formal languages, such as Catala or SMT solvers. V: commentary, no code.
+- **Route** is the approach. A: a structural reference layer (sections and cross-references as Lean data, the kernel checks that references resolve). B: executable rule models with proofs about outcomes. C: legal-reasoning frameworks (deontic, defeasible, open texture). D: logic metatheory. E: reference points outside Lean, such as Catala (drawn as outlines on the map and not ranked by Attention). V: commentary, no code.
 - **Level** is the highest rung actually proved in Lean on Bommarito's ladder: L0 source text, L1 outline and cross-references, L2 typed quantities, dates and definitions, L3 executable rules, L4 judgment and legal weight.
 - **Replication** says what can be read without building: the pinned Lean toolchain, the use of Mathlib, the build instructions and what GitHub Actions reports. Nothing here was built locally. `replication.ci` is `green`, `failing`, `none` (repository without a Lean build in CI), `no_repo` or `na`.
 - **Popularity**: each X thread carries replies, reposts, likes, bookmarks and views as shown on the thread's page; each repository carries stars, forks, watchers, open issues, commits and contributors. An entry's X figure on the map is the sum over the threads logged for it.

@@ -457,7 +457,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@kjoshanssen, 2026-12-06](https://x.com/kjoshanssen/status/2129637242125894056) – Google DeepMind also formalised his classification result for deontic logic, which he had formalised in Lean himself.
 - First seen 2026-12-09, last checked 2026-12-09.
 
-## E. Other formal languages (not Lean)
+## E. Reference points (not Lean)
 
 <a id="catala"></a>
 ### Catala: a programming language for law, with formal semantics

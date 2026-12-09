@@ -101,6 +101,23 @@ tr.cgrp th .sub { font-weight: 400; color: var(--muted); margin-left: 6px; }
 .tproj li .ev { display: block; color: var(--muted); font-size: 12.5px; padding-left: 16px; }
 .tmore { all: unset; cursor: pointer; color: var(--accent); font-size: 12.5px; font-weight: 600; margin-top: 4px; display: inline-block; }
 @media (max-width: 760px) { .thead { grid-template-columns: 14px 1fr 70px 28px; } .thead .twhat { display: none; } }
+.growth { position: relative; margin: 18px 0 8px; }
+.growth .gh { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; margin-bottom: 4px; }
+.growth .gh b { font-size: 15px; }
+.growth .gh span { color: var(--muted); font-size: 13px; }
+.growth svg { display: block; width: 100%; height: auto; overflow: visible; }
+.growth .ax { font-size: 11px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+.growth .gl { stroke: var(--line); stroke-width: 1; }
+.growth .ln { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
+.growth .ar { fill: var(--accent); opacity: .08; }
+.growth .ev { stroke: var(--muted); stroke-dasharray: 3 3; }
+.growth .evt { font-size: 11px; fill: var(--ink-2); }
+.growth .end { font-size: 12px; font-weight: 600; fill: var(--ink); }
+.growth .xh { stroke: var(--ink-2); stroke-width: 1; }
+.growth .dt { fill: var(--accent); stroke: var(--surface); stroke-width: 2; }
+.growth .gtip { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 6px 9px; font-size: 12.5px; max-width: 320px; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.growth .gtip b { font-variant-numeric: tabular-nums; }
+.growth .gtip small { display: block; color: var(--muted); margin-top: 2px; }
 .tfoot-note { color: var(--muted); font-size: 13px; margin: 8px 0 0; max-width: 90ch; }
 .chip { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--line); background: var(--surface); border-radius: 999px;
   padding: 3px 11px 3px 8px; cursor: pointer; font-size: 13px; }
@@ -288,6 +305,8 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 95ch; }
     </section>
     <aside class="info" id="info" aria-live="polite" aria-label="Selected project"></aside>
   </div>
+
+  <section class="growth" id="growth" aria-label="Growth over time"></section>
 
   <section aria-label="Tables">
     <div class="tabs" role="tablist">
@@ -689,6 +708,51 @@ const COLS = {
   ]
 };
 const POSTS = E.flatMap(e => e.posts.map(p => ({ ...p, e })));
+function renderGrowth() {
+  const host = $('growth'); if (!host) return;
+  const dateOf = e => e.repo && e.repo.created ? String(e.repo.created).slice(0, 10) : (e.posts.map(p => p.date).filter(Boolean).sort()[0] || null);
+  const items = E.filter(e => visible(e) && e.kind !== 'commentary' && !e.ref).map(e => ({ e, d: dateOf(e) })).filter(x => x.d).sort((a, b) => a.d < b.d ? -1 : 1);
+  const START = '2026-09-01', end = String(D.updated || START).slice(0, 10);
+  const day = s => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10));
+  const t0 = day(START), N = Math.max(2, Math.round((day(end) - t0) / 864e5) + 1);
+  const early = items.filter(x => x.d < START), byDay = new Map();
+  items.filter(x => x.d >= START).forEach(x => { if (!byDay.has(x.d)) byDay.set(x.d, []); byDay.get(x.d).push(x.e); });
+  const S = []; let c = early.length;
+  for (let i = 0; i < N; i++) { const ds = new Date(t0 + i * 864e5).toISOString().slice(0, 10), add = byDay.get(ds) || []; c += add.length; S.push({ ds, c, add }); }
+  const W = 1000, H = 190, l = 34, r = 96, t = 12, b = 24, max = Math.max(10, Math.ceil(c / 20) * 20);
+  const X = i => l + i * (W - l - r) / (N - 1), Y = v => t + (H - t - b) * (1 - v / max);
+  let d = `M${X(0)},${Y(S[0].c)}`; for (let i = 1; i < N; i++) d += `H${X(i)}V${Y(S[i].c)}`;
+  const area = d + `V${Y(0)}H${X(0)}Z`;
+  const fmt = ds => new Date(day(ds)).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+  const months = S.map((p, i) => [p, i]).filter(([p]) => p.ds.endsWith('-01'));
+  const ev = S.findIndex(p => p.ds === '2026-12-05');
+  const grid = [0, max / 2, max].map(v => `<line class="gl" x1="${l}" x2="${W - r}" y1="${Y(v)}" y2="${Y(v)}"/><text class="ax" x="${l - 6}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`).join('');
+  const xt = months.map(([p, i]) => `<text class="ax" x="${X(i)}" y="${H - 6}" text-anchor="start">${new Date(day(p.ds)).toLocaleDateString('en-GB', { month: 'short', timeZone: 'UTC' })}</text>`).join('');
+  const evm = ev > 0 ? `<line class="ev" x1="${X(ev)}" x2="${X(ev)}" y1="${t}" y2="${Y(0)}"/><text class="evt" x="${X(ev) - 6}" y="${t + 10}" text-anchor="end">Lexifina publishes US law in Lean (5 Dec)</text>` : '';
+  const last = S[N - 1];
+  host.innerHTML = `<div class="gh"><b>How fast it grew</b><span>Projects by the date their repository was created (or their first post), since September 2026` +
+    (early.length ? `; the line starts at ${early.length} earlier ${early.length === 1 ? 'project' : 'projects'} (from ${fmt(early[0].d)})` : '') + `. Follows the filters.</span></div>` +
+    `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Cumulative number of projects from ${fmt(START)} to ${fmt(end)}: ${early.length} at the start, ${last.c} at the end.">` +
+    grid + xt + `<path class="ar" d="${area}"/><path class="ln" d="${d}"/>` + evm +
+    `<text class="end" x="${X(N - 1) + 8}" y="${Y(last.c) + 4}">${last.c} projects</text>` +
+    `<g id="g-hover" style="display:none"><line class="xh" y1="${t}" y2="${Y(0)}"/><circle class="dt" r="4.5"/></g>` +
+    `<rect id="g-hit" x="${l}" y="${t}" width="${W - l - r}" height="${H - t - b}" fill="transparent"/></svg><div class="gtip" id="g-tip" hidden></div>`;
+  const svg = host.querySelector('svg'), g = host.querySelector('#g-hover'), tip = $('g-tip');
+  const move = ev => {
+    const pt = svg.getBoundingClientRect(), x = (ev.clientX - pt.left) * W / pt.width;
+    const i = Math.max(0, Math.min(N - 1, Math.round((x - l) * (N - 1) / (W - l - r)))), p = S[i];
+    g.style.display = ''; g.querySelector('line').setAttribute('x1', X(i)); g.querySelector('line').setAttribute('x2', X(i));
+    g.querySelector('circle').setAttribute('cx', X(i)); g.querySelector('circle').setAttribute('cy', Y(p.c));
+    const names = p.add.map(e => e.short);
+    tip.innerHTML = `${fmt(p.ds)} · <b>${p.c}</b> projects` + (names.length ? `<small>+${names.length} that day: ${esc(names.slice(0, 6).join(', '))}${names.length > 6 ? ' …' : ''}</small>` : '');
+    tip.hidden = false;
+    const px = X(i) * pt.width / W, hostW = host.clientWidth;
+    tip.style.left = Math.min(px + 12, hostW - tip.offsetWidth - 4) + 'px';
+    tip.style.top = (svg.offsetTop + Y(p.c) * pt.height / H - tip.offsetHeight - 10) + 'px';
+  };
+  host.querySelector('#g-hit').addEventListener('mousemove', move);
+  host.querySelector('#g-hit').addEventListener('mouseleave', () => { g.style.display = 'none'; tip.hidden = true; });
+}
 function renderTech() {
   const vis = E.filter(visible), fams = [...new Set(TECH.map(t => t.family))];
   const users = t => vis.filter(e => e.tech.some(x => x.id === t.id)).sort((a, b) => (b.sc ? b.sc.attention : 0) - (a.sc ? a.sc.attention : 0));
@@ -825,7 +889,7 @@ function renderFilters() {
   $('f-reset').hidden = !on;
   $('f-count').textContent = on ? `${E.filter(visible).length} of ${E.length} entries` : '';
 }
-function refilter() { renderFilters(); renderMap(); renderTable(); }
+function refilter() { renderFilters(); renderMap(); renderTable(); renderGrowth(); }
 $('f-q').addEventListener('input', ev => { state.q = ev.target.value.trim().toLowerCase(); refilter(); });
 $('f-more').addEventListener('click', () => { showMore(true); $('f-level').focus(); });
 for (const [id, k] of [['f-place', 'place'], ['f-level', 'level'], ['f-ci', 'ci'], ['f-tech', 'tech']]) $(id).addEventListener('change', ev => { state[k] = ev.target.value; refilter(); });
@@ -843,7 +907,7 @@ function select(id, keepFocus) {
   if (!byId(id)) return;
   state.sel = id;
   try { history.replaceState(null, '', '#' + id); } catch (err) { /* hash is a convenience only */ }
-  renderMap(); renderInfo(); renderTable();
+  renderMap(); renderInfo(); renderTable(); renderGrowth();
   if (keepFocus) { const g = svg.querySelector(`.mk[data-id="${id}"]`); if (g) g.focus(); }
 }
 window.addEventListener('hashchange', route);

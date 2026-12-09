@@ -23,7 +23,7 @@ The other routes predate the wave and do something else. Executable rule models 
 ## The routes
 
 **A. Structural reference layer (the Lexifina template).** A Python generator turns official XML/JSON into Lean values (sections, subdivisions as strings, reference triples). Theorems, checked by `decide` or `native_decide`, prove for each list that every reference resolves, and prove the failures. They use core Lean without Mathlib, and some add CI on GitHub Actions. What Lean proves here is real, but narrow: existence, numbering, in-force status, bilingual alignment.
-- The headline "logic errors" are not proved. Lexifina's 2,365 come from an LLM reading confirmed by a second reading; per Bommarito, 1,514 of 1,516 rows in its results file are tagged "reading" and none "proved". Lexifina also withdrew several hundred findings after parsing bugs.
+- The headline "logic errors" are not proved. The most-shared figure, 2,365, came from an LLM reading confirmed by a second reading. The current results file lists 1,516 logic faults; per Bommarito, 1,514 of them are tagged "reading" and none "proved". Lexifina also withdrew several hundred findings after parsing bugs.
 - Michal Sobczak, who did all 1,176 Polish acts, says plainly that static Python had found the same 585 broken links. What Lean adds is a certificate that anyone can re-check, not discovery.
 
 **B. Executable rule models.** These cover bounded, mostly numeric domains: tax, benefits, food safety, penalties. Rules are decidable functions over typed records, and theorems quantify over all inputs. Examples: Pramaana's proof that Indian income tax is not monotonic, and its fix proved monotonic. Indonesia, Japan tax and China mark missing facts as explicit `Unknown`.

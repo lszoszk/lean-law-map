@@ -12,7 +12,7 @@
   "geo": "{lat, lon, place, iso3} of the jurisdiction's capital or city, for the map; null when the entry is not tied to one jurisdiction (frameworks, logic, global projects, commentary)",
   "replication.ci": "green (a Lean build passes in GitHub Actions) | failing | none (repo without Lean CI) | no_repo | na (commentary, non-Lean comparator)",
   "short": "optional short label for the map; default is the title up to its first bracket",
-  "audit": "figures as the project reports them (README), not re-run: units + unit, refs_checked (cross-references examined), faults_proved (faults the project says Lean proves; may include extraction artefacts), confirmed (faults the project says are genuine after triage or official check), faults_read (faults found by LLM or human reading only), basis, note",
+  "audit": "figures as the project reports them (README), not re-run: units + unit, refs_checked (cross-references examined), faults_proved (faults the project says Lean proves; may include extraction artefacts), confirmed (faults the project says are genuine after triage or official check), faults_read (faults found by LLM or human reading only), basis, note mostly_artefacts: true only when the project itself says most of its proved faults are extraction or parsing artefacts, not errors in the law.",
   "techniques": "list of {id, evidence}: techniques from the top-level 'techniques' vocabulary that the project implements (README or code), with a short note on where"
  },
  "techniques": [
@@ -263,7 +263,7 @@
     "faults_proved": 26199,
     "faults_read": 31512,
     "basis": "README results table (Dec 2026 release)",
-    "note": "Refs total not stated. 7,577 mechanical faults excluded. Read count includes wording faults; 1,516 are logic."
+    "note": "Refs total not stated. 7,577 mechanical faults excluded. Read count includes wording faults; 1,516 are logic (the launch posts cited 2,365, from a reading)."
    },
    "techniques": [
     {
@@ -677,7 +677,8 @@
     "faults_proved": 25876,
     "confirmed": 60,
     "basis": "README, results (fetched 2026-12-08)",
-    "note": "Proved = 12,178 internal + 12,566 external unresolved + 1,132 definition references; README: mostly extraction artefacts, roughly 60 internal rows genuine."
+    "note": "Proved = 12,178 internal + 12,566 external unresolved + 1,132 definition references; README: mostly extraction artefacts, roughly 60 internal rows genuine.",
+    "mostly_artefacts": true
    },
    "techniques": [
     {
@@ -1652,7 +1653,8 @@
     "faults_proved": 63524,
     "confirmed": 231,
     "basis": "README, run of 2026-12-10",
-    "note": "63,524 dangling references are extraction candidates; 231 confirmed real by two AI readings. Proof uses native_decide."
+    "note": "63,524 dangling references are extraction candidates; 231 confirmed real by two AI readings. Proof uses native_decide.",
+    "mostly_artefacts": true
    },
    "techniques": [
     {
@@ -2211,7 +2213,8 @@
     "faults_proved": 103794,
     "faults_read": 415,
     "basis": "README, corpus fetched 2026-12-08",
-    "note": "References checked = 215,653 proved + 103,010 reference faults; Found by reading = 191 + 224 confirmed readings; 102,330 proved faults screened as likely not slips."
+    "note": "References checked = 215,653 proved + 103,010 reference faults; Found by reading = 191 + 224 confirmed readings; 102,330 proved faults screened as likely not slips.",
+    "mostly_artefacts": true
    },
    "techniques": [
     {

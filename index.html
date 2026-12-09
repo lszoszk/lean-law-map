@@ -2274,7 +2274,7 @@ async function loadLive() {
     for (const e of E) {
       const s = st.entries[e.id]; if (!s || !e.repo) continue;
       if (s.gone) { e.rep.ci = 'no_repo'; continue; }
-      if (s.c && (!e.repo.checked || (st.checked || '') >= e.repo.checked)) Object.assign(e.repo, s.c);
+      if (s.c && (!e.repo.checked || (s.t || st.checked || '') >= e.repo.checked)) Object.assign(e.repo, s.c);
       if (s.ci && (e.rep.ci === 'green' || e.rep.ci === 'failing')) e.rep.ci = s.ci;
       scoreEntry(e);
     }

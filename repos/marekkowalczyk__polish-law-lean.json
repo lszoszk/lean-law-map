@@ -1,0 +1,131 @@
+{
+ "repo": "marekkowalczyk/polish-law-lean",
+ "url": "https://github.com/marekkowalczyk/polish-law-lean",
+ "checked_at": "2026-12-09T19:21+00:00",
+ "description": "Formalizing Polish law in Lean 4 (built on LegalLean)",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-11-13T02:14:13Z",
+ "pushed_at": "2026-11-13T02:28:17Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 32,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-11-13T02:28:16Z",
+  "message": "Initial formalization of art. 598^15-598^20 k.p.c., case law catalog, and CI"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "PolishLawLean.lean",
+  "PolishLawLean",
+  "README.md",
+  "lake-manifest.json",
+  "lakefile.lean",
+  "lean-toolchain",
+  "scripts"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.29.1",
+ "lakefile_name": "lakefile.lean",
+ "lakefile_head": "import Lake\nopen Lake DSL\n\npackage «PolishLawLean» where\n  leanOptions := #[\n    ⟨`autoImplicit, false⟩\n  ]\n\nrequire «legal-lean» from git\n  \"https://github.com/marekkowalczyk/legal-lean\" @ \"cursor/fix-lake-build-and-ci-6b7e\"\n\n@[default_target]\nlean_lib «PolishLawLean» where\n  roots := #[`PolishLawLean]",
+ "lake_deps": [
+  {
+   "name": "«legal-lean»",
+   "rev": "d3032b0445d7",
+   "inputRev": "cursor/fix-lake-build-and-ci-6b7e",
+   "url": "https://github.com/marekkowalczyk/legal-lean"
+  },
+  {
+   "name": "mathlib",
+   "rev": "5e932f97dd25",
+   "inputRev": "v4.29.1",
+   "url": "https://github.com/leanprover-community/mathlib4"
+  },
+  {
+   "name": "plausible",
+   "rev": "83e90935a17c",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/plausible"
+  },
+  {
+   "name": "LeanSearchClient",
+   "rev": "c5d5b8fe6e51",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/LeanSearchClient"
+  },
+  {
+   "name": "importGraph",
+   "rev": "48d5698bc464",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/import-graph"
+  },
+  {
+   "name": "proofwidgets",
+   "rev": "4dd0959c44d1",
+   "inputRev": "v0.0.95+lean-v4.29.1",
+   "url": "https://github.com/leanprover-community/ProofWidgets4"
+  },
+  {
+   "name": "aesop",
+   "rev": "7152850e7b21",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/aesop"
+  },
+  {
+   "name": "Qq",
+   "rev": "707efb56d069",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/quote4"
+  },
+  {
+   "name": "batteries",
+   "rev": "756e3321fd3b",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/batteries"
+  },
+  {
+   "name": "Cli",
+   "rev": "7802da01beb5",
+   "inputRev": "v4.29.0",
+   "url": "https://github.com/leanprover/lean4-cli"
+  }
+ ],
+ "uses_mathlib": true,
+ "readme_head": "# PolishLawLean Formalizing Polish statutory law (*ustawy*) and published case law (*orzecznictwo*) in **Lean 4**, built on top of [`LegalLean`](https://github.com/edu-ap/legal-lean). > **Disclaimer (Zastrzeżenie prawne):** This repository is an open-source research and software-engineering project ",
+ "tree_truncated": false,
+ "n_files": 13,
+ "n_lean_files": 5,
+ "lean_bytes": 72414,
+ "ext_counts": {
+  ".lean": 5,
+  "(none)": 3,
+  ".md": 2,
+  ".yml": 1,
+  ".json": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "PolishLawLean.lean",
+  "PolishLawLean/Examples/Hypothetical.lean",
+  "PolishLawLean/KPC/Art598_15.lean",
+  "PolishLawLean/KPC/Art598_15/Orzecznictwo.lean",
+  "lakefile.lean"
+ ],
+ "workflows": [
+  "PolishLawLean CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "PolishLawLean CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-11-13T02:28:22Z"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+# OS and editor
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Never commit anything that could carry account or session data
+.env
+*.env
+*.cookie
+*.cookies
+cookies*.json
+*.har
+*session*.json
+*token*
+*.key
+*.pem
+
+# Screenshots and recordings (they may show the X account)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.mp4
+screenshots/
+
+# Scratch output of runs
+tmp/
+scratch/
+*.tmp
+*.log

@@ -1,0 +1,109 @@
+{
+ "repo": "JUCK-Kurohasu/law-jp-lean",
+ "url": "https://github.com/JUCK-Kurohasu/law-jp-lean",
+ "checked_at": "2026-12-09T19:21+00:00",
+ "description": "Japanese statutes in Lean 4: machine-checked reading faults and normative conflicts, from the e-Gov Laws API",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-09T04:00:23Z",
+ "pushed_at": "2026-12-09T14:44:30Z",
+ "stars": 3,
+ "forks": 0,
+ "size_kb": 9566,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T14:44:29Z",
+  "message": "Merge pull request #5 from JUCK-Kurohasu/claude/clever-ramanujan-hzbxfs"
+ },
+ "commit_count": 14,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "LICENSE",
+  "LawJP.lean",
+  "LawJP",
+  "README.md",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "research",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lawjp\"\ndefaultTargets = [\"LawJP\"]\n\n[[lean_lib]]\nname = \"LawJP\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# law-jp-lean 日本の現行法令を Lean 4 のデータ層にし、条文どうしの不整合を証明チェッカーで確認する。 [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) と同じ発想（データは生成、カーネルは手書き）で、 アメリカ法ではなく **e-Gov 法令API の現行日本法** を対象にした小さな実装である。 - データ源: [e-Gov 法令検索](https://laws.e-gov.go.jp/) の法令API v2 `GET /api/2/law_data/{lawId}`（スナップショット 202",
+ "tree_truncated": false,
+ "n_files": 87,
+ "n_lean_files": 55,
+ "lean_bytes": 63702217,
+ "ext_counts": {
+  ".lean": 55,
+  ".md": 10,
+  ".py": 8,
+  ".json": 4,
+  ".csv": 4,
+  "(none)": 3,
+  ".yml": 1,
+  ".toml": 1,
+  ".pyc": 1
+ },
+ "sample_lean_paths": [
+  "LawJP.lean",
+  "LawJP/Check.lean",
+  "LawJP/Corpus/AdministrativeProcedure.lean",
+  "LawJP/Corpus/CareInsurance.lean",
+  "LawJP/Corpus/CareOrder.lean",
+  "LawJP/Corpus/CareRule.lean",
+  "LawJP/Corpus/Civil.lean",
+  "LawJP/Corpus/CivilProcedure.lean",
+  "LawJP/Corpus/Companies.lean",
+  "LawJP/Corpus/Constitution.lean",
+  "LawJP/Corpus/ConsumerContract.lean",
+  "LawJP/Corpus/ConsumptionTax.lean",
+  "LawJP/Corpus/CorporationTax.lean",
+  "LawJP/Corpus/CriminalProcedure.lean",
+  "LawJP/Corpus/DeviceQmsRule.lean"
+ ],
+ "workflows": [
+  "build"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T14:44:32Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T14:19:26Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T14:19:19Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T12:32:13Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T11:59:22Z"
+  }
+ ]
+}

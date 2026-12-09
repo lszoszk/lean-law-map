@@ -1,0 +1,123 @@
+{
+ "repo": "CatalaLang/catala",
+ "url": "https://github.com/CatalaLang/catala",
+ "checked_at": "2026-12-09T19:22+00:00",
+ "description": "Programming language for literate programming law specification",
+ "homepage": "https://catala-lang.org",
+ "licence": "Apache-2.0",
+ "created_at": "2020-04-17T15:27:10Z",
+ "pushed_at": "2026-12-09T17:24:12Z",
+ "stars": 2477,
+ "forks": 132,
+ "size_kb": 70524,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "master",
+ "last_commit": {
+  "date": "2026-12-09T10:35:50Z",
+  "message": "Cli: better handling of flag lists (#1195)"
+ },
+ "commit_count": 5898,
+ "root_files": [
+  ".git-blame-ignore-revs",
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  ".ocamlformat",
+  ".woodpecker",
+  "CHANGELOG.md",
+  "CITATION.cff",
+  "CNAME",
+  "CONTRIBUTING.md",
+  "Dockerfile",
+  "LICENSE.txt",
+  "Makefile",
+  "README.md",
+  "build_release.sh",
+  "build_system",
+  "catala-js.opam",
+  "catala-proof.opam",
+  "catala.opam",
+  "catala.opam.locked",
+  "clerk.toml",
+  "compiler",
+  "deps",
+  "doc",
+  "dune",
+  "dune-project",
+  "flake.lock",
+  "flake.nix",
+  "publiccode.yml",
+  "runtimes",
+  "stdlib",
+  "syntax_highlighting",
+  "tests-extra",
+  "tests"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<div align=\"center\"> <img src=\"https://github.com/CatalaLang/catala/raw/master/doc/images/logo.png\" alt=\"Catala logo\" width=\"120\"/> <h3 align=\"center\"> <big>Catala</big> </h3> <p align=\"center\"> <a href=\"https://book.catala-lang.org/\"><strong>Explore the docs »</strong></a> <br/> <a href=\"https://bo",
+ "tree_truncated": false,
+ "n_files": 875,
+ "n_lean_files": 0,
+ "lean_bytes": 0,
+ "ext_counts": {
+  ".catala_en": 358,
+  ".ml": 127,
+  ".mli": 108,
+  "(none)": 56,
+  ".java": 40,
+  ".py": 23,
+  ".catala_fr": 22,
+  ".md": 17,
+  ".c": 13,
+  ".mld": 12,
+  ".h": 12,
+  ".svg": 7
+ },
+ "sample_lean_paths": [],
+ "workflows": [
+  "C backend",
+  "CI",
+  "DEB",
+  "nightly-trigger",
+  "Validate publiccode.yml",
+  "Copilot",
+  "Copilot code review",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T10:41:52Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T10:06:57Z"
+  },
+  {
+   "name": "DEB",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T02:20:13Z"
+  },
+  {
+   "name": "nightly-trigger",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T02:20:04Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-08T10:59:53Z"
+  }
+ ]
+}

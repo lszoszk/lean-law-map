@@ -1,0 +1,113 @@
+{
+ "repo": "Unjuno/japan-tax-law-lean",
+ "url": "https://github.com/Unjuno/japan-tax-law-lean",
+ "checked_at": "2026-12-09T19:21+00:00",
+ "description": "Formal verification of Japanese tax law using Lean 4",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-11-14T18:01:20Z",
+ "pushed_at": "2026-12-09T08:12:36Z",
+ "stars": 2,
+ "forks": 0,
+ "size_kb": 538450,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-08T16:36:25Z",
+  "message": "Merge pull request #1184 from Unjuno/resumable/c177-land"
+ },
+ "commit_count": 2484,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "CONTRIBUTING.md",
+  "JapanTaxLaw.lean",
+  "JapanTaxLaw",
+  "LICENSE",
+  "README.md",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "scripts"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.35.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"japan_tax_law_lean\"\nversion = \"0.1.0\"\ndefaultTargets = [\"JapanTaxLaw\"]\n\n[[lean_lib]]\nname = \"JapanTaxLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Japan Tax Law in Lean 4 / 日本税法の形式検証 [![Lean CI](https://github.com/Unjuno/japan-tax-law-lean/actions/workflows/lean.yml/badge.svg)](https://github.com/Unjuno/japan-tax-law-lean/actions/workflows/lean.yml) 日本の税法を **Lean 4** で段階的に形式化し、条文・定義・特例の境界条件、相互整合性、改正に伴う回帰を機械的に検証する研究・オープンソースプロジェクトです。 > **現状：初期",
+ "tree_truncated": false,
+ "n_files": 6109,
+ "n_lean_files": 3224,
+ "lean_bytes": 7297109,
+ "ext_counts": {
+  ".lean": 3224,
+  ".json": 1515,
+  ".md": 1247,
+  ".py": 104,
+  ".txt": 5,
+  "(none)": 3,
+  ".pdf": 3,
+  ".html": 3,
+  ".csv": 2,
+  ".yml": 1,
+  ".toml": 1,
+  ".xml": 1
+ },
+ "sample_lean_paths": [
+  "JapanTaxLaw.lean",
+  "JapanTaxLaw/AccessoryPriceFloor.lean",
+  "JapanTaxLaw/AccessoryPriceFloorSpec.lean",
+  "JapanTaxLaw/AccessoryPriceFloorTests.lean",
+  "JapanTaxLaw/AccountingSubjectsCount.lean",
+  "JapanTaxLaw/AccountingSubjectsCountSpec.lean",
+  "JapanTaxLaw/AccountingSubjectsCountTests.lean",
+  "JapanTaxLaw/AdultAgeThreshold.lean",
+  "JapanTaxLaw/AdultAgeThresholdSpec.lean",
+  "JapanTaxLaw/AdultAgeThresholdTests.lean",
+  "JapanTaxLaw/AircraftFuelGrantTaxOrderEnforcementDate.lean",
+  "JapanTaxLaw/AircraftFuelGrantTaxOrderEnforcementDateSpec.lean",
+  "JapanTaxLaw/AircraftFuelGrantTaxOrderEnforcementDateTests.lean",
+  "JapanTaxLaw/AircraftFuelNetTax.lean",
+  "JapanTaxLaw/AircraftFuelNetTaxSpec.lean"
+ ],
+ "workflows": [
+  "Lean & Audit verification"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean & Audit verification",
+   "status": "in_progress",
+   "conclusion": null,
+   "date": "2026-12-09T19:13:01Z"
+  },
+  {
+   "name": "Lean & Audit verification",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T18:53:02Z"
+  },
+  {
+   "name": "Lean & Audit verification",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T18:33:06Z"
+  },
+  {
+   "name": "Lean & Audit verification",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T18:13:05Z"
+  },
+  {
+   "name": "Lean & Audit verification",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T17:53:03Z"
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "repo": "bjoernkjoshanssen/deontic",
+ "url": "https://github.com/bjoernkjoshanssen/deontic",
+ "checked_at": "2026-12-09T19:22+00:00",
+ "description": "Classification and deontic explosion for contrary-to-duty obligations",
+ "homepage": "https://bjoernkjoshanssen.github.io/deontic/",
+ "licence": null,
+ "created_at": "2025-02-14T00:03:13Z",
+ "pushed_at": "2026-06-07T01:38:22Z",
+ "stars": 2,
+ "forks": 0,
+ "size_kb": 162,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-06-07T01:38:18Z",
+  "message": "last update before move to M5"
+ },
+ "commit_count": 52,
+ "root_files": [
+  ".github",
+  "Deontic.lean",
+  "Deontic",
+  "README.md",
+  "blueprint",
+  "home_page",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.27.0-rc1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"deontic\"\nversion = \"0.1.0\"\nkeywords = [\"math\"]\ndefaultTargets = [\"Deontic\"]\n\n[leanOptions]\npp.unicode.fun = true # pretty-prints `fun a ↦ b`\nautoImplicit = false\n\n[[require]]\nname = \"mathlib\"\nscope = \"leanprover-community\"\n\n[[require]]\nname = \"checkdecls\"\ngit = \"https://github.com/PatrickMassot/checkdecls.git\"\n\n[[lean_lib]]\nname = \"Deontic\"",
+ "lake_deps": [
+  {
+   "name": "«doc-gen4»",
+   "rev": "05bb84181739",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover/doc-gen4"
+  },
+  {
+   "name": "checkdecls",
+   "rev": "3d425859e73f",
+   "inputRev": null,
+   "url": "https://github.com/PatrickMassot/checkdecls.git"
+  },
+  {
+   "name": "mathlib",
+   "rev": "4d1577081b76",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/mathlib4"
+  },
+  {
+   "name": "Cli",
+   "rev": "726b98c53e2d",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover/lean4-cli"
+  },
+  {
+   "name": "UnicodeBasic",
+   "rev": "cff8377dbe50",
+   "inputRev": "main",
+   "url": "https://github.com/fgdorais/lean4-unicode-basic"
+  },
+  {
+   "name": "BibtexQuery",
+   "rev": "f3872ff0d82a",
+   "inputRev": "master",
+   "url": "https://github.com/dupuisf/BibtexQuery"
+  },
+  {
+   "name": "MD4Lean",
+   "rev": "38ac5945d744",
+   "inputRev": "main",
+   "url": "https://github.com/acmepjz/md4lean"
+  },
+  {
+   "name": "plausible",
+   "rev": "b3dd6c3ebc0a",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/plausible"
+  },
+  {
+   "name": "LeanSearchClient",
+   "rev": "5ce7f0a355f5",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/LeanSearchClient"
+  },
+  {
+   "name": "importGraph",
+   "rev": "cff9dd30f2c1",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/import-graph"
+  },
+  {
+   "name": "proofwidgets",
+   "rev": "ef8377f31b55",
+   "inputRev": "v0.0.84",
+   "url": "https://github.com/leanprover-community/ProofWidgets4"
+  },
+  {
+   "name": "aesop",
+   "rev": "fa78cf032194",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/aesop"
+  },
+  {
+   "name": "Qq",
+   "rev": "8920dcbb96a4",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/quote4"
+  },
+  {
+   "name": "batteries",
+   "rev": "dff865b7ee70",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/batteries"
+  }
+ ],
+ "uses_mathlib": true,
+ "readme_head": "# deontic",
+ "tree_truncated": false,
+ "n_files": 37,
+ "n_lean_files": 13,
+ "lean_bytes": 234466,
+ "ext_counts": {
+  ".lean": 13,
+  ".tex": 6,
+  "(none)": 3,
+  ".html": 3,
+  ".yml": 2,
+  ".md": 2,
+  ".sty": 1,
+  ".bib": 1,
+  ".css": 1,
+  ".cfg": 1,
+  ".lock": 1,
+  ".scss": 1
+ },
+ "sample_lean_paths": [
+  "Deontic.lean",
+  "Deontic/Basic.lean",
+  "Deontic/CJ1997characterization.lean",
+  "Deontic/CJ1997corollaries.lean",
+  "Deontic/Canonical.lean",
+  "Deontic/Finset.lean",
+  "Deontic/FullIndependence.lean",
+  "Deontic/Independence.lean",
+  "Deontic/Lattice.lean",
+  "Deontic/LeastModels.lean",
+  "Deontic/Venn.lean",
+  "Deontic/canon3.lean",
+  "Deontic/deonticPreorder.lean"
+ ],
+ "workflows": [
+  "Compile blueprint"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Compile blueprint",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-06-07T01:38:25Z"
+  },
+  {
+   "name": "Compile blueprint",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-02-28T04:42:52Z"
+  },
+  {
+   "name": "Compile blueprint",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-02-28T02:30:10Z"
+  },
+  {
+   "name": "Compile blueprint",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-02-28T02:29:41Z"
+  },
+  {
+   "name": "Compile blueprint",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-02-28T02:02:53Z"
+  }
+ ]
+}

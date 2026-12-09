@@ -1,0 +1,117 @@
+{
+ "repo": "Witmanyin/lean-macau-law",
+ "url": "https://github.com/Witmanyin/lean-macau-law",
+ "checked_at": "2026-12-09T19:20+00:00",
+ "description": "A reproducible Lean 4 audit of Chinese and Portuguese Macau legislation, with a census of 3,481 local enactments, 16 codes and the Basic Law, and source-linked case models.",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-09T04:32:37Z",
+ "pushed_at": "2026-12-09T06:53:55Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 5252,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T06:53:48Z",
+  "message": "docs: present current findings on the three project homepages"
+ },
+ "commit_count": 5,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "CHARTER.md",
+  "Gen.lean",
+  "Gen",
+  "LICENSE",
+  "MoLaw.lean",
+  "MoLaw",
+  "README.md",
+  "README.pt-MO.md",
+  "README.zh-MO.md",
+  "REPRODUCE.md",
+  "assets",
+  "data",
+  "docs",
+  "evidence",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "requirements.txt",
+  "results",
+  "tests",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.12.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-macau-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"MoLaw\", \"Gen\"]\n\n[[lean_lib]]\nname = \"MoLaw\"\n\n[[lean_lib]]\nname = \"Gen\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p align=\"center\"><img src=\"assets/banner.svg\" alt=\"Lean Macau Law · 澳門法律雙語核驗\" width=\"900\"></p> [繁體中文](README.zh-MO.md) · [Português](README.pt-MO.md) · [GitHub Actions](https://github.com/Witmanyin/lean-macau-law/actions/workflows/lean-verify.yml) # Lean Macau Law How much of a MOP 200,000 recyclin",
+ "tree_truncated": false,
+ "n_files": 134,
+ "n_lean_files": 83,
+ "lean_bytes": 16833946,
+ "ext_counts": {
+  ".lean": 83,
+  ".tsv": 19,
+  ".py": 10,
+  ".md": 7,
+  "(none)": 4,
+  ".json": 3,
+  ".yml": 2,
+  ".svg": 2,
+  ".gz": 1,
+  ".toml": 1,
+  ".txt": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "Gen.lean",
+  "Gen/Shard01.lean",
+  "Gen/Shard02.lean",
+  "Gen/Shard03.lean",
+  "Gen/Shard04.lean",
+  "Gen/Shard05.lean",
+  "Gen/Shard06.lean",
+  "Gen/Shard07.lean",
+  "Gen/Shard08.lean",
+  "Gen/Shard09.lean",
+  "Gen/Shard10.lean",
+  "Gen/Shard11.lean",
+  "Gen/Shard12.lean",
+  "Gen/Shard13.lean",
+  "Gen/Shard14.lean"
+ ],
+ "workflows": [
+  "Lean 4 Kernel Verification"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean 4 Kernel Verification",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T06:53:57Z"
+  },
+  {
+   "name": "Lean 4 Kernel Verification",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T06:35:38Z"
+  },
+  {
+   "name": "Lean 4 Kernel Verification",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T04:53:27Z"
+  },
+  {
+   "name": "Lean 4 Kernel Verification",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T04:32:52Z"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "repo": "nlaanait/us-tax-lean",
+ "url": "https://github.com/nlaanait/us-tax-lean",
+ "checked_at": "2026-12-09T19:21+00:00",
+ "description": "Lean 4 formalization of US federal tax law (IRC §351 & Title 26), extracted from lexifina/global-law",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-06T16:45:39Z",
+ "pushed_at": "2026-12-06T16:47:11Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 2334,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-06T16:45:19Z",
+  "message": "Initial standalone US tax & IRC §351 Lean 4 repository (from lexifina/global-law@b0b1acddd6f)"
+ },
+ "commit_count": 1,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "LICENSE.md",
+  "LegalProofs.lean",
+  "LegalProofs",
+  "README.md",
+  "TaxCode.lean",
+  "TaxCode",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.35.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"us_tax_lean\"\nversion = \"0.1.0\"\ndefaultTargets = [\"LegalProofs\", \"corp351\"]\n\n[[lean_lib]]\nname = \"LegalProofs\"\n\n[[lean_lib]]\nname = \"TaxCode\"\n\n[[lean_exe]]\nname = \"taxcheck\"\nroot = \"TaxCode.Main\"\n\n[[lean_exe]]\nname = \"corp351\"\nroot = \"LegalProofs.USTax.Corporate.Main\"\n\n[[lean_lib]]\nname = \"CorporateTaxTests\"\nroots = [\n  \"LegalProofs.USTax.Corporate.LifecycleTests\",\n  \"LegalProofs.USTax.Corporate.PartnershipTests\",\n  \"LegalProofs.USTax.Entity.Tests\",\n]",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# `us-tax-lean` Lean 4 formalization and executable verification suite for US federal tax law—focused on completing the formalization of **IRC § 351 (corporate formations and related provisions)** before contributing it back to [`lexifina/global-law`](https://github.com/lexifina/global-law) under a ",
+ "tree_truncated": false,
+ "n_files": 460,
+ "n_lean_files": 273,
+ "lean_bytes": 6383944,
+ "ext_counts": {
+  ".lean": 273,
+  ".txt": 53,
+  ".md": 46,
+  ".py": 28,
+  ".out": 24,
+  ".json": 16,
+  ".tail": 8,
+  ".body": 5,
+  "(none)": 2,
+  ".tsv": 2,
+  ".yml": 1,
+  ".leanpart": 1
+ },
+ "sample_lean_paths": [
+  "LegalProofs.lean",
+  "LegalProofs/Basic.lean",
+  "LegalProofs/Calendar.lean",
+  "LegalProofs/USTax.lean",
+  "LegalProofs/USTax/Cliffs.lean",
+  "LegalProofs/USTax/Corporate.lean",
+  "LegalProofs/USTax/Corporate/Annual.lean",
+  "LegalProofs/USTax/Corporate/AssetMerger.lean",
+  "LegalProofs/USTax/Corporate/AssumedExpense.lean",
+  "LegalProofs/USTax/Corporate/Attribution.lean",
+  "LegalProofs/USTax/Corporate/BranchLoss.lean",
+  "LegalProofs/USTax/Corporate/ContingentSale.lean",
+  "LegalProofs/USTax/Corporate/CourtAttributes.lean",
+  "LegalProofs/USTax/Corporate/CrossBorder.lean",
+  "LegalProofs/USTax/Corporate/ExactFormation.lean"
+ ],
+ "workflows": [
+  "CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-06T16:47:17Z"
+  }
+ ]
+}

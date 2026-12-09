@@ -1,0 +1,102 @@
+{
+ "repo": "richardsondx/lean-ontario-law",
+ "url": "https://github.com/richardsondx/lean-ontario-law",
+ "checked_at": "2026-12-09T19:20+00:00",
+ "description": "Ontario law formalized in Lean 4: every consolidated statute and regulation as structural data, with kernel-proved cross-reference checks and a published fault list.",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-09T06:35:01Z",
+ "pushed_at": "2026-12-09T19:18:09Z",
+ "stars": 7,
+ "forks": 0,
+ "size_kb": 3233,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T19:17:59Z",
+  "message": "docs: correct the internal fault list account after reader feedback"
+ },
+ "commit_count": 6,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CHARTER.md",
+  "CONTRIBUTING.md",
+  "Gen",
+  "LICENSE",
+  "MODEL-AUDIT-2.md",
+  "MODEL-AUDIT.md",
+  "MODEL.md",
+  "OnLaw.lean",
+  "OnLaw",
+  "README.md",
+  "REPRODUCE.md",
+  "VERIFICATION.md",
+  "assets",
+  "golden",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-ontario-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"OnLaw\"]\n\n[[lean_lib]]\nname = \"OnLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p align=\"center\"> <img src=\"assets/banner.svg\" alt=\"Lean Ontario Law, Le droit ontarien en Lean\" width=\"880\"> </p> # Lean Ontario Law [![lean](https://github.com/richardsondx/lean-ontario-law/actions/workflows/lean.yml/badge.svg)](https://github.com/richardsondx/lean-ontario-law/actions/workflows/l",
+ "tree_truncated": false,
+ "n_files": 129,
+ "n_lean_files": 82,
+ "lean_bytes": 23089396,
+ "ext_counts": {
+  ".lean": 82,
+  ".md": 12,
+  ".json": 11,
+  ".csv": 7,
+  ".py": 4,
+  "(none)": 3,
+  ".svg": 3,
+  ".png": 2,
+  ".txt": 2,
+  ".yml": 1,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "Gen/en-regulations-01.lean",
+  "Gen/en-regulations-02.lean",
+  "Gen/en-regulations-03.lean",
+  "Gen/en-regulations-04.lean",
+  "Gen/en-regulations-05.lean",
+  "Gen/en-regulations-06.lean",
+  "Gen/en-regulations-07.lean",
+  "Gen/en-regulations-08.lean",
+  "Gen/en-regulations-09.lean",
+  "Gen/en-regulations-10.lean",
+  "Gen/en-regulations-11.lean",
+  "Gen/en-regulations-12.lean",
+  "Gen/en-regulations-13.lean",
+  "Gen/en-regulations-14.lean",
+  "Gen/en-regulations-15.lean"
+ ],
+ "workflows": [
+  "lean"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T19:18:11Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T16:52:44Z"
+  }
+ ]
+}

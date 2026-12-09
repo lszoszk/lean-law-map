@@ -1,0 +1,122 @@
+{
+ "repo": "YinkaiYu/lean-cn-law",
+ "url": "https://github.com/YinkaiYu/lean-cn-law",
+ "checked_at": "2026-12-09T19:20+00:00",
+ "description": "China's first open-source Lean 4 formalization & machine-checked legislative verification of PRC statutory law | 中国首个面向成文法体系的开源 Lean 4 形式化与机器验证项目",
+ "homepage": "https://www.yykspace.com/lean-cn-law/",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-08T20:31:05Z",
+ "pushed_at": "2026-12-09T19:19:07Z",
+ "stars": 9,
+ "forks": 4,
+ "size_kb": 5598,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T19:19:07Z",
+  "message": "Merge pull request #6 from YinkaiYu/albert/civil-interpretations"
+ },
+ "commit_count": 62,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "CONTRIBUTING.md",
+  "CONTRIBUTING_EN.md",
+  "CnLaw.lean",
+  "CnLaw",
+  "LICENSE",
+  "Main.lean",
+  "NOTICE",
+  "README.md",
+  "README_EN.md",
+  "corpus",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "reports",
+  "results",
+  "scripts",
+  "site"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"CnLaw\"\ndefaultTargets = [\"CnLaw\", \"cnlaw-audit\"]\n\n[[lean_lib]]\nname = \"CnLaw\"\n\n[[lean_exe]]\nname = \"cnlaw-audit\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p><img src=\"site/assets/logo.svg\" height=\"40\" alt=\"LEAN-CHINA-LAW 谕示裁定枢机\"></p> # 中国法律体系形式化建模与立法验证 [**在线阅读门户**](https://www.yykspace.com/lean-cn-law/) | [**认识 Lean（原理导读）**](https://www.yykspace.com/lean-cn-law/docs/about-lean.html) | [**第一期公众报告**](https://www.yykspace.com/lean-cn-law/public/phase-1.",
+ "tree_truncated": false,
+ "n_files": 198,
+ "n_lean_files": 53,
+ "lean_bytes": 716972,
+ "ext_counts": {
+  ".md": 64,
+  ".lean": 53,
+  ".html": 24,
+  ".svg": 12,
+  ".py": 9,
+  ".jpg": 9,
+  ".csv": 7,
+  ".json": 6,
+  "(none)": 5,
+  ".png": 3,
+  ".yml": 2,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "CnLaw.lean",
+  "CnLaw/AxiomAudit.lean",
+  "CnLaw/Generated/BridePriceRules.lean",
+  "CnLaw/Generated/CivilCodeContractGeneralInterp.lean",
+  "CnLaw/Generated/CivilCodeFamilyInterp1.lean",
+  "CnLaw/Generated/CivilCodeFamilyInterp2.lean",
+  "CnLaw/Generated/CivilCodeGeneralInterp.lean",
+  "CnLaw/Generated/CivilCodePropertyInterp1.lean",
+  "CnLaw/Generated/CivilCodeSecurityInterp.lean",
+  "CnLaw/Generated/CivilCodeSuccession.lean",
+  "CnLaw/Generated/CivilCodeSuccessionInterp1.lean",
+  "CnLaw/Generated/CivilCodeTimeEffect.lean",
+  "CnLaw/Generated/CivilCodeTortInterp1.lean",
+  "CnLaw/Generated/CivilCriminalOverlap.lean",
+  "CnLaw/Generated/CivilLimitationInterp.lean"
+ ],
+ "workflows": [
+  "Verify Lean 4 Formalization & Corpus Sync",
+  "Deploy Online Technical Report to GitHub Pages"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify Lean 4 Formalization & Corpus Sync",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T19:19:11Z"
+  },
+  {
+   "name": "Deploy Online Technical Report to GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T19:19:11Z"
+  },
+  {
+   "name": "Verify Lean 4 Formalization & Corpus Sync",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T19:17:46Z"
+  },
+  {
+   "name": "Verify Lean 4 Formalization & Corpus Sync",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T19:05:07Z"
+  },
+  {
+   "name": "Deploy Online Technical Report to GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T19:05:07Z"
+  }
+ ]
+}

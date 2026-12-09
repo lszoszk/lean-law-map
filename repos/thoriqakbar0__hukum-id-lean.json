@@ -1,0 +1,118 @@
+{
+ "repo": "thoriqakbar0/hukum-id-lean",
+ "url": "https://github.com/thoriqakbar0/hukum-id-lean",
+ "checked_at": "2026-12-09T19:21+00:00",
+ "description": "Versioned Indonesian law and tax rules in Lean 4, with source-linked checks.",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-09T05:30:13Z",
+ "pushed_at": "2026-12-09T13:31:48Z",
+ "stars": 6,
+ "forks": 1,
+ "size_kb": 1540,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T13:31:48Z",
+  "message": "feat: mirror historical PPh balance in Legalese L4 (#18)"
+ },
+ "commit_count": 26,
+ "root_files": [
+  ".agents",
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "CHANGELOG.md",
+  "HukumID.lean",
+  "HukumID",
+  "LICENSE",
+  "NOTICE.md",
+  "README.md",
+  "app",
+  "corpus",
+  "docs",
+  "l4",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "scripts",
+  "test"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.19.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"hukum_id\"\nversion = \"0.1.0\"\ndefaultTargets = [\"HukumID\", \"HukumIDTests\", \"KUP3DateTests\"]\n\n[[lean_lib]]\nname = \"HukumID\"\n\n[[lean_lib]]\nname = \"HukumIDTests\"\nsrcDir = \"test\"\n\n[[lean_exe]]\nname = \"lawlint\"\nroot = \"LawLint\"\nsrcDir = \"app\"\n\n[[lean_exe]]\nname = \"pph17\"\nroot = \"PPh17Main\"\nsrcDir = \"app\"\n\n[[lean_exe]]\nname = \"kup3\"\nroot = \"KUP3Main\"\nsrcDir = \"app\"\n\n[[lean_exe]]\nname = \"pphbalance\"\nroot = \"PPhAnnualBalanceMain\"\nsrcDir = \"app\"\n\n[[lean_exe]]\nname = \"kup3date\"\nroot = \"KUP3DateMain\"\nsrcDir = \"app\"\n\n[[lean_lib]]\nname = \"KUP3DateTests\"\nsrcDir = \"test\"\n\n[[lean_exe]]\nname = \"ppn\"\nroot = \"PPNMain\"\nsrcDir = \"app\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Hukum Indonesia Lean An open-source project indexing Indonesian legislation and compiling bounded, deterministic rules of Indonesian law into machine-checked Lean 4 models. Every runnable rule is anchored to official promulgated sources, tested on boundary cases, and built to return an explicit `U",
+ "tree_truncated": false,
+ "n_files": 78,
+ "n_lean_files": 23,
+ "lean_bytes": 57699,
+ "ext_counts": {
+  ".lean": 23,
+  ".md": 15,
+  ".json": 7,
+  ".gz": 6,
+  ".tsv": 6,
+  ".py": 6,
+  "(none)": 4,
+  ".txt": 4,
+  ".l4": 3,
+  ".sh": 2,
+  ".yml": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "HukumID.lean",
+  "HukumID/Legislation/Hierarchy.lean",
+  "HukumID/Legislation/ReferenceLint.lean",
+  "HukumID/Source.lean",
+  "HukumID/Tax/HPPIndex.lean",
+  "HukumID/Tax/KUP3.lean",
+  "HukumID/Tax/KUP3Date.lean",
+  "HukumID/Tax/KUP43AHistory.lean",
+  "HukumID/Tax/PPN.lean",
+  "HukumID/Tax/PPh17.lean",
+  "HukumID/Tax/PPh17Trace.lean",
+  "HukumID/Tax/PPhAnnualBalance.lean",
+  "HukumID/Tax/PPhAnnualBalanceFacts.lean",
+  "HukumID/Tax/PPhAnnualBalanceRule.lean",
+  "HukumID/Tax/PPhAnnualBalanceSources.lean"
+ ],
+ "workflows": [
+  "Lean checks"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean checks",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T05:36:30Z"
+  },
+  {
+   "name": "Lean checks",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T05:34:06Z"
+  },
+  {
+   "name": "Lean checks",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T05:34:02Z"
+  },
+  {
+   "name": "Lean checks",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T05:33:52Z"
+  },
+  {
+   "name": "Lean checks",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T05:31:26Z"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "repo": "haraldschilly/austrian-law-lean",
+ "url": "https://github.com/haraldschilly/austrian-law-lean",
+ "checked_at": "2026-12-09T19:21+00:00",
+ "description": "Österreichisches Recht in Lean 4 formalisieren. Inoffizielles Hobbyprojekt, keine Rechtsauskunft.",
+ "homepage": "https://dev.harald.schil.ly/austrian-law-lean/",
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-03T15:58:18Z",
+ "pushed_at": "2026-12-09T18:49:46Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 17481,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T18:49:45Z",
+  "message": "PLAN: Ring 15 (AP 163 bis AP 172) geplant"
+ },
+ "commit_count": 385,
+ "root_files": [
+  ".agents",
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "AustrianLawLean.lean",
+  "AustrianLawLean",
+  "LICENSE",
+  "Literatur",
+  "PAKET.md",
+  "PLAN.md",
+  "README.md",
+  "docbuild",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "paper",
+  "reviews",
+  "site",
+  "stand.json",
+  "tools",
+  "verify"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"austrian-law-lean\"\nversion = \"0.1.0\"\ndefaultTargets = [\"AustrianLawLean\"]\n\n[leanOptions]\nautoImplicit = false\nrelaxedAutoImplicit = false\n\n[[lean_lib]]\nname = \"AustrianLawLean\"\nmoreLeanArgs = [\"-M\", \"3072\"]",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# austrian-law-lean [![Lean build](https://github.com/haraldschilly/austrian-law-lean/actions/workflows/lean.yml/badge.svg)](https://github.com/haraldschilly/austrian-law-lean/actions/workflows/lean.yml) [![Webseite](https://github.com/haraldschilly/austrian-law-lean/actions/workflows/docs.yml/badge",
+ "tree_truncated": false,
+ "n_files": 1289,
+ "n_lean_files": 1116,
+ "lean_bytes": 18889868,
+ "ext_counts": {
+  ".lean": 1116,
+  ".md": 135,
+  ".py": 9,
+  "(none)": 7,
+  ".tex": 5,
+  ".json": 5,
+  ".sh": 4,
+  ".yml": 3,
+  ".toml": 2,
+  ".txt": 1,
+  ".css": 1,
+  ".svg": 1
+ },
+ "sample_lean_paths": [
+  "AustrianLawLean.lean",
+  "AustrianLawLean/ABGB/Adoption.lean",
+  "AustrianLawLean/ABGB/AdoptionEnde.lean",
+  "AustrianLawLean/ABGB/AdoptionWirkung.lean",
+  "AustrianLawLean/ABGB/Dienstbarkeiten.lean",
+  "AustrianLawLean/ABGB/Eigentum.lean",
+  "AustrianLawLean/ABGB/Erbantritt.lean",
+  "AustrianLawLean/ABGB/Erbrecht.lean",
+  "AustrianLawLean/ABGB/Erbunwuerdigkeit.lean",
+  "AustrianLawLean/ABGB/Erwachsenenschutz.lean",
+  "AustrianLawLean/ABGB/ErwachsenenschutzBehandlung.lean",
+  "AustrianLawLean/ABGB/Fund.lean",
+  "AustrianLawLean/ABGB/Geschaeftsfaehigkeit.lean",
+  "AustrianLawLean/ABGB/Gesellschaft.lean",
+  "AustrianLawLean/ABGB/HaftungDritte.lean"
+ ],
+ "workflows": [
+  "Webseite",
+  "Lean build",
+  "Papers"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Webseite",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T18:49:48Z"
+  },
+  {
+   "name": "Lean build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T18:49:48Z"
+  },
+  {
+   "name": "Lean build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T18:15:33Z"
+  },
+  {
+   "name": "Webseite",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T18:15:32Z"
+  },
+  {
+   "name": "Lean build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T18:15:25Z"
+  }
+ ]
+}

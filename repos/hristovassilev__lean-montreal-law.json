@@ -1,0 +1,112 @@
+{
+ "repo": "hristovassilev/lean-montreal-law",
+ "url": "https://github.com/hristovassilev/lean-montreal-law",
+ "checked_at": "2026-12-09T19:20+00:00",
+ "description": "Montréal municipal law in Lean 4. A reproducible audit of the city’s published bylaw catalogue, with source-linked proofs for selected municipal rules.",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-08T19:07:56Z",
+ "pushed_at": "2026-12-09T14:43:31Z",
+ "stars": 7,
+ "forks": 0,
+ "size_kb": 5189,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T14:43:30Z",
+  "message": "Rewrite the English and French guides to Montréal’s bylaw findings"
+ },
+ "commit_count": 54,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "LICENSE",
+  "MontrealLaw.lean",
+  "MontrealLaw",
+  "NOTICE.md",
+  "README.fr.md",
+  "README.md",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "notes",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.33.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-montreal-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"MontrealLaw\"]\n\n[[lean_lib]]\nname = \"MontrealLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Reading Montréal’s bylaws [Français](README.fr.md) · [Findings and sources](notes/) · [What Lean proves](notes/proof-coverage.md) · [Download the catalogue](data/catalogue.csv) · [Run the checks](#reproduce-the-checks) Montréal’s bylaw catalogue has nearly 30,000 entries. One borough’s traffic byl",
+ "tree_truncated": false,
+ "n_files": 104,
+ "n_lean_files": 26,
+ "lean_bytes": 2197737,
+ "ext_counts": {
+  ".lean": 26,
+  ".md": 24,
+  ".py": 20,
+  ".csv": 18,
+  ".json": 9,
+  "(none)": 3,
+  ".yml": 1,
+  ".toml": 1,
+  ".jpg": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "MontrealLaw.lean",
+  "MontrealLaw/Animals.lean",
+  "MontrealLaw/Articles.lean",
+  "MontrealLaw/BylawInventory.lean",
+  "MontrealLaw/Catalogue.lean",
+  "MontrealLaw/Catalogue/Basic.lean",
+  "MontrealLaw/Catalogue/Shard00.lean",
+  "MontrealLaw/Catalogue/Shard01.lean",
+  "MontrealLaw/Catalogue/Shard02.lean",
+  "MontrealLaw/Catalogue/Shard03.lean",
+  "MontrealLaw/Catalogue/Shard04.lean",
+  "MontrealLaw/Catalogue/Shard05.lean",
+  "MontrealLaw/Catalogue/Shard06.lean",
+  "MontrealLaw/Catalogue/Shard07.lean",
+  "MontrealLaw/Charter.lean"
+ ],
+ "workflows": [
+  "Verify"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T14:43:34Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T14:24:02Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T14:22:51Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T14:22:47Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T14:21:16Z"
+  }
+ ]
+}

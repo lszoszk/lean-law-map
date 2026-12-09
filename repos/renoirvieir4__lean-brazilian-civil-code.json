@@ -1,0 +1,101 @@
+{
+ "repo": "renoirvieir4/lean-brazilian-civil-code",
+ "url": "https://github.com/renoirvieir4/lean-brazilian-civil-code",
+ "checked_at": "2026-12-09T19:20+00:00",
+ "description": "Brazilian Civil Code (Lei 10.406/2002) in Lean 4, indexed and searchable. 44 faults in the law itself: 8 broken or misaimed citations, 22 wording slips, 10 outdated, 4 logic: 1 conflicting definition, 1 conflicting rule, 2 gaps; 0 conflicting figures, 0 circular definitions, 0 vacuous conditions. Reform bill PL 4/2025 linted: 224 findings. EN/PT",
+ "homepage": "https://renoirvieir4.github.io/lean-brazilian-civil-code/",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-09T01:38:04Z",
+ "pushed_at": "2026-12-09T04:35:46Z",
+ "stars": 66,
+ "forks": 5,
+ "size_kb": 13602,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T04:35:44Z",
+  "message": "Look for Lexifina's five logical kinds; report faults in the form of Lexifina's reports"
+ },
+ "commit_count": 4,
+ "root_files": [
+  ".gitignore",
+  "BrLaw.lean",
+  "BrLaw",
+  "LICENSE",
+  "LOGIC.md",
+  "README.md",
+  "README.pt-BR.md",
+  "REPORT.md",
+  "REPRODUCE.md",
+  "REPRODUCE.pt-BR.md",
+  "data",
+  "docs",
+  "examples",
+  "index",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "review",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-brazilian-civil-code\"\nversion = \"0.1.0\"\ndefaultTargets = [\"BrLaw\"]\n\n[[lean_lib]]\nname = \"BrLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Lean Brazilian Civil Code **O Código Civil brasileiro em Lean.** The Brazilian Civil Code, Lei nº 10.406, de 10 de janeiro de 2002, written in Lean 4, so a proof checker can check what the Code says about itself and find where it fails. Every article and every unit below it (caput, incisos, alínea",
+ "tree_truncated": false,
+ "n_files": 5940,
+ "n_lean_files": 85,
+ "lean_bytes": 6414066,
+ "ext_counts": {
+  ".json": 3359,
+  ".md": 2436,
+  ".lean": 85,
+  ".py": 26,
+  ".htm": 8,
+  ".csv": 8,
+  ".txt": 4,
+  "(none)": 3,
+  ".pdf": 3,
+  ".jsonl": 3,
+  ".html": 2,
+  ".sqlite": 1
+ },
+ "sample_lean_paths": [
+  "BrLaw.lean",
+  "BrLaw/Bill/Amended.lean",
+  "BrLaw/Bill/Basic.lean",
+  "BrLaw/Bill/Data.lean",
+  "BrLaw/Bill/Data/I01.lean",
+  "BrLaw/Bill/Data/I02.lean",
+  "BrLaw/Bill/Data/I03.lean",
+  "BrLaw/Bill/Data/I04.lean",
+  "BrLaw/Bill/Data/I05.lean",
+  "BrLaw/Bill/Data/I06.lean",
+  "BrLaw/Bill/Data/I07.lean",
+  "BrLaw/Bill/Data/I08.lean",
+  "BrLaw/Bill/Data/I09.lean",
+  "BrLaw/Bill/Data/I10.lean",
+  "BrLaw/Bill/Data/LivroVI.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T04:35:48Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T02:56:10Z"
+  }
+ ]
+}

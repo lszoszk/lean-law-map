@@ -1,0 +1,57 @@
+{
+ "repo": "samarthg123/math157-finalproject-law-lean",
+ "url": "https://github.com/samarthg123/math157-finalproject-law-lean",
+ "checked_at": "2026-12-09T19:22+00:00",
+ "description": "math 157 final project : contract law in lean4",
+ "homepage": "",
+ "licence": null,
+ "created_at": "2026-04-29T05:19:41Z",
+ "pushed_at": "2026-06-06T04:15:15Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 190,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-06-06T04:15:15Z",
+  "message": "Update README with project structure and installation info"
+ },
+ "commit_count": 40,
+ "root_files": [
+  "Breach.lean",
+  "ContractValidity.lean",
+  "ContractsZ3.py",
+  "Definitions.lean",
+  "Examples.lean",
+  "Parties.lean",
+  "README.md",
+  "Validity.lean",
+  "sources for project.pdf"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# MATH 157 - FINAL PROJECT by SAMARTH GHODKE welcome! this is the README file for my MATH 157 final project, integrating foundational contract-law principles with formal verification in Lean and comparing it with Z3 which is implemented in Python. The project demonstrates how mathematical logic can ",
+ "tree_truncated": false,
+ "n_files": 9,
+ "n_lean_files": 6,
+ "lean_bytes": 23220,
+ "ext_counts": {
+  ".lean": 6,
+  ".py": 1,
+  ".md": 1,
+  ".pdf": 1
+ },
+ "sample_lean_paths": [
+  "Breach.lean",
+  "ContractValidity.lean",
+  "Definitions.lean",
+  "Examples.lean",
+  "Parties.lean",
+  "Validity.lean"
+ ],
+ "workflows": [],
+ "recent_ci_runs": []
+}

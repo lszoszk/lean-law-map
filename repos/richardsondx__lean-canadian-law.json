@@ -1,0 +1,124 @@
+{
+ "repo": "richardsondx/lean-canadian-law",
+ "url": "https://github.com/richardsondx/lean-canadian-law",
+ "checked_at": "2026-12-09T19:20+00:00",
+ "description": "Canadian federal law in Lean 4: every Act and regulation as structural data, cross-references checked by the Lean kernel, in English and French.",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-08T07:14:57Z",
+ "pushed_at": "2026-12-09T19:16:16Z",
+ "stars": 204,
+ "forks": 18,
+ "size_kb": 16642,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T19:16:08Z",
+  "message": "docs(judgement): independent review model, two-agent rule, judgement queue"
+ },
+ "commit_count": 34,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Bills",
+  "CHANGELOG.md",
+  "CHARTER.md",
+  "CONTRIBUTING.md",
+  "CORRECTIONS.md",
+  "CaLaw.lean",
+  "CaLaw",
+  "Gen",
+  "LICENSE",
+  "README.md",
+  "REPRODUCE.md",
+  "ROADMAP.md",
+  "Rules",
+  "VERIFICATION.md",
+  "assets",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools",
+  "verifications"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-canadian-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"CaLaw\"]\n\n[[lean_lib]]\nname = \"CaLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p align=\"center\"> <img src=\"assets/banner.svg\" alt=\"Lean Canadian Law, Le droit canadien en Lean\" width=\"880\"> </p> # Lean Canadian Law [![lean](https://github.com/richardsondx/lean-canadian-law/actions/workflows/lean.yml/badge.svg)](https://github.com/richardsondx/lean-canadian-law/actions/workflo",
+ "tree_truncated": false,
+ "n_files": 236,
+ "n_lean_files": 134,
+ "lean_bytes": 36244984,
+ "ext_counts": {
+  ".lean": 134,
+  ".md": 25,
+  ".json": 21,
+  ".csv": 21,
+  ".py": 13,
+  ".sh": 6,
+  ".png": 4,
+  ".svg": 4,
+  "(none)": 3,
+  ".yml": 2,
+  ".toml": 1,
+  ".txt": 1
+ },
+ "sample_lean_paths": [
+  "Bills/C43.lean",
+  "CaLaw.lean",
+  "CaLaw/Basic.lean",
+  "CaLaw/Constitution.lean",
+  "CaLaw/Index.lean",
+  "CaLaw/Rules.lean",
+  "CaLaw/Rules/CanadaWorkersBenefit.lean",
+  "Gen/en-acts-01.lean",
+  "Gen/en-acts-02.lean",
+  "Gen/en-acts-03.lean",
+  "Gen/en-acts-04.lean",
+  "Gen/en-acts-05.lean",
+  "Gen/en-acts-06.lean",
+  "Gen/en-acts-07.lean",
+  "Gen/en-acts-08.lean"
+ ],
+ "workflows": [
+  "lean",
+  "regenerate"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "lean",
+   "status": "in_progress",
+   "conclusion": null,
+   "date": "2026-12-09T19:16:19Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T18:58:04Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T17:20:41Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "action_required",
+   "date": "2026-12-09T17:16:27Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "action_required",
+   "date": "2026-12-09T17:15:26Z"
+  }
+ ]
+}

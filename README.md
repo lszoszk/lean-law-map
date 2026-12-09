@@ -1,0 +1,29 @@
+# lean-law-map
+
+A map of who formalises law, legal rules or legal reasoning in [Lean](https://lean-lang.org): which jurisdiction and corpus, what code is published, whether it can be replicated, which approach it takes, and how much attention it gets on X and GitHub.
+
+**Last update: 9 December 2026.** 36 entries, 12 countries, 26 repositories, 44 X threads.
+
+## Where to start
+
+| File | What |
+|---|---|
+| [SYNTHESIS.md](SYNTHESIS.md) | The short answer: which routes exist, where projects converge and diverge, what is missing, what is reusable. Rewritten at each update. |
+| [map/index.html](map/index.html) | The map as one self-contained page. Download it and open it in a browser. |
+| [LOG.md](LOG.md) | One section per project, grouped by route. Generated from `log.json`. |
+| [log.json](log.json) | The data: one entry per project, with the schema at the top. |
+| `repos/` | One JSON per inspected repository: licence, last commit, Lean toolchain, dependencies, file counts, CI results, and a short excerpt of the README. |
+
+## How to read an entry
+
+- **Route** is the approach. A: a structural reference layer (sections and cross-references as Lean data, the kernel checks that references resolve). B: executable rule models with proofs about outcomes. C: legal-reasoning frameworks (deontic, defeasible, open texture). D: logic metatheory. E: non-Lean comparators such as Catala. V: commentary, no code.
+- **Level** is the highest rung actually proved in Lean on Bommarito's ladder: L0 source text, L1 outline and cross-references, L2 typed quantities, dates and definitions, L3 executable rules, L4 judgment and legal weight.
+- **Replication** says what can be read without building: the pinned Lean toolchain, the use of Mathlib, the build instructions and what GitHub Actions reports. Nothing here was built locally. `replication.ci` is `green`, `failing`, `none` (repository without a Lean build in CI), `no_repo` or `na`.
+- **Popularity**: each X thread carries replies, reposts, likes, bookmarks and views as shown on the thread's page; each repository carries stars, forks, watchers, open issues, commits and contributors. An entry's X figure on the map is the sum over the threads logged for it.
+- **Licence** is read from the repository's LICENSE file.
+
+## Sources and limits
+
+The entries come from public X posts and public GitHub repositories, found by keyword search, so the map is a sample and not a census. X content is stored as post URLs, authors, dates, counters and short notes in my own words. Country shapes on the map are from Natural Earth (public domain).
+
+Corrections are welcome: open an issue.

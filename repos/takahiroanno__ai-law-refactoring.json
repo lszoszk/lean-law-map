@@ -1,0 +1,68 @@
+{
+ "repo": "takahiroanno/ai-law-refactoring",
+ "url": "https://github.com/takahiroanno/ai-law-refactoring",
+ "checked_at": "2026-12-09T19:22+00:00",
+ "description": "AIで法律をリファクタリングする: 概念ベースで洗い出したアナログ規制の改正候補87件と、法体系のDRY化（共通法モジュール31種）",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-09-24T06:46:23Z",
+ "pushed_at": "2026-10-05T04:26:31Z",
+ "stars": 22,
+ "forks": 1,
+ "size_kb": 485,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-10-05T04:26:31Z",
+  "message": "Update README.md"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "concepts.json",
+  "data",
+  "docs",
+  "results",
+  "scripts"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# AIで法律をリファクタリングする 現行法律2,100本・96,780条を、AI（Claude Fable 5）で全件読み解いて整理し直す試みの成果物一式です。 アプローチは2つあります。 1. アナログ規制改革を「文言ベース」から「概念ベース」へ ― キーワード検索では拾えないアナログ前提の条文を概念単位で採掘し、87件の改正候補を抽出した。 2. 法体系のDRY（Don't Repeat Yourself）― 8法以上に複製されている定型文619種を検出し、切り出すべき「共通法モジュール」31種に整理した。 議員・安野貴博のいち提案草案（土日の自由研究）であり、チームみらいの決定や党の公",
+ "tree_truncated": false,
+ "n_files": 35,
+ "n_lean_files": 0,
+ "lean_bytes": 0,
+ "ext_counts": {
+  ".py": 10,
+  ".md": 7,
+  ".json": 6,
+  ".csv": 5,
+  "(none)": 2,
+  ".html": 2,
+  ".jsonl": 2,
+  ".sh": 1
+ },
+ "sample_lean_paths": [],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-10-05T04:26:33Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-09-24T06:54:26Z"
+  }
+ ]
+}

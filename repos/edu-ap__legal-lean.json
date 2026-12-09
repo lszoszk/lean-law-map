@@ -1,0 +1,172 @@
+{
+ "repo": "edu-ap/legal-lean",
+ "url": "https://github.com/edu-ap/legal-lean",
+ "checked_at": "2026-12-09T19:21+00:00",
+ "description": "LegalLean: Verified Legal Reasoning in Lean 4. Framework for encoding laws as machine-checkable types with FormalisationBoundary encoding Hart's open texture.",
+ "homepage": "https://legal-lean.aguilar-pelaez.co.uk",
+ "licence": "MIT",
+ "created_at": "2026-03-24T17:47:31Z",
+ "pushed_at": "2026-06-11T08:35:05Z",
+ "stars": 8,
+ "forks": 3,
+ "size_kb": 539,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-06-11T08:29:25Z",
+  "message": "Bump Mathlib v4.24.0 -> v4.29.1 (toolchain-coherence program)"
+ },
+ "commit_count": 12,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Dockerfile",
+  "LICENSE",
+  "LegalLean.lean",
+  "LegalLean",
+  "QUALITY-CHECKLIST.md",
+  "README.md",
+  "VERIFICATION.md",
+  "adversarial-review",
+  "arguments",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.lean",
+  "lean-toolchain",
+  "monograph",
+  "scripts"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.29.1",
+ "lakefile_name": "lakefile.lean",
+ "lakefile_head": "import Lake\nopen Lake DSL\n\npackage «legal-lean» where\n  leanOptions := #[\n    ⟨`autoImplicit, false⟩\n  ]\n\nrequire mathlib from git\n  \"https://github.com/leanprover-community/mathlib4\" @ \"v4.29.1\"\n\n@[default_target]\nlean_lib «LegalLean» where\n  roots := #[`LegalLean]",
+ "lake_deps": [
+  {
+   "name": "mathlib",
+   "rev": "5e932f97dd25",
+   "inputRev": "v4.29.1",
+   "url": "https://github.com/leanprover-community/mathlib4"
+  },
+  {
+   "name": "plausible",
+   "rev": "83e90935a17c",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/plausible"
+  },
+  {
+   "name": "LeanSearchClient",
+   "rev": "c5d5b8fe6e51",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/LeanSearchClient"
+  },
+  {
+   "name": "importGraph",
+   "rev": "48d5698bc464",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/import-graph"
+  },
+  {
+   "name": "proofwidgets",
+   "rev": "4dd0959c44d1",
+   "inputRev": "v0.0.95+lean-v4.29.1",
+   "url": "https://github.com/leanprover-community/ProofWidgets4"
+  },
+  {
+   "name": "aesop",
+   "rev": "7152850e7b21",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/aesop"
+  },
+  {
+   "name": "Qq",
+   "rev": "707efb56d069",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/quote4"
+  },
+  {
+   "name": "batteries",
+   "rev": "756e3321fd3b",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/batteries"
+  },
+  {
+   "name": "Cli",
+   "rev": "7802da01beb5",
+   "inputRev": "v4.29.0",
+   "url": "https://github.com/leanprover/lean4-cli"
+  }
+ ],
+ "uses_mathlib": true,
+ "readme_head": "# LegalLean — Verified Legal Reasoning in Lean 4 [![Verify](https://github.com/edu-ap/legal-lean/actions/workflows/verify.yml/badge.svg)](https://github.com/edu-ap/legal-lean/actions/workflows/verify.yml) **Monograph:** *Verified Legal Reasoning: From Natural Language to Formal Proof* ## Architectur",
+ "tree_truncated": false,
+ "n_files": 70,
+ "n_lean_files": 18,
+ "lean_bytes": 285128,
+ "ext_counts": {
+  ".json": 21,
+  ".lean": 18,
+  ".md": 10,
+  "(none)": 5,
+  ".html": 2,
+  ".py": 2,
+  ".yml": 1,
+  ".sh": 1,
+  ".txt": 1,
+  ".cls": 1,
+  ".aux": 1,
+  ".bbl": 1
+ },
+ "sample_lean_paths": [
+  "LegalLean.lean",
+  "LegalLean/CaseStudies/ComplianceControl.lean",
+  "LegalLean/CaseStudies/IRC163h.lean",
+  "LegalLean/CaseStudies/IRC163h/SolverBridge.lean",
+  "LegalLean/CaseStudies/IRC163h/Theorems.lean",
+  "LegalLean/CaseStudies/O1Visa.lean",
+  "LegalLean/CaseStudies/TCPCode.lean",
+  "LegalLean/Core.lean",
+  "LegalLean/Defeasible.lean",
+  "LegalLean/IR/CoveringArray.lean",
+  "LegalLean/IR/Examples.lean",
+  "LegalLean/IR/Legal.lean",
+  "LegalLean/IR/Lower.lean",
+  "LegalLean/IR/Normalise.lean",
+  "LegalLean/IR/VariationTest.lean"
+ ],
+ "workflows": [
+  "LegalLean CI",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "LegalLean CI",
+   "status": "completed",
+   "conclusion": "action_required",
+   "date": "2026-11-13T00:31:48Z"
+  },
+  {
+   "name": "LegalLean CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-06-11T08:29:29Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-06-11T08:29:27Z"
+  },
+  {
+   "name": "LegalLean CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-05-11T12:57:50Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-05-11T12:57:47Z"
+  }
+ ]
+}

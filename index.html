@@ -392,7 +392,33 @@ const ROUTES = {
   E: { name: 'Non-Lean comparators', desc: 'Catala and solver-based work, for comparison' },
   V: { name: 'Commentary', desc: 'Vision and critique, no code' }
 };
+/* Scores, 0–100. Each counter c is log-normalised against a cap T, min(1, log(1 + c) / log(1 + T)),
+   as in Rob Pike's criticality score (OpenSSF), then averaged with weights. A counter the page does not
+   have (null) is left out of the average. Attention leans on GitHub: taking a repository up costs more
+   than a click on X, and X attention fades within days. */
+const SCORE = {
+  buzz: [['reposts', 2, 1000], ['bookmarks', 1, 2000], ['likes', 1, 10000], ['replies', 0.5, 300], ['views', 0.5, 1e6]],
+  uptake: [['forks', 2, 100], ['contributors', 2, 20], ['stars', 1, 1000], ['watchers', 0.5, 50]],
+  mix: { uptake: 0.65, buzz: 0.35 }
+};
+function scoreOf(src, spec) {
+  if (!src) return 0;
+  let num = 0, den = 0;
+  for (const [k, w, cap] of spec) {
+    const v = src[k];
+    if (v == null) continue;
+    num += w * Math.min(1, Math.log1p(v) / Math.log1p(cap)); den += w;
+  }
+  return den ? Math.round(100 * num / den) : 0;
+}
+for (const e of E) {
+  const buzz = e.posts.length ? scoreOf(e.x, SCORE.buzz) : 0, uptake = scoreOf(e.repo, SCORE.uptake);
+  e.sc = { buzz, uptake, attention: Math.round(SCORE.mix.uptake * uptake + SCORE.mix.buzz * buzz) };
+}
 const METRICS = [
+  { k: 'attention', label: 'Attention', src: 'Score', long: 'Attention score: 65% Uptake + 35% Buzz' },
+  { k: 'uptake', label: 'Uptake', src: 'Score', long: 'Uptake score (GitHub)' },
+  { k: 'buzz', label: 'Buzz', src: 'Score', long: 'Buzz score (X)' },
   { k: 'likes', label: 'Likes', src: 'X' }, { k: 'reposts', label: 'Reposts', src: 'X' }, { k: 'views', label: 'Views', src: 'X' },
   { k: 'stars', label: 'Stars', src: 'GitHub' }, { k: 'forks', label: 'Forks', src: 'GitHub' }, { k: 'commits', label: 'Commits', src: 'GitHub' }
 ];
@@ -404,8 +430,8 @@ const CI = {
   na: { t: 'not applicable', i: '–', long: 'not applicable', tail: 'nothing to build in Lean' }
 };
 const RMAX = 34, RMIN = 5;
-const state = { metric: 'likes', sel: null, routes: new Set(Object.keys(ROUTES)), tab: 'projects', q: '', place: '', level: '', ci: '',
-  sort: { projects: { k: 'likes', dir: -1 }, threads: { k: 'likes', dir: -1 } } };
+const state = { metric: 'attention', sel: null, routes: new Set(Object.keys(ROUTES)), tab: 'projects', q: '', place: '', level: '', ci: '',
+  sort: { projects: { k: 'attention', dir: -1 }, threads: { k: 'likes', dir: -1 } } };
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -417,7 +443,7 @@ const hay = e => e._h || (e._h = [e.title, e.short, e.who, e.jur, e.domain, e.su
 const visible = e => routesOf(e).some(r => state.routes.has(r)) &&
   (!state.place || (e.place || '∅') === state.place) && (!state.level || e.lv.includes(state.level)) &&
   (!state.ci || e.rep.ci === state.ci) && (!state.q || state.q.split(/\s+/).every(w => hay(e).includes(w)));
-const val = (e, k) => (k in e.x) ? e.x[k] : (e.repo ? e.repo[k] : null);
+const val = (e, k) => (k in e.sc) ? e.sc[k] : (k in e.x) ? (e.posts.length ? e.x[k] : null) : (e.repo ? e.repo[k] : null);
 const byId = id => E.find(e => e.id === id);
 const mLabel = k => METRICS.find(m => m.k === k);
 const dotStyle = e => { const r = routesOf(e); return r.length > 1 ? `background:linear-gradient(90deg,var(--r${r[0]}) 50%,var(--r${r[1]}) 50%)` : `background:var(--r${r[0]})`; };
@@ -509,7 +535,7 @@ function renderMap() {
   $('legend').innerHTML = [[vmax, RMAX], [Math.round(vmax / 4), RMAX / 2]].map(([v, r]) =>
     `<circle cx="${lx}" cy="${by - r}" r="${r}"/><line x1="${lx}" y1="${by - 2 * r}" x2="${lx + RMAX + 10}" y2="${by - 2 * r}"/>` +
     `<text x="${lx + RMAX + 13}" y="${by - 2 * r}" dy=".35em">${compact(v)}</text>`).join('') +
-    `<text x="${lx - RMAX}" y="${by - 2 * RMAX - 10}">${m.label} on ${m.src} (circle area)</text>`;
+    `<text x="${lx - RMAX}" y="${by - 2 * RMAX - 10}">${m.long || m.label + ' on ' + m.src} (circle area)</text>`;
   const rest = E.filter(e => !e.xy).sort((a, b) => (val(b, state.metric) || 0) - (val(a, state.metric) || 0));
   $('shelf').innerHTML = `<span>No single jurisdiction</span>` + rest.map(e =>
     `<button type="button" class="chip${e.id === state.sel ? ' sel' : ''}" data-id="${e.id}" aria-pressed="${visible(e)}" title="${esc(e.title)}">` +
@@ -517,7 +543,7 @@ function renderMap() {
 }
 function tipShow(g, ev) {
   const e = byId(g.dataset.id), m = mLabel(state.metric), tip = $('tip');
-  tip.innerHTML = `<b>${esc(e.short)}</b>${esc(e.jur)}<br>${m.label} ${full(val(e, state.metric))}` + (e.repo ? ` · Stars ${full(e.repo.stars)}` : ' · no repository');
+  tip.innerHTML = `<b>${esc(e.short)}</b>${esc(e.jur)}<br>${m.label} ${full(val(e, state.metric))}<br>Attention ${e.sc.attention} · Uptake ${e.sc.uptake} · Buzz ${e.sc.buzz}` + (e.repo ? '' : '<br>no repository');
   tip.style.display = 'block';
   const box = svg.parentElement.getBoundingClientRect(), gb = g.getBoundingClientRect();
   const x = (ev && ev.clientX ? ev.clientX : gb.left + gb.width / 2) - box.left, y = (ev && ev.clientY ? ev.clientY : gb.top) - box.top;
@@ -556,6 +582,7 @@ function renderInfo() {
       `<div class="status s-${esc(e.rep.ci)}"><span class="ic">${ci.i === 'sorry' ? '!' : ci.i}</span><span><code>${ci.long}</code> · ${ci.tail}.` +
       (e.rep.builds ? ` ${esc(e.rep.builds)}` : '') + `</span></div></details>` +
     `<details open><summary>Popularity</summary><div class="stats">` +
+      `<div class="src">Scores, 0–100</div>` + stat('Attention', e.sc.attention) + stat('Uptake (GitHub)', e.sc.uptake) + stat('Buzz (X)', e.sc.buzz) +
       `<div class="src">X, sum over ${e.posts.length} logged ${e.posts.length === 1 ? 'thread' : 'threads'}</div>` +
       (e.posts.length ? stat('Likes', e.x.likes) + stat('Reposts', e.x.reposts) + stat('Views', e.x.views) + stat('Replies', e.x.replies) + stat('Bookmarks', e.x.bookmarks)
         : `<div class="prose" style="grid-column:1/-1;margin:0">Found on GitHub only; no X thread in the log.</div>`) +
@@ -576,6 +603,7 @@ function renderInfo() {
 const COLS = {
   projects: [
     { k: 'title', label: 'Project', get: e => e.title }, { k: 'jur', label: 'Jurisdiction', get: e => e.jur }, { k: 'route', label: 'Route', get: e => e.route },
+    { k: 'attention', label: 'Attention', n: 1, g: 'Score' }, { k: 'uptake', label: 'Uptake', n: 1, g: 'Score' }, { k: 'buzz', label: 'Buzz', n: 1, g: 'Score' },
     { k: 'likes', label: 'Likes', n: 1, g: 'X' }, { k: 'reposts', label: 'Reposts', n: 1, g: 'X' }, { k: 'views', label: 'Views', n: 1, g: 'X' },
     { k: 'stars', label: 'Stars', n: 1, g: 'GitHub' }, { k: 'forks', label: 'Forks', n: 1, g: 'GitHub' }, { k: 'commits', label: 'Commits', n: 1, g: 'GitHub' },
     { k: 'last', label: 'Last commit', g: 'GitHub', get: e => e.repo ? e.repo.last : null }, { k: 'ci', label: 'Build', get: e => e.rep.ci }
@@ -600,7 +628,7 @@ function renderTable() {
   const th = c => c.nosort ? `<th>${c.label}</th>` :
     `<th class="${c.n ? 'n' : ''}"${s.k === c.k ? ` aria-sort="${s.dir < 0 ? 'descending' : 'ascending'}"` : ''}><button type="button" data-sort="${c.k}">${c.label}${s.k === c.k ? (s.dir < 0 ? ' ↓' : ' ↑') : ''}</button></th>`;
   let grp = '';
-  if (tab === 'projects') grp = `<tr class="grp"><th colspan="3"></th><th colspan="3" class="n">X, sum over the entry's threads</th><th colspan="4" class="n">GitHub</th><th></th></tr>`;
+  if (tab === 'projects') grp = `<tr class="grp"><th colspan="3"></th><th colspan="3" class="n">Scores, 0–100</th><th colspan="3" class="n">X, sum over the entry's threads</th><th colspan="4" class="n">GitHub</th><th></th></tr>`;
   const route = e => `<span class="rt"><span class="dot" style="${dotStyle(e)}"></span>${esc(e.route)}</span>`;
   const body = rows.map(x => {
     if (tab === 'projects') {
@@ -608,6 +636,7 @@ function renderTable() {
       return `<tr data-id="${e.id}" class="${e.id === state.sel ? 'sel' : ''}"><td class="t"><b>${esc(e.title)}</b><span class="sub">${esc(e.who)}` +
         (e.repo ? ` · <a href="${esc(e.repo.url)}" target="_blank" rel="noopener">repo ↗</a>` : '') + `</span></td>` +
         `<td>${esc(e.jur)}</td><td title="${esc(routeText(e))}">${route(e)}</td>` +
+        `<td class="n"><b>${e.sc.attention}</b></td><td class="n">${e.sc.uptake}</td><td class="n">${e.sc.buzz}</td>` +
         (e.posts.length ? `<td class="n">${full(e.x.likes)}</td><td class="n">${full(e.x.reposts)}</td><td class="n">${full(e.x.views)}</td>` : `<td class="n">—</td><td class="n">—</td><td class="n">—</td>`) +
         `<td class="n">${full(e.repo && e.repo.stars)}</td><td class="n">${full(e.repo && e.repo.forks)}</td><td class="n">${full(e.repo && e.repo.commits)}</td>` +
         `<td class="n">${esc(e.repo && e.repo.last || '—')}</td><td><span class="pill s-${esc(e.rep.ci)}"><span class="ic">${ci.i === 'sorry' ? '!' : ci.i}</span>${ci.t}</span></td></tr>`;
@@ -675,12 +704,16 @@ function select(id, keepFocus) {
 }
 window.addEventListener('hashchange', route);
 
-$('foot').innerHTML = `X counters are read from each thread's own page and GitHub counters from the GitHub API; both were last read on ${esc(D.updated)}. ` +
+$('foot').innerHTML = `<b>Scores.</b> Uptake (GitHub) weighs forks ×2, contributors ×2, stars ×1 and watchers ×0.5; Buzz (X) weighs reposts ×2, bookmarks ×1, likes ×1, replies ×0.5 and views ×0.5. ` +
+  `Each counter is log-scaled against a cap (100 forks, 20 contributors, 1,000 stars, 50 watchers; 1,000 reposts, 2,000 bookmarks, 10,000 likes, 300 replies, 1M views), ` +
+  `as in Rob Pike's criticality score for open-source projects, so a counter past its cap adds nothing more. Attention = 65% Uptake + 35% Buzz. ` +
+  `Commits are shown but not scored, because some repositories generate them by script. An entry without a repository has Uptake 0; one without a logged thread has Buzz 0.<br>` +
+  `X counters are read from each thread's own page and GitHub counters from the GitHub API; both were last read on ${esc(D.updated)}. ` +
   `An entry's X figure is the sum over the threads logged for it, and a thread is logged once, under the entry it is mainly about. ` +
   `"Build" reports what GitHub Actions shows; nothing was built locally. Country shapes: Natural Earth, public domain. Projection: Equal Earth.`;
 renderThm(); renderControls(); renderFilters();
 const start = location.hash.slice(1);
-select(byId(start) ? start : [...E].sort((a, b) => b.x.likes - a.x.likes)[0].id);
+select(byId(start) ? start : [...E].sort((a, b) => b.sc.attention - a.sc.attention)[0].id);
 if (start === 'synthesis') { try { history.replaceState(null, '', '#synthesis'); } catch (err) { /* keep going */ } }
 route();
 </script>

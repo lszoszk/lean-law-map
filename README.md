@@ -2,6 +2,8 @@
 
 A map of who formalises law, legal rules or legal reasoning in [Lean](https://lean-lang.org): which jurisdiction and corpus, what code is published, whether it can be replicated, which approach it takes, and how much attention it gets on X and GitHub.
 
+**Browse it: <https://lszoszk.github.io/lean-law-map/>** (map, filters, search, one panel per project, and the synthesis).
+
 **Last update: 9 December 2026.** 36 entries, 12 countries, 26 repositories, 44 X threads.
 
 ## Where to start
@@ -9,7 +11,7 @@ A map of who formalises law, legal rules or legal reasoning in [Lean](https://le
 | File | What |
 |---|---|
 | [SYNTHESIS.md](SYNTHESIS.md) | The short answer: which routes exist, where projects converge and diverge, what is missing, what is reusable. Rewritten at each update. |
-| [map/index.html](map/index.html) | The map as one self-contained page. Download it and open it in a browser. |
+| [index.html](index.html) | The site itself, one self-contained page (no trackers, no external code or fonts), generated from `log.json` and `SYNTHESIS.md`. |
 | [LOG.md](LOG.md) | One section per project, grouped by route. Generated from `log.json`. |
 | [log.json](log.json) | The data: one entry per project, with the schema at the top. |
 | `repos/` | One JSON per inspected repository: licence, last commit, Lean toolchain, dependencies, file counts, CI results, and a short excerpt of the README. |

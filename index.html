@@ -262,6 +262,7 @@ footer { color: var(--muted); font-size: 12.5px; max-width: 95ch; }
     <div class="tabs" role="tablist">
       <button role="tab" id="tab-projects" aria-controls="tablewrap" data-tab="projects">Projects</button>
       <button role="tab" id="tab-threads" aria-controls="tablewrap" data-tab="threads">X threads</button>
+      <button role="tab" id="tab-github" aria-controls="tablewrap" data-tab="github">GitHub repositories</button>
       <span class="note" id="tabnote"></span>
     </div>
     <div class="tablewrap" id="tablewrap" role="tabpanel"></div>
@@ -449,7 +450,7 @@ const CI = {
 };
 const RMAX = 34, RMIN = 5;
 const state = { metric: 'attention', sel: null, routes: new Set(Object.keys(ROUTES)), tab: 'projects', q: '', place: '', level: '', ci: '',
-  sort: { projects: { k: 'attention', dir: -1 }, threads: { k: 'likes', dir: -1 } } };
+  sort: { projects: { k: 'attention', dir: -1 }, threads: { k: 'likes', dir: -1 }, github: { k: 'stars', dir: -1 } } };
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -625,14 +626,22 @@ const COLS = {
     { k: 'date', label: 'Date', get: p => p.date }, { k: 'author', label: 'Author', get: p => p.author }, { k: 'entry', label: 'Project', get: p => p.e.short },
     { k: 'note', label: 'What it says', get: p => p.note },
     { k: 'likes', label: 'Likes', n: 1 }, { k: 'reposts', label: 'Reposts', n: 1 }, { k: 'views', label: 'Views', n: 1 }, { k: 'url', label: 'Thread', nosort: 1 }
+  ],
+  github: [
+    { k: 'name', label: 'Repository', get: e => e.repo.name }, { k: 'entry', label: 'Project', get: e => e.short },
+    { k: 'licence', label: 'Licence', get: e => e.repo.licence },
+    { k: 'stars', label: 'Stars', n: 1 }, { k: 'forks', label: 'Forks', n: 1 }, { k: 'contributors', label: 'Contributors', n: 1 },
+    { k: 'last', label: 'Last commit', get: e => e.repo.last }, { k: 'ci', label: 'Build', get: e => e.rep.ci }
   ]
 };
 const POSTS = E.flatMap(e => e.posts.map(p => ({ ...p, e })));
 function renderTable() {
   const tab = state.tab, cols = COLS[tab], s = state.sort[tab];
   const col = cols.find(c => c.k === s.k);
-  const get = tab === 'projects' ? (col.n ? e => val(e, col.k) : col.get) : (col.n ? p => p.m ? p.m[col.k] : null : col.get);
-  const rows = (tab === 'projects' ? E.filter(visible) : POSTS.filter(p => visible(p.e))).slice().sort((a, b) => {
+  const get = tab === 'projects' ? (col.n ? e => val(e, col.k) : col.get) : tab === 'github' ? (col.n ? e => e.repo[col.k] : col.get)
+    : (col.n ? p => p.m ? p.m[col.k] : null : col.get);
+  const REPOS = E.filter(e => e.repo);
+  const rows = (tab === 'projects' ? E.filter(visible) : tab === 'github' ? REPOS.filter(visible) : POSTS.filter(p => visible(p.e))).slice().sort((a, b) => {
     const x = get(a), y = get(b);
     if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;
     return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y))) * s.dir;
@@ -651,6 +660,13 @@ function renderTable() {
         `<td class="n">${e.ref ? '<span title="Reference point, not ranked">ref.</span>' : '<b>' + e.sc.attention + '</b>'}</td><td class="n">${e.sc.uptake}</td><td class="n">${e.sc.buzz}</td>` +
         `<td><span class="pill s-${esc(e.rep.ci)}"><span class="ic">${ci.i === 'sorry' ? '!' : ci.i}</span>${ci.t}</span></td></tr>`;
     }
+    if (tab === 'github') {
+      const e = x, r = e.repo, ci = CI[e.rep.ci] || CI.na;
+      return `<tr data-id="${e.id}" class="${e.id === state.sel ? 'sel' : ''}"><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)} ↗</a></td>` +
+        `<td><span class="rt"><span class="dot" style="${dotStyle(e)}"></span>${esc(e.short)}</span></td><td title="${esc(r.licence || '')}">${esc((r.licence || 'none stated').split(/[ ;(]/)[0])}</td>` +
+        ['stars', 'forks', 'contributors'].map(k => `<td class="n">${full(r[k])}</td>`).join('') +
+        `<td class="n" style="text-align:left">${esc(r.last || '—')}</td><td><span class="pill s-${esc(e.rep.ci)}"><span class="ic">${ci.i === 'sorry' ? '!' : ci.i}</span>${ci.t}</span></td></tr>`;
+    }
     const p = x, m = p.m || {};
     return `<tr data-id="${p.e.id}" class="${p.e.id === state.sel ? 'sel' : ''}"><td class="n" style="text-align:left">${esc(p.date)}</td><td>${esc(p.author)}</td>` +
       `<td><span class="rt"><span class="dot" style="${dotStyle(p.e)}"></span>${esc(p.e.short)}</span></td><td class="note">${esc(p.note)}</td>` +
@@ -659,7 +675,8 @@ function renderTable() {
   }).join('');
   $('tablewrap').innerHTML = `<table><thead>${grp}<tr>${cols.map(th).join('')}</tr></thead><tbody>${body}</tbody></table>`;
   document.querySelectorAll('.tabs [role=tab]').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === tab));
-  $('tabnote').textContent = tab === 'projects' ? `${rows.length} of ${E.length} entries` : `${rows.length} of ${POSTS.length} threads`;
+  $('tabnote').textContent = tab === 'projects' ? `${rows.length} of ${E.length} entries` : tab === 'github' ? `${rows.length} of ${REPOS.length} repositories`
+    : `${rows.length} of ${POSTS.length} threads`;
 }
 $('tablewrap').addEventListener('click', ev => {
   const sb = ev.target.closest('[data-sort]');

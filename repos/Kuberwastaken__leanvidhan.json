@@ -1,0 +1,119 @@
+{
+ "repo": "Kuberwastaken/leanvidhan",
+ "url": "https://github.com/Kuberwastaken/leanvidhan",
+ "checked_at": "2026-12-10T08:48+00:00",
+ "description": "The Indian Constitution Lean Formalisation Project",
+ "homepage": "https://leanvidhan.kuber.studio/",
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-08T14:41:21Z",
+ "pushed_at": "2026-12-10T08:19:30Z",
+ "stars": 4,
+ "forks": 0,
+ "size_kb": 9354,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T08:19:25Z",
+  "message": "The GitHub button says Star, with the count beside it once there is one"
+ },
+ "commit_count": 112,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "Audit.lean",
+  "CITATION.cff",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "Leanvidhan.lean",
+  "Leanvidhan",
+  "NOTICE",
+  "README.md",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "prompts",
+  "site",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"Leanvidhan\"\ndefaultTargets = [\"Leanvidhan\"]\n\n[[lean_lib]]\nname = \"Leanvidhan\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p align=\"center\"><a href=\"https://leanvidhan.kuber.studio\"><img src=\"site/card.png\" alt=\"Leanvidhan (लीनविधान): India's Constitution, and every amendment to it, as code a computer can check\" width=\"100%\"></a></p> <h1 align=\"center\">Leanvidhan <sub>(लीनविधान)</sub></h1> <p align=\"center\"><b>India's ",
+ "tree_truncated": false,
+ "n_files": 1122,
+ "n_lean_files": 180,
+ "lean_bytes": 3364972,
+ "ext_counts": {
+  ".json": 808,
+  ".lean": 180,
+  ".py": 28,
+  ".js": 27,
+  ".png": 15,
+  ".html": 15,
+  ".md": 13,
+  ".woff2": 10,
+  "(none)": 5,
+  ".jsonl": 4,
+  ".mjs": 4,
+  ".yml": 2
+ },
+ "sample_lean_paths": [
+  "Audit.lean",
+  "Leanvidhan.lean",
+  "Leanvidhan/Acts.lean",
+  "Leanvidhan/Acts/A001.lean",
+  "Leanvidhan/Acts/A004.lean",
+  "Leanvidhan/Acts/A005.lean",
+  "Leanvidhan/Acts/A006.lean",
+  "Leanvidhan/Acts/A007.lean",
+  "Leanvidhan/Acts/A008.lean",
+  "Leanvidhan/Acts/A010.lean",
+  "Leanvidhan/Acts/A011.lean",
+  "Leanvidhan/Acts/A012.lean",
+  "Leanvidhan/Acts/A013.lean",
+  "Leanvidhan/Acts/A014.lean",
+  "Leanvidhan/Acts/A015.lean"
+ ],
+ "workflows": [
+  "build",
+  "site"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "site",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T08:22:36Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T08:19:32Z"
+  },
+  {
+   "name": "site",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T08:17:28Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T08:14:40Z"
+  },
+  {
+   "name": "site",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T11:31:43Z"
+  }
+ ]
+}

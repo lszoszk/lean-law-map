@@ -197,8 +197,8 @@
     "created": "2026-12-05",
     "last_commit": "2026-12-10",
     "commits": 99,
-    "stars": 300,
-    "forks": 27,
+    "stars": 301,
+    "forks": 28,
     "watchers": 3,
     "open_issues": 1,
     "contributors": 1,
@@ -564,7 +564,7 @@
     "stars": 228,
     "forks": 25,
     "watchers": 6,
-    "open_issues": 17,
+    "open_issues": 19,
     "contributors": 8,
     "stats_checked": "2026-12-10"
    },
@@ -1051,10 +1051,10 @@
     "created": "2026-12-08",
     "last_commit": "2026-12-10",
     "commits": 74,
-    "stars": 17,
+    "stars": 18,
     "forks": 6,
     "watchers": 0,
-    "open_issues": 8,
+    "open_issues": 9,
     "contributors": 6,
     "stats_checked": "2026-12-10"
    },
@@ -1877,7 +1877,7 @@
     "url": "https://github.com/Unjuno/japan-tax-law-lean",
     "licence": "MIT",
     "created": "2026-11-14",
-    "last_commit": "2026-12-09",
+    "last_commit": "2026-12-10",
     "commits": 2484,
     "stars": 2,
     "forks": 0,
@@ -2006,7 +2006,7 @@
     "forks": 0,
     "watchers": 0,
     "open_issues": 1,
-    "commits": 58,
+    "commits": 59,
     "contributors": 1,
     "stats_checked": "2026-12-10"
    },
@@ -2752,7 +2752,7 @@
     "created": "2020-04-17",
     "last_commit": "2026-12-09",
     "commits": 5898,
-    "stars": 2478,
+    "stars": 2479,
     "forks": 132,
     "watchers": 19,
     "open_issues": 93,
@@ -3626,7 +3626,7 @@
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "commits": 64,
+    "commits": 65,
     "contributors": 1,
     "stats_checked": "2026-12-10"
    },
@@ -5634,7 +5634,7 @@
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "commits": 159,
+    "commits": 188,
     "contributors": 2,
     "stats_checked": "2026-12-10"
    },
@@ -6763,7 +6763,7 @@
     "created": "2026-12-09",
     "last_commit": "2026-12-10",
     "commits": 22,
-    "stars": 40,
+    "stars": 41,
     "forks": 2,
     "watchers": 0,
     "open_issues": 3,
@@ -6863,8 +6863,8 @@
     "created": "2026-12-10",
     "last_commit": "2026-12-10",
     "commits": 8,
-    "stars": 3,
-    "forks": 1,
+    "stars": 7,
+    "forks": 2,
     "watchers": 1,
     "open_issues": 0,
     "contributors": 1,
@@ -7022,7 +7022,7 @@
     "stars": 2,
     "forks": 0,
     "watchers": 0,
-    "open_issues": 26,
+    "open_issues": 34,
     "contributors": 4,
     "stats_checked": "2026-12-10"
    },
@@ -7366,7 +7366,7 @@
     "created": "2026-12-09",
     "last_commit": "2026-12-09",
     "commits": 6,
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
@@ -7554,7 +7554,7 @@
     "licence": "none stated (no LICENSE file)",
     "created": "2026-12-09",
     "last_commit": "2026-12-10",
-    "commits": 15,
+    "commits": 16,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
@@ -7857,6 +7857,111 @@
    },
    "short": "France (Bourgeois)",
    "todo": "Find the code or write-up (no public repo under dtsbourg on 10 Dec)."
+  },
+  {
+   "id": "india-leanvidhan",
+   "kind": "project",
+   "title": "Leanvidhan: the Constitution of India and every amendment since 1949, replayed in Lean",
+   "short": "Leanvidhan",
+   "who": "Kuberwastaken (GitHub)",
+   "jurisdiction": "India (Union)",
+   "legal_domain": "Constitution and its amendment history; amendment bills; central Acts as a reference layer",
+   "posts": [
+    {
+     "url": "https://x.com/sougat18/status/2130887060219466190",
+     "author": "@sougat18",
+     "date": "2026-12-10",
+     "note": "Third-party post quoting Lexifina's launch: someone rewrote India's Constitution in Lean and replayed all 710 changes since 1949; link to leanvidhan.kuber.studio in the replies.",
+     "metrics": {
+      "replies": 24,
+      "reposts": 82,
+      "likes": 619,
+      "bookmarks": 426,
+      "views": 26600,
+      "checked": "2026-12-10"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Leanvidhan site (findings, bill tester, every amendment)",
+     "url": "https://leanvidhan.kuber.studio"
+    }
+   ],
+   "corpus": {
+    "description": "1949 text rebuilt from four witnesses (transcription of the calligraphed original, Gazette of 26 Nov 1949, two early Government prints); 710 amendment edits; current Government edition; 861 central Acts from an open corpus that stops at 2023 (per README)",
+    "size": "507 provisions replayed, 710 edits, 2,623 rules from 472 provisions in force; about 180 Lean files (per README and API)",
+    "official_source": "yes (Gazette, Government editions, Acts), plus an open corpus for central Acts"
+   },
+   "repo": {
+    "url": "https://github.com/Kuberwastaken/leanvidhan",
+    "licence": "Apache-2.0",
+    "created": "2026-12-08",
+    "last_commit": "2026-12-10",
+    "stars": 4,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 112,
+    "contributors": 1,
+    "stats_checked": "2026-12-10"
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no",
+    "build": "lake build; tools/audit.sh checks for sorry, native_decide and non-standard axioms",
+    "builds": "GitHub Actions build: success (observed via API, not built locally)",
+    "verdict": "README states 405 theorems, 0 sorry, standard axioms only; mutation test: 2,955 of 2,974 deliberately broken edits rejected, the 19 accepted all in deleted articles; a JavaScript twin is checked against Lean",
+    "ci": "green"
+   },
+   "approach": {
+    "route": "A+B",
+    "bommarito_level": "L1 (L3 for bill checks and timing models)",
+    "summary": "Replays the 1949 text through every amendment and proves, for all 507 provisions, that the result equals the current Government edition word for word; text is handled as numbers so splicing is kernel arithmetic. A small bill language lets anyone write an amendment and see what it leaves dangling and which of 39 tests of the Constitution fail. Proved cases include the 132nd Amendment Bill's fifty per cent seat increase, which no allocation can meet in 19 States, and the days on which Article 359 allowed courts to be closed to claims under Article 21. The rules (who must, may or must not) were read by a language model; Lean checks quotations, not meaning."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "todo": "Different from india-lean-indian-law and from the queued syedazeez337/lean-indian-constitution. Findings.lean (16 edition errors) and the mutation test were not opened; the 2,328 out-of-date places are not split by proved or read in the README.",
+   "geo": {
+    "lat": 28.61,
+    "lon": 77.21,
+    "place": "New Delhi",
+    "iso3": "IND"
+   },
+   "audit": {
+    "units": 507,
+    "unit": "provisions",
+    "faults_proved": 16,
+    "basis": "README",
+    "note": "The official 2026 edition differs from the replayed text in 23 articles; 16 are proved in Findings.lean with both quotations checked against the PDF page. Separately the README reports 2,328 places where Indian law is out of date or broken, without saying how many are proved."
+   },
+   "techniques": [
+    {
+     "id": "versions",
+     "evidence": "Replays all 710 amendment edits from 1949 to the 2026 edition"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "Every article equals the official edition; quotations checked against PDF"
+    },
+    {
+     "id": "ref-resolve",
+     "evidence": "Bill lint shows what an amendment leaves dangling"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Cite any article on any date; sunset clauses proved by date"
+    },
+    {
+     "id": "differential",
+     "evidence": "JavaScript twin must give Lean's answer on every bill"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "170 edits and 2,623 rules read by a model, then checked"
+    }
+   ]
   }
  ]
 }

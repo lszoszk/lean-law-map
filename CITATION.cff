@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "Lean Law Map: a world atlas of law in Lean 4"
+authors:
+  - family-names: Szoszkiewicz
+    given-names: Łukasz
+    affiliation: "Adam Mickiewicz University, Poznań"
+url: "https://lszoszk.github.io/lean-law-map/"
+repository-code: "https://github.com/lszoszk/lean-law-map"
+license: CC-BY-4.0
+date-released: 2026-12-09
+keywords:
+  - Lean 4
+  - formal verification
+  - legal informatics
+  - rules as code

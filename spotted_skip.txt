@@ -1,1 +1,2 @@
 # Repositories reviewed and rejected as off topic (one owner/repo per line); the VM refresh leaves them out of spotted.json.
+huam54925-cpu/uav-routing-certification

@@ -10,7 +10,7 @@ Between 5 and 9 December 2026 Lexifina's "US federal law in Lean" went viral, an
 
 The other routes predate the wave and do something else. Executable rule models (tax, benefits, food law) prove properties for all inputs. Legal-reasoning frameworks build deontic modality, defeasibility and open texture into Lean's types. A few people formalise deontic logic itself. The routes are layers on one ladder rather than rival schools.
 
-## The ladder (Bommarito, 7 Dec 2026)
+## The ladder ([Bommarito, 7 Dec 2026](https://michaelbommarito.com/blog/compiling-the-law/))
 
 | Level | What a computer can check | Who is here |
 |---|---|---|
@@ -74,7 +74,7 @@ Good practices worth copying whatever the route:
 
 ## Gap
 
-No human-rights treaty, UN treaty-body document or regional human-rights court decision has been formalised in Lean, as far as this run shows. The nearest are David Dao's 953 UNFCCC decisions (route A, no code published) and, for EU law, one small model of a collision between the AI Act and the GDPR. That niche is open.
+No human-rights treaty, UN treaty-body document or regional human-rights court decision has been formalised in Lean among the reviewed projects. One repository not yet reviewed (SeldenLean, in the Spotted list) says it replays ECtHR Article 6 cases. The nearest are David Dao's 953 UNFCCC decisions (route A, no code published) and, for EU law, one small model of a collision between the AI Act and the GDPR. That niche is open.
 
 ## What is reusable for international and human-rights law
 

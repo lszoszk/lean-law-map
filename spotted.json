@@ -272,15 +272,6 @@
    "url": "https://github.com/praxisfoundry001/Constitutional_Maintenance_Program_Stage_A"
   },
   {
-   "created": "2026-10-18",
-   "description": "This research branch studies when an integer edge flow can be realized by legal depot routes with exact visit demands and individual service budgets.",
-   "language": "Lean",
-   "name": "huam54925-cpu/uav-routing-certification",
-   "pushed": "2026-12-05",
-   "stars": 0,
-   "url": "https://github.com/huam54925-cpu/uav-routing-certification"
-  },
-  {
    "created": "2026-10-15",
    "description": "Layered Event Modelling in Lean 4 — typed layers, typed edges, Δt only on causal edges, deontic state-partition test (P4), machine-checked.",
    "language": "Lean",

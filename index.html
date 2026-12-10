@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lean Law Map — World Atlas of Law in Lean 4</title>
 <meta name="description" content="An interactive world atlas of projects that formalise law, legal rules and legal reasoning in Lean 4, with non-Lean reference points such as Catala. Explore by region, story lens, timeline wave, lineage, techniques, faults and GitHub/X traction.">
+<link rel="canonical" href="https://lszoszk.github.io/lean-law-map/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23274fc7'/%3E%3Cpath d='M9 8l7 17 7-17M11.5 14h9' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='square'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lean Law Map">
 <meta property="og:title" content="Lean Law Map: a world atlas of law in Lean 4">
@@ -537,7 +539,19 @@ footer.flash { animation: flash 1.1s ease-out; }
   .thead { grid-template-columns: 14px 1fr 70px 28px; }
   .thead .twhat { display: none; }
 }
+.f-toggle { display: none; }
 @media (max-width: 640px) {
+  .nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -12px; padding-right: 12px; }
+  .nav::-webkit-scrollbar { display: none; }
+  .nav a, .nav .nav-btn { flex: none; }
+  .nav .sep { display: none; }
+  .lenses { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .lenses::-webkit-scrollbar { display: none; }
+  .lenses > * { flex: none; }
+  .f-toggle { display: inline-flex; margin-top: 8px; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px;
+    background: var(--surface); color: var(--ink-2); font: 500 13px/1.2 var(--f-body); cursor: pointer; }
+  .f-toggle.on { color: var(--accent); border-color: var(--accent); }
+  .explore-bar:not(.fopen) .ctrl-bar { display: none; }
   .mast-in { padding: 8px 12px; }
   .wrap { padding: 12px 12px 76px; }
   .mark { height: 22px; }
@@ -605,6 +619,7 @@ footer.flash { animation: flash 1.1s ease-out; }
 
     <div class="explore-bar" id="explore-bar">
       <div class="lenses" id="lenses" role="group" aria-label="Explore by question"></div>
+      <button type="button" class="f-toggle" id="f-toggle" aria-expanded="false" aria-controls="ctrl-bar">Search &amp; filters ▾</button>
       <div class="ctrl-bar" id="ctrl-bar">
         <input type="search" id="f-q" placeholder="Search projects, people…" aria-label="Search">
         <select id="f-place" aria-label="Country"></select>
@@ -704,7 +719,7 @@ footer.flash { animation: flash 1.1s ease-out; }
 <p>Mostly one approach, copied fast, but sitting on top of three older and genuinely different routes.</p>
 <p>Between 5 and 9 December 2026 Lexifina's "US federal law in Lean" went viral, and within 72 hours at least 15 projects copied its design for other jurisdictions (Canada, Ontario, Quebec, Montréal, Macau, Japan ×2, Hungary, Brazil ×2, Wales, China, Poland, UNFCCC decisions). A wider sweep of GitHub the same evening found 49 more, nearly all created on 8–9 December and almost none announced on X: Germany, Switzerland, Sweden, Norway, Spain, Georgia, the UK, France, Russia, Mexico, El Salvador, Chile, Argentina, Australia, Turkey, India, Korea, Vietnam, more from Brazil, China and Japan, and three Canadian cities. The <a href="https://github.com/legalese/legal-formalization-resources" rel="noopener">Legalese list</a> tracks the same field and was the best single source for them. Several READMEs say so outright ("Modelled on lexifina/lean-us-law", "Method credit"), and some reuse Lexifina's sentence almost word for word: the law "written in Lean 4, so that a proof checker can check what the text says about itself and find where it fails".</p>
 <p>The other routes predate the wave and do something else. Executable rule models (tax, benefits, food law) prove properties for all inputs. Legal-reasoning frameworks build deontic modality, defeasibility and open texture into Lean's types. A few people formalise deontic logic itself. The routes are layers on one ladder rather than rival schools.</p>
-<h2>The ladder (Bommarito, 7 Dec 2026)</h2>
+<h2>The ladder (<a href="https://michaelbommarito.com/blog/compiling-the-law/" rel="noopener">Bommarito, 7 Dec 2026</a>)</h2>
 <div class="tw"><table><thead><tr><th>Level</th><th>What a computer can check</th><th>Who is here</th></tr></thead><tbody><tr><td>L0 official text and provenance</td><td>which text is the law, and on which date</td><td>Lexifina global-law (law as git history), pinned sources with SHA-256 in most repos</td></tr><tr><td>L1 outline and cross-references</td><td>sections exist, are in force, references resolve</td><td><b>Route A</b>: Lexifina US, Canada (two projects), Ontario, Quebec, Macau, Japan, Hungary, Wales, Brazil, Poland (Sobczak), UNFCCC (Dao), Germany, Switzerland, Sweden, Norway, Australia, Mexico, El Salvador, India, Georgia, Toronto, London (Ont.), UK social security</td></tr><tr><td>L2 typed quantities, dates, definitions</td><td>thresholds, comparators, units</td><td>Quebec (59 boundary faults), parts of China, Brazil criminal</td></tr><tr><td>L3 executable rules and solver checks</td><td>compute outcomes, prove properties for all inputs</td><td><b>Route B</b>: Lexifina tax models, Pramaana (India), Indonesia, US food law, IRC §351, tax and benefit models for the US, California, the UK, France, Russia, Argentina, China, Korea and India. <b>Route C</b>: Austria, LegalLean, PolishLawLean, Japan tax, Hungary's Fundamental Law, Spain's Constitution, Chile, Vietnam, the AI Act × GDPR readings. Non-Lean reference points: Catala, Axeyum (SMT)</td></tr><tr><td>L4 facts, judgment, legal weight</td><td>nothing</td><td>where courts decide. Matthan's "A Lean for Law" aims here</td></tr></tbody></table></div>
 <h2>The routes</h2>
 <p><b>A. Structural reference layer (the Lexifina template).</b> A Python generator turns official XML/JSON into Lean values (sections, subdivisions as strings, reference triples). Theorems, checked by <code>decide</code> or <code>native_decide</code>, prove for each list that every reference resolves, and prove the failures. They use core Lean without Mathlib, and some add CI on GitHub Actions. What Lean proves here is real, but narrow: existence, numbering, in-force status, bilingual alignment.</p>
@@ -785,7 +800,7 @@ LLM agents doing most of the writing (Schilly: "Claude delivered 10,500 proved t
 <b>Pre-registered evaluation</b> (Bommarito's Title 3 benchmark). There, compiled rules matched the answer key less often (68%) than a direct LLM reading (93%): faithfulness of the encoding, not the proof, is the bottleneck.
 </li></ul>
 <h2>Gap</h2>
-<p>No human-rights treaty, UN treaty-body document or regional human-rights court decision has been formalised in Lean, as far as this run shows. The nearest are David Dao's 953 UNFCCC decisions (route A, no code published) and, for EU law, one small model of a collision between the AI Act and the GDPR. That niche is open.</p>
+<p>No human-rights treaty, UN treaty-body document or regional human-rights court decision has been formalised in Lean among the reviewed projects. One repository not yet reviewed (SeldenLean, in the Spotted list) says it replays ECtHR Article 6 cases. The nearest are David Dao's 953 UNFCCC decisions (route A, no code published) and, for EU law, one small model of a collision between the AI Act and the GDPR. That niche is open.</p>
 <h2>What is reusable for international and human-rights law</h2>
 <ol><li>
 <b>A Lean certificate for a citation audit of treaty-body documents (route A, L1). Feasible now, modest value.</b>
@@ -1504,7 +1519,7 @@ function renderInfo() {
       `<p class="prose" style="margin:6px 0 0">${esc(e.au.basis || 'Source not stated')}.${e.au.note ? ' ' + esc(e.au.note) : ''}</p></details>` : '') +
     `<details open><summary title="In Lean, the tactic state lists what is known; here: the project's key facts">Key facts · tactic state (${esc(e.id)}.lean)</summary><div class="goal">` +
       hyp('jurisdiction', e.jur) + hyp('domain', e.domain) + hyp('route', `${e.route} (${routeText(e)})`) + hyp('level', e.level) +
-      (e.level ? `<div class="prose" style="color:var(--muted);font-size:12px">Levels (Bommarito): L0 official text · L1 structure and cross-references · L2 typed quantities and dates · L3 executable rules · L4 facts and judgment (not machine-checkable).</div>` : '') +
+      (e.level ? `<div class="prose" style="color:var(--muted);font-size:12px">Levels (<a href="https://michaelbommarito.com/blog/compiling-the-law/" target="_blank" rel="noopener">Bommarito</a>): L0 official text · L1 structure and cross-references · L2 typed quantities and dates · L3 executable rules · L4 facts and judgment (not machine-checkable).</div>` : '') +
       hyp('corpus', e.corpus) + hyp('size', e.size) + hyp('lean', e.rep.lean) + hyp('mathlib', e.rep.mathlib) + hyp('licence', r && r.licence) +
       `<div class="ts"><b>⊢</b> builds</div></div>` +
       `<div class="status s-${esc(e.rep.ci)}"><span class="ic">${ci.i === 'sorry' ? '!' : ci.i}</span><span><code>${ci.long}</code> · ${ci.tail}.` +
@@ -1911,7 +1926,7 @@ function renderAbout() {
     `This map puts them side by side so legal scholars, practitioners and engineers can see <b>what Lean actually checks</b> in each repository rather than taking headline claims at face value.</p>` +
     `<ul>` +
       `<li><b>Routes (A–E, V):</b> <b>A</b> structural reference layer (cross-references and numbering); <b>B</b> executable rule calculators with proofs over all inputs; <b>C</b> legal-reasoning frameworks (deontic types, defeasibility, explicit open texture); <b>D</b> deontic logic metatheory; <b>E</b> selected non-Lean reference points such as Catala (drawn as outlines, not ranked); <b>V</b> vision and critique.</li>` +
-      `<li><b>Bommarito’s ladder (L0–L4):</b> L0 authentic text &amp; provenance · L1 outline &amp; cross-references · L2 typed quantities, dates &amp; definitions · L3 executable rules &amp; solver checks · L4 facts, open-textured judgment &amp; legal weight.</li>` +
+      `<li><b><a href="https://michaelbommarito.com/blog/compiling-the-law/" target="_blank" rel="noopener">Bommarito’s ladder</a> (L0–L4):</b> L0 authentic text &amp; provenance · L1 outline &amp; cross-references · L2 typed quantities, dates &amp; definitions · L3 executable rules &amp; solver checks · L4 facts, open-textured judgment &amp; legal weight.</li>` +
     `</ul>` +
 
     `<h2 id="about-method">Data collection &amp; verification</h2>` +
@@ -2073,7 +2088,7 @@ const TOUR_STEPS = [
   { sel: '#tables', title: 'Five views & collapsible Faults by country',
     body: 'Compare across <b>Projects</b>, <b>Techniques</b>, <b>Faults</b> (with collapsible <i>Group by Country</i> and multi-country filter), <b>GitHub repositories</b> and <b>X threads</b>.' },
   { sel: '#nav-syn', title: 'Synthesis & open data',
-    body: 'Read <b>Synthesis</b> for the full overview of routes, Bommarito’s L0–L4 ladder and research gaps, or download the raw <b>JSON</b> dataset on GitHub. Use the slim bar at the bottom for citation, methodology and dark mode.' }
+    body: 'Read <b>Synthesis</b> for the full overview of routes, Bommarito’s L0–L4 ladder and research gaps, or download the raw <b>JSON</b> dataset on GitHub. Use the slim bar at the bottom for citation and methodology, and the moon button at the top right for dark mode.' }
 ];
 let tourIdx = -1, tourRaf = 0;
 function dockHeight() { const d = document.querySelector('.bottom-dock'); return d ? d.offsetHeight : 34; }
@@ -2243,13 +2258,18 @@ function openConsentBanner(manual) {
   } else st.textContent = '';
   b.hidden = false; placeWelcome();
 }
+let welcomeAfterConsent = false;  // never show the welcome card and the consent banner at the same time
+function afterConsent() {
+  if (welcomeAfterConsent) { welcomeAfterConsent = false; $('welcome-card').hidden = false; }
+  placeWelcome();
+}
 $('consent-allow').addEventListener('click', () => {
-  writeGaChoice('granted'); $('consent-banner').hidden = true; placeWelcome();
+  writeGaChoice('granted'); $('consent-banner').hidden = true; afterConsent();
   loadGa(); _gaLast = '';
   const h = location.hash;
   sendGaView(h === '#synthesis' || h.startsWith('#syn-') ? 'synthesis' : h === '#about' || h.startsWith('#about-') ? 'about' : 'map');
 });
-$('consent-deny').addEventListener('click', () => { writeGaChoice('denied'); $('consent-banner').hidden = true; placeWelcome(); });
+$('consent-deny').addEventListener('click', () => { writeGaChoice('denied'); $('consent-banner').hidden = true; afterConsent(); });
 $('sb-privacy').addEventListener('click', () => openConsentBanner(true));
 function initAnalytics() {
   handleSkipGcHash(); initGtagDefaults();
@@ -2263,9 +2283,22 @@ function initWelcome() {
   if (sp.get('tour') === '1') { setTimeout(() => startTour(0), 250); return; }
   if (sp.get('notour') === '1') return;
   let seen = null; try { seen = localStorage.getItem(TOUR_KEY); } catch (e) {}
-  if (seen || navigator.webdriver) return;
-  setTimeout(() => { $('welcome-card').hidden = false; placeWelcome(); }, 450);
+  if (seen || navigator.webdriver || matchMedia('(max-width: 640px)').matches) return;  // phones: the ? Tour button is enough
+  setTimeout(() => {
+    if (!$('consent-banner').hidden) { welcomeAfterConsent = true; return; }
+    $('welcome-card').hidden = false; placeWelcome();
+  }, 450);
 }
+
+$('f-toggle').addEventListener('click', () => {
+  const open = $('explore-bar').classList.toggle('fopen');
+  $('f-toggle').setAttribute('aria-expanded', String(open));
+  $('f-toggle').innerHTML = open ? 'Search &amp; filters ▴' : 'Search &amp; filters ▾';
+});
+function markFilterToggle() {
+  $('f-toggle').classList.toggle('on', !!($('f-q').value || $('f-place').value || $('f-tech').value || !$('f-reset').hidden));
+}
+['input', 'change', 'click'].forEach(ev => $('ctrl-bar').addEventListener(ev, () => setTimeout(markFilterToggle, 0)));
 
 /* boot */
 initAnalytics();

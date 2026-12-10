@@ -29,6 +29,8 @@ cookies*.json
 *.webp
 *.mp4
 screenshots/
+# Exception: the social card (a map, no account data)
+!og.png
 
 # Scratch output of runs
 tmp/

@@ -1,6 +1,6 @@
 # Lean & law watch – log
 
-Updated 2026-12-10. 102 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
+Updated 2026-12-10. 103 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
 
 Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typed quantities and definitions, L3 executable rules and solver checks, L4 judgment and legal weight.
 
@@ -108,6 +108,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [nz-law-lean: New Zealand employment legislation](#new-zealand-employment) | New Zealand | A | L1 | [repo](https://github.com/djcopp/nz-law-lean) | none stated (no LICENSE file) | v4.35.0 | no CI runs |
 | [Dylan Bourgeois: French codes with CamemBERT, Z3 and Lean 4](#france-bourgeois) | France | B | L2 (claimed) | none found |  | unknown | n/a |
 | [Leanvidhan: the Constitution of India and every amendment si](#india-leanvidhan) | India (Union) | A+B | L1 (L3 for bill checks and timing models | [repo](https://github.com/Kuberwastaken/leanvidhan) | Apache-2.0 | v4.36.0 | GitHub Actions build: success (observed via API, not built l |
+| [sLean Law: a parody of the wave ("the law of 194 jurisdictio](#commentary-slean-parody) | n/a | V | n/a (parody) | [repo](https://github.com/13point5/slean-law) |  | v4.36.0 | no CI |
 
 ## A. Structural reference layer (the Lexifina template)
 
@@ -1456,3 +1457,16 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Approach (V, none proved (Lean file is a candidate and not compiled)):** Mostly a document archive and coverage data. The single Lean file defines effect windows and assessment states with a few decide-based checks, and is marked as uncompiled and needing legal review. Closest label is a plan or vision rather than a working formalisation.
 - **To do:** README and files in Chinese; no licence stated; nothing compiled.
 - First seen 2026-12-09, last checked 2026-12-09.
+
+<a id="commentary-slean-parody"></a>
+### sLean Law: a parody of the wave ("the law of 194 jurisdictions in one weekend")
+
+- **Who:** Sriraam (@27upon2); repository 13point5
+- **Jurisdiction / domain:** n/a – Critique of method: what string-matching certificates prove
+- **Corpus:** none (parody). Size: one Lean file. Official source: n/a.
+- **Repository:** https://github.com/13point5/slean-law – licence None, created 2026-12-10, last commit 2026-12-10, None commits, None stars
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lean SLeanLaw.lean (per README). Status: no CI. Verdict: a single Lean file; the README says it compiles with no sorry and no custom axioms, 'which tells you nothing about the law'.
+- **Approach (V, n/a (parody)):** Labels itself a parody (sLean = slop + Lean). It turns the common claims of the wave into a results table: theorems that only say a citation exists, 'contradictions' between rules that one action satisfies at once, evidence checked only for being non-empty, string comparison that takes 46.8 s in Lean and under a millisecond in Python, and 2,722 of 2,854 'proved errors' being the authors' own. A compact list of what route A certificates do not show.
+- **To do:** Same author's earlier post (9 Dec) is under commentary-other. Figures in the parody are invented, not an audit; do not count it in the Faults tab.
+- Post: [@27upon2, 2026-12-10](https://x.com/27upon2/status/2131084359457472817) – Parody launch post: 194 countries, 35,812 theorems, 2,854 errors 'proved', 4.1M pages processed, 0 understood, 0 lawyers consulted; 'Dependent String Matching Theory'.
+- First seen 2026-12-10, last checked 2026-12-10.

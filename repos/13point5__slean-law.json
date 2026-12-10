@@ -1,0 +1,45 @@
+{
+ "repo": "13point5/slean-law",
+ "url": "https://github.com/13point5/slean-law",
+ "checked_at": "2026-12-10T19:59+00:00",
+ "description": "The law of 194 jurisdictions, formalised in Lean in one weekend",
+ "homepage": "",
+ "licence": null,
+ "created_at": "2026-12-10T17:49:03Z",
+ "pushed_at": "2026-12-10T17:50:27Z",
+ "stars": 3,
+ "forks": 0,
+ "size_kb": 4,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T17:50:26Z",
+  "message": "Remove the Is this real section"
+ },
+ "commit_count": 2,
+ "root_files": [
+  "README.md",
+  "SLeanLaw.lean",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# sLean Law **The law of 194 jurisdictions, formalised in Lean. In one weekend.** > sLean = slop + Lean. This repository is a parody. ## Results | Metric | Value | |---|---| | Jurisdictions formalised | 194 (3 pending existence) | | Theorems | 35,812 | | Theorems that say \"this citation exists\" | 99",
+ "tree_truncated": false,
+ "n_files": 3,
+ "n_lean_files": 1,
+ "lean_bytes": 3684,
+ "ext_counts": {
+  ".md": 1,
+  ".lean": 1,
+  "(none)": 1
+ },
+ "sample_lean_paths": [
+  "SLeanLaw.lean"
+ ],
+ "workflows": [],
+ "recent_ci_runs": []
+}

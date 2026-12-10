@@ -7962,6 +7962,61 @@
      "evidence": "170 edits and 2,623 rules read by a model, then checked"
     }
    ]
+  },
+  {
+   "id": "commentary-slean-parody",
+   "kind": "commentary",
+   "title": "sLean Law: a parody of the wave (\"the law of 194 jurisdictions in one weekend\")",
+   "short": "sLean Law (parody)",
+   "who": "Sriraam (@27upon2); repository 13point5",
+   "jurisdiction": "n/a",
+   "legal_domain": "Critique of method: what string-matching certificates prove",
+   "posts": [
+    {
+     "url": "https://x.com/27upon2/status/2131084359457472817",
+     "author": "@27upon2",
+     "date": "2026-12-10",
+     "note": "Parody launch post: 194 countries, 35,812 theorems, 2,854 errors 'proved', 4.1M pages processed, 0 understood, 0 lawyers consulted; 'Dependent String Matching Theory'.",
+     "metrics": {
+      "replies": 10,
+      "reposts": 12,
+      "likes": 60,
+      "bookmarks": 41,
+      "views": 2709,
+      "checked": "2026-12-10"
+     }
+    }
+   ],
+   "sources": [],
+   "corpus": {
+    "description": "none (parody)",
+    "size": "one Lean file",
+    "official_source": "n/a"
+   },
+   "repo": {
+    "url": "https://github.com/13point5/slean-law",
+    "licence": null,
+    "created": "2026-12-10",
+    "last_commit": "2026-12-10"
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no",
+    "build": "lean SLeanLaw.lean (per README)",
+    "builds": "no CI",
+    "verdict": "a single Lean file; the README says it compiles with no sorry and no custom axioms, 'which tells you nothing about the law'",
+    "ci": "none"
+   },
+   "approach": {
+    "route": "V",
+    "bommarito_level": "n/a (parody)",
+    "summary": "Labels itself a parody (sLean = slop + Lean). It turns the common claims of the wave into a results table: theorems that only say a citation exists, 'contradictions' between rules that one action satisfies at once, evidence checked only for being non-empty, string comparison that takes 46.8 s in Lean and under a millisecond in Python, and 2,722 of 2,854 'proved errors' being the authors' own. A compact list of what route A certificates do not show."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "todo": "Same author's earlier post (9 Dec) is under commentary-other. Figures in the parody are invented, not an audit; do not count it in the Faults tab.",
+   "geo": null
   }
  ]
 }

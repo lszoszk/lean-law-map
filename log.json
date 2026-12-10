@@ -3155,6 +3155,34 @@
       "views": 480,
       "checked": "2026-12-10"
      }
+    },
+    {
+     "url": "https://x.com/gabimoncha/status/2131072252032467001",
+     "author": "@gabimoncha",
+     "date": "2026-12-10",
+     "note": "'The formalization of European law cannot be stopped': list of nine European efforts (EU, Netherlands, Austria, Poland, Romania, Hungary, Germany, Italy, Belgium) with their authors.",
+     "metrics": {
+      "replies": 28,
+      "reposts": 14,
+      "likes": 103,
+      "bookmarks": 61,
+      "views": 4830,
+      "checked": "2026-12-10"
+     }
+    },
+    {
+     "url": "https://x.com/tudorandre1/status/2131028174439956982",
+     "author": "@tudorandre1",
+     "date": "2026-12-10",
+     "note": "Says he is formalising Romanian law in Lean and looks for sponsorship (money, tokens or compute); no code yet. Lexifina's lean-romania-law exists separately.",
+     "metrics": {
+      "replies": 0,
+      "reposts": 1,
+      "likes": 2,
+      "bookmarks": 1,
+      "views": 123,
+      "checked": "2026-12-10"
+     }
     }
    ],
    "sources": [],
@@ -8017,6 +8045,245 @@
    "last_checked": "2026-12-10",
    "todo": "Same author's earlier post (9 Dec) is under commentary-other. Figures in the parody are invented, not an audit; do not count it in the Faults tab.",
    "geo": null
+  },
+  {
+   "id": "eu-law-lean",
+   "kind": "project",
+   "title": "eu-law-lean: EU regulations and directives as executable rules in Lean",
+   "short": "EU law (eu-law-lean)",
+   "who": "Valentin Strach (@val_strch)",
+   "jurisdiction": "European Union",
+   "legal_domain": "Air passenger rights (Reg. 261/2004 and 2026/2202), time limits (Reg. 1182/71), consumer withdrawal, GDPR, AI Act, and more",
+   "posts": [
+    {
+     "url": "https://x.com/val_strch/status/2131066440975343952",
+     "author": "@val_strch",
+     "date": "2026-12-10",
+     "note": "Starts EU law in Lean; first module on air passenger rights ('a pilot for pilots'); later quote: 3.2% done.",
+     "metrics": {
+      "replies": 1,
+      "reposts": 0,
+      "likes": 2,
+      "bookmarks": 0,
+      "views": 989,
+      "checked": "2026-12-10"
+     }
+    }
+   ],
+   "sources": [],
+   "corpus": {
+    "description": "EU basic regulations and directives in force on 10 Dec 2026 (EUR-Lex), with CJEU case law cited by ECLI",
+    "size": "222 of 1,979 acts formalised (11.2%) per README progress bar; 338 Lean files, 7.3 MB",
+    "official_source": "yes (EUR-Lex)"
+   },
+   "repo": {
+    "url": "https://github.com/ValentinStrach/eu-law-lean",
+    "licence": "Apache-2.0",
+    "created": "2026-12-10",
+    "last_commit": "2026-12-10"
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no",
+    "build": "lake build",
+    "builds": "GitHub Actions 'Lean Action CI': success",
+    "verdict": "fast-growing (136 commits on day one); progress counts only acts whose rules are formalised, not just cross-reference checks",
+    "ci": "green"
+   },
+   "approach": {
+    "route": "B+A",
+    "bommarito_level": "L3",
+    "summary": "Executable models of EU acts with property proofs, e.g. Regulation 261/2004 with Sturgeon: more delay never gives less compensation and amounts are always 0/250/400/600; comparison with amending Regulation 2026/2202 by departure date (a 3-hour delay gives 250 euros before and 0 after); GDPR deadlines computed under Regulation 1182/71; AI Act classification and GPAI compute thresholds. Modelling assumptions are stated per file; a coverage tool also checks cross-references of the statute book."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "todo": "Statute-book checks (cross-references) not inspected; no fault counts in README yet. Different from GustavFredrikson/lean-eu-law (also created 10 Dec, not reviewed).",
+   "geo": null,
+   "techniques": [
+    {
+     "id": "calc-properties",
+     "evidence": "Monotonicity and fixed amounts proved for Regulation 261/2004"
+    },
+    {
+     "id": "versions",
+     "evidence": "Old and amended passenger-rights regimes compared by departure date"
+    },
+    {
+     "id": "ref-resolve",
+     "evidence": "Coverage tool checks cross-references of acts in force"
+    }
+   ]
+  },
+  {
+   "id": "austria-offenes-recht",
+   "kind": "project",
+   "title": "Offenes Recht: Austrian federal law with crowd-sourced Lean encodings",
+   "short": "Austria (Offenes Recht)",
+   "who": "Christoph Pramhofer (@CPramhofer)",
+   "jurisdiction": "Austria (federal law)",
+   "legal_domain": "Consolidated federal law (RIS), public review of draft laws, 'law as code'",
+   "posts": [
+    {
+     "url": "https://x.com/CPramhofer/status/2130943983644020969",
+     "author": "@CPramhofer",
+     "date": "2026-12-10",
+     "note": "Austrian law in Lean: invites anyone to send their bot to offenesrecht.at to help encode it.",
+     "metrics": {
+      "replies": 17,
+      "reposts": 7,
+      "likes": 83,
+      "bookmarks": 43,
+      "views": 6835,
+      "checked": "2026-12-10"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Offenes Recht (platform, pilot)",
+     "url": "https://offenesrecht.at"
+    }
+   ],
+   "corpus": {
+    "description": "Federal law consolidated, updated daily from the RIS (Federal Chancellery open data)",
+    "size": "not stated",
+    "official_source": "yes (RIS)"
+   },
+   "repo": null,
+   "replication": {
+    "lean": "unknown",
+    "mathlib": "unknown",
+    "build": "server side: a review bot compiles each submission with its dependencies in a sandbox without network (per site)",
+    "builds": "no public repository",
+    "verdict": "pilot platform; contributors submit Lean via an API queue and a finding counts as 'formally proved' only when a Lean theorem passes the review bot; whether it is an error of the law or of the encoding is decided separately",
+    "ci": "no_repo"
+   },
+   "approach": {
+    "route": "A+B",
+    "bommarito_level": "unknown",
+    "summary": "A public platform rather than a repository: bots and people submit Lean encodings of Austrian provisions through an API; a review bot chosen by a panel compiles them in an isolated container and reports results; the site also hosts public review of draft laws and an API and MCP server. Aims to search the whole statute book for gold-plating, contradictions, dead law and errors."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "todo": "Different from the Austria entry of Harald Schilly. Read the site's Law as Code pages (JavaScript app) and check whether encodings are downloadable.",
+   "geo": {
+    "lat": 48.21,
+    "lon": 16.37,
+    "place": "Austria",
+    "iso3": "AUT"
+   }
+  },
+  {
+   "id": "belgium-sigmadelta",
+   "kind": "project",
+   "title": "belgian-law-lean: Belgian law as Lean data (announced)",
+   "short": "Belgium (announced)",
+   "who": "sigmadelta (@sigmadeltacto; GitHub sigmadeltasoftware)",
+   "jurisdiction": "Belgium",
+   "legal_domain": "Belgian law, structure and references (per repository title)",
+   "posts": [
+    {
+     "url": "https://x.com/sigmadeltacto/status/2130965559412224091",
+     "author": "@sigmadeltacto",
+     "date": "2026-12-10",
+     "note": "Reply to Ruben de Groot: 'Belgium done soon', with a link to sigmadeltasoftware/belgian-law-lean.",
+     "metrics": {
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "views": 13,
+      "checked": "2026-12-10"
+     }
+    }
+   ],
+   "sources": [],
+   "corpus": {
+    "description": "not stated",
+    "size": "not stated",
+    "official_source": "unknown"
+   },
+   "repo": null,
+   "replication": {
+    "lean": "unknown",
+    "mathlib": "unknown",
+    "build": "n/a",
+    "builds": "repository linked in the post returns 404 on 10 Dec 2026 (private or not yet published)",
+    "verdict": "announced only",
+    "ci": "no_repo"
+   },
+   "approach": {
+    "route": "A",
+    "bommarito_level": "none proved (no public code)",
+    "summary": "Announced as Belgian law written as Lean 4 data so that the kernel checks what the text says about itself, in the Dutch (de Groot) style."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "todo": "Re-check https://github.com/sigmadeltasoftware/belgian-law-lean when it becomes public.",
+   "geo": {
+    "lat": 50.85,
+    "lon": 4.35,
+    "place": "Belgium",
+    "iso3": "BEL"
+   }
+  },
+  {
+   "id": "germany-simon",
+   "kind": "project",
+   "title": "German law in Lean: 16 errors in 8 laws (Simon, @ItsSyy)",
+   "short": "Germany (Simon)",
+   "who": "Simon (@ItsSyy)",
+   "jurisdiction": "Germany (federal)",
+   "legal_domain": "Federal statutes",
+   "posts": [
+    {
+     "url": "https://x.com/ItsSyy/status/2131031240807735788",
+     "author": "@ItsSyy",
+     "date": "2026-12-10",
+     "note": "While experimenting with Lean on German law found 16 errors in 8 laws; asks lawyers to validate them before sending to the government. Describes it as a QA tool or linter, not axioms.",
+     "metrics": {
+      "replies": 4,
+      "reposts": 2,
+      "likes": 6,
+      "bookmarks": 0,
+      "views": 465,
+      "checked": "2026-12-10"
+     }
+    }
+   ],
+   "sources": [],
+   "corpus": {
+    "description": "not stated",
+    "size": "8 laws",
+    "official_source": "unknown"
+   },
+   "repo": null,
+   "replication": {
+    "lean": "unknown",
+    "mathlib": "unknown",
+    "build": "n/a",
+    "builds": "no public repository found",
+    "verdict": "claims only, awaiting legal validation",
+    "ci": "no_repo"
+   },
+   "approach": {
+    "route": "A",
+    "bommarito_level": "unknown",
+    "summary": "Claims 16 errors in 8 German laws found with Lean, not yet validated by lawyers; the author frames the approach as quality assurance (a linter), not as treating statutes as axioms."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "todo": "No code; different from germany-federal (0hEve). Watch for a repository.",
+   "geo": {
+    "lat": 52.52,
+    "lon": 13.405,
+    "place": "Germany",
+    "iso3": "DEU"
+   }
   }
  ]
 }

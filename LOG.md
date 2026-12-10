@@ -1,6 +1,6 @@
 # Lean & law watch – log
 
-Updated 2026-12-10. 103 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
+Updated 2026-12-10. 107 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
 
 Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typed quantities and definitions, L3 executable rules and solver checks, L4 judgment and legal weight.
 
@@ -109,6 +109,10 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [Dylan Bourgeois: French codes with CamemBERT, Z3 and Lean 4](#france-bourgeois) | France | B | L2 (claimed) | none found |  | unknown | n/a |
 | [Leanvidhan: the Constitution of India and every amendment si](#india-leanvidhan) | India (Union) | A+B | L1 (L3 for bill checks and timing models | [repo](https://github.com/Kuberwastaken/leanvidhan) | Apache-2.0 | v4.36.0 | GitHub Actions build: success (observed via API, not built l |
 | [sLean Law: a parody of the wave ("the law of 194 jurisdictio](#commentary-slean-parody) | n/a | V | n/a (parody) | [repo](https://github.com/13point5/slean-law) |  | v4.36.0 | no CI |
+| [eu-law-lean: EU regulations and directives as executable rul](#eu-law-lean) | European Union | B+A | L3 | [repo](https://github.com/ValentinStrach/eu-law-lean) | Apache-2.0 | v4.36.0 | GitHub Actions 'Lean Action CI': success |
+| [Offenes Recht: Austrian federal law with crowd-sourced Lean ](#austria-offenes-recht) | Austria (federal law) | A+B | unknown | none found |  | unknown | no public repository |
+| [belgian-law-lean: Belgian law as Lean data (announced)](#belgium-sigmadelta) | Belgium | A | none proved (no public code) | none found |  | unknown | repository linked in the post returns 404 on 10 Dec 2026 (pr |
+| [German law in Lean: 16 errors in 8 laws (Simon, @ItsSyy)](#germany-simon) | Germany (federal) | A | unknown | none found |  | unknown | no public repository found |
 
 ## A. Structural reference layer (the Lexifina template)
 
@@ -658,6 +662,32 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Approach (A, L1):** Lexifina method on one area of law; mechanical faults separated from reading-based ones, and the raw first and second LLM readings are kept in git as evidence.
 - First seen 2026-12-10, last checked 2026-12-10.
 
+<a id="belgium-sigmadelta"></a>
+### belgian-law-lean: Belgian law as Lean data (announced)
+
+- **Who:** sigmadelta (@sigmadeltacto; GitHub sigmadeltasoftware)
+- **Jurisdiction / domain:** Belgium – Belgian law, structure and references (per repository title)
+- **Corpus:** not stated. Size: not stated. Official source: unknown.
+- **Repository:** none found
+- **Replication:** Lean unknown; Mathlib: unknown. Build: n/a. Status: repository linked in the post returns 404 on 10 Dec 2026 (private or not yet published). Verdict: announced only.
+- **Approach (A, none proved (no public code)):** Announced as Belgian law written as Lean 4 data so that the kernel checks what the text says about itself, in the Dutch (de Groot) style.
+- **To do:** Re-check https://github.com/sigmadeltasoftware/belgian-law-lean when it becomes public.
+- Post: [@sigmadeltacto, 2026-12-10](https://x.com/sigmadeltacto/status/2130965559412224091) – Reply to Ruben de Groot: 'Belgium done soon', with a link to sigmadeltasoftware/belgian-law-lean.
+- First seen 2026-12-10, last checked 2026-12-10.
+
+<a id="germany-simon"></a>
+### German law in Lean: 16 errors in 8 laws (Simon, @ItsSyy)
+
+- **Who:** Simon (@ItsSyy)
+- **Jurisdiction / domain:** Germany (federal) – Federal statutes
+- **Corpus:** not stated. Size: 8 laws. Official source: unknown.
+- **Repository:** none found
+- **Replication:** Lean unknown; Mathlib: unknown. Build: n/a. Status: no public repository found. Verdict: claims only, awaiting legal validation.
+- **Approach (A, unknown):** Claims 16 errors in 8 German laws found with Lean, not yet validated by lawyers; the author frames the approach as quality assurance (a linter), not as treating statutes as axioms.
+- **To do:** No code; different from germany-federal (0hEve). Watch for a repository.
+- Post: [@ItsSyy, 2026-12-10](https://x.com/ItsSyy/status/2131031240807735788) – While experimenting with Lean on German law found 16 errors in 8 laws; asks lawyers to validate them before sending to the government. Describes it as a QA tool or linter, not axioms.
+- First seen 2026-12-10, last checked 2026-12-10.
+
 ## A+B. Reference layer plus some executable rules
 
 <a id="china-lean-cn-law"></a>
@@ -870,6 +900,20 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **To do:** Different from india-lean-indian-law and from the queued syedazeez337/lean-indian-constitution. Findings.lean (16 edition errors) and the mutation test were not opened; the 2,328 out-of-date places are not split by proved or read in the README.
 - Source: [Leanvidhan site (findings, bill tester, every amendment)](https://leanvidhan.kuber.studio)
 - Post: [@sougat18, 2026-12-10](https://x.com/sougat18/status/2130887060219466190) – Third-party post quoting Lexifina's launch: someone rewrote India's Constitution in Lean and replayed all 710 changes since 1949; link to leanvidhan.kuber.studio in the replies.
+- First seen 2026-12-10, last checked 2026-12-10.
+
+<a id="austria-offenes-recht"></a>
+### Offenes Recht: Austrian federal law with crowd-sourced Lean encodings
+
+- **Who:** Christoph Pramhofer (@CPramhofer)
+- **Jurisdiction / domain:** Austria (federal law) – Consolidated federal law (RIS), public review of draft laws, 'law as code'
+- **Corpus:** Federal law consolidated, updated daily from the RIS (Federal Chancellery open data). Size: not stated. Official source: yes (RIS).
+- **Repository:** none found
+- **Replication:** Lean unknown; Mathlib: unknown. Build: server side: a review bot compiles each submission with its dependencies in a sandbox without network (per site). Status: no public repository. Verdict: pilot platform; contributors submit Lean via an API queue and a finding counts as 'formally proved' only when a Lean theorem passes the review bot; whether it is an error of the law or of the encoding is decided separately.
+- **Approach (A+B, unknown):** A public platform rather than a repository: bots and people submit Lean encodings of Austrian provisions through an API; a review bot chosen by a panel compiles them in an isolated container and reports results; the site also hosts public review of draft laws and an API and MCP server. Aims to search the whole statute book for gold-plating, contradictions, dead law and errors.
+- **To do:** Different from the Austria entry of Harald Schilly. Read the site's Law as Code pages (JavaScript app) and check whether encodings are downloadable.
+- Source: [Offenes Recht (platform, pilot)](https://offenesrecht.at)
+- Post: [@CPramhofer, 2026-12-10](https://x.com/CPramhofer/status/2130943983644020969) – Austrian law in Lean: invites anyone to send their bot to offenesrecht.at to help encode it.
 - First seen 2026-12-10, last checked 2026-12-10.
 
 ## B. Executable rule models with property proofs
@@ -1444,6 +1488,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@MarkusBaue15570, 2026-12-10](https://x.com/MarkusBaue15570/status/2130932517691949191) – Critique: the same word (Bund) means different things in different articles of the Basic Law, so Lean can prove legal nonsense.
 - Post: [@steidacz, 2026-12-09](https://x.com/steidacz/status/2130766771460431918) – Czech-language critique: the US project formalised structure from XML, not meaning.
 - Post: [@27upon2, 2026-12-09](https://x.com/27upon2/status/2130757085491273789) – "Formalized a country's law in Lean" day; suspects most of it is slop.
+- Post: [@gabimoncha, 2026-12-10](https://x.com/gabimoncha/status/2131072252032467001) – 'The formalization of European law cannot be stopped': list of nine European efforts (EU, Netherlands, Austria, Poland, Romania, Hungary, Germany, Italy, Belgium) with their authors.
+- Post: [@tudorandre1, 2026-12-10](https://x.com/tudorandre1/status/2131028174439956982) – Says he is formalising Romanian law in Lean and looks for sponsorship (money, tokens or compute); no code yet. Lexifina's lean-romania-law exists separately.
 - First seen 2026-12-09, last checked 2026-12-10.
 
 <a id="china-criminal-formalization"></a>

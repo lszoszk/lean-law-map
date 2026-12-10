@@ -1,6 +1,78 @@
 {
- "checked": "2026-12-10T06:20:03Z",
+ "checked": "2026-12-10T12:20:03Z",
  "repos": [
+  {
+   "created": "2026-12-10",
+   "description": "Checking Croatian bylaws against their laws, the Ustav and EU law (hierarchy of norms). Research, not legal advice.",
+   "language": "Lean",
+   "name": "DorianSternVukotic/hr-tax-formal",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/DorianSternVukotic/hr-tax-formal"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "Deutsches Recht in Lean 4: Normen als Definitionen, Rechtsfolgen als geprüfte Sätze. German law formalised in Lean 4.",
+   "language": "Lean",
+   "name": "KarstenKreh/gesetz-lean",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/KarstenKreh/gesetz-lean"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "Work in progress: source-linked Lean models for selected Indian law provisions.",
+   "language": "Lean",
+   "name": "prajwalsouza/indian-laws-in-lean",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/prajwalsouza/indian-laws-in-lean"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "",
+   "language": "Lean",
+   "name": "mammut001/lean-law-cn",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/mammut001/lean-law-cn"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "Open-source formal verification (Lean 4, #![no_std] Rust, WebAssembly) and structural audit of German federal law.",
+   "language": "Lean",
+   "name": "KhalilouKarl/normvm",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/KhalilouKarl/normvm"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "",
+   "language": "Lean",
+   "name": "RYucel/lean-kktc-law",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/RYucel/lean-kktc-law"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "Konstytucja RP z 1997 r. sformalizowana w Lean 4 (na wzór lexifina/lean-us-law)",
+   "language": "Lean",
+   "name": "tajo48/lean-pl-konstytucja",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/tajo48/lean-pl-konstytucja"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "Formal verification and structural auditing of German federal legislation (gesetze-im-internet.de) in Lean 4 (42 kernel-proved faults)",
+   "language": "Lean",
+   "name": "OdeenChang/de-law-lean",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/OdeenChang/de-law-lean"
+  },
   {
    "created": "2026-12-10",
    "description": "Formal verification and structural auditing of all 5,874 Canadian federal Acts & Regulations in Lean 4 (498 kernel-proved faults)",
@@ -39,12 +111,21 @@
   },
   {
    "created": "2026-12-10",
-   "description": "Formal verification of Korean tax statutes using Python AST, Z3 SMT solver, and Lean 4 (1,190 machine-checked theorems)",
+   "description": "대한민국 현행 법률의 깨진 인용·낡은 표현·오타를 찾아 Lean 4로 검증하는 실험 (Korean statutes in Lean 4)",
    "language": "Lean",
-   "name": "hediwg13/krlaw-verify",
+   "name": "CodeBBakGoSu/krlaw",
+   "pushed": "2026-12-10",
+   "stars": 9,
+   "url": "https://github.com/CodeBBakGoSu/krlaw"
+  },
+  {
+   "created": "2026-12-09",
+   "description": "Lawlean turns the Korean statute corpus (legalize-kr: statutes, administrative rules, local ordinances, precedents, and the full amendment history) into a reference graph, rule-based analyses, LLM-pro",
+   "language": "Lean",
+   "name": "Isaac-Kwon/lawlean",
    "pushed": "2026-12-10",
    "stars": 0,
-   "url": "https://github.com/hediwg13/krlaw-verify"
+   "url": "https://github.com/Isaac-Kwon/lawlean"
   },
   {
    "created": "2026-12-09",
@@ -117,15 +198,6 @@
    "pushed": "2026-12-08",
    "stars": 1,
    "url": "https://github.com/lexifina/lean-brazil-law"
-  },
-  {
-   "created": "2026-12-06",
-   "description": "Romanian law in force, in Lean 4 · Part of global law",
-   "language": "Lean",
-   "name": "lexifina/lean-romania-law",
-   "pushed": "2026-12-06",
-   "stars": 0,
-   "url": "https://github.com/lexifina/lean-romania-law"
   }
  ],
  "window_days": 60

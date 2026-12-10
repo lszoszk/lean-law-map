@@ -1,6 +1,6 @@
 # Lean & law watch – log
 
-Updated 2026-12-10. 123 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
+Updated 2026-12-10. 124 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
 
 Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typed quantities and definitions, L3 executable rules and solver checks, L4 judgment and legal weight.
 
@@ -37,7 +37,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [Deontic logic: classification for contrary-to-duty obligatio](#deontic-kjos-hanssen) | n/a (logic) | D | n/a (logic, not law) | [repo](https://github.com/bjoernkjoshanssen/deontic) | none (no LICENSE file) | v4.27.0-rc1 | CI 'Compile blueprint': success |
 | [MATH 157 final project: contract law in Lean vs Z3](#contract-law-student) | Common-law contract doctrine (generic) | C | L3 (toy) | [repo](https://github.com/samarthg123/math157-finalproject-law-lean) | none | not pinned | no CI |
 | [Catala: a programming language for law, with formal semantic](#catala) | France (tax code, used in production), o | E | L3 | [repo](https://github.com/CatalaLang/catala) | Apache-2.0 | n/a (OCaml) | active |
-| [Axeyum: an SMT solver stack for compiled statutes](#axeyum-bommarito) | United States (CFAA 18 U.S.C. § 1030; Ti | E | L3 | none found |  | n/a (Rust; includes a small Le | n/a |
+| [Axeyum: an SMT solver stack for compiled statutes](#axeyum-bommarito) | United States (CFAA 18 U.S.C. § 1030; Ti | E | L3 | [repo](https://github.com/mjbommar/axeyum) | Apache-2.0 | n/a (Rust; includes a small Le | GitHub Actions CI and docs: failure (observed via API, 10 De |
 | [Bommarito: five levels of 'compiling the law' (L0–L4)](#commentary-bommarito-levels) | n/a | V | n/a | — |  |  |  |
 | [Maaz: the Lean law 'formalizations' are slop and hype](#commentary-maaz) | n/a | V | n/a | — |  |  |  |
 | [Rahul Matthan: 'A Lean for Law' (Mint, Ex Machina 506)](#commentary-matthan) | India (examples) | V | aims at L4 | — |  |  |  |
@@ -129,6 +129,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [chiLEAN: the Constitution of Chile 1980–2026 replayed in Lea](#chile-chilean) | Chile | A | L1 | [repo](https://github.com/maria-rcks/chiLEAN) | Apache-2.0 | v4.36.0 | no CI runs on GitHub |
 | [Derecho argentino en Lean (lucasputer): references across In](#argentina-lucasputer) | Argentina | A | L1 | [repo](https://github.com/lucasputer/derecho-argentino-en-lean) |  | v4.36.0 (release of 9 Dec used | no CI runs on GitHub |
 | [iccpr-lean: ICCPR structure, five-text concordance and Artic](#iccpr-lean) | International (UN human rights treaty) | A | L1 | [repo](https://github.com/lszoszk/iccpr-lean) | Apache-2.0 | v4.23.0 | GitHub Actions Verify Lean 4 Proofs & Provenance: success |
+| [lean-on-law: AI-run citation audit of Ontario law with a Lea](#ontario-lean-on-law) | Ontario (Canada) | A | L1 | [repo](https://github.com/jaxson/lean-on-law) | MIT | v4.35.0 | no CI runs on GitHub |
 
 ## A. Structural reference layer (the Lexifina template)
 
@@ -138,7 +139,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Lexifina (Alan Yahya)
 - **Jurisdiction / domain:** United States (federal; state law being added) – Whole body of federal law in force: Constitution, US Code, CFR, statutes outside the Code, presidential instruments, Supreme Court holdings since 2007, agency guidance
 - **Corpus:** Official XML of the US Code (release point 119-149, 23 Nov 2026), eCFR (to 3 Dec 2026), Constitution (House Doc. 110-50), statutory notes, public laws of the 119th Congress, presidential instruments, Supreme Court holdings (United States Reports vol. 552 on and slip opinions), agency guidance (interpretive rules and policy statements, Federal Register 1994 on). Size: 302,443 sections; 2.6M subdivisions; README counts 3,235,128 provisions in force, incl. 757,554 USC, 2,104,096 CFR, 6,557 Supreme Court holdings and 127,240 agency guidance documents; 1,214,903 references pass; 2,175,207 typed rules. Official source: yes for USC and Constitution; eCFR is an unofficial editorial compilation (Bommarito's L0 point).
-- **Repository:** https://github.com/lexifina/lean-us-law – licence CC0-1.0, created 2026-12-05, last commit 2026-12-10, 99 commits, 301 stars
+- **Repository:** https://github.com/lexifina/lean-us-law – licence CC0-1.0, created 2026-12-05, last commit 2026-12-10, 99 commits, 312 stars
 - **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no (core Lean only). Build: lake build; tools/audit.sh (no sorry, no native_decide, no axiom declarations). REPRODUCE.md explains regenerating the data layers.. Status: No CI on GitHub. Authors state the full build wants about 30 GB of memory with ten workers. 65,296 .lean files (~2.5 GB of Lean source): heavy to reproduce on a laptop.. Verdict: reproducible in principle (pinned toolchain, generators in tools/), but only on a large machine.
 - **Corpus and faults (as reported):** 3,235,128 provisions; n/a references checked; 26,199 faults proved in Lean; n/a confirmed genuine; 31,512 found by reading. Basis: README results table (Dec 2026 release). Refs total not stated. 7,577 mechanical faults excluded. Read count includes wording faults; 1,516 are logic (the launch posts cited 2,365, from a reading).
 - **Techniques:** ref-resolve (Kernel-proved theorems that cited sections exist in title indexes); in-force (Repealed and not-in-force provisions flagged; references to them proved failing); deontic-types (Generated Rules layer: typed Norm (duty, prohibition, permission...)); proved-vs-read (Faults labelled proved, mechanical or reading; second reading noted not a proof); llm-extraction (Reading-found faults quote the words they rest on)
@@ -158,7 +159,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Lexifina
 - **Jurisdiction / domain:** Global (one repository per country, state, city or court, as submodules) – Statutes and case law of many jurisdictions as dated git histories
 - **Corpus:** Every commit is one law taking effect (or one decision on its date); manifest.json gives coverage per court. Size: 348,393 commits; dozens of country case-law repos created 6–8 Dec 2026. Official source: varies by country; manifest records history type.
-- **Repository:** https://github.com/lexifina/global-law – licence CC0-1.0 for tools and structure; law text under each country repo's own terms, created 2026-10-28, last commit 2026-12-09, 348395 commits, 2491 stars
+- **Repository:** https://github.com/lexifina/global-law – licence CC0-1.0 for tools and structure; law text under each country repo's own terms, created 2026-10-28, last commit 2026-12-10, 348397 commits, 2493 stars
 - **Replication:** Lean per sub-project (lean-proofs/); Mathlib: no. Build: cd lean-proofs && lake build. Status: GitHub Actions 'monitor' workflow failing in the last three runs (monitoring job, not the Lean build). Verdict: infrastructure (L0); point-in-time law is the reusable part.
 - **Techniques:** in-force (tools read In-force date of every commit); versions (each commit is a law taking effect; law returned for any date)
 - **Approach (A, L0 (source text and provenance) with some L1/L3 proofs):** Law as version history: each commit is a law taking effect, so tools can return the law of any country on any date. Lean proofs of 'vulnerabilities' sit in lean-proofs/.
@@ -175,7 +176,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Richardson Dackam (@RichardsonDx)
 - **Jurisdiction / domain:** Canada (federal) – All consolidated federal Acts and regulations, Constitution Acts 1867/1982, Charter
 - **Corpus:** Justice Laws LIMS XML (consolidated Acts and regulations), English and French. Size: 11,748 instruments (English and French); 269,084 sections; 972,401 subdivisions; 186,888 references checked; 366,678 citations found in untagged text (figures corrected by the author on 8 Dec 2026). Official source: yes (consolidations).
-- **Repository:** https://github.com/richardsondx/lean-canadian-law – licence MIT, created 2026-12-08, last commit 2026-12-10, 109 commits, 228 stars
+- **Repository:** https://github.com/richardsondx/lean-canadian-law – licence MIT, created 2026-12-08, last commit 2026-12-10, 262 commits, 254 stars
 - **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no (core only). Build: REPRODUCE.md, VERIFICATION.md; generated shards in Gen/. Status: GitHub Actions 'lean' workflow: success (last two completed runs). Verdict: reproducible; CI green; clearest small template of route A.
 - **Corpus and faults (as reported):** 269,084 sections; 186,888 references checked; 5,763 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README, corrected figures of 8 Dec 2026. Proved = 132 dangling refs + 5,631 undefined-term refs (local scope). Duplicates and divergences are executable only.
 - **Techniques:** ref-resolve (Per-instrument theorems prove exact lists of unresolved references by decide); proved-vs-read (README labels checks done in code, not Lean, apart from proofs)
@@ -198,7 +199,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Richardson Dackam (@RichardsonDx)
 - **Jurisdiction / domain:** Canada – Ontario – Consolidated Ontario statutes and regulations, EN/FR
 - **Corpus:** Ontario e-Laws consolidated statutes and regulations, EN/FR. Size: 136,170 sections; 778,742 subdivisions; 193,502 references. Official source: yes (consolidations).
-- **Repository:** https://github.com/richardsondx/lean-ontario-law – licence MIT, created 2026-12-09, last commit 2026-12-10, 13 commits, 14 stars
+- **Repository:** https://github.com/richardsondx/lean-ontario-law – licence MIT, created 2026-12-09, last commit 2026-12-10, 14 commits, 14 stars
 - **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: REPRODUCE.md; each file checks with about 6 GB of memory. Status: CI 'lean': success. Verdict: reproducible.
 - **Corpus and faults (as reported):** 136,170 sections; 193,502 references checked; 25,876 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README, results (fetched 2026-12-08). Proved = 12,178 internal + 12,566 external unresolved + 1,132 definition references; README: mostly extraction artefacts. A 200-row sample read by the project puts genuine faults at about 0.5% of the internal rows (roughly 60): an estimate, not a confirmed count.
 - **Techniques:** ref-resolve (193,502 extracted references checked; unresolved ones proved as faults); in-force (references to repealed Acts and not-yet-in-force blocks flagged); numbering (duplicate section designations listed per instrument); multilingual (English and French structure and references compared; divergences listed); proved-vs-read (Lean-proved fault lists kept apart from hand-judged extraction precision)
@@ -257,7 +258,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** renoirvieir4 (same author as brazil-criminal)
 - **Jurisdiction / domain:** Brazil (federal) – Civil Code (Lei 10.406/2002)
 - **Corpus:** Code as published in the Diário Oficial (2002) and amending laws. Size: 85 .lean files; 44 inconsistencies reported. Official source: yes.
-- **Repository:** https://github.com/renoirvieir4/lean-brazilian-civil-code – licence MIT, created 2026-12-09, last commit 2026-12-09, 4 commits, 95 stars
+- **Repository:** https://github.com/renoirvieir4/lean-brazilian-civil-code – licence MIT, created 2026-12-09, last commit 2026-12-09, 4 commits, 98 stars
 - **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: lake build BrLaw; tools/no_sorry.py; tools/axioms.lean. Status: only GitHub Pages CI. Verdict: light.
 - **Corpus and faults (as reported):** 2,092 articles; 330 references checked; 8 faults proved in Lean; n/a confirmed genuine; 36 found by reading. Basis: README, counts generated from official page. 44 faults in the Code: 8 with kernel-proved evidence, 36 by quote-checked two-reader review; 330 citations read.
 - **Techniques:** ref-resolve (Kernel proves which cross-references in articles point nowhere); in-force (Each article carries in-force, revoked or vetoed status); deontic-types (Rules typed as duties, prohibitions, permissions, definitions, invalidities); conflicts (Conflicting definitions and rules proved over a model); llm-extraction (Two readers extract rules; faults checked against enacted text)
@@ -285,7 +286,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** eightman999 (GitHub)
 - **Jurisdiction / domain:** Japan – Laws, cabinet orders, ministerial ordinances from e-Gov
 - **Corpus:** e-Gov law API v2 JSON. Size: 9,582 instruments (almost all in force); 1,202,757 references settled in Lean. Official source: yes.
-- **Repository:** https://github.com/eightman999/jp-law-lean – licence Apache-2.0, created 2026-12-08, last commit 2026-12-09, 21 commits, 2 stars
+- **Repository:** https://github.com/eightman999/jp-law-lean – licence Apache-2.0, created 2026-12-08, last commit 2026-12-10, 23 commits, 13 stars
 - **Replication:** Lean v4.33.1 per README (no lean-toolchain at root); Mathlib: no. Build: Python generator (src/jp_law_lean); elan run leanprover/lean4:v4.33.1 lean <file>. Status: no CI; author reports all files compiled. Verdict: reproducible with effort.
 - **Corpus and faults (as reported):** 9,582 instruments; 1,202,757 references checked; 63,524 faults proved in Lean; 231 confirmed genuine; n/a found by reading. Basis: README, run of 2026-12-10. 63,524 dangling references are extraction candidates; 231 confirmed real by two AI readings. Proof uses native_decide.
 - **Techniques:** ref-resolve (Generated Lean Bool checker via native_decide for article, paragraph, item references)
@@ -300,7 +301,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** JUCK-Kurohasu (GitHub)
 - **Jurisdiction / domain:** Japan – 44 statutes incl. tax and civil law
 - **Corpus:** e-Gov law API v2, snapshot 2026-12-09, version IDs per law. Size: 44 laws; 12,383 main articles; 13,416 supplementary; 148,134 cross-references. Official source: yes.
-- **Repository:** https://github.com/JUCK-Kurohasu/law-jp-lean – licence MIT, created 2026-12-09, last commit 2026-12-10, 14 commits, 3 stars
+- **Repository:** https://github.com/JUCK-Kurohasu/law-jp-lean – licence MIT, created 2026-12-09, last commit 2026-12-10, 16 commits, 4 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build, about 14 minutes on 4 cores. Status: CI 'build': success. Verdict: reproducible.
 - **Corpus and faults (as reported):** 25,799 articles; 148,134 references checked; 17 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README results table, snapshot 2026-12-09. Units = 12,383 main + 13,416 supplementary articles. Proved = 12 deemed-reading mismatches + 3 hand-modelled norm contradictions + 2 missing refs (the README's fourth 'contradiction' is the same pair of missing refs in the Code of Criminal Procedure, counted once); 20,952 raw candidates excluded.
 - **Techniques:** ref-resolve (deemed-reading quoted phrases proved absent from cited article); versions (Proves mismatches in deemed-reading (yomikae) substitution clauses)
@@ -328,7 +329,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Michal Sobczak (@MichalXSobczak)
 - **Jurisdiction / domain:** Poland – Polish statutes (1,176 acts)
 - **Corpus:** ISAP / ELI API of the Sejm, state of 2026-11-05; the README says it is not an official source. Size: 1,176 acts plus the Constitution; ~577k units; ~394k references; 585 dead references. Official source: yes (ISAP), as copied.
-- **Repository:** https://github.com/michalasobczak/nomystria-polskie-prawo-lean – licence none stated, created 2026-12-08, last commit 2026-12-10, 59 commits, 5 stars
+- **Repository:** https://github.com/michalasobczak/nomystria-polskie-prawo-lean – licence none stated, created 2026-12-08, last commit 2026-12-10, 82 commits, 5 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build in lean/ (README: checks 393,659 references at once). Status: no CI. Verdict: large (2,283 .lean files, ~80 MB); generated from Markdown by a script.
 - **Corpus and faults (as reported):** 576,885 units; 393,659 references checked; 585 faults proved in Lean; n/a confirmed genuine; 70 found by reading. Basis: README, state of 2026-11-05 (AI analysis counter as of 2026-12-09). Found by reading = 70 AI-flagged problems in 21 of 1,176 acts, no lawyer review; 12,868 doubtful dead refs not counted.
 - **Techniques:** ref-resolve (each cross-reference becomes theorem; 585 dead references listed); in-force (acts carry status; references to repealed targets reported); proved-vs-read (AI findings flagged unreviewed, kept apart from Lean results); llm-extraction (Claude analyses acts with quote checking against source)
@@ -346,7 +347,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** tomzorz (GitHub)
 - **Jurisdiction / domain:** Hungary – All Acts (törvények) in the Nemzeti Jogszabálytár
 - **Corpus:** njt.hu consolidated texts served on 2026-12-08. Size: 5,470 Acts (2,339 repealed); 907,510 top-level units; 487,233 subdivisions. Official source: yes (consolidated).
-- **Repository:** https://github.com/tomzorz/lean-hu-law – licence CC0-1.0, created 2026-12-09, last commit 2026-12-09, 4 commits, 0 stars
+- **Repository:** https://github.com/tomzorz/lean-hu-law – licence CC0-1.0, created 2026-12-09, last commit 2026-12-09, 4 commits, 2 stars
 - **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no. Build: Git LFS needed for results; see README. Status: no CI. Verdict: large (10,335 .lean files, ~145 MB).
 - **Corpus and faults (as reported):** 907,510 top-level units (§, cikk, annexes, headings) in 5,470 Acts; 318,663 references checked; 103,794 faults proved in Lean; n/a confirmed genuine; 415 found by reading. Basis: README, corpus fetched 2026-12-08. References checked = 215,653 proved + 103,010 reference faults; Found by reading = 191 + 224 confirmed readings; 102,330 proved faults screened as likely not slips.
 - **Techniques:** ref-resolve (Kernel proves references name provisions that exist); in-force (References checked to name provisions in force); proved-vs-read (Proved faults separated from model and blind reading layers); llm-extraction (Language-model reads of twelve Acts, checked by programs)
@@ -401,7 +402,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** 0hEve (GitHub; copyright line names Kevin G)
 - **Jurisdiction / domain:** Germany (federal) – All consolidated federal laws and regulations: sections, Artikel, Anlagen, their Absätze, Nummern and Buchstaben, and the citations between them
 - **Corpus:** gesetze-im-internet.de, fetched 9 Dec 2026; citations found by a text parser because the German XML does not tag references. Size: 6,153 instruments; 109,342 units; 688,035 citations; 96 check shards with 24,038 theorems; 185 .lean files. Official source: yes (gesetze-im-internet.de).
-- **Repository:** https://github.com/0hEve/lean-german-law – licence MIT, created 2026-12-09, last commit 2026-12-10, 82 commits, 0 stars
+- **Repository:** https://github.com/0hEve/lean-german-law – licence MIT, created 2026-12-09, last commit 2026-12-10, 82 commits, 2 stars
 - **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: tools/build-all.sh runs the check shards one by one with lake env lean (about 2.5 min on 18 cores per README); REPRODUCE.md. Status: no CI. Verdict: large (185 .lean files, ~70 MB); soundness lemma in DeLaw/Sound.lean, no sorry stated.
 - **Corpus and faults (as reported):** 109,342 units (§§, Artikel, Anlagen, Anhänge, Eingangsformeln) in 6,153 instruments; 452,305 references checked; 4,828 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README, data fetched 2026-12-09. Proved faults are on the parsed law; independent sample judged 64-87% real. Hand-read verdicts cover samples only.
 - **Techniques:** ref-resolve (Kernel proves parsed references point at missing targets); in-force (Kernel proves references to repealed provisions); numbering (Duplicate designations in one law proved); proved-vs-read (Proved faults separated from hand-read sample precision)
@@ -430,7 +431,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** swissspidy (GitHub)
 - **Jurisdiction / domain:** Switzerland (federal) – 2,128 active federal enactments in DE/FR/IT: references, trilingual structure parity, delegation (ingress) checks, scheduled-consolidation linter
 - **Corpus:** Fedlex Akoma Ntoso XML, snapshot 2026-12-08, plus upcoming consolidations. Size: 2,128 of 2,137 active acts; 52,023 valid references; 658 model-proved faults; 172 .lean files. Official source: yes (Fedlex).
-- **Repository:** https://github.com/swissspidy/lean-ch-law – licence Apache-2.0, created 2026-12-08, last commit 2026-12-10, 13 commits, 1 stars
+- **Repository:** https://github.com/swissspidy/lean-ch-law – licence Apache-2.0, created 2026-12-08, last commit 2026-12-10, 24 commits, 1 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build (README: 344 jobs, no sorry, no native_decide, standard axioms only). Status: CI: success (recent runs). Verdict: medium-large (172 .lean files); fault certificates include a mutation test suite.
 - **Corpus and faults (as reported):** 2,128 acts; n/a references checked; 658 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README, Fedlex snapshot 2026-12-08. 52,023 references proved valid (total checked not stated); 146 extracted and 50 mechanical findings not proved.
 - **Techniques:** ref-resolve (Ref.all_sound proves 52,023 cross-references point to existing articles); in-force (Inactive and not-yet-in-force targets modelled; refToInactive faults proved); multilingual (Three official language versions compared for structure and numbers); proved-vs-read (Evidence.check rejects heuristics; mismatches reported, not proved)
@@ -541,7 +542,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Dove Vanno I Nostri Soldi (dg996, Italian Builders)
 - **Jurisdiction / domain:** Italy – State and regional law, in force and historical, since 1861
 - **Corpus:** Official Italian legislation as of 8 Dec 2026 (state and regional). Size: README: 96.9% of Italian law analysed (95.4% of law in force). Official source: yes.
-- **Repository:** https://github.com/dg996/dvns-law – licence MIT (code); CC BY 4.0 (data), created 2026-12-09, last commit 2026-12-10, 22 commits, 41 stars
+- **Repository:** https://github.com/dg996/dvns-law – licence MIT (code); CC BY 4.0 (data), created 2026-12-09, last commit 2026-12-10, 25 commits, 70 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: GitHub Actions Lean workflow: success (last three runs). Verdict: reproducible; CI green.
 - **Corpus and faults (as reported):** n/a units; n/a references checked; 1,658 faults proved in Lean; 1,658 confirmed genuine; n/a found by reading. Basis: README, reference date 8 Dec 2026. 1,658 published faults, each with a Lean theorem and confirmed on the official text; the project calls this a minimum and estimates about 17,400 paragraphs in force with an error (range 9,000 to 32,900).
 - **Techniques:** ref-resolve (Lean theorem for each broken reference); in-force (targets checked for repeal; median 12.7 years broken); proved-vs-read (certain (checked on official text) vs probable faults)
@@ -555,7 +556,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Ruben de Groot
 - **Jurisdiction / domain:** Netherlands – All national regelingen in force on 9 Dec 2026, from the Grondwet to ministerial regulations and treaties
 - **Corpus:** wetten.overheid.nl open data (BWB), tagged cross-references. Size: 22,377 regelingen; 365,000 articles; 662,794 tagged references. Official source: yes (open data; README stresses it is not an official version).
-- **Repository:** https://github.com/degrootruben/lean-dutch-law – licence MIT, created 2026-12-10, last commit 2026-12-10, 8 commits, 7 stars
+- **Repository:** https://github.com/degrootruben/lean-dutch-law – licence MIT, created 2026-12-10, last commit 2026-12-10, 8 commits, 108 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: GitHub Actions Lean workflow: success; full build manual only. Verdict: reproducible; CI green; large (about 110 MB of Lean).
 - **Corpus and faults (as reported):** 22,377 regelingen in force; 581,242 references checked; 1,079 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README (generated from results/counts.json), 9 Dec 2026. Lean checked 217,351 references within a regeling and 363,891 to another one; 1,079 point at nothing (31 internal, 1,048 external).
 - **Techniques:** ref-resolve (kernel proves exact list of dangling tagged references); source-fidelity (only officially tagged links used; counts generated from data)
@@ -612,7 +613,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Richardson Dackam
 - **Jurisdiction / domain:** Alberta (Canada) – All consolidated Acts and regulations
 - **Corpus:** Alberta King's Printer consolidated HTML (no tagged references; extracted by documented patterns). Size: 1,355 instruments (438 Acts, 917 regulations); 48,716 sections; 291,024 subdivisions. Official source: yes (consolidated HTML).
-- **Repository:** https://github.com/richardsondx/lean-alberta-law – licence MIT, created 2026-12-09, last commit 2026-12-09, 6 commits, 4 stars
+- **Repository:** https://github.com/richardsondx/lean-alberta-law – licence MIT, created 2026-12-09, last commit 2026-12-10, 7 commits, 6 stars
 - **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: see README. Status: GitHub Actions lean workflow: success. Verdict: reproducible; CI green.
 - **Corpus and faults (as reported):** 1,355 Acts and regulations; n/a references checked; 4,523 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README, Dec 2026. 2,150 internal references point nowhere and 2,373 external references do not resolve, proved exact for the extracted data; extraction is pattern-based, so some are artefacts.
 - **Techniques:** ref-resolve (internal and external references checked by the kernel); proved-vs-read (separates proof over extracted data from extraction accuracy)
@@ -627,7 +628,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Richardson Dackam
 - **Jurisdiction / domain:** British Columbia (Canada) – All statutes and regulations in BC Laws
 - **Corpus:** BC Laws CiviX XML (tags instrument links and defined-term uses; internal section references extracted). Size: 3,463 instruments (890 Acts, 2,573 regulations); 368,253 subdivisions. Official source: yes.
-- **Repository:** https://github.com/richardsondx/lean-british-columbia-law – licence MIT, created 2026-12-09, last commit 2026-12-09, 2 commits, 0 stars
+- **Repository:** https://github.com/richardsondx/lean-british-columbia-law – licence MIT, created 2026-12-09, last commit 2026-12-10, 3 commits, 1 stars
 - **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: see README. Status: no CI runs yet. Verdict: reproducible in principle.
 - **Techniques:** ref-resolve (tagged links and defined terms checked by the kernel); proved-vs-read (tagged layer proved; extracted layer sampled for accuracy)
 - **Approach (A, L1):** Tagged reference classes form the kernel-proved layer; extracted internal references (59,525) are checked separately with a sampled accuracy check of 120.
@@ -652,7 +653,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** UALNT (GitHub)
 - **Jurisdiction / domain:** Denmark – Danish statutes and executive orders, plus consolidated EU regulations, directives and treaties
 - **Corpus:** Retsinformation.dk LexDania XML and pre-2007 HTML; EU Publications Office Cellar (ELI XHTML). Size: 13,020 instruments in the full audit (10,146 Danish, 2,874 EU); 479,218 cross-references. Official source: yes.
-- **Repository:** https://github.com/UALNT/lean-danish-law – licence none stated (no LICENSE file), created 2026-12-09, last commit 2026-12-10, 16 commits, 0 stars
+- **Repository:** https://github.com/UALNT/lean-danish-law – licence none stated (no LICENSE file), created 2026-12-09, last commit 2026-12-10, 24 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: GitHub Actions CI: success (last three runs). Verdict: CI green; no licence.
 - **Corpus and faults (as reported):** 13,020 instruments (10,146 Danish, 2,874 EU); 479,218 references checked; n/a faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README (reports/audit_full_corpus.md). 417,582 references verified valid by the compiled Lean program (not kernel proofs); 2,414 Danish-to-EU links.
 - **Techniques:** ref-resolve (references checked by a compiled Lean IO engine); source-fidelity (SHA-256 anchors to official text in rule files); calc-properties (small pure-kernel rule layer with theorems)
@@ -716,7 +717,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** aperswal (GitHub)
 - **Jurisdiction / domain:** International (UN Treaty Series) – Treaties registered with the UN Secretariat (UNTS volumes)
 - **Corpus:** Text of UNTS volumes taken from the UN PDFs with pdftotext; articles, subdivisions and internal article references. Size: 16,206 treaties from 3,224 volumes; 177,795 sections; 92,126 citations, of which 37,342 internal references checked (8,171 treaties complete, 8,035 partial). Official source: yes (UN Treaty Series PDFs).
-- **Repository:** https://github.com/aperswal/lean-treaty-law – licence Apache-2.0, created 2026-12-10, last commit 2026-12-10, 4 commits, None stars
+- **Repository:** https://github.com/aperswal/lean-treaty-law – licence Apache-2.0, created 2026-12-10, last commit 2026-12-10, 4 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: uv sync; make generate; make lean (needs local UNTS text files; optional Cloudflare run). Status: no CI runs on GitHub. Verdict: small repo (4 commits); data must be fetched and converted by the user.
 - **Corpus and faults (as reported):** 16,206 treaties; 37,342 references checked; 8 faults proved in Lean; 8 confirmed genuine; n/a found by reading. Basis: README and results/counts.json (10 Dec 2026). 8 references proved to point at nothing (2 missing sections, 6 missing subdivisions); the README calls them confirmed errors. 45,074 citations are not checked.
 - **Techniques:** ref-resolve (Kernel proves internal treaty article references that point at nothing)
@@ -730,7 +731,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** luis (@microchipgnu)
 - **Jurisdiction / domain:** Portugal – Constitution, Civil, Penal, Labour, Civil and Criminal Procedure codes, three tax codes
 - **Corpus:** Consolidated text from the Diário da República Eletrónico (no legal value, per README). Size: 9 instruments, 28,467 provisions, 12,812 references extracted (9,415 resolved). Official source: yes (DRE consolidated text).
-- **Repository:** https://github.com/microchipgnu/portugalean – licence None, created 2026-12-10, last commit 2026-12-10, 5 commits, None stars
+- **Repository:** https://github.com/microchipgnu/portugalean – licence None, created 2026-12-10, last commit 2026-12-10, 5 commits, 8 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: make test; make check (about 15 s); make all fetches from DRE. Status: GitHub Actions ci: success. Verdict: small and reproducible (stdlib Python, pinned toolchain); no LICENSE file.
 - **Corpus and faults (as reported):** 28,467 provisions; n/a references checked; 32 faults proved in Lean; 22 confirmed genuine; n/a found by reading. Basis: README, snapshot 10 Dec 2026. 32 defect candidates; 22 verified as structural defects against the published acts, 10 left for legal review. Mostly stale cross-references.
 - **Techniques:** ref-resolve (References to missing provisions proved against the dataset); in-force (References to repealed provisions flagged and proved); proved-vs-read (Candidates split into verified defects and those left for review)
@@ -744,7 +745,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Suyash Verma (@suyashverma)
 - **Jurisdiction / domain:** India (Union) – Constitution of India (text as on 10 Sep 2026, up to the 106th Amendment)
 - **Corpus:** Official English text as on 10 Sep 2026; PDF quote audit per rule. Size: 506 articles, 3,135 Lean nodes, 1,759 typed rules, 276 theorems; 96 Lean files. Official source: yes (official PDF).
-- **Repository:** https://github.com/advocu/lean-indian-constitution – licence MIT, created 2026-12-09, last commit 2026-12-10, 95 commits, None stars
+- **Repository:** https://github.com/advocu/lean-indian-constitution – licence MIT, created 2026-12-09, last commit 2026-12-10, 95 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.33.0; Mathlib: no. Build: lake build. Status: no CI runs on GitHub. Verdict: careful about claims: tiers findings, archives refuted candidates, runs mutation tests on its checker.
 - **Corpus and faults (as reported):** 506 articles; n/a references checked; 16 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README (10 Dec 2026). 16 reference-graph faults stated as Lean theorems over the encoded data; of 50 catalogued findings only one is graded as proved in Lean, 13 withdrawn.
 - **Techniques:** source-fidelity (1,759 rule quotes matched against the official PDF); ref-resolve (Reference-graph faults stated as Lean theorems); proved-vs-read (Findings graded in tiers; one graded proved, 13 withdrawn)
@@ -758,7 +759,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Pál Szilágyi (@szilagyipal)
 - **Jurisdiction / domain:** Hungary – All Acts and the Fundamental Law
 - **Corpus:** Lexifina hungary-law snapshot (b98b5f0) of the National Legislation Database; text itself not copied because of its terms of use. Size: 2,048 Acts, 433,450 provisions, 247,186 references kept. Official source: indirect (NJT via a Lexifina snapshot).
-- **Repository:** https://github.com/szilagyipal/lean-hungarian-law – licence MIT, created 2026-12-10, last commit 2026-12-10, 1 commits, None stars
+- **Repository:** https://github.com/szilagyipal/lean-hungarian-law – licence MIT, created 2026-12-10, last commit 2026-12-10, 1 commits, 2 stars
 - **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: lake build. Status: no CI runs on GitHub. Verdict: structure only, said plainly; adapts lean-canadian-law and follows the Legalese encoding guide.
 - **Corpus and faults (as reported):** 2,048 Acts; 245,266 references checked; n/a faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README (10 Dec 2026). Of the references checked, 23,459 name a provision not in that Act, 6,340 name an Act not in the snapshot and 11,859 land on vacant or repealed provisions; the README does not call these defects.
 - **Techniques:** ref-resolve (Per-Act theorem states unresolved references exactly); in-force (Vacant and repeal-placeholder targets counted separately)
@@ -772,7 +773,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Gustav Fredrikson (@GustavFredr)
 - **Jurisdiction / domain:** European Union – Treaties, Charter, regulations, directives, decisions, agreements
 - **Corpus:** Lexifina european-union-law snapshot (cee7ccdd5d) of EUR-Lex, retrieved 3 Nov 2026. Size: 47,957 acts (44,633 in force); 1,511 Lean files, 139 MB. Official source: indirect (EUR-Lex via a Lexifina snapshot).
-- **Repository:** https://github.com/GustavFredrikson/lean-eu-law – licence CC0-1.0, created 2026-12-10, last commit 2026-12-10, 12 commits, None stars
+- **Repository:** https://github.com/GustavFredrikson/lean-eu-law – licence CC0-1.0, created 2026-12-10, last commit 2026-12-10, 12 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no. Build: lake build. Status: GitHub Actions CI: success; web explorer deployed. Verdict: release v1; same author as the Swedish entry; no lawyer review.
 - **Corpus and faults (as reported):** 47,957 acts; n/a references checked; 18,452 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README, release v1 (10 Dec 2026). 18,452 references to repealed acts proved; 11,444 of them are covered by a redirect clause, 7,008 are not. Also 76 delegated or implementing acts whose parent act was repealed.
 - **Techniques:** ref-resolve (265,962 cross-references proved valid in the kernel); in-force (References to repealed acts split by redirect clause)
@@ -785,7 +786,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** johnb8005 (GitHub)
 - **Jurisdiction / domain:** Switzerland – Classified Compilation (SR/RS) in force, incl. treaties published in it
 - **Corpus:** Fedlex, every instrument in force in DE/FR/IT. Size: 174,008 article citations and 444,284 links checked; 165 Lean files, 51 MB. Official source: yes (Fedlex).
-- **Repository:** https://github.com/johnb8005/lean-swiss-law – licence MIT, created 2026-12-10, last commit 2026-12-10, 7 commits, None stars
+- **Repository:** https://github.com/johnb8005/lean-swiss-law – licence MIT, created 2026-12-10, last commit 2026-12-10, 7 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: lake build. Status: GitHub Actions Verify and publish: success. Verdict: adapts lean-canadian-law (no code copied); explains which counts are not errors.
 - **Corpus and faults (as reported):** 444,284 links; 174,008 references checked; 3,831 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README results table (10 Dec 2026). 39 dead links plus 3,792 citations of a missing article, in three languages; 2,983 of the latter are in international law and mostly not errors. One case checked by hand (a lower-case l for 1).
 - **Techniques:** ref-resolve (Citations of missing articles proved per language); multilingual (Same checks run on German, French and Italian texts)
@@ -798,7 +799,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** OdeenChang (GitHub)
 - **Jurisdiction / domain:** United Kingdom – Acts and statutory instruments (legislation.gov.uk CLML XML)
 - **Corpus:** CLML XML from a Hugging Face copy of legislation.gov.uk. Size: 159,689 instruments, 1,327,418 sections, 26,625 citations extracted; 395 Lean files, 71 MB. Official source: indirect (legislation.gov.uk via Hugging Face).
-- **Repository:** https://github.com/OdeenChang/uk-law-lean – licence MIT, created 2026-12-10, last commit 2026-12-10, 3 commits, None stars
+- **Repository:** https://github.com/OdeenChang/uk-law-lean – licence MIT, created 2026-12-10, last commit 2026-12-10, 3 commits, 0 stars
 - **Replication:** Lean not pinned at the root (badge says 4.14.0); Mathlib: no. Build: lake build in lean/. Status: GitHub Actions Verify UK Law Lean Proofs: success. Verdict: one author published the same pipeline for Canada, Germany, Japan, China and the UK on one day.
 - **Corpus and faults (as reported):** 159,689 instruments; n/a references checked; 8,812 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README (10 Dec 2026). 8,812 proved, of which 6,280 broken XML links and 1,547 duplicated words; 779 dangling section citations and 205 mutual citation cycles.
 - **Techniques:** ref-resolve (Dangling section citations proved by decide); in-force (Citations of repealed Acts flagged as zombie citations)
@@ -815,7 +816,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** maria-rcks (GitHub)
 - **Jurisdiction / domain:** Chile – Constitution of 1980 and every reform to 2026
 - **Corpus:** Constitutional text and its reforms, replayed byte for byte. Size: 1,009 edits replayed; 361 statements checked; 49 Lean files. Official source: not stated in the excerpt read.
-- **Repository:** https://github.com/maria-rcks/chiLEAN – licence Apache-2.0, created 2026-12-10, last commit 2026-12-10, 3 commits, None stars
+- **Repository:** https://github.com/maria-rcks/chiLEAN – licence Apache-2.0, created 2026-12-10, last commit 2026-12-10, 3 commits, 4 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build. Status: no CI runs on GitHub. Verdict: small; Leanvidhan-style replay of amendments; separates proved from read contradictions.
 - **Corpus and faults (as reported):** 1,009 edits replayed; n/a references checked; 2 faults proved in Lean; n/a confirmed genuine; 13 found by reading. Basis: README (10 Dec 2026). 15 contradictions: 2 marked Lean (the kernel proves both quotes are in the 2026 text), 13 found by reading.
 - **Techniques:** versions (Every reform since 1980 replayed byte for byte); proved-vs-read (Contradictions marked Lean or Read); conflicts (Lists rules in force that cannot both be followed)
@@ -828,7 +829,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** lucasputer (GitHub)
 - **Jurisdiction / domain:** Argentina – Six national laws audited; all InfoLEG versions as a corpus
 - **Corpus:** InfoLEG original and updated texts with provenance; SQLite release of 199,187 versions. Size: 3,928 articles and provisions audited; 80 Lean files. Official source: yes (InfoLEG).
-- **Repository:** https://github.com/lucasputer/derecho-argentino-en-lean – licence None, created 2026-12-10, last commit 2026-12-10, 24 commits, None stars
+- **Repository:** https://github.com/lucasputer/derecho-argentino-en-lean – licence None, created 2026-12-10, last commit 2026-12-10, 24 commits, 2 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0 (release of 9 Dec used 4.16.0); Mathlib: no. Build: Python tools plus lake build; data from a release. Status: no CI runs on GitHub. Verdict: careful provenance; no LICENSE file.
 - **Corpus and faults (as reported):** 3,928 articles; n/a references checked; n/a faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README (10 Dec 2026). Nine findings in six laws; the README does not say which are proved in Lean.
 - **Techniques:** ref-resolve (References followed to the cited article or norm); versions (Original and updated InfoLEG versions kept with provenance); in-force (Five references to repealed articles found)
@@ -841,12 +842,26 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Łukasz Szoszkiewicz (lszoszk)
 - **Jurisdiction / domain:** International (UN human rights treaty) – International Covenant on Civil and Political Rights: structure, limitation clauses, derogations under article 4
 - **Corpus:** Certified true copy of the Covenant (base text) with the A/RES/2200(XXI) print as a variant layer; English, French, Russian, Spanish and Chinese authentic texts; UNTC derogation entries since 1976 and depositary notifications 2015–2026. Size: 53 articles, 134 paragraphs, 40 sub-paragraphs; 1,612 derogation notices; 92 theorems in 26 Lean files. Official source: yes (UN certified true copy, UNTC, depositary notifications).
-- **Repository:** https://github.com/lszoszk/iccpr-lean – licence Apache-2.0, created 2026-12-10, last commit 2026-12-10, 1 commits, None stars
+- **Repository:** https://github.com/lszoszk/iccpr-lean – licence Apache-2.0, created 2026-12-10, last commit 2026-12-10, 1 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: lake build; python3 tools/verify_all.py --without-gate. Status: GitHub Actions Verify Lean 4 Proofs & Provenance: success. Verdict: v0.1.0; 16 negative-control mutation fixtures and SHA-256 pinning of 35 data files.
 - **Corpus and faults (as reported):** 53 articles; 41 references checked; 0 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README v0.1.0 (10 Dec 2026). All 41 internal references resolve. The derogation register flags 15 notices naming a non-derogable provision; a blind second reading found a derogation in 2 (article 18). 19 date mismatches between depositary sources are logged.
 - **Techniques:** ref-resolve (All 41 internal Covenant references proved to resolve); multilingual (Structure of five authentic texts compared marker by marker); source-fidelity (Certified true copy as base text; print variants logged); proved-vs-read (Notices naming article 4(2) are flags for reading, not findings)
 - **Approach (A, L1):** One treaty as a tree: Lean proves all 41 internal cross-references resolve, that the hand-typed list of non-derogable provisions matches article 4(2), and that the five authentic texts share one structure (Chinese article 25 has one extra marker). A register of 1,612 derogation notices is checked for real provisions and dates and for agreement between the two depositary sources. It does not decide whether a derogation was lawful; notices naming article 4(2) provisions are flags for reading.
 - Source: [Interactive explorer](https://lszoszk.github.io/iccpr-lean/)
+- First seen 2026-12-10, last checked 2026-12-10.
+
+<a id="ontario-lean-on-law"></a>
+### lean-on-law: AI-run citation audit of Ontario law with a Lean 4 re-check
+
+- **Who:** jaxson (GitHub)
+- **Jurisdiction / domain:** Ontario (Canada) – Consolidated statutes (English and French) and regulations
+- **Corpus:** e-Laws API, every current statute and regulation. Size: 2,376 texts, 33,939 citations (5,419 citing pairs); 5,812 Lean files, 31 MB. Official source: yes (Ontario e-Laws).
+- **Repository:** https://github.com/jaxson/lean-on-law – licence MIT, created 2026-12-09, last commit 2026-12-09, 16 commits, None stars
+- **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no. Build: lake build after the Python fetch and parse tools. Status: no CI runs on GitHub. Verdict: says plainly it is a citation audit, not a formalisation; version 2 corrected an example after outside criticism.
+- **Corpus and faults (as reported):** 2,376 texts; 33,939 references checked; n/a faults proved in Lean; 386 confirmed genuine; 386 found by reading. Basis: README, version 2 (9 Dec 2026). 1,390 citations flagged by script; 412 passed two AI readers; 386 held after a third AI check against the raw text (5 refuted, 21 undecided). Lean re-checks lookups; no person has reviewed the findings.
+- **Techniques:** llm-extraction (Two AI readers triage flagged citations, a third checks raw text); ref-resolve (Lean re-checks each citation lookup); in-force (Citations to repealed or missing provisions kept as faults); proved-vs-read (Critique file says which criticisms of copied projects apply)
+- **Approach (A, L1):** A script flags suspect citations, two independent AI readings triage them, and a third AI check against the raw e-Laws text keeps the survivors; Lean re-checks each lookup. A critique file lists which criticisms of the projects it copies also apply to it. Separate from the richardsondx Ontario entry.
+- Source: [Found via the Legalese list (legal-formalization-resources)](https://github.com/legalese/legal-formalization-resources)
 - First seen 2026-12-10, last checked 2026-12-10.
 
 ## A+B. Reference layer plus some executable rules
@@ -857,7 +872,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** YinkaiYu (GitHub)
 - **Jurisdiction / domain:** People's Republic of China – Labour Contract Law, Individual Income Tax Law, Civil Code (succession), related regulations and judicial interpretations
 - **Corpus:** National laws and regulations database text, SHA-256 fingerprinted. Size: pilot: 6 texts, 284 articles, 90 internal cross-references; later 6 + 26 judicial interpretations. Official source: yes.
-- **Repository:** https://github.com/YinkaiYu/lean-cn-law – licence Apache-2.0, created 2026-12-08, last commit 2026-12-10, 74 commits, 18 stars
+- **Repository:** https://github.com/YinkaiYu/lean-cn-law – licence Apache-2.0, created 2026-12-08, last commit 2026-12-10, 275 commits, 38 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: CI 'Verify Lean 4 Formalization & Corpus Sync': success. Verdict: reproducible, small.
 - **Corpus and faults (as reported):** 284 articles; 90 references checked; n/a faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README, pilot phase v0.1 (6 texts). 90 internal references all proved valid; 11 key findings (5 drafting, 3 gaps, 3 deliberate) not split into proved/read; later interpretations uncounted.
 - **Techniques:** ref-resolve (90 internal cross-references proved valid); numbering (Kernel proves 284 articles numbered consecutively); source-fidelity (Verbatim corpus locked by SHA-256 fingerprints); calc-properties (Typed threshold rules expose cliffs such as one yuan more salary); open-texture (Reserved zones for terms like serious circumstances left undecided)
@@ -914,7 +929,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** meetr1912 (GitHub)
 - **Jurisdiction / domain:** Halifax, Nova Scotia, Canada (municipal) – By-law catalogue, Noise N-200, Residential M-200, Animal A-700, winter parking order, HRM Charter voting rules, plus open data on collisions and transit
 - **Corpus:** halifax.ca catalogue and PDFs (frozen 2026-12-08), NS legislature HTML, city open data. Size: 334 catalogue entries; 17 .lean files (~123 KB); 48,638 collision rows summarised. Official source: partly (official municipal and provincial publications).
-- **Repository:** https://github.com/meetr1912/lean-halifax-law – licence MIT, created 2026-12-09, last commit 2026-12-10, 65 commits, 0 stars
+- **Repository:** https://github.com/meetr1912/lean-halifax-law – licence MIT, created 2026-12-09, last commit 2026-12-10, 94 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.33.1; Mathlib: no. Build: lake build; python tools/catalogue.py --check. Status: CI 'Verify': latest runs success. Verdict: reproducible; small Lean core; large Python and data side.
 - **Corpus and faults (as reported):** 334 catalogue entries; n/a references checked; n/a faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README, snapshot of 2026-12-08. No corpus-wide counts; kernel-proved findings are individual (12 number collisions, doubled s. 79A).
 - **Techniques:** ref-resolve (Kernel checks that references in a frozen snapshot resolve); numbering (Duplicate by-law numbers and Charter's repeated section 79A proved); calc-properties (Exact boundary theorems for temperatures, leash and length limits); procedure (Council voting denominators and winter parking date window proved)
@@ -927,7 +942,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** pragyaangaur (GitHub)
 - **Jurisdiction / domain:** India – Criminal code (358 sections, 1,421 provisions, 433 punishment rules, 94 defined terms)
 - **Corpus:** Working text from Indian Kanoon, checked word by word against the Gazette of India (99.54%) and India Code (99.94%); three source errors patched to the Gazette wording. Size: 8 .lean files (~874 KB); 2,278 theorems; 9 drafting defects reported. Official source: checked against the Gazette and India Code (working text from Indian Kanoon).
-- **Repository:** https://github.com/pragyaangaur/BNS-Lean-Check – licence MIT, created 2026-12-08, last commit 2026-12-08, 26 commits, 0 stars
+- **Repository:** https://github.com/pragyaangaur/BNS-Lean-Check – licence MIT, created 2026-12-08, last commit 2026-12-10, 28 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no. Build: lake build in lean/; scripts/check_axioms.py. Status: no CI. Verdict: generated Lean from Python scripts; axiom check script; Zenodo report.
 - **Corpus and faults (as reported):** 358 sections; n/a references checked; 6 faults proved in Lean; n/a confirmed genuine; 3 found by reading. Basis: README results and findings. 9 drafting defects: findings 1-6 from machine checks, 7-9 from reading; 260 cross-reference theorems, reference total not stated.
 - **Techniques:** ref-resolve (260 theorems check every internal reference target exists); numbering (Labels and section sequence 1 to 358 proved); source-fidelity (Text compared word by word with Gazette and India Code); calc-properties (Generated minimum-not-above-maximum theorems for punishment clauses); proved-vs-read (Findings 1-6 machine-checked, 7-9 from reading)
@@ -941,7 +956,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** CoyStan (GitHub)
 - **Jurisdiction / domain:** Mexico (federal and 125 state codes) – 587 texts: federal laws, codes, regulations and state codes; Constitution and Ley de Amparo audits; legislative bill linter; a few statutory rule modules (workweek reform, CFF fines, SCJN jurisprudence)
 - **Corpus:** DOF and SCJN compilations; per-fraction repeal checking; Constitution (136 articles) logical audit. Size: 587 texts; 208,151 articles; 50,141 citations checked; 601 .lean files. Official source: yes (DOF / SCJN compilations).
-- **Repository:** https://github.com/CoyStan/lean-mexican-law – licence None, created 2026-12-09, last commit 2026-12-10, 14 commits, 16 stars
+- **Repository:** https://github.com/CoyStan/lean-mexican-law – licence None, created 2026-12-09, last commit 2026-12-10, 20 commits, 40 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build (README: core Lean only, no Mathlib). Status: no Lean CI (only GitHub Pages deployment runs). Verdict: large (601 .lean files, ~42 MB); README states zero sorry and zero native_decide.
 - **Corpus and faults (as reported):** 208,151 articles; 50,141 references checked; 1,159 faults proved in Lean; 127 confirmed genuine; n/a found by reading. Basis: README, sections 1 and 3. Proved = 442 unresolved + 561 repealed-target citations + 40 repealed and 71 missing fracciones (from 9,022 fraction-level checks) + 45 duplicate article numbers, each list kernel-checked. Confirmed = 125 of these checked against official gazettes + 2 CFF Art. 82 orphan sanctions proved in MxLaw.CffArt81_82. References checked = 50,141 article citations; the 9,022 fraction checks are not added.
 - **Techniques:** ref-resolve (Structure and citation index over 587 laws, kernel-checked); in-force (Per-fraction repeal check over 9,022 fraction citations); calc-properties (Standalone modules prove universally quantified theorems, e.g. workweek transition)
@@ -957,7 +972,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** GustavFredrikson (GitHub)
 - **Jurisdiction / domain:** Sweden – All SFS acts: structure, cross-references, statutory definitions, temporal lifespans; constitutional and legal-basis (bemyndigande) audits of ordinances; one rules-as-code pilot (Semesterlagen)
 - **Corpus:** Svensk författningssamling, text in force on 28 Oct 2026; Riksdagen open data for time limits. Size: 11,437 acts (4,732 in force); 85,002 sound references and 919 proved faults; 2,296 definitions; 413 .lean files. Official source: yes (SFS).
-- **Repository:** https://github.com/GustavFredrikson/lean-swedish-law – licence CC0-1.0, created 2026-12-08, last commit 2026-12-09, 12 commits, 1 stars
+- **Repository:** https://github.com/GustavFredrikson/lean-swedish-law – licence CC0-1.0, created 2026-12-08, last commit 2026-12-10, 20 commits, 1 stars
 - **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no. Build: lake build (README: core library only, no sorry, no native_decide); REPRODUCE.md. Status: CI: success (recent runs). Verdict: large (413 .lean files, ~33 MB); pilot release, no lawyer review stated.
 - **Corpus and faults (as reported):** 11,437 acts; 85,921 references checked; 919 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README (pilot release 8 December 2026). References checked = 85,002 proved sound + 919 proved faults. Unproved candidates are kept separate and not counted; no language model used.
 - **Techniques:** ref-resolve (references to paragraphs checked; kernel proves each fault); in-force (proved references to repealed or expired law in force acts); calc-properties (holiday act entitlement and rounding properties proved); proved-vs-read (proved faults, unproved candidates and hand-checked samples separated)
@@ -1013,7 +1028,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** mfurkanakinci (GitHub)
 - **Jurisdiction / domain:** Turkey – Constitution, laws, decree-laws, regulations; holidays, civil and administrative deadlines, labour, criminal, tax, inheritance rules; KVKK and Competition Authority decisions
 - **Corpus:** mevzuat.gov.tr texts; 949 primary instruments and 9,451 secondary regulations. Size: 35,025 articles, 37,986 checked citations; 38 .lean files, 7.5 MB; 176 theorem declarations per README. Official source: yes (mevzuat.gov.tr).
-- **Repository:** https://github.com/mfurkanakinci/lean-turkish-law – licence MIT, created 2026-12-09, last commit 2026-12-10, 7 commits, 0 stars
+- **Repository:** https://github.com/mfurkanakinci/lean-turkish-law – licence MIT, created 2026-12-09, last commit 2026-12-10, 10 commits, 1 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build in lean/ (117 jobs per README); REPRODUCE.md; golden vectors checked against a TypeScript implementation. Status: no CI. Verdict: reproducible on paper; 4 commits; README separates structure, bounded rules and out-of-scope interpretation.
 - **Corpus and faults (as reported):** 35,025 articles; 37,986 references checked; n/a faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README and results/summary.json. No proved/read fault split stated; summary.json lists 1,246 core broken anomalies, not labelled proved.
 - **Techniques:** ref-resolve (Citation graph with exact fault-list equality theorems); in-force (Stale-reference and repeal-impact analysis, annulment evaluator); versions (Time-of-offence applicability for juvenile reductions under amendments); calc-properties (Calculator theorems for tax brackets, intestate shares, leave); differential (Golden vectors run by the lake exe golden command); procedure (Procedural deadline engines with judicial recess and holidays)
@@ -1057,7 +1072,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Kuberwastaken (GitHub)
 - **Jurisdiction / domain:** India (Union) – Constitution and its amendment history; amendment bills; central Acts as a reference layer
 - **Corpus:** 1949 text rebuilt from four witnesses (transcription of the calligraphed original, Gazette of 26 Nov 1949, two early Government prints); 710 amendment edits; current Government edition; 861 central Acts from an open corpus that stops at 2023 (per README). Size: 507 provisions replayed, 710 edits, 2,623 rules from 472 provisions in force; about 180 Lean files (per README and API). Official source: yes (Gazette, Government editions, Acts), plus an open corpus for central Acts.
-- **Repository:** https://github.com/Kuberwastaken/leanvidhan – licence Apache-2.0, created 2026-12-08, last commit 2026-12-10, 112 commits, 4 stars
+- **Repository:** https://github.com/Kuberwastaken/leanvidhan – licence Apache-2.0, created 2026-12-08, last commit 2026-12-10, 132 commits, 164 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build; tools/audit.sh checks for sorry, native_decide and non-standard axioms. Status: GitHub Actions build: success (observed via API, not built locally). Verdict: README states 405 theorems, 0 sorry, standard axioms only; mutation test: 2,955 of 2,974 deliberately broken edits rejected, the 19 accepted all in deleted articles; a JavaScript twin is checked against Lean.
 - **Corpus and faults (as reported):** 507 provisions; n/a references checked; 16 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README. The official 2026 edition differs from the replayed text in 23 articles; 16 are proved in Findings.lean with both quotations checked against the PDF page. Separately the README reports 2,328 places where Indian law is out of date or broken, without saying how many are proved.
 - **Techniques:** versions (Replays all 710 amendment edits from 1949 to the 2026 edition); source-fidelity (Every article equals the official edition; quotations checked against PDF); ref-resolve (Bill lint shows what an amendment leaves dangling); in-force (Cite any article on any date; sunset clauses proved by date); differential (JavaScript twin must give Lean's answer on every bill); llm-extraction (170 edits and 2,623 rules read by a model, then checked)
@@ -1101,7 +1116,10 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Techniques:** ref-resolve (Drafting-fault search includes dead references in tax laws); calc-properties (Executable models of 202 countries' tax systems with proofs over inputs); differential (Official tax calculators run against the models; mistakes found)
 - **Approach (B, L3):** Executable tax models with a composer that chains entities, payments and years across countries; search for loopholes, drafting faults and mistakes in official tax calculators.
 - Source: [README](https://github.com/lexifina/lean-tax-models)
-- First seen 2026-12-09, last checked 2026-12-09.
+- Source: [Drafting faults in tax law (findings repo)](https://github.com/lexifina/tax-code-search)
+- Source: [Official tax calculators checked against the Lean tax models](https://github.com/lexifina/tax-calculator-search)
+- Source: [Test cases for tax calculators](https://github.com/lexifina/tax-calculator-benchmarks)
+- First seen 2026-12-09, last checked 2026-12-10.
 
 <a id="china-law-lean-atlas"></a>
 ### China law Lean atlas (3D graph + condition compatibility)
@@ -1122,7 +1140,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Thoriq Akbar (@isninkhamiss)
 - **Jurisdiction / domain:** Indonesia – Indexed legislation; executable income-tax rules (PPh), labour law next
 - **Corpus:** Official promulgated sources (enactment PDFs, JDIH), pinned and versioned. Size: 23 .lean files; tax rules for 2022. Official source: yes, with notes on drift in editorial consolidations.
-- **Repository:** https://github.com/thoriqakbar0/hukum-id-lean – licence MIT, created 2026-12-09, last commit 2026-12-09, 26 commits, 9 stars
+- **Repository:** https://github.com/thoriqakbar0/hukum-id-lean – licence MIT, created 2026-12-09, last commit 2026-12-10, 28 commits, 9 stars
 - **Replication:** Lean leanprover/lean4:v4.19.0; Mathlib: no. Build: lake exe pph17 / pphbalance / kup3 ... ; scripts/check_corpus.py rejects sorry, admit, axiom, native_decide. Status: CI 'Lean checks': success. Verdict: reproducible, small.
 - **Techniques:** source-fidelity (official sources pinned with SHA-256 digests); versions (overlapping statute versions resolve to noMatch, one or ambiguous); three-valued (explicit Unknown/Abstention when facts, scope or readings missing)
 - **Approach (B, L3):** Bounded, deterministic rules anchored to promulgated sources, tested on boundary cases, returning explicit Unknown when facts, scope or readings are missing. Cites Bommarito's levels; also holds .l4 files (L4 legal DSL).
@@ -1174,7 +1192,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** devitltduk (GitHub)
 - **Jurisdiction / domain:** United Kingdom (England, Scotland, Wales, NI) – Income tax, NICs, Universal Credit, Child Benefit, CGT, stamp duties, council tax, student loans and about 70 programmes in total
 - **Corpus:** Statutory rules and 2026-27 parameters, checked against PolicyEngine UK. Size: 45 .lean files (~617 KB); 90 programme rows, 70 done; 47 sets of differences from PolicyEngine classified. Official source: yes (legislation sections cited, parameters hand-entered).
-- **Repository:** https://github.com/devitltduk/uk-tax-lean – licence None, created 2026-11-27, last commit 2026-11-28, 125 commits, 0 stars
+- **Repository:** https://github.com/devitltduk/uk-tax-lean – licence None, created 2026-11-27, last commit 2026-11-28, 125 commits, 1 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build (targets UkTax, uktax); Python harness compares to PolicyEngine. Status: CI 'CI': latest runs success. Verdict: reproducible by CI; sizeable; no licence file.
 - **Techniques:** calc-properties (Income tax monotone and cliff map proved for any rates and thresholds); differential (Golden cases and CI harness comparing with PolicyEngine UK)
 - **Approach (B, L3):** Executable tax and benefit calculators in exact pence with proofs of properties (monotone income tax, optimal allowance placement, cliff map) stated for any rates meeting conditions, plus golden cases and a differential harness against PolicyEngine. Strong on L3; no judgment layer.
@@ -1305,7 +1323,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** lulgabc (GitHub)
 - **Jurisdiction / domain:** France – 77 French codes (whole-corpus static analysis); Code du travail entitlement rules (formal layer)
 - **Corpus:** DILA LEGI open data, snapshot 8 Nov 2026. Size: 77 texts; 165,470 active articles. Official source: yes.
-- **Repository:** https://github.com/lulgabc/codes-fr – licence MIT, created 2026-12-09, last commit 2026-12-09, 7 commits, 0 stars
+- **Repository:** https://github.com/lulgabc/codes-fr – licence MIT, created 2026-12-09, last commit 2026-12-10, 13 commits, 0 stars
 - **Replication:** Lean not stated; Mathlib: no. Build: see README. Status: GitHub Actions verification: latest run failed, two earlier succeeded. Verdict: mixed; most work outside Lean.
 - **Techniques:** differential (15,000-vector diff against Prolog and Publicodes); defeasibility (default logic in Lean entitlement rules); calc-properties (14 Lean theorems on entitlement rules)
 - **Approach (B, L3):** Whole-corpus reference analysis in Soufflé Datalog (45,013 dangling references reported, outside Lean); a small Lean layer (14 theorems, rational arithmetic and default logic) on labour-code entitlements, compared three ways with Prolog and the official Publicodes model on 15,000 test vectors.
@@ -1317,7 +1335,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Dylan Bourgeois (@dtsbourg)
 - **Jurisdiction / domain:** France – All 76 active French codes (160,019 articles)
 - **Corpus:** DILA LEGI dump of 8 Nov 2026, all 76 active French codes. Size: 165,362 articles in force (incl. 5,343 scheduled for repeal); 67,278 statute/decree pairs; 15 Lean files. Official source: yes (DILA LEGI).
-- **Repository:** https://github.com/dtsbourg/fr-law-formal – licence MIT (code), Licence Ouverte 2.0 (data), created 2026-12-10, last commit 2026-12-10, 6 commits, None stars
+- **Repository:** https://github.com/dtsbourg/fr-law-formal – licence MIT (code), Licence Ouverte 2.0 (data), created 2026-12-10, last commit 2026-12-10, 6 commits, 4 stars
 - **Replication:** Lean 4.36.0 (lean/lean-toolchain); Mathlib: no. Build: Python pipeline (Z3, CamemBERT) then lake build in lean/. Status: no CI runs on GitHub. Verdict: repo published 10 Dec; proofs certify extracted bounds, reading checked by hand.
 - **Techniques:** calc-properties (Threshold gaps found by Z3 and proved with omega); llm-extraction (CamemBERT plus lexer extract numeric bounds from articles); differential (Statute vs decree implementation pairs compared)
 - **Approach (B, L3):** Lexer, table parser and CamemBERT extract numeric thresholds; Z3 finds gaps; 22 curated findings stated as Lean (omega) proofs, e.g. a 999-inhabitant hole; an honest negative result on statute-decree pairs; ten simplified executable L3 models with invariants. Follows Bommarito's ladder.
@@ -1333,7 +1351,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** santiberis (GitHub)
 - **Jurisdiction / domain:** International (USMCA: US, Mexico, Canada) – Trade treaty: six chapters incl. automotive rules of origin (2026 joint review)
 - **Corpus:** Hand-modelled provisions of six USMCA chapters. Size: 59 theorems, 7 Lean files. Official source: not stated per rule in the excerpt read.
-- **Repository:** https://github.com/santiberis/lean-usmca – licence MIT, created 2026-12-10, last commit 2026-12-10, 4 commits, None stars
+- **Repository:** https://github.com/santiberis/lean-usmca – licence MIT, created 2026-12-10, last commit 2026-12-10, 5 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build. Status: only GitHub Pages deployments; no Lean CI. Verdict: small, likely LLM-written; claims 0 sorry and 0 native_decide; part of a five-repo series by the same author.
 - **Techniques:** calc-properties (59 kernel-checked theorems over executable treaty rule models)
 - **Approach (B, L3):** Executable models of USMCA chapter rules (e.g. regional value content) with kernel-checked theorems; positions itself on the Bommarito ladder and states that L4 is not claimed. Same author: lean-latam-law (340 Latin American statutes), godel-americas (OAS constitutional amendment rules), lean-lex.
@@ -1348,7 +1366,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** pzauner (GitHub)
 - **Jurisdiction / domain:** European Union – 35 EU acts incl. eIDAS, DMA, NIS-2, AI Act, passenger rights, package travel
 - **Corpus:** German texts from the Publications Office; every quote checked verbatim. Size: 35 acts; 116 Lean files. Official source: yes (EU Publications Office, German version).
-- **Repository:** https://github.com/pzauner/eu-law-lean – licence MIT, created 2026-12-10, last commit 2026-12-10, 147 commits, None stars
+- **Repository:** https://github.com/pzauner/eu-law-lean – licence MIT, created 2026-12-10, last commit 2026-12-10, 151 commits, 1 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build. Status: GitHub Actions Lean build: success. Verdict: fast-growing; same repo name as ValentinStrach/eu-law-lean but a different project.
 - **Corpus and faults (as reported):** 35 acts; n/a references checked; 152 faults proved in Lean; n/a confirmed genuine; 38 found by reading. Basis: README findings register (10 Dec 2026). 190 findings in the register: 152 proved in Lean, 38 backed by the source text only. Findings are loopholes and gaps, not only drafting faults.
 - **Techniques:** source-fidelity (Every quotation checked verbatim against the official German text); proved-vs-read (Findings register separates Lean-proved from text-backed); calc-properties (Legal consequences of EU acts stated as theorems)
@@ -1363,7 +1381,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Harald Schilly (@Ha_Sch)
 - **Jurisdiction / domain:** Austria – Civil law (ABGB: inheritance, property, adoption, adult protection), criminal law (StGB), deadlines, amounts, legal consequences, OGH/VfGH/VwGH case law
 - **Corpus:** RIS (Rechtsinformationssystem) text in force on 4 Dec 2026, with RIS document numbers per provision; OGH legal-rule numbers (RS...). Size: ~3,500 provisions; ~10,500 theorems; 1,116 .lean files. Official source: yes (RIS), cited per provision.
-- **Repository:** https://github.com/haraldschilly/austrian-law-lean – licence Apache-2.0, created 2026-12-03, last commit 2026-12-10, 404 commits, 3 stars
+- **Repository:** https://github.com/haraldschilly/austrian-law-lean – licence Apache-2.0, created 2026-12-03, last commit 2026-12-10, 864 commits, 6 stars
 - **Replication:** Lean leanprover/lean4:v4.37.0-rc1; Mathlib: no. Build: lake build AustrianLawLean --wfail; lake env lean verify/Axioms.lean (only propext, Classical.choice, Quot.sound). Status: CI 'Lean build': success. Verdict: reproducible; no sorry, no axiom, no native_decide.
 - **Corpus and faults (as reported):** 3,500 provisions; n/a references checked; n/a faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: Map notes (README states no counts). units rounded, taken from map notes, not stated in README; modelling project, no corpus-wide fault count.
 - **Techniques:** deontic-types (Hand/LLM models of conditions and ownership-transfer theorems per topic); open-texture (Discretion and court interpretation left as parameters)
@@ -1380,7 +1398,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Unjuno (GitHub)
 - **Jurisdiction / domain:** Japan – 327 Japanese tax acts, cabinet orders and ministerial ordinances (inventory and structural audit); rule models from residency (Income Tax Act arts. 2–3, Enforcement Order arts. 13–15) and taxable persons to special tax measures
 - **Corpus:** e-Gov law API; 325 of 327 tax instruments pinned to the versions in force on 2026-11-15, with a SHA-256 hash of each raw text. Size: 327 instruments (325 pinned); 42,584 articles audited; 3,224 .lean files (incl. generated audits). Official source: yes.
-- **Repository:** https://github.com/Unjuno/japan-tax-law-lean – licence MIT, created 2026-11-14, last commit 2026-12-10, 2484 commits, 2 stars
+- **Repository:** https://github.com/Unjuno/japan-tax-law-lean – licence MIT, created 2026-11-14, last commit 2026-12-10, 2485 commits, 2 stars
 - **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no. Build: see README. Status: CI 'Lean & Audit verification': last two completed runs FAILED. Verdict: currently broken in CI.
 - **Corpus and faults (as reported):** 42,584 articles (325 pinned tax instruments); n/a references checked; n/a faults proved in Lean; 0 confirmed genuine; n/a found by reading. Basis: README, Phase B (versions in force on 2026-11-15). Structural audit: 0 verified anomalies; 3,438 candidates (1,492 bracket mismatches, 914 missing items, 362 missing articles and others) await legal review and are not counted as faults. The README does not say the audit is proved in Lean.
 - **Techniques:** differential (Implementation kept next to an independent formal spec with soundness theorems); three-valued (Four-valued Verdict: yes, no, unknown, conflict; unknown never false)
@@ -1432,7 +1450,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** franklinbaldo (GitHub)
 - **Jurisdiction / domain:** Brazil – Constitution art. 60 para. 2 (amendment quorum) and LINDB art. 2 para. 3 (no tacit repristination)
 - **Corpus:** Hand transcription of Planalto texts, marked as fixture in the type. Size: 14 .lean files (~42 KB); two slices. Official source: no (fixture; the companion legislation crawler is not yet covering federal law).
-- **Repository:** https://github.com/franklinbaldo/leandro – licence MIT, created 2026-09-24, last commit 2026-09-25, 18 commits, 3 stars
+- **Repository:** https://github.com/franklinbaldo/leandro – licence MIT, created 2026-09-24, last commit 2026-12-10, 18 commits, 4 stars
 - **Replication:** Lean leanprover/lean4:v4.34.0; Mathlib: no. Build: lake build; uv run scripts/verify.py (sorry, axiom, hypothesis-consumption gates). Status: no CI. Verdict: small; core only (the inspection flagged Mathlib mention, but the lakefile says none yet).
 - **Techniques:** open-texture (premises labelled interpretive, kept explicit in theorems); proved-vs-read (premises tagged textual, interpretive or institutional; unused hypotheses rejected)
 - **Approach (C, L2):** Two small slices built to test a chain from source provision to theorem to audit. Premises are labelled textual, interpretive or institutional, and a checker rejects theorems that do not use a hypothesis. A first finding showed the model claimed more than the text said. Little legal content, strong method.
@@ -1485,7 +1503,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** muahahaha55 (GitHub); graduation-thesis project per description
 - **Jurisdiction / domain:** Vietnam – Law 44/2019/QH14 on the prevention of harm from alcohol (36 articles): norms with conditions, exceptions and open-textured parameters, checked for conflicts and drafting faults
 - **Corpus:** AI translates provisions into norm data, a human reviews each line, the kernel checks, a Vietnamese report is produced. Size: 15 articles coded (77 norms), 21 out of scope, 36/36 with a status; 117 .lean files. Official source: one official law text.
-- **Repository:** https://github.com/muahahaha55/LexProof – licence None, created 2026-10-22, last commit 2026-12-10, 164 commits, 1 stars
+- **Repository:** https://github.com/muahahaha55/LexProof – licence None, created 2026-10-22, last commit 2026-12-10, 169 commits, 1 stars
 - **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no. Build: lake build (about 5-6 min first time; axiom audit included); python pipeline/demo.py. Status: CI 'Lean Action CI': success (recent runs). Verdict: medium (117 .lean files); one reviewer; seeded-conflict test caught 23/23.
 - **Corpus and faults (as reported):** 15 articles; n/a references checked; n/a faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README. Only 15 of the 36 articles of Law 44/2019 are coded (77 norms).
 - **Techniques:** deontic-types (Prohibition, obligation, permission norms with conditions and exceptions); open-texture (Open concepts are parameters the system does not decide); three-valued (Result is conflict, consistent on coded part, or unknown); conflicts (Lean checks conflict, entailment and drafting faults across 77 norms); proved-vs-read (Reviewer-checked candidate conflicts kept apart from kernel verdicts)
@@ -1539,7 +1557,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** marcodelpin (Marco Del Pin, per LICENSE)
 - **Jurisdiction / domain:** none (multi-topic; includes Italian constitutional-court rulings) – Argument validity on abortion, end of life, animal ethics, free will, economics, social choice, vagueness, editorials; court-ruling reasoning (Corte costituzionale, Cappato case)
 - **Corpus:** Each argument is a theorem with declared premises and a conclusion, with a countermodel or inconsistency proof where it fails; every row has a negative control and a source note. Size: 360 .lean files; README: 147 standalone snippets and 147 negative controls re-checked by verify.sh. Official source: n/a (rulings and laws cited, read at the primary source only where graded).
-- **Repository:** https://github.com/marcodelpin/tollens – licence MIT (code) + CC BY 4.0 (texts, LICENSE-CONTENT); GitHub shows NOASSERTION, created 2026-12-09, last commit 2026-12-10, 36 commits, 0 stars
+- **Repository:** https://github.com/marcodelpin/tollens – licence MIT (code) + CC BY 4.0 (texts, LICENSE-CONTENT); GitHub shows NOASSERTION, created 2026-12-09, last commit 2026-12-10, 37 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: yes (declared in lakefile; README says proofs use core only). Build: lake build; ./verify.sh re-checks every row and negative control. Status: CI 'Lean Action CI': success on recent runs. Verdict: 360 .lean files; CI green; README states no sorry and only the three standard axioms, written with AI help and not peer-reviewed.
 - **Techniques:** open-texture (Interpretive readings are named premises in the theorems that need them); proved-vs-read (premises tagged by kind; machine checks versus faithfulness of reading stated)
 - **Approach (C, L3 for argument form (validity, countermodels, inconsistency proofs); premise truth and faithfulness are explicitly not checked):** A reasoning-framework repo rather than a statute formalisation. Premises are explicit hypotheses tagged by kind (definition, fact, moral premise), verdict types are VALID, INVALID, INCONSISTENT, CONSISTENT and CONDITIONAL, and each has a negative control. Court rulings are formalised as arguments from law to holding, so a reader can see which premise a conclusion depends on. Zenodo DOI is given.
@@ -1590,7 +1608,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** santiberis (GitHub)
 - **Jurisdiction / domain:** n/a (examples from Mexican tax procedure) – Legal reasoning: norm conflicts, time of validity, contrary-to-duty obligations
 - **Corpus:** Hand-written examples grounded in the Mexican Federal Tax Code (CFF arts. 17-A, 21, 73, 81-82). Size: 51 theorems, 9 Lean files. Official source: n/a.
-- **Repository:** https://github.com/santiberis/lean-lex – licence MIT, created 2026-12-10, last commit 2026-12-10, 2 commits, None stars
+- **Repository:** https://github.com/santiberis/lean-lex – licence MIT, created 2026-12-10, last commit 2026-12-10, 3 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build. Status: only GitHub Pages deployments; no Lean CI. Verdict: small framework, 2 commits; claims no sorry, axioms or native_decide.
 - **Techniques:** three-valued (Belnap-Dunn four-valued values keep norm conflicts isolated); conflicts (Lex superior, specialis and posterior resolve clashing norms); defeasibility (Defeasible rules and contrary-to-duty reparation chains); versions (Two clocks: promulgation time and legal-effect time)
 - **Approach (C, L3):** Belnap-Dunn four-valued truth so that conflicting norms do not explode; two time axes (known-at vs valid-at) for ex tunc/ex nunc invalidity; reparation chains for contrary-to-duty obligations after Governatori; lex superior/specialis/posterior; non-vacuity witnesses; a macro DSL. Compares itself with Catala and L4.
@@ -1602,7 +1620,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Patsantre (GitHub)
 - **Jurisdiction / domain:** Russia – Law of obligations (doctrine): performance, assignment, set-off, penalties, guarantees, deposit
 - **Corpus:** S. V. Sarbash, Elementary Dogmatics of Obligations (2016), with later Supreme Court Plenum clarifications noted. Size: 105 sections mapped to a Lean question each; 225 Lean files. Official source: no (textbook).
-- **Repository:** https://github.com/Patsantre/obligations-lean – licence None, created 2026-12-10, last commit 2026-12-10, 9 commits, None stars
+- **Repository:** https://github.com/Patsantre/obligations-lean – licence None, created 2026-12-10, last commit 2026-12-10, 9 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.8.0; Mathlib: no. Build: lake build (regression examples included). Status: no CI runs on GitHub. Verdict: doctrine, not statute; old toolchain; no LICENSE file.
 - **Techniques:** calc-properties (Regression examples for set-off, penalties, guarantees and deposit); procedure (Performance history decides whether a duty was outstanding)
 - **Approach (C, L3):** Models individual obligations (debtor, creditor, content, performance history) and lets Lean decide whether an obligation was outstanding on a date; computes penalties and set-off; an audit file compares the book with Plenum clarifications. Formalises a scholar's reading rather than the Civil Code text.
@@ -1630,7 +1648,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** titusng0110 (GitHub)
 - **Jurisdiction / domain:** General – Hohfeldian jural relations (rights, duties, powers, immunities) with three-valued logic
 - **Corpus:** No legal corpus; a reasoning frontend and a standalone Lean model. Size: 13 Lean files. Official source: n/a.
-- **Repository:** https://github.com/titusng0110/H-KM3-Calculus – licence MIT, created 2026-11-28, last commit 2026-12-08, 20 commits, 0 stars
+- **Repository:** https://github.com/titusng0110/H-KM3-Calculus – licence MIT, created 2026-11-28, last commit 2026-12-10, 23 commits, 0 stars
 - **Replication:** Lean not stated; Mathlib: no. Build: see README. Status: GitHub Actions Lean Action CI: failure (last three runs). Verdict: CI failing; small.
 - **Techniques:** deontic-types (Hohfeldian relations as constructive types); three-valued (three-valued results; explicit abstention)
 - **Approach (D, n/a (logic)):** Constructive, axiom-free type system for Hohfeldian relations with three-valued query results and explicit normative abstention at a snapshot. A companion repo (law-from-game-theory) gives a representation theorem.
@@ -1644,7 +1662,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Inria / Denis Merigoux and team
 - **Jurisdiction / domain:** France (tax code, used in production), others – Tax and benefit rules (literate programming next to statute text)
 - **Corpus:** French tax code and others. Size: n/a. Official source: yes.
-- **Repository:** https://github.com/CatalaLang/catala – licence Apache-2.0, created 2020-04-17, last commit 2026-12-09, 5898 commits, 2479 stars
+- **Repository:** https://github.com/CatalaLang/catala – licence Apache-2.0, created 2020-04-17, last commit 2026-12-10, 5898 commits, 2483 stars
 - **Replication:** Lean n/a (OCaml); Mathlib: n/a. Build: opam/OCaml. Status: active; one DEB packaging job failed. Verdict: mature.
 - **Approach (E, L3):** Default logic built into the language (exceptions override general rules), code interleaved with the statute text; the established 'rules as code' route that the Lean wave mostly ignores. lean-qc-law mixes in .catala_en files.
 - Source: [Catala website](https://catala-lang.org)
@@ -1658,11 +1676,13 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Michael Bommarito (@mjbommar)
 - **Jurisdiction / domain:** United States (CFAA 18 U.S.C. § 1030; Titles 1–5 pilot) – Executable statutory rules checked by SAT/SMT (QF_BV)
 - **Corpus:** CFAA hand-coded; LLM-assisted pilot over US Code Titles 1–5 (~3% of the Code). Size: Title 3 benchmark: 319 cases over 58 sections. Official source: yes.
-- **Repository:** none found
-- **Replication:** Lean n/a (Rust; includes a small Lean-core kernel); Mathlib: n/a. Build: browser WASM demos on axeyum.com. Status: n/a. Verdict: demos public; code status not checked.
+- **Repository:** https://github.com/mjbommar/axeyum – licence Apache-2.0, created 2026-06-10, last commit 2026-11-09, 14605 commits, None stars
+- **Replication:** Lean n/a (Rust; includes a small Lean-core kernel); Mathlib: n/a. Build: browser WASM demos on axeyum.com. Status: GitHub Actions CI and docs: failure (observed via API, 10 Dec 2026). Verdict: demos public; code status not checked.
 - **Approach (E, L3):** Rules as solver constraints: sat/unsat/unknown, with replay of models. Reports negative results honestly: a $3,000 vs $300,000 unit bug that passed LLM review and formal checks; compiled rules matched the answer key less often (68.3%) than a direct LLM reading (93.1%) on the Title 3 pilot.
+- **To do:** Repo found via the Legalese list: Rust stack with 185 Lean files (toolchain 4.34.0-rc1); see what the Lean part certifies.
 - Source: [what it would mean to compile the law (7 Dec 2026)](https://michaelbommarito.com/blog/compiling-the-law/)
-- First seen 2026-12-09, last checked 2026-12-09.
+- Source: [Axeyum rules-as-code page](https://axeyum.com/rules-as-code)
+- First seen 2026-12-09, last checked 2026-12-10.
 
 ## V. Vision and critique
 
@@ -1752,7 +1772,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Who:** Sriraam (@27upon2); repository 13point5
 - **Jurisdiction / domain:** n/a – Critique of method: what string-matching certificates prove
 - **Corpus:** none (parody). Size: one Lean file. Official source: n/a.
-- **Repository:** https://github.com/13point5/slean-law – licence None, created 2026-12-10, last commit 2026-12-10, None commits, None stars
+- **Repository:** https://github.com/13point5/slean-law – licence None, created 2026-12-10, last commit 2026-12-10, 2 commits, 12 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lean SLeanLaw.lean (per README). Status: no CI. Verdict: a single Lean file; the README says it compiles with no sorry and no custom axioms, 'which tells you nothing about the law'.
 - **Approach (V, n/a (parody)):** Labels itself a parody (sLean = slop + Lean). It turns the common claims of the wave into a results table: theorems that only say a citation exists, 'contradictions' between rules that one action satisfies at once, evidence checked only for being non-empty, string comparison that takes 46.8 s in Lean and under a millisecond in Python, and 2,722 of 2,854 'proved errors' being the authors' own. A compact list of what route A certificates do not show.
 - **To do:** Same author's earlier post (9 Dec) is under commentary-other. Figures in the parody are invented, not an audit; do not count it in the Faults tab.

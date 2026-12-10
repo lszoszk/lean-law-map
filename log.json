@@ -197,7 +197,7 @@
     "created": "2026-12-05",
     "last_commit": "2026-12-10",
     "commits": 99,
-    "stars": 312,
+    "stars": 313,
     "forks": 31,
     "watchers": 3,
     "open_issues": 2,
@@ -370,6 +370,18 @@
     {
      "url": "https://github.com/lexifina/lean-tax-models",
      "title": "README"
+    },
+    {
+     "title": "Drafting faults in tax law (findings repo)",
+     "url": "https://github.com/lexifina/tax-code-search"
+    },
+    {
+     "title": "Official tax calculators checked against the Lean tax models",
+     "url": "https://github.com/lexifina/tax-calculator-search"
+    },
+    {
+     "title": "Test cases for tax calculators",
+     "url": "https://github.com/lexifina/tax-calculator-benchmarks"
     }
    ],
    "corpus": {
@@ -405,7 +417,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "geo": null,
    "short": "Lexifina tax models",
    "audit": {
@@ -575,11 +587,11 @@
     "licence": "MIT",
     "created": "2026-12-08",
     "last_commit": "2026-12-10",
-    "commits": 262,
+    "commits": 264,
     "stars": 254,
     "forks": 33,
     "watchers": 4,
-    "open_issues": 28,
+    "open_issues": 30,
     "contributors": 15,
     "stats_checked": "2026-12-10"
    },
@@ -1065,11 +1077,11 @@
     "licence": "Apache-2.0",
     "created": "2026-12-08",
     "last_commit": "2026-12-10",
-    "commits": 275,
+    "commits": 284,
     "stars": 38,
     "forks": 15,
     "watchers": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "contributors": 15,
     "stats_checked": "2026-12-10"
    },
@@ -2035,7 +2047,7 @@
     "forks": 1,
     "watchers": 0,
     "open_issues": 3,
-    "commits": 82,
+    "commits": 83,
     "contributors": 1,
     "stats_checked": "2026-12-10"
    },
@@ -2867,6 +2879,10 @@
     {
      "url": "https://michaelbommarito.com/blog/compiling-the-law/",
      "title": "what it would mean to compile the law (7 Dec 2026)"
+    },
+    {
+     "title": "Axeyum rules-as-code page",
+     "url": "https://axeyum.com/rules-as-code"
     }
    ],
    "corpus": {
@@ -2874,14 +2890,26 @@
     "size": "Title 3 benchmark: 319 cases over 58 sections",
     "official_source": "yes"
    },
-   "repo": null,
+   "repo": {
+    "url": "https://github.com/mjbommar/axeyum",
+    "licence": "Apache-2.0",
+    "created": "2026-06-10",
+    "last_commit": "2026-11-09",
+    "commits": 14605,
+    "stars": 2,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 9,
+    "contributors": 1,
+    "stats_checked": "2026-12-10"
+   },
    "replication": {
     "lean": "n/a (Rust; includes a small Lean-core kernel)",
     "mathlib": "n/a",
     "build": "browser WASM demos on axeyum.com",
-    "builds": "n/a",
+    "builds": "GitHub Actions CI and docs: failure (observed via API, 10 Dec 2026)",
     "verdict": "demos public; code status not checked",
-    "ci": "no_repo"
+    "ci": "failing"
    },
    "approach": {
     "route": "E",
@@ -2890,13 +2918,14 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-10",
    "geo": {
     "lat": 38.9,
     "lon": -77.04,
     "place": "United States",
     "iso3": "USA"
-   }
+   },
+   "todo": "Repo found via the Legalese list: Rust stack with 185 Lean files (toolchain 4.34.0-rc1); see what the Lean part certifies."
   },
   {
    "id": "commentary-bommarito-levels",
@@ -4378,7 +4407,7 @@
     "licence": null,
     "created": "2026-12-09",
     "last_commit": "2026-12-10",
-    "stars": 40,
+    "stars": 42,
     "forks": 6,
     "watchers": 1,
     "open_issues": 2,
@@ -8343,7 +8372,15 @@
      "url": "https://x.com/0xSushant/status/2131063520452333718",
      "author": "@0xSushant",
      "date": "2026-12-10",
-     "note": "X article arguing the Constitution has not been turned into code; questions the project's claims."
+     "note": "X article arguing the Constitution has not been turned into code; questions the project's claims.",
+     "metrics": {
+      "replies": 0,
+      "reposts": 2,
+      "likes": 7,
+      "bookmarks": 2,
+      "views": 498,
+      "checked": "2026-12-10"
+     }
     },
     {
      "url": "https://x.com/srajagopalan/status/2131035727731233210",
@@ -9099,7 +9136,7 @@
     "created": "2026-12-10",
     "last_commit": "2026-12-10",
     "commits": 5,
-    "stars": 8,
+    "stars": 10,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
@@ -9963,6 +10000,89 @@
     {
      "id": "proved-vs-read",
      "evidence": "Notices naming article 4(2) are flags for reading, not findings"
+    }
+   ]
+  },
+  {
+   "id": "ontario-lean-on-law",
+   "kind": "project",
+   "title": "lean-on-law: AI-run citation audit of Ontario law with a Lean 4 re-check",
+   "short": "Ontario (lean-on-law)",
+   "who": "jaxson (GitHub)",
+   "jurisdiction": "Ontario (Canada)",
+   "legal_domain": "Consolidated statutes (English and French) and regulations",
+   "posts": [],
+   "sources": [
+    {
+     "title": "Found via the Legalese list (legal-formalization-resources)",
+     "url": "https://github.com/legalese/legal-formalization-resources"
+    }
+   ],
+   "corpus": {
+    "description": "e-Laws API, every current statute and regulation",
+    "size": "2,376 texts, 33,939 citations (5,419 citing pairs); 5,812 Lean files, 31 MB",
+    "official_source": "yes (Ontario e-Laws)"
+   },
+   "repo": {
+    "url": "https://github.com/jaxson/lean-on-law",
+    "licence": "MIT",
+    "created": "2026-12-09",
+    "last_commit": "2026-12-09",
+    "commits": 16,
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "contributors": 1,
+    "stats_checked": "2026-12-10"
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.35.0",
+    "mathlib": "no",
+    "build": "lake build after the Python fetch and parse tools",
+    "builds": "no CI runs on GitHub",
+    "verdict": "says plainly it is a citation audit, not a formalisation; version 2 corrected an example after outside criticism",
+    "ci": "none"
+   },
+   "approach": {
+    "route": "A",
+    "bommarito_level": "L1",
+    "summary": "A script flags suspect citations, two independent AI readings triage them, and a third AI check against the raw e-Laws text keeps the survivors; Lean re-checks each lookup. A critique file lists which criticisms of the projects it copies also apply to it. Separate from the richardsondx Ontario entry."
+   },
+   "audit": {
+    "units": 2376,
+    "unit": "texts",
+    "refs_checked": 33939,
+    "confirmed": 386,
+    "faults_read": 386,
+    "basis": "README, version 2 (9 Dec 2026)",
+    "note": "1,390 citations flagged by script; 412 passed two AI readers; 386 held after a third AI check against the raw text (5 refuted, 21 undecided). Lean re-checks lookups; no person has reviewed the findings."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-10",
+   "last_checked": "2026-12-10",
+   "geo": {
+    "lat": 43.65,
+    "lon": -79.38,
+    "place": "Toronto",
+    "iso3": "CAN"
+   },
+   "techniques": [
+    {
+     "id": "llm-extraction",
+     "evidence": "Two AI readers triage flagged citations, a third checks raw text"
+    },
+    {
+     "id": "ref-resolve",
+     "evidence": "Lean re-checks each citation lookup"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Citations to repealed or missing provisions kept as faults"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Critique file says which criticisms of copied projects apply"
     }
    ]
   }

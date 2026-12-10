@@ -1,0 +1,116 @@
+{
+ "repo": "renoirvieir4/lean-brazilian-federal-constitution",
+ "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution",
+ "checked_at": "2026-12-10T07:57+00:00",
+ "description": "Brazilian Federal Constitution of 1988, ADCT and all 148 amendments in Lean 4. 122 faults in the law itself: 2 conflicting figures, 2 vacuous conditions, 3 gaps, 115 others; 55 compilation slips. Cross-check of the Civil Code and criminal laws against it: 24 faults (10 conflicting rules, 8 held unconstitutional). Indexed, searchable. EN/PT",
+ "homepage": "https://renoirvieir4.github.io/lean-brazilian-federal-constitution/",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-09T17:53:17Z",
+ "pushed_at": "2026-12-09T22:19:10Z",
+ "stars": 5,
+ "forks": 0,
+ "size_kb": 8042,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T22:19:07Z",
+  "message": "Check the Civil Code and the criminal laws against the Constitution, for Lexifina's kinds of fault"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".gitignore",
+  "BrConst.lean",
+  "BrConst",
+  "BrCross.lean",
+  "BrCross",
+  "CROSSCHECK.md",
+  "LICENSE",
+  "LOGIC.md",
+  "README.md",
+  "README.pt-BR.md",
+  "REPORT.md",
+  "REPRODUCE.md",
+  "REPRODUCE.pt-BR.md",
+  "data",
+  "docs",
+  "index",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "review",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-brazilian-federal-constitution\"\nversion = \"0.1.0\"\ndefaultTargets = [\"BrConst\", \"BrCross\"]\n\n[[lean_lib]]\nname = \"BrConst\"\n\n# The cross-check of the Civil Code and the criminal laws against the Constitution (BrCross) imports both codes.\n[[require]]\nname = \"lean-brazilian-civil-code\"\ngit = \"https://github.com/renoirvieir4/lean-brazilian-civil-code.git\"\nrev = \"ce16e739e439e5550ac527cfebf26cc8c0b99098\"\n\n[[require]]\nname = \"lean-brazilian-criminal-code\"\ngit = \"https://github.com/renoirvieir4/lean-brazilian-criminal-code.git\"\nrev = \"a49ad4b8e80af05bc87f5d2c460bc65efdfd4035\"\n\n[[lean_lib]]\nname = \"BrCross\"",
+ "lake_deps": [
+  {
+   "name": "«lean-brazilian-criminal-code»",
+   "rev": "a49ad4b8e80a",
+   "inputRev": "a49ad4b8e80af05bc87f5d2c460bc65efdfd4035",
+   "url": "https://github.com/renoirvieir4/lean-brazilian-criminal-code.git"
+  },
+  {
+   "name": "«lean-brazilian-civil-code»",
+   "rev": "ce16e739e439",
+   "inputRev": "ce16e739e439e5550ac527cfebf26cc8c0b99098",
+   "url": "https://github.com/renoirvieir4/lean-brazilian-civil-code.git"
+  }
+ ],
+ "uses_mathlib": false,
+ "readme_head": "# Lean Brazilian Federal Constitution **A Constituição da República Federativa do Brasil de 1988 em Lean.** The Brazilian Federal Constitution of 1988, the Ato das Disposições Constitucionais Transitórias (ADCT) and the own articles of every one of its 148 amendments (EC 1/1992 to EC 142/2026, and t",
+ "tree_truncated": false,
+ "n_files": 2776,
+ "n_lean_files": 214,
+ "lean_bytes": 6529776,
+ "ext_counts": {
+  ".json": 1171,
+  ".md": 1135,
+  ".lean": 214,
+  ".htm": 150,
+  ".html": 50,
+  ".py": 36,
+  ".csv": 10,
+  ".jsonl": 4,
+  "(none)": 3,
+  ".sqlite": 1,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "BrConst.lean",
+  "BrConst/Checks.lean",
+  "BrConst/Corpus.lean",
+  "BrConst/Data/ADCT01.lean",
+  "BrConst/Data/ADCT02.lean",
+  "BrConst/Data/CF01.lean",
+  "BrConst/Data/CF02.lean",
+  "BrConst/Data/CF03.lean",
+  "BrConst/Data/EC1.lean",
+  "BrConst/Data/EC10.lean",
+  "BrConst/Data/EC100.lean",
+  "BrConst/Data/EC101.lean",
+  "BrConst/Data/EC102.lean",
+  "BrConst/Data/EC103.lean",
+  "BrConst/Data/EC104.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T22:19:11Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T17:53:32Z"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "repo": "klaw-lean4/klaw-lean4",
+ "url": "https://github.com/klaw-lean4/klaw-lean4",
+ "checked_at": "2026-12-10T07:57+00:00",
+ "description": "Deterministic compiler & Lean 4 formal verifier for Korean law — zero LLM at runtime. 한국 법령 컴파일러·Lean 4 형식 검증기",
+ "homepage": "",
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-09T06:51:44Z",
+ "pushed_at": "2026-12-10T07:42:29Z",
+ "stars": 2,
+ "forks": 0,
+ "size_kb": 1866,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T19:13:39Z",
+  "message": "docs: develop 하위 카테고리 기반 브랜치 생성 규칙 명시"
+ },
+ "commit_count": 35,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "CLAUDE.md",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "README.en.md",
+  "README.md",
+  "assets",
+  "compiler",
+  "docs",
+  "ksem",
+  "lean",
+  "pilot",
+  "requirements.txt",
+  "scripts",
+  "tests"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/banner-dark.svg\" /> <img src=\"assets/banner-light.svg\" alt=\"klaw-lean4 — Korean Law Compiler &amp; Lean 4 Formal Verifier (한국 법령 컴파일러 및 Lean 4 형식 검증기)\" width=\"100%\" /> </picture> # klaw-lean4 **대한민국 법령 컴파일러 · ",
+ "tree_truncated": false,
+ "n_files": 107,
+ "n_lean_files": 27,
+ "lean_bytes": 77899,
+ "ext_counts": {
+  ".py": 27,
+  ".lean": 27,
+  ".md": 22,
+  ".xml": 11,
+  ".yml": 4,
+  "(none)": 4,
+  ".svg": 3,
+  ".sh": 2,
+  ".json": 2,
+  ".toml": 2,
+  ".txt": 2,
+  ".c": 1
+ },
+ "sample_lean_paths": [
+  "lean/KLawC.lean",
+  "lean/KLawC/Audit.lean",
+  "lean/KLawC/AuditCmd.lean",
+  "lean/KLawC/Core.lean",
+  "lean/KLawC/Core/Arith.lean",
+  "lean/KLawC/Core/Deontic.lean",
+  "lean/KLawC/Core/Farkas.lean",
+  "lean/KLawC/Core/Fine.lean",
+  "lean/KLawC/Core/Level.lean",
+  "lean/KLawC/Core/OpenTexture.lean",
+  "lean/KLawC/Core/Readings.lean",
+  "lean/KLawC/Core/Refs.lean",
+  "lean/KLawC/Examples/Yaksa.lean",
+  "lean/KLawC/Theories.lean",
+  "lean/KLawC/Theories/Consistency.lean"
+ ],
+ "workflows": [
+  "check",
+  "Copilot cloud agent"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T07:42:34Z"
+  },
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T07:06:23Z"
+  },
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T07:05:00Z"
+  },
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T07:03:04Z"
+  },
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T07:02:05Z"
+  }
+ ]
+}

@@ -1,2 +1,4 @@
 # Repositories reviewed and rejected as off topic (one owner/repo per line); the VM refresh leaves them out of spotted.json.
 huam54925-cpu/uav-routing-certification
+haibo18/doubao-nobel-genocide-convention-prevention-punishment-peace-skill
+haibo18/doubao-nobel-transboundary-water-cooperation-basin-peace-skill

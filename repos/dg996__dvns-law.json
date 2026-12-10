@@ -1,0 +1,111 @@
+{
+ "repo": "dg996/dvns-law",
+ "url": "https://github.com/dg996/dvns-law",
+ "checked_at": "2026-12-10T07:57+00:00",
+ "description": "Il diritto italiano in Lean 4: rinvii a norme abrogate ed errori formali, provati con Lean. Esperimento di Dove Vanno I Nostri Soldi.",
+ "homepage": "https://dovevannoinostrisoldi.com/studi/dvns-law",
+ "licence": "MIT",
+ "created_at": "2026-12-09T12:24:06Z",
+ "pushed_at": "2026-12-09T19:46:26Z",
+ "stars": 40,
+ "forks": 2,
+ "size_kb": 849,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T19:46:26Z",
+  "message": "Merge pull request #5 from hamen/contributi/axiom-audit"
+ },
+ "commit_count": 12,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CONTRIBUTING.md",
+  "DvnsLean.lean",
+  "DvnsLean",
+  "FONTI.md",
+  "LICENSE",
+  "LICENSE-DATI",
+  "METODO.md",
+  "README.md",
+  "RIPRODURRE.md",
+  "campione",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "risultati",
+  "scripts"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"DvnsLean\"\nversion = \"0.1.0\"\ndefaultTargets = [\"DvnsLean\", \"DvnsLeanEsempi\", \"DvnsLeanReperti\"]\n\n[[lean_lib]]\nname = \"DvnsLean\"\n\n# Esempi piccoli, committati nel repo.\n[[lean_lib]]\nname = \"DvnsLeanEsempi\"\nroots = [\"DvnsLean.Esempi\"]\n\n# Corpus completo generato (non committato): python3 scripts/gen_lean.py, poi lake build DvnsLeanGen\n[[lean_lib]]\nname = \"DvnsLeanGen\"\nroots = [\"DvnsLean.Gen\"]\n\n# Un teorema per ogni reperto pubblicato (generato da pipeline, committato).\n[[lean_lib]]\nname = \"DvnsLeanReperti\"\nroots = [\"DvnsLean.Reperti\"]",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# DVNS Law **Il diritto italiano in Lean 4.** Il diritto statale e regionale, in vigore e storico, scritto in modo che Lean possa controllare cosa dice di se stesso e trovare dove sbaglia: soprattutto rinvii a norme che non esistono più. [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-blue)",
+ "tree_truncated": false,
+ "n_files": 95,
+ "n_lean_files": 13,
+ "lean_bytes": 420961,
+ "ext_counts": {
+  ".py": 54,
+  ".lean": 13,
+  ".json": 11,
+  ".md": 8,
+  "(none)": 4,
+  ".csv": 3,
+  ".yml": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "DvnsLean.lean",
+  "DvnsLean/Esempi.lean",
+  "DvnsLean/Gen/Bersagli/B0007.lean",
+  "DvnsLean/Gen/Numerazione.lean",
+  "DvnsLean/Model.lean",
+  "DvnsLean/Reperti.lean",
+  "DvnsLean/Reperti/Abrogati.lean",
+  "DvnsLean/Reperti/Numerazione.lean",
+  "DvnsLean/Reperti/Regioni.lean",
+  "DvnsLean/Reperti/StatoVigente.lean",
+  "DvnsLean/Reperti/Testo.lean",
+  "DvnsLean/Storico.lean",
+  "DvnsLean/Testo.lean"
+ ],
+ "workflows": [
+  "Lean"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T07:31:44Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T07:28:31Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T19:46:29Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T19:17:34Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T18:45:11Z"
+  }
+ ]
+}

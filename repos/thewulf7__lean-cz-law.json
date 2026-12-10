@@ -1,0 +1,112 @@
+{
+ "repo": "thewulf7/lean-cz-law",
+ "url": "https://github.com/thewulf7/lean-cz-law",
+ "checked_at": "2026-12-10T07:57+00:00",
+ "description": "Formal verification and bug-finding for Czech laws in force (Sbírka zákonů) in Lean 4 + Rust",
+ "homepage": "https://zurnalka.cz",
+ "licence": null,
+ "created_at": "2026-12-09T09:59:26Z",
+ "pushed_at": "2026-12-09T14:24:05Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 1739,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T14:24:02Z",
+  "message": "feat(hierarchy): add Constitutional, EU law, and International Treaty conflict analysis + KPI fix (#6)"
+ },
+ "commit_count": 12,
+ "root_files": [
+  ".dockerignore",
+  ".github",
+  ".gitignore",
+  ".specify",
+  "AGENTS.md",
+  "Caddyfile",
+  "CzLaw.lean",
+  "CzLaw",
+  "Dockerfile",
+  "README.md",
+  "data",
+  "docker-compose.yml",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "specs",
+  "tools",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.35.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"CzLaw\"\ndefaultTargets = [\"CzLaw\"]\n\n[[lean_lib]]\nname = \"CzLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-cz-law Formal verification and statutory debugging of Czech laws in force (*Sbírka zákonů* / **e-Sbírka**), modeled after [`lexifina/lean-us-law`](https://github.com/lexifina/lean-us-law) and published for **[zurnalka.cz](https://zurnalka.cz)** (*Žurnálka — Ladění českých zákonů*). Every Czec",
+ "tree_truncated": false,
+ "n_files": 252,
+ "n_lean_files": 144,
+ "lean_bytes": 4487841,
+ "ext_counts": {
+  ".lean": 144,
+  ".rs": 23,
+  ".md": 19,
+  ".json": 11,
+  ".jsonl": 10,
+  ".csv": 10,
+  ".sh": 7,
+  "(none)": 6,
+  ".html": 6,
+  ".yml": 3,
+  ".toml": 3,
+  ".js": 2
+ },
+ "sample_lean_paths": [
+  "CzLaw.lean",
+  "CzLaw/Acts/A1961_141/Index.lean",
+  "CzLaw/Acts/A1961_141/R0.lean",
+  "CzLaw/Acts/A1961_141/R1.lean",
+  "CzLaw/Acts/A1961_141/R2.lean",
+  "CzLaw/Acts/A1961_141/R3.lean",
+  "CzLaw/Acts/A1961_141/R4.lean",
+  "CzLaw/Acts/A1961_141/S0.lean",
+  "CzLaw/Acts/A1961_141/S1.lean",
+  "CzLaw/Acts/A1963_99/Index.lean",
+  "CzLaw/Acts/A1963_99/R0.lean",
+  "CzLaw/Acts/A1963_99/R1.lean",
+  "CzLaw/Acts/A1963_99/R2.lean",
+  "CzLaw/Acts/A1963_99/R3.lean",
+  "CzLaw/Acts/A1963_99/S0.lean"
+ ],
+ "workflows": [
+  "Deploy zurnalka.cz to GitHub Pages"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Deploy zurnalka.cz to GitHub Pages",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T14:24:07Z"
+  },
+  {
+   "name": "Deploy zurnalka.cz to GitHub Pages",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T13:56:24Z"
+  },
+  {
+   "name": "Deploy zurnalka.cz to GitHub Pages",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T12:19:39Z"
+  },
+  {
+   "name": "Deploy zurnalka.cz to GitHub Pages",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T10:35:54Z"
+  }
+ ]
+}

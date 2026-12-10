@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 1 and a wider GitHub sweep (9 December 2026, late evening). 85 entries from 27 countries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 2 (10 December 2026). 101 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -45,7 +45,15 @@ The sweep added constitutional and interpretive models to this route:
 - the EU AI Act Art. 26(6) against GDPR Art. 17(1) across 16 readings, proving which interpretive question decides the collision;
 - Vietnam's alcohol-harm law as 77 deontic norms, and Tollens, which checks the form of arguments (including court reasoning) with negative controls.
 
+Run 2 added three reasoning projects of a different kind: SeldenLean formalises Horty's factor model of precedent and replays an ECtHR Article 6 cutoff from existing annotations; a canon-law project combines a citation graph, Z3 checks, contrary-to-duty logic and a benchmark of 36 decided tribunal cases; H-KM3 types Hohfeldian relations with three-valued answers (its CI is failing).
+
 **D. Deontic logic metatheory.** Kjos-Hanssen's Lean/Mathlib classification for contrary-to-duty obligations, which DeepMind also formalised. It is about the logic, not any statute. It is the only "deontic logic embedded in Lean" found with real proofs.
+
+**What run 2 (10 Dec) changed.** The copying wave continued: about 50 more law repositories appeared on GitHub on 9–10 December, 15 were reviewed and the rest wait in the queue. New jurisdictions include Italy (1,658 faults, each confirmed on the official text), the Netherlands (1,079 dangling links among 581,242 officially tagged ones), Malaysia, Taiwan, Denmark, Czechia, New Zealand, Alberta and British Columbia, and Lexifina added six African countries. Three things are new rather than more of the same:
+- references now cross legal orders: Denmark resolves links into EU acts, Czechia adds checks against EU law and treaties, Brazil checks ordinary law against its Constitution;
+- deterministic, LLM-free pipelines (Korea's klaw-lean4, the Netherlands using only tagged links) answer the criticism that the wave is "LLM reads";
+- critiques got sharper on X: the same word means different things in different articles, so a clean Lean proof can certify a wrong reading.
+Licensing of sources became an issue: the Quebec government's terms require authorisation and royalties to process its law with AI, which stopped one project.
 
 ## Where they converge, where they diverge
 
@@ -74,11 +82,13 @@ Good practices worth copying whatever the route:
 
 ## Gap
 
-No human-rights treaty, UN treaty-body document or regional human-rights court decision has been formalised in Lean among the reviewed projects. One repository not yet reviewed (SeldenLean, in the Spotted list) says it replays ECtHR Article 6 cases. The nearest are David Dao's 953 UNFCCC decisions (route A, no code published) and, for EU law, one small model of a collision between the AI Act and the GDPR. That niche is open.
+No human-rights treaty or UN treaty-body document has been formalised in Lean among the reviewed projects. The first regional human-rights item is SeldenLean, which replays an ECtHR Article 6 cutoff inside a theory of precedent; it uses third-party annotations, not the judgments themselves. Other near items are David Dao's 953 UNFCCC decisions (route A, no code published) and, for EU law, one small model of a collision between the AI Act and the GDPR. That niche is open.
 
 ## Watch list for next runs
 
-- repos for Dao (UNFCCC), Anno (Japan), Seferu (Brazil); Sobczak's Polish repository was found in the sweep;
+- repos for Dao (UNFCCC) and Seferu (Brazil); Anno's repository (team-mirai/jp-law-lean) was found in run 2;
+- about 35 law repositories queued in the private candidate list after run 2 (Korea, Brazil tax, Mexico, Ecuador, Philippines, Northern Cyprus and others);
+- Dylan Bourgeois's French CamemBERT + Z3 + Lean pipeline (claims only, no code yet);
 - the Legalese list, for projects this log has not yet seen;
 - Schilly's aixiv paper 2612.02726;
 - the Bommarito/Katz/Hartung/Riehl drafts ("Formalizing Law", "Is Law a Verifiable Domain for AI?", "Verifiable Law");

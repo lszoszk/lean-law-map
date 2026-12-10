@@ -1,0 +1,97 @@
+{
+ "repo": "degrootruben/lean-dutch-law",
+ "url": "https://github.com/degrootruben/lean-dutch-law",
+ "checked_at": "2026-12-10T07:57+00:00",
+ "description": "Every Dutch national regeling in force, as Lean 4 data: the Lean kernel checks 581k tagged cross-references and lists the 1,079 that point nowhere. Not an official version of the law.",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-10T07:14:43Z",
+ "pushed_at": "2026-12-10T07:22:14Z",
+ "stars": 2,
+ "forks": 1,
+ "size_kb": 0,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T07:22:13Z",
+  "message": "Full build: manual only, no nightly schedule"
+ },
+ "commit_count": 8,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CONTRIBUTING.md",
+  "CORRECTIONS.md",
+  "LICENSE",
+  "NlLaw.lean",
+  "NlLaw",
+  "README.md",
+  "REPRODUCE.md",
+  "ROADMAP.md",
+  "SEED_ISSUES.md",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-dutch-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"NlLaw\"]\n\n[[lean_lib]]\nname = \"NlLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<!-- Generated from tools/README.template.md by tools/render_readme.py. Edit the template. --> # lean-dutch-law Every Dutch national regeling in force on 2026-12-09, from the Grondwet to ministeriële regelingen and treaties, turned into Lean 4 data: its structure and its tagged cross-references. The",
+ "tree_truncated": false,
+ "n_files": 716,
+ "n_lean_files": 678,
+ "lean_bytes": 109854051,
+ "ext_counts": {
+  ".lean": 678,
+  ".md": 11,
+  ".py": 8,
+  ".json": 5,
+  ".gz": 4,
+  ".yml": 3,
+  "(none)": 3,
+  ".sh": 2,
+  ".toml": 1,
+  ".csv": 1
+ },
+ "sample_lean_paths": [
+  "NlLaw.lean",
+  "NlLaw/Basic.lean",
+  "NlLaw/C/C00000.lean",
+  "NlLaw/C/C00001.lean",
+  "NlLaw/C/C00002.lean",
+  "NlLaw/C/C00003.lean",
+  "NlLaw/C/C00004.lean",
+  "NlLaw/C/C00005.lean",
+  "NlLaw/C/C00006.lean",
+  "NlLaw/C/C00007.lean",
+  "NlLaw/C/C00008.lean",
+  "NlLaw/C/C00009.lean",
+  "NlLaw/C/C00010.lean",
+  "NlLaw/C/C00011.lean",
+  "NlLaw/C/C00012.lean"
+ ],
+ "workflows": [
+  "Full build",
+  "Lean"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T07:22:17Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T07:15:01Z"
+  }
+ ]
+}

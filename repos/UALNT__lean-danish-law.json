@@ -1,0 +1,112 @@
+{
+ "repo": "UALNT/lean-danish-law",
+ "url": "https://github.com/UALNT/lean-danish-law",
+ "checked_at": "2026-12-10T07:58+00:00",
+ "description": "Formalizing Danish legislation from Retsinformation.dk LexDania XML in Lean 4",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-09T13:15:18Z",
+ "pushed_at": "2026-12-10T07:46:05Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 15426,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T07:45:45Z",
+  "message": "Add pure-kernel DanishLaw/Rules/Told.lean (all 14 corners of speditør-repræsentation, 12 theorems, 3 live SHA-256 anchors) + Speditør Lab GUI"
+ },
+ "commit_count": 15,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Bills",
+  "DanishLaw.lean",
+  "DanishLaw",
+  "Main.lean",
+  "README.md",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "reports",
+  "results",
+  "tools",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-danish-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"DanishLaw\", \"danish-law\"]\n\n[[lean_lib]]\nname = \"DanishLaw\"\n\n[[lean_exe]]\nname = \"danish-law\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# `lean-danish-law` A Lean 4 formalization and verification engine for **Danish legislation**, inspired by [`richardsondx/lean-canadian-law`](https://github.com/richardsondx/lean-canadian-law) and `lexifina/lean-us-law`. Fetches official **LexDania XML** and **pre-2007 full-text HTML** directly from",
+ "tree_truncated": false,
+ "n_files": 100,
+ "n_lean_files": 12,
+ "lean_bytes": 133037,
+ "ext_counts": {
+  ".py": 28,
+  ".json": 18,
+  ".lean": 12,
+  ".txt": 10,
+  ".md": 8,
+  ".csv": 8,
+  ".xml": 5,
+  ".yml": 2,
+  "(none)": 2,
+  ".jsonl": 2,
+  ".html": 2,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "DanishLaw.lean",
+  "DanishLaw/Model.lean",
+  "DanishLaw/Policy/ThesisTester.lean",
+  "DanishLaw/Rules/Cases.lean",
+  "DanishLaw/Rules/Grundloven.lean",
+  "DanishLaw/Rules/Inhabilitet.lean",
+  "DanishLaw/Rules/Registry.lean",
+  "DanishLaw/Rules/Straffeloven.lean",
+  "DanishLaw/Rules/Told.lean",
+  "DanishLaw/Verify.lean",
+  "DanishLaw/VerifyProofs.lean",
+  "Main.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Daily Retsinformation Sync & Live Drift Audit"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T07:46:07Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T19:13:46Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T18:43:39Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T18:30:14Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T18:09:48Z"
+  }
+ ]
+}

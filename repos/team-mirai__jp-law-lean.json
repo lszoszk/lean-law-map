@@ -1,0 +1,84 @@
+{
+ "repo": "team-mirai/jp-law-lean",
+ "url": "https://github.com/team-mirai/jp-law-lean",
+ "checked_at": "2026-12-10T07:58+00:00",
+ "description": "日本の現行法令を Lean 4 で形式化し、条文の参照と字句の誤りを洗い出す",
+ "homepage": null,
+ "licence": "AGPL-3.0",
+ "created_at": "2026-12-08T10:53:10Z",
+ "pushed_at": "2026-12-10T07:11:10Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 39291,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T07:10:15Z",
+  "message": "Merge pull request #8 from team-mirai/claude/findings-period4"
+ },
+ "commit_count": 83,
+ "root_files": [
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "REPORT.md",
+  "data",
+  "docs",
+  "lean",
+  "py",
+  "tools",
+  "viz"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# jp-law-lean 日本の現行法令を Lean 4 で形式化し、条文の参照と字句の誤りを洗い出す試みです。 Lexifina が米国連邦法で行った手法を、日本法に当てはめました。 - 対象: e-Gov 法令データの現行法令 8,999 件 (基準日 2026-12-08) - 方法: 条文の参照を抽出して Lean の値にし、参照先が存在することを定理として検証する。検証に失敗した参照と字句の候補は、複数のモデルで判定する - 結果: 全法令に機械の検査と LLM の読解をかけ、確定した不整合は **4,239 件** (1,665 法令)。うち現行の条文の誤りが 3,414 件、役",
+ "tree_truncated": false,
+ "n_files": 11543,
+ "n_lean_files": 331,
+ "lean_bytes": 104722891,
+ "ext_counts": {
+  ".json": 11037,
+  ".lean": 331,
+  ".py": 96,
+  ".md": 39,
+  ".log": 12,
+  ".jsonl": 10,
+  ".csv": 6,
+  "(none)": 3,
+  ".sh": 3,
+  ".txt": 2,
+  ".html": 2,
+  ".sqlite": 1
+ },
+ "sample_lean_paths": [
+  "data/codereview/claude-fable-5.2_scripts/ax.lean",
+  "data/codereview/claude-fable-5.2_scripts/diff1.lean",
+  "data/codereview/claude-fable-5.2_scripts/real_diff.lean",
+  "data/codereview/claude-opus-5.5_scripts/Diff.lean",
+  "data/codereview/fix-agent_scripts/Fix8.lean",
+  "lean/JpLaw.lean",
+  "lean/JpLaw/Basic.lean",
+  "lean/JpLaw/Check/C000.lean",
+  "lean/JpLaw/Check/C001.lean",
+  "lean/JpLaw/Check/C002.lean",
+  "lean/JpLaw/Check/C003.lean",
+  "lean/JpLaw/Check/C004.lean",
+  "lean/JpLaw/Check/C005.lean",
+  "lean/JpLaw/Check/C006.lean",
+  "lean/JpLaw/Check/C007.lean"
+ ],
+ "workflows": [
+  "CodeQL"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CodeQL Setup",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-08T10:53:29Z"
+  }
+ ]
+}

@@ -1,6 +1,33 @@
 {
- "checked": "2026-12-09T23:49:04Z",
+ "checked": "2026-12-10T00:20:03Z",
  "repos": [
+  {
+   "created": "2026-12-10",
+   "description": "《防止及惩治灭绝种族罪公约》：灭绝种族罪国际法定义、国家防止与惩治义务与习惯国际法地位 / Genocide Convention: international-law definition of genocide, State prevention-and-punishment duties and customary-international-law status.",
+   "language": "Lean",
+   "name": "haibo18/doubao-nobel-genocide-convention-prevention-punishment-peace-skill",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/haibo18/doubao-nobel-genocide-convention-prevention-punishment-peace-skill"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "Formal verification of Korean tax statutes using Python AST, Z3 SMT solver, and Lean 4 (1,190 machine-checked theorems)",
+   "language": "Lean",
+   "name": "hediwg13/krlaw-verify",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/hediwg13/krlaw-verify"
+  },
+  {
+   "created": "2026-12-09",
+   "description": "Cross-reference checker for Turkish legislation: broken citations to repealed or annulled provisions, bill linting, Lean re-checks",
+   "language": "Lean",
+   "name": "eonurk/TR-law",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/eonurk/TR-law"
+  },
   {
    "created": "2026-12-09",
    "description": "British Columbia statutes and regulations formalized in Lean 4: structure, cross-references, and kernel-proved fault lists from the official BC Laws CiviX XML.",
@@ -42,7 +69,7 @@
    "description": "Template to turn any rules corpus (laws, regulations, standards, policies) into Lean 4 data with kernel-checked checks",
    "language": "Lean",
    "name": "pascalandy/lean-corpus-template",
-   "pushed": "2026-12-09",
+   "pushed": "2026-12-10",
    "stars": 0,
    "url": "https://github.com/pascalandy/lean-corpus-template"
   },
@@ -146,42 +173,6 @@
    "url": "https://github.com/kalbornoz-vibe/br-tax-lean"
   },
   {
-   "created": "2026-12-09",
-   "description": "Formalizing Danish legislation from Retsinformation.dk LexDania XML in Lean 4",
-   "language": "Python",
-   "name": "UALNT/lean-danish-law",
-   "pushed": "2026-12-09",
-   "stars": 0,
-   "url": "https://github.com/UALNT/lean-danish-law"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "Projects that formalise law so a machine can check it, and draft shared standards for them",
-   "language": "Python",
-   "name": "lexifina/awesome-formal-law",
-   "pushed": "2026-12-09",
-   "stars": 0,
-   "url": "https://github.com/lexifina/awesome-formal-law"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "Brazilian Federal Constitution of 1988, ADCT and all 148 amendments in Lean 4. 122 faults in the law itself: 2 conflicting figures, 2 vacuous conditions, 3 gaps, 115 others; 55 compilation slips. Cros",
-   "language": "HTML",
-   "name": "renoirvieir4/lean-brazilian-federal-constitution",
-   "pushed": "2026-12-09",
-   "stars": 2,
-   "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "Deterministic compiler & Lean 4 formal verifier for Korean law — zero LLM at runtime. 한국 법령 컴파일러·Lean 4 형식 검증기",
-   "language": "Python",
-   "name": "klaw-lean4/klaw-lean4",
-   "pushed": "2026-12-09",
-   "stars": 2,
-   "url": "https://github.com/klaw-lean4/klaw-lean4"
-  },
-  {
    "created": "2026-12-08",
    "description": "",
    "language": "Lean",
@@ -189,15 +180,6 @@
    "pushed": "2026-12-09",
    "stars": 0,
    "url": "https://github.com/jnmarti/lean-tax-sv"
-  },
-  {
-   "created": "2026-12-08",
-   "description": "Instant zero-server TreeDB WASM search & legal fault atlas for lexifina/lean-us-law (law.treedb.dev)",
-   "language": "Go",
-   "name": "snissn/lean-us-law-index",
-   "pushed": "2026-12-08",
-   "stars": 0,
-   "url": "https://github.com/snissn/lean-us-law-index"
   },
   {
    "created": "2026-12-06",
@@ -216,15 +198,6 @@
    "pushed": "2026-12-06",
    "stars": 0,
    "url": "https://github.com/lexifina/lean-romania-law"
-  },
-  {
-   "created": "2026-12-04",
-   "description": "Test cases and results for checking tax calculators against Lean tax models · Part of global law",
-   "language": "Python",
-   "name": "lexifina/tax-calculator-benchmarks",
-   "pushed": "2026-12-05",
-   "stars": 0,
-   "url": "https://github.com/lexifina/tax-calculator-benchmarks"
   },
   {
    "created": "2026-12-03",
@@ -254,15 +227,6 @@
    "url": "https://github.com/tdarshan0917-hub/ConstitutionalParoleFormalization-Public"
   },
   {
-   "created": "2026-11-16",
-   "description": "A linter for Japanese statutes (e-Gov law XML): quotations, references, numbers, tables of contents, brackets and defined terms that do not agree with the text. Rules for reading provisions are writte",
-   "language": "Rust",
-   "name": "conao3/rust-ritsulint",
-   "pushed": "2026-12-07",
-   "stars": 1,
-   "url": "https://github.com/conao3/rust-ritsulint"
-  },
-  {
    "created": "2026-11-10",
    "description": "",
    "language": "Lean",
@@ -270,15 +234,6 @@
    "pushed": "2026-11-10",
    "stars": 0,
    "url": "https://github.com/praxisfoundry001/Constitutional_Maintenance_Program_Stage_A"
-  },
-  {
-   "created": "2026-10-15",
-   "description": "Layered Event Modelling in Lean 4 — typed layers, typed edges, Δt only on causal edges, deontic state-partition test (P4), machine-checked.",
-   "language": "Lean",
-   "name": "Barnes70/lem-lean",
-   "pushed": "2026-11-14",
-   "stars": 1,
-   "url": "https://github.com/Barnes70/lem-lean"
   }
  ],
  "window_days": 60

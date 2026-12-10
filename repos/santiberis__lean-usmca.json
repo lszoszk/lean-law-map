@@ -1,0 +1,80 @@
+{
+ "repo": "santiberis/lean-usmca",
+ "url": "https://github.com/santiberis/lean-usmca",
+ "checked_at": "2026-12-10T22:37+00:00",
+ "description": "First Lean 4 formalization of an international trade treaty — USMCA / T-MEC 2026 Joint Review, Automotive Rules of Origin & Digital Trade (29 proven theorems, 0 sorry)",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-10T18:50:26Z",
+ "pushed_at": "2026-12-10T22:08:13Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 42,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T22:08:11Z",
+  "message": "docs: add L0-L4 formalization scope, anti-slop guarantee, and 5-repo compendium"
+ },
+ "commit_count": 4,
+ "root_files": [
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "Usmca.lean",
+  "Usmca",
+  "docs",
+  "lakefile.toml",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-usmca\"\nversion = \"1.0.0\"\ndefaultTargets = [\"Usmca\"]\n\n[[lean_lib]]\nname = \"Usmca\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-usmca (v1.0) **Full Machine-Checked Trade Treaty Enforcement Engine for the United States–Mexico–Canada Agreement (USMCA / T-MEC) in Lean 4.** - **59 kernel-verified theorems** across **6 USMCA chapters** - **Zero external dependencies** (`leanprover/lean4:v4.36.0`, no Mathlib) - **Zero `sorr",
+ "tree_truncated": false,
+ "n_files": 13,
+ "n_lean_files": 7,
+ "lean_bytes": 57883,
+ "ext_counts": {
+  ".lean": 7,
+  "(none)": 3,
+  ".md": 1,
+  ".html": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "Usmca.lean",
+  "Usmca/Chapter14_Investment.lean",
+  "Usmca/Chapter19_DigitalTrade.lean",
+  "Usmca/Chapter23_RapidResponseLabor.lean",
+  "Usmca/Chapter31_DisputeSettlement.lean",
+  "Usmca/Chapter34_Review2026.lean",
+  "Usmca/Chapter4_AutoOrigin.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T22:08:14Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T21:28:55Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T20:53:36Z"
+  }
+ ]
+}

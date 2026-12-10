@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 2 (10 December 2026). 101 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 3 (10 December 2026, evening). 123 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -55,6 +55,13 @@ Run 2 added three reasoning projects of a different kind: SeldenLean formalises 
 - critiques got sharper on X: the same word means different things in different articles, so a clean Lean proof can certify a wrong reading.
 Licensing of sources became an issue: the Quebec government's terms require authorisation and royalties to process its law with AI, which stopped one project.
 
+**What run 3 (10 Dec, evening) changed.** About 60 more law repositories were created on 10 December alone; 16 were reviewed (cap 15 plus one added on request) and the rest are queued. Three shifts:
+- **international law arrived**: the UN Treaty Series (16,206 treaties, 8 dangling references proved), the ICCPR (structure in five authentic texts, an Article 4 derogation register), a USMCA rule model, and three EU projects at very different scales (a 47,957-act reference graph with 18,452 references to repealed acts; two executable-rule projects on 35 and about 180 acts);
+- **claim discipline is spreading**: several new READMEs split proved from read findings (Chile: 2 of 15 contradictions proved; India advocu: 1 of 50 findings graded proved; Portugal: 22 of 32 candidates verified), and Hungary (Szilágyi) and Switzerland (johnb8005) warn against reading unresolved counts as errors;
+- **route C gained a conflict-tolerant framework** (lean-lex: four-valued truth, two time axes, contrary-to-duty chains), and a Russian project formalises a doctrinal textbook rather than a code.
+
+Criticism on X grew louder after an Indian constitution post passed 500,000 views: the 2,955 "errors" in that launch were synthetic mutations used to test the checker, and the faults came from scripts and LLMs, not Lean. Others ask for a function from legal facts to legal consequences before calling anything "formalised". In the other direction, Sweden's Ministry of Finance confirmed two income-tax formula kinks reported from a Lean project within 18 hours.
+
 ## Where they converge, where they diverge
 
 Converge:
@@ -82,13 +89,14 @@ Good practices worth copying whatever the route:
 
 ## Gap
 
-No human-rights treaty or UN treaty-body document has been formalised in Lean among the reviewed projects. The first regional human-rights item is SeldenLean, which replays an ECtHR Article 6 cutoff inside a theory of precedent; it uses third-party annotations, not the judgments themselves. Other near items are David Dao's 953 UNFCCC decisions (route A, no code published) and, for EU law, one small model of a collision between the AI Act and the GDPR. That niche is open.
+Human-rights and international law are no longer absent, but coverage is thin and structural: one human-rights treaty (the ICCPR: references, non-derogable list, derogation notices), the UN Treaty Series as a reference graph, and a trade treaty as rules. Treaty-body output (general comments, views, concluding observations) has not been formalised in any reviewed project. Regional human-rights law is limited to SeldenLean's ECtHR Article 6 replay. EU law now has three projects; the Charter sits inside one corpus but is not modelled. David Dao's UNFCCC decisions still have no public code.
 
 ## Watch list for next runs
 
 - repos for Dao (UNFCCC) and Seferu (Brazil); Anno's repository (team-mirai/jp-law-lean) was found in run 2;
-- about 35 law repositories queued in the private candidate list after run 2 (Korea, Brazil tax, Mexico, Ecuador, Philippines, Northern Cyprus and others);
-- Dylan Bourgeois's French CamemBERT + Z3 + Lean pipeline (claims only, no code yet);
+- about 75 law repositories queued after runs 2–3 (Pakistan, Bangladesh, Nepal, Lithuania, Slovakia, Bulgaria, Iceland, Finland, more Canadian provinces, Korea, Brazil tax, Mexico, Ecuador, Philippines and others);
+- santiberis's lean-latam-law and godel-americas; opencompliance-foundation/lean4-controls (the only public code found using LegalLean's FormalisationBoundary);
+- a Lexifina page on formalising US case law, cited on X but not yet read;
 - the Legalese list, for projects this log has not yet seen;
 - Schilly's aixiv paper 2612.02726;
 - the Bommarito/Katz/Hartung/Riehl drafts ("Formalizing Law", "Is Law a Verifiable Domain for AI?", "Verifiable Law");

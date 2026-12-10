@@ -1,0 +1,111 @@
+{
+ "repo": "pzauner/eu-law-lean",
+ "url": "https://github.com/pzauner/eu-law-lean",
+ "checked_at": "2026-12-10T22:38+00:00",
+ "description": "EU-Recht in Lean 4: Vorschriften als Definitionen, Rechtsfolgen als geprüfte Sätze, Zitate wörtlich gegen den amtlichen Text geprüft. Inoffiziell, keine Rechtsauskunft.",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-10T12:58:06Z",
+ "pushed_at": "2026-12-10T22:33:45Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 6023,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T22:33:42Z",
+  "message": "Merge pull request #41 from pzauner/rl-2002-58-eprivacy"
+ },
+ "commit_count": 147,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "BEFUNDE.md",
+  "EuLawLean.lean",
+  "EuLawLean",
+  "LICENSE",
+  "README.md",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "sources",
+  "tools",
+  "verify"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"eu-law-lean\"\nversion = \"0.1.0\"\ndefaultTargets = [\"EuLawLean\"]\n\n[[lean_lib]]\nname = \"EuLawLean\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# eu-law-lean Recht der Europäischen Union in Lean 4: Vorschriften als Definitionen, Rechtsfolgen als vom Kernel geprüfte Sätze, jedes Zitat wörtlich gegen den amtlichen Text geprüft. Inoffizielles Projekt, keine Rechtsauskunft. *English summary:* EU law formalised in Lean 4. Provisions become defin",
+ "tree_truncated": false,
+ "n_files": 189,
+ "n_lean_files": 116,
+ "lean_bytes": 5223142,
+ "ext_counts": {
+  ".lean": 116,
+  ".txt": 57,
+  ".md": 5,
+  "(none)": 3,
+  ".py": 3,
+  ".json": 2,
+  ".yml": 1,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "EuLawLean.lean",
+  "EuLawLean/AIAct/GeltungUndVerbote.lean",
+  "EuLawLean/AIAct/HochrisikoUndGPAI.lean",
+  "EuLawLean/AIAct/TransparenzUndSanktionen.lean",
+  "EuLawLean/Bahn/GeltungUndDurchgang.lean",
+  "EuLawLean/Bahn/HilfeUndBeschwerde.lean",
+  "EuLawLean/Bahn/VerspaetungUndEntschaedigung.lean",
+  "EuLawLean/BruesselIa/GeltungUndGerichtsstaende.lean",
+  "EuLawLean/BruesselIa/RechtshaengigkeitUndAnerkennung.lean",
+  "EuLawLean/BruesselIa/SchutzUndAusschliesslich.lean",
+  "EuLawLean/BusSchiff/BusFahrgastrechte.lean",
+  "EuLawLean/BusSchiff/SchiffFahrgastrechte.lean",
+  "EuLawLean/CRA/GeltungUndFOSS.lean",
+  "EuLawLean/CRA/HerstellerUndMeldepflichten.lean",
+  "EuLawLean/CRA/MarktueberwachungUndSanktionen.lean"
+ ],
+ "workflows": [
+  "Lean build"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T22:33:46Z"
+  },
+  {
+   "name": "Lean build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T22:31:02Z"
+  },
+  {
+   "name": "Lean build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T22:31:00Z"
+  },
+  {
+   "name": "Lean build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T22:30:35Z"
+  },
+  {
+   "name": "Lean build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T22:30:32Z"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "repo": "OdeenChang/uk-law-lean",
+ "url": "https://github.com/OdeenChang/uk-law-lean",
+ "checked_at": "2026-12-10T22:38+00:00",
+ "description": "Formal verification and structural auditing of 159,689 UK statutes & statutory instruments in Lean 4 (8,812 kernel-proved faults)",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-10T05:25:04Z",
+ "pushed_at": "2026-12-10T05:25:16Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 7311,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T05:25:03Z",
+  "message": "docs: point CI badge to OdeenChang/uk-law-lean"
+ },
+ "commit_count": 3,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "data",
+  "docs",
+  "lean",
+  "pyproject.toml",
+  "reports",
+  "src",
+  "tests"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# `uk-law-lean` — UK Legislation Formally Audited in Lean 4 [![Verify UK Law Lean Proofs](https://github.com/OdeenChang/uk-law-lean/actions/workflows/verify.yml/badge.svg)](https://github.com/OdeenChang/uk-law-lean/actions/workflows/verify.yml) [![Lean 4](https://img.shields.io/badge/Lean-4.14.0-blu",
+ "tree_truncated": false,
+ "n_files": 425,
+ "n_lean_files": 395,
+ "lean_bytes": 70634455,
+ "ext_counts": {
+  ".lean": 395,
+  ".py": 11,
+  ".md": 9,
+  "(none)": 3,
+  ".xml": 2,
+  ".json": 2,
+  ".toml": 2,
+  ".yml": 1
+ },
+ "sample_lean_paths": [
+  "lean/UkLawLean.lean",
+  "lean/UkLawLean/Core.lean",
+  "lean/UkLawLean/Generated/Corpus.lean",
+  "lean/UkLawLean/Generated/Proofs.lean",
+  "lean/UkLawLean/Generated/Proofs/BrokenInternalLink_001.lean",
+  "lean/UkLawLean/Generated/Proofs/BrokenInternalLink_002.lean",
+  "lean/UkLawLean/Generated/Proofs/BrokenInternalLink_003.lean",
+  "lean/UkLawLean/Generated/Proofs/BrokenInternalLink_004.lean",
+  "lean/UkLawLean/Generated/Proofs/BrokenInternalLink_005.lean",
+  "lean/UkLawLean/Generated/Proofs/BrokenInternalLink_006.lean",
+  "lean/UkLawLean/Generated/Proofs/BrokenInternalLink_007.lean",
+  "lean/UkLawLean/Generated/Proofs/BrokenInternalLink_008.lean",
+  "lean/UkLawLean/Generated/Proofs/BrokenInternalLink_009.lean",
+  "lean/UkLawLean/Generated/Proofs/BrokenInternalLink_010.lean",
+  "lean/UkLawLean/Generated/Proofs/BrokenInternalLink_011.lean"
+ ],
+ "workflows": [
+  "Verify UK Law Lean Proofs"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify UK Law Lean Proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T05:25:22Z"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "repo": "microchipgnu/portugalean",
+ "url": "https://github.com/microchipgnu/portugalean",
+ "checked_at": "2026-12-10T22:37+00:00",
+ "description": "Portuguese law in Lean 4: the Constitution and eight codes as structural data, cross-references checked by the Lean kernel",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-10T17:38:36Z",
+ "pushed_at": "2026-12-10T21:54:24Z",
+ "stars": 8,
+ "forks": 0,
+ "size_kb": 5091,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T21:54:20Z",
+  "message": "Read DRE's amendment notes for repeals and learn act names from approving sentences"
+ },
+ "commit_count": 5,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "Makefile",
+  "PROGRESS.md",
+  "README.md",
+  "datasets",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "ptlaw",
+  "pyproject.toml",
+  "reports",
+  "schemas",
+  "scripts",
+  "tests",
+  "verification"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"PtLaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"PtLaw\"]\n\n# Core Lean only: no dependencies, so the build needs nothing but the pinned toolchain.\n[[lean_lib]]\nname = \"PtLaw\"\nsrcDir = \"verification\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "![portugalean: a formally verified representation of Portuguese law in Lean 4](docs/banner.jpg) # portugalean Static analysis of the cross-references in Portuguese legislation, with the structural facts checked by the Lean 4 kernel. The pipeline takes the consolidated text of nine Portuguese codes f",
+ "tree_truncated": false,
+ "n_files": 89,
+ "n_lean_files": 12,
+ "lean_bytes": 2510203,
+ "ext_counts": {
+  ".py": 33,
+  ".json": 18,
+  ".lean": 12,
+  ".gz": 11,
+  ".md": 8,
+  "(none)": 3,
+  ".toml": 2,
+  ".yml": 1,
+  ".jpg": 1
+ },
+ "sample_lean_paths": [
+  "verification/PtLaw.lean",
+  "verification/PtLaw/Audit.lean",
+  "verification/PtLaw/Basic.lean",
+  "verification/PtLaw/Data/Cc.lean",
+  "verification/PtLaw/Data/Circ.lean",
+  "verification/PtLaw/Data/Cirs.lean",
+  "verification/PtLaw/Data/Civa.lean",
+  "verification/PtLaw/Data/Cp.lean",
+  "verification/PtLaw/Data/Cpc.lean",
+  "verification/PtLaw/Data/Cpp.lean",
+  "verification/PtLaw/Data/Crp.lean",
+  "verification/PtLaw/Data/Ct.lean"
+ ],
+ "workflows": [
+  "ci"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T21:54:27Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T20:37:51Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T20:34:55Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T17:43:48Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T17:38:49Z"
+  }
+ ]
+}

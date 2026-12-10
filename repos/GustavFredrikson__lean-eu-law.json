@@ -1,0 +1,122 @@
+{
+ "repo": "GustavFredrikson/lean-eu-law",
+ "url": "https://github.com/GustavFredrikson/lean-eu-law",
+ "checked_at": "2026-12-10T22:38+00:00",
+ "description": "European Union legislation (EUR-Lex) in Lean 4: structure, cross-references, machine-checked faults, statutory definitions, Rules-as-Code, and 3D citation graph",
+ "homepage": "https://gustavfredrikson.github.io/lean-eu-law/",
+ "licence": "CC0-1.0",
+ "created_at": "2026-12-10T15:26:19Z",
+ "pushed_at": "2026-12-10T18:16:18Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 27096,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T17:44:19Z",
+  "message": "Merge pull request #3 from GustavFredrikson/fix/pages-ui"
+ },
+ "commit_count": 12,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CITATION.cff",
+  "CONTRIBUTING.md",
+  "EFFECTS.md",
+  "EMPOWERMENT.md",
+  "EuLaw.lean",
+  "EuLaw",
+  "LICENSE",
+  "README.md",
+  "REPORT.md",
+  "REPRODUCE.md",
+  "SECURITY.md",
+  "SOURCE_COMMIT",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.35.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"EuLaw\"\ndefaultTargets = [\"EuLaw\"]\n\n[[lean_lib]]\nname = \"EuLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-eu-law European Union legislation (the Treaties, the Charter of Fundamental Rights, regulations, directives, decisions, and agreements from EUR-Lex) as Lean 4 code, so that a proof checker can verify what EU legal acts say about each other. The first use is a check that every cross-reference ",
+ "tree_truncated": false,
+ "n_files": 1572,
+ "n_lean_files": 1511,
+ "lean_bytes": 139204323,
+ "ext_counts": {
+  ".lean": 1511,
+  ".py": 12,
+  ".md": 9,
+  ".json": 9,
+  ".csv": 9,
+  ".yml": 5,
+  ".js": 5,
+  "(none)": 4,
+  ".html": 2,
+  ".jsonl": 2,
+  ".cff": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "EuLaw.lean",
+  "EuLaw/D/D0.lean",
+  "EuLaw/D/D1.lean",
+  "EuLaw/D/D10.lean",
+  "EuLaw/D/D100.lean",
+  "EuLaw/D/D101.lean",
+  "EuLaw/D/D102.lean",
+  "EuLaw/D/D103.lean",
+  "EuLaw/D/D104.lean",
+  "EuLaw/D/D105.lean",
+  "EuLaw/D/D106.lean",
+  "EuLaw/D/D107.lean",
+  "EuLaw/D/D108.lean",
+  "EuLaw/D/D109.lean",
+  "EuLaw/D/D11.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Deploy Web Explorer to GitHub Pages",
+  "Release",
+  "Dependabot Updates"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T18:16:06Z"
+  },
+  {
+   "name": "Deploy Web Explorer to GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T17:44:23Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T17:44:23Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T17:16:16Z"
+  },
+  {
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-10T17:15:24Z"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "repo": "santiberis/lean-lex",
+ "url": "https://github.com/santiberis/lean-lex",
+ "checked_at": "2026-12-10T22:37+00:00",
+ "description": "Paraconsistent (Belnap-Dunn 4-valued), two-clock bitemporal, and defeasible Legal DSL in core Lean 4 (zero Mathlib, 0 sorry)",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-10T22:13:42Z",
+ "pushed_at": "2026-12-10T22:22:52Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 0,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "master",
+ "last_commit": {
+  "date": "2026-12-10T22:22:37Z",
+  "message": "feat: lean-lex v1.1 CTD reparation chains, non-vacuity witnesses & #print axioms audit"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".gitignore",
+  "LICENSE",
+  "LeanLex.lean",
+  "LeanLex",
+  "README.md",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-lex\"\nversion = \"1.1.0\"\ndefaultTargets = [\"LeanLex\"]\n\n[[lean_lib]]\nname = \"LeanLex\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-lex **A Paraconsistent, Bitemporal, Defeasible & Contrary-to-Duty Legal DSL in Lean 4 (Zero Mathlib, Zero `sorry`, Zero `native_decide`).** `lean-lex` directly answers five foundational technical critiques of formalizing law in classical proof assistants: 1. **Classical `Prop` explodes on rea",
+ "tree_truncated": false,
+ "n_files": 16,
+ "n_lean_files": 9,
+ "lean_bytes": 58109,
+ "ext_counts": {
+  ".lean": 9,
+  "(none)": 3,
+  ".md": 1,
+  ".html": 1,
+  ".json": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "LeanLex.lean",
+  "LeanLex/Belnap.lean",
+  "LeanLex/Bitemporal.lean",
+  "LeanLex/CTD.lean",
+  "LeanLex/Cases.lean",
+  "LeanLex/DSL.lean",
+  "LeanLex/Defeasible.lean",
+  "LeanLex/NonVacuity.lean",
+  "LeanLex/VerifyAxioms.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T22:22:53Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T22:14:12Z"
+  }
+ ]
+}

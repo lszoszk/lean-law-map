@@ -4,7 +4,7 @@ A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://
 
 **Browse it: <https://lszoszk.github.io/lean-law-map/>** (map, filters, search, one panel per project, and the synthesis).
 
-**Last update: 10 December 2026.** 124 entries, 38 countries, 114 repositories, 105 X threads.
+**Last update: 11 December 2026.** 125 entries, 39 countries, 115 repositories, 106 X threads.
 
 ## Where to start
 
@@ -24,7 +24,7 @@ A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://
 - **Popularity**: each X thread carries replies, reposts, likes, bookmarks and views as shown on the thread's page; each repository carries stars, forks, watchers, open issues, commits and contributors. An entry's X figure on the map is the sum over the threads logged for it.
 - **Scores** (0–100) size the circles by default. *Uptake* (GitHub) weighs forks and contributors twice, stars once and watchers half; *Buzz* (X) weighs reposts twice, bookmarks and likes once, replies and views half. Each counter is log-scaled against a cap, as in the [OpenSSF criticality score](https://github.com/ossf/criticality_score), so no single counter dominates. *Attention* = 65% Uptake + 35% Buzz: taking up code costs more than a click, and stars can be bought. The page footer gives the caps.
 - **How fast it grew**: a cumulative line of projects by the date their repository was created (or their first post), from September 2026, with a hover for the projects added each day. It follows the filters, so it can show, for example, when one technique took off.
-- **Techniques tab**: 16 techniques in four families (structure and references, executable rules, legal reasoning, trust and evidence), each with what it does and the projects that use it (111 tagged from their README and code; hover a project for the evidence). A technique filter sits on the main filter bar.
+- **Techniques tab**: 16 techniques in four families (structure and references, executable rules, legal reasoning, trust and evidence), each with what it does and the projects that use it (112 tagged from their README and code; hover a project for the evidence). A technique filter sits on the main filter bar.
 - **Faults tab** (audits of 71 entries): corpus size, cross-references checked, faults the project says Lean proves, faults it confirmed as genuine, and faults found only by reading, copied from each project's README and not re-run. The rate per 1,000 references is given only for route A. It mostly reflects how each project parses and counts (Hungary's 326 and Ontario's 134 are largely extraction artefacts, by the projects' own account), not the quality of the law. Grouping by country shows the range of rates, never a total, because several projects cover the same law.
 - **Licence** is read from the repository's LICENSE file.
 

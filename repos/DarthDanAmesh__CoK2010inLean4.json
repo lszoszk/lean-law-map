@@ -1,0 +1,93 @@
+{
+ "repo": "DarthDanAmesh/CoK2010inLean4",
+ "url": "https://github.com/DarthDanAmesh/CoK2010inLean4",
+ "checked_at": "2026-12-10T23:06+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-10T20:50:42Z",
+ "pushed_at": "2026-12-10T21:24:45Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 7333,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "master",
+ "last_commit": {
+  "date": "2026-12-10T21:24:42Z",
+  "message": "Link the interactive graph at its published URL"
+ },
+ "commit_count": 38,
+ "root_files": [
+  ".gitignore",
+  ".nojekyll",
+  "CONSTITUTION-COMPLETION.md",
+  "Kenya.lean",
+  "Kenya",
+  "README.md",
+  "index.html",
+  "kenya_english_constitution_of_2010.pdf",
+  "kenya_swahili_constitution_of_2010.pdf",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "tools",
+  "viz"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"kenya_constitution\"\nversion = \"0.1.0\"\ndefaultTargets = [\"Kenya\"]\n\n[[lean_lib]]\nname = \"Kenya\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# The Constitution of Kenya, 2010, as checkable arithmetic ![The 264 articles as a citation graph: 130 references between them, coloured by chapter](viz/citation-graph.png) <sub>Each dot is an article, clockwise from 1; each thread is a citation, coloured by the citing chapter. [Open the interactive",
+ "tree_truncated": false,
+ "n_files": 46,
+ "n_lean_files": 27,
+ "lean_bytes": 563199,
+ "ext_counts": {
+  ".lean": 27,
+  ".py": 6,
+  "(none)": 3,
+  ".md": 2,
+  ".pdf": 2,
+  ".json": 2,
+  ".html": 1,
+  ".toml": 1,
+  ".png": 1,
+  ".svg": 1
+ },
+ "sample_lean_paths": [
+  "Kenya.lean",
+  "Kenya/Amendment.lean",
+  "Kenya/Boundaries.lean",
+  "Kenya/Citizenship.lean",
+  "Kenya/Commissions.lean",
+  "Kenya/Constitution.lean",
+  "Kenya/Counties.lean",
+  "Kenya/County.lean",
+  "Kenya/Devolution.lean",
+  "Kenya/Election.lean",
+  "Kenya/Ethics.lean",
+  "Kenya/Executive.lean",
+  "Kenya/Finance.lean",
+  "Kenya/Interpretation.lean",
+  "Kenya/Judiciary.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T21:24:46Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T21:23:09Z"
+  }
+ ]
+}

@@ -2066,7 +2066,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-11",
    "todo": "Licence not stated. Counts are the author's; not re-run.",
    "geo": {
     "lat": 52.23,
@@ -2080,8 +2080,9 @@
     "refs_checked": 393659,
     "faults_proved": 585,
     "faults_read": 70,
-    "basis": "README, state of 2026-11-05 (AI analysis counter as of 2026-12-09)",
-    "note": "Found by reading = 70 AI-flagged problems in 21 of 1,176 acts, no lawyer review; 12,868 doubtful dead refs not counted."
+    "basis": "README of 2026-12-10 (S004 pipeline 585; S006 Claude review 522; S007 independent GPT check 515 in 204 acts)",
+    "note": "585 dead-reference flags from the Lean pipeline; 515 (88.03%) confirmed with correct addresses by two independent model reviews (Claude, then GPT), no lawyer review; the author stresses these are structural flags, not 515 proven errors of law. Found by reading = 70 AI-flagged problems in 21 of 1,176 acts; 12,868 doubtful dead refs not counted.",
+    "confirmed": 515
    },
    "techniques": [
     {
@@ -10083,6 +10084,85 @@
     {
      "id": "proved-vs-read",
      "evidence": "Critique file says which criticisms of copied projects apply"
+    }
+   ]
+  },
+  {
+   "id": "kenya-constitution",
+   "kind": "project",
+   "title": "CoK2010inLean4: the Constitution of Kenya, 2010, as checkable arithmetic",
+   "short": "Kenya (Constitution 2010)",
+   "who": "Crwla (@datameadow; GitHub DarthDanAmesh)",
+   "jurisdiction": "Kenya",
+   "legal_domain": "Constitution of Kenya, 2010: figures, deadlines, majorities, quotas and cross-references",
+   "posts": [
+    {
+     "url": "https://x.com/datameadow/status/2131139050706743427",
+     "author": "@datameadow",
+     "date": "2026-12-10",
+     "note": "The 2010 Kenyan Constitution has 264 articles, formalized in Lean 4, with its citation graph; reply links the repository and interactive graph.",
+     "metrics": {
+      "replies": 1,
+      "reposts": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "views": 8,
+      "checked": "2026-12-11"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "title": "Interactive citation graph",
+     "url": "https://darthdanamesh.github.io/CoK2010inLean4/"
+    }
+   ],
+   "corpus": {
+    "description": "Laws of Kenya text of the Constitution in force from 27 August 2010 (PDF pinned by SHA-256); the Swahili PDF is the 6 May 2010 draft and is not used",
+    "size": "264 articles, 211 pages, 55,372 words; 130 cross-references between articles",
+    "official_source": "yes (Laws of Kenya)"
+   },
+   "repo": {
+    "url": "https://github.com/DarthDanAmesh/CoK2010inLean4",
+    "licence": "none stated",
+    "created": "2026-12-10",
+    "last_commit": "2026-12-10"
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no",
+    "build": "lake build",
+    "builds": "no Lean CI (only Pages deployment)",
+    "verdict": "early (38 commits on day one); figures tied to quotations that Lean proves stand in the enacted text",
+    "ci": "none"
+   },
+   "approach": {
+    "route": "B+A",
+    "bommarito_level": "L1 (L3 for computed majorities and deadlines)",
+    "summary": "Following Leanvidhan (India): Lean definitions of the figures the Constitution states in words (349 National Assembly members, two-thirds gender rule caps, override and impeachment majorities, election and assent deadlines, the Fifth Schedule's 49 legislative deadlines), each tied to a quotation proved to stand in the text; a script checks that all 264 articles are covered and that no cross-reference is left unresolved."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-11",
+   "last_checked": "2026-12-11",
+   "todo": "First project from Africa on the map. No licence and no Lean CI yet.",
+   "geo": {
+    "lat": -1.29,
+    "lon": 36.82,
+    "place": "Kenya",
+    "iso3": "KEN"
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "Each figure tied to a quotation Lean proves stands in the enacted text"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Majorities, caps and deadlines computed and proved"
+    },
+    {
+     "id": "ref-resolve",
+     "evidence": "Citation map of all 264 articles, none unresolved"
     }
    ]
   }

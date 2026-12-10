@@ -76,20 +76,6 @@ Good practices worth copying whatever the route:
 
 No human-rights treaty, UN treaty-body document or regional human-rights court decision has been formalised in Lean among the reviewed projects. One repository not yet reviewed (SeldenLean, in the Spotted list) says it replays ECtHR Article 6 cases. The nearest are David Dao's 953 UNFCCC decisions (route A, no code published) and, for EU law, one small model of a collision between the AI Act and the GDPR. That niche is open.
 
-## What is reusable for international and human-rights law
-
-1. **A Lean certificate for a citation audit of treaty-body documents (route A, L1). Feasible now, modest value.**
-   - Generate Lean data from a corpus of general comments: each as paragraphs plus citations (treaty article, paragraph, document symbol). Prove per document that every cited target exists, and prove the failures.
-   - Copy the design of `richardsondx/lean-canadian-law` (MIT, short `CaLaw/Basic.lean`, CI green) or Lexifina (CC0). Add Wales-style negative controls and a Montréal-style "what Lean proves" note.
-   - Run Lean in GitHub Actions; no local install is needed.
-   - Caveat: the typical errors in such audits are content errors (wrong paragraph, wrong document, misquotation). Lean would certify only that targets exist. The gain is a publishable, independently re-checkable artefact, not new findings: plain scripts already find them, as Sobczak says.
-2. **Watch David Dao's UNFCCC decisions.** Same problem shape (decisions of treaty bodies citing each other), and the only international-law corpus so far.
-3. **A small semantic pilot (route C) would be the research contribution.** For example: admissibility time limits, or a limitation clause with "necessary in a democratic society" as an explicit parameter. Use LegalLean's `Deontic` and `FormalisationBoundary` types (MIT) and Austria's pattern of discretion as a parameter with case law per rule (Apache-2.0). PolishLawLean shows how to build on LegalLean and already has Polish names for vague concepts.
-4. **Readings as parameters (AI Act × GDPR, Spain).** Model contested interpretations of two provisions as explicit choices and prove which choice decides the outcome, instead of deciding it. This fits limitation clauses and conflicts of rights, and the AI Act × GDPR repository is one MIT file that is easy to adapt.
-5. **Language versions (Switzerland).** Its parity checks between German, French and Italian texts carry over to treaties with several authentic languages (VCLT art. 33).
-6. **Bommarito's ladder (L0–L4) as an analytic frame** for writing and teaching about AI and law. **Matthan's "UDHR as root axiom" (Mint, 9 Dec)** is a claim that international human-rights law scholarship is well placed to answer: indivisibility, limitations and the margin of appreciation are not axiomatic.
-7. **Do not** copy lexifina/lean-us-law wholesale (about 30 GB of memory to build). Do not present LLM-found "contradictions" as proved: verify each against the source text first.
-
 ## Watch list for next runs
 
 - repos for Dao (UNFCCC), Anno (Japan), Seferu (Brazil); Sobczak's Polish repository was found in the sweep;

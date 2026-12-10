@@ -20,113 +20,97 @@
    "id": "ref-resolve",
    "family": "Structure and references",
    "name": "Cross-references resolve",
-   "what": "Every cross-reference is parsed and Lean checks that it names a provision that exists; failures are listed as faults.",
-   "ihrl": "Citation audits of treaty-body documents, resolutions and reports: does each cited paragraph, article or document exist?"
+   "what": "Every cross-reference is parsed and Lean checks that it names a provision that exists; failures are listed as faults."
   },
   {
    "id": "in-force",
    "family": "Structure and references",
    "name": "Status in time of the target",
-   "what": "Checks that a reference points at law in force on the date that matters, not at repealed, expired or not-yet-in-force provisions.",
-   "ihrl": "Treaty status, entry into force and withdrawal; references to superseded general comments or resolutions."
+   "what": "Checks that a reference points at law in force on the date that matters, not at repealed, expired or not-yet-in-force provisions."
   },
   {
    "id": "numbering",
    "family": "Structure and references",
    "name": "Numbering and labels",
-   "what": "Proves duplicate labels, gaps or broken sequences in the numbering of provisions or instruments.",
-   "ihrl": "Paragraph numbering of resolutions and outcome documents; renumbered drafts in travaux préparatoires."
+   "what": "Proves duplicate labels, gaps or broken sequences in the numbering of provisions or instruments."
   },
   {
    "id": "multilingual",
    "family": "Structure and references",
    "name": "Language versions compared",
-   "what": "Two or more official language versions are aligned and their structure, references or content compared.",
-   "ihrl": "Treaties authentic in several languages (VCLT art. 33); UN documents in six official languages."
+   "what": "Two or more official language versions are aligned and their structure, references or content compared."
   },
   {
    "id": "source-fidelity",
    "family": "Structure and references",
    "name": "Fidelity to the source text",
-   "what": "The text is kept verbatim or hash-pinned to an official source, and the model is tied to it (e.g. a proof that slices recompose the source).",
-   "ihrl": "Showing that a formal model quotes the authentic text of a treaty or decision, not a paraphrase."
+   "what": "The text is kept verbatim or hash-pinned to an official source, and the model is tied to it (e.g. a proof that slices recompose the source)."
   },
   {
    "id": "versions",
    "family": "Structure and references",
    "name": "Point-in-time versions and amendments",
-   "what": "Law is held as dated versions; amendments, substitutions or deemed readings are applied to produce the text in force on a date.",
-   "ihrl": "Treaties with amending protocols, reservations and objections over time; consolidated texts of instruments."
+   "what": "Law is held as dated versions; amendments, substitutions or deemed readings are applied to produce the text in force on a date."
   },
   {
    "id": "calc-properties",
    "family": "Executable rules",
    "name": "Properties of calculators for all inputs",
-   "what": "Executable rules (tax, benefits, fines, deadlines) with theorems over every input: monotonicity, no cliffs, conservation of totals.",
-   "ihrl": "Thresholds in social security, minimum wage or benefit rules read against non-retrogression and minimum core obligations."
+   "what": "Executable rules (tax, benefits, fines, deadlines) with theorems over every input: monotonicity, no cliffs, conservation of totals."
   },
   {
    "id": "differential",
    "family": "Executable rules",
    "name": "Checked against an independent implementation",
-   "what": "Results are compared with another calculator, official tables, published examples or golden cases.",
-   "ihrl": "Comparing a formal model of an indicator or eligibility rule with official statistics or a state's own calculator."
+   "what": "Results are compared with another calculator, official tables, published examples or golden cases."
   },
   {
    "id": "procedure",
    "family": "Executable rules",
    "name": "Procedures, votes and deadlines",
-   "what": "Models organs, quorums, majorities, procedural steps or deadline counting and proves properties of them.",
-   "ihrl": "Treaty-body and Council procedures, admissibility deadlines, election and voting rules of international organs."
+   "what": "Models organs, quorums, majorities, procedural steps or deadline counting and proves properties of them."
   },
   {
    "id": "deontic-types",
    "family": "Legal reasoning",
    "name": "Typed norms (duties, permissions, powers)",
-   "what": "Norms are typed as obligations, prohibitions, permissions, powers or Hohfeldian relations rather than as strings or numbers.",
-   "ihrl": "State obligations to respect, protect and fulfil; duty-bearers and rights-holders as typed parties."
+   "what": "Norms are typed as obligations, prohibitions, permissions, powers or Hohfeldian relations rather than as strings or numbers."
   },
   {
    "id": "open-texture",
    "family": "Legal reasoning",
    "name": "Open terms as explicit parameters",
-   "what": "Vague or evaluative terms are left as opaque predicates, assumptions or enumerated readings, and results show which reading decides the outcome.",
-   "ihrl": "Proportionality, necessity, 'reasonable' or 'progressive' realisation: showing which interpretation drives a conclusion."
+   "what": "Vague or evaluative terms are left as opaque predicates, assumptions or enumerated readings, and results show which reading decides the outcome."
   },
   {
    "id": "three-valued",
    "family": "Legal reasoning",
    "name": "Explicit 'unknown' verdicts",
-   "what": "Verdicts include unknown, undetermined or unresolved, so missing facts or open readings are never treated as false.",
-   "ihrl": "Separating 'no violation' from 'not enough information' in compliance assessments."
+   "what": "Verdicts include unknown, undetermined or unresolved, so missing facts or open readings are never treated as false."
   },
   {
    "id": "defeasibility",
    "family": "Legal reasoning",
    "name": "Exceptions and defeasibility",
-   "what": "General rules with exceptions, defeaters or priority between rules are modelled explicitly.",
-   "ihrl": "Derogations, limitation clauses and lex specialis between regimes."
+   "what": "General rules with exceptions, defeaters or priority between rules are modelled explicitly."
   },
   {
    "id": "conflicts",
    "family": "Legal reasoning",
    "name": "Conflicts between provisions",
-   "what": "Lean derives or rules out contradictions, collisions or preemption between two or more provisions.",
-   "ihrl": "Conflicts between treaty obligations, or between a treaty and domestic law."
+   "what": "Lean derives or rules out contradictions, collisions or preemption between two or more provisions."
   },
   {
    "id": "proved-vs-read",
    "family": "Trust and evidence",
    "name": "Proved and read findings kept apart",
-   "what": "Findings the kernel proves are separated from candidates, LLM or human readings and hand-checked samples.",
-   "ihrl": "Labelling which findings in a legal-data audit are mechanical certainties and which are interpretive judgements."
+   "what": "Findings the kernel proves are separated from candidates, LLM or human readings and hand-checked samples."
   },
   {
    "id": "llm-extraction",
    "family": "Trust and evidence",
    "name": "Model-assisted extraction checked against the text",
-   "what": "An LLM or parser extracts rules or structure, and the extraction is tied back to verified offsets or quotes in the source.",
-   "ihrl": "Extracting obligations or recommendations from long UN documents with a check that each item is in the text."
+   "what": "An LLM or parser extracts rules or structure, and the extraction is tied back to verified offsets or quotes in the source."
   }
  ],
  "updated": "2026-12-10",
@@ -247,7 +231,6 @@
     "poland-sobczak",
     "unfccc-decisions"
    ],
-   "reuse": "Template for a reference layer over any citation-heavy corpus, e.g. UN treaty-body documents: does every cited article or paragraph exist? CC0, so the code can be copied freely. Too big to run on a laptop; copy the design, not the repo.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": {
@@ -346,7 +329,6 @@
    "derived_projects": [
     "us-tax-351"
    ],
-   "reuse": "The idea of law as git history, one commit per instrument on its date, suits versioned document collections (e.g. general comments, reporting guidelines) at least as well as Lean does.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null,
@@ -408,7 +390,6 @@
     "summary": "Executable tax models with a composer that chains entities, payments and years across countries; search for loopholes, drafting faults and mistakes in official tax calculators."
    },
    "derived_projects": [],
-   "reuse": "Low outside tax and benefits: most other law, human-rights law included, is rarely arithmetic.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null,
@@ -563,7 +544,6 @@
     "ontario",
     "macau"
    ],
-   "reuse": "Best readable template for a Lean reference layer: CaLaw/Basic.lean is short and documented; MIT; CI shows how to run Lean in GitHub Actions without a local install. The 'precomputed position' trick avoids memory blow-ups on large corpora.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": {
@@ -661,7 +641,6 @@
     "summary": "Same design as canada-federal."
    },
    "derived_projects": [],
-   "reuse": "Same as canada-federal.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": {
@@ -772,7 +751,6 @@
     "summary": "Modelled on lexifina/lean-us-law. Uses Bommarito's levels in its own report: 2,811 'L1' errors (645 kernel-proved, 1,706 from the official record, 460 confirmed by two blind readings) and 59 'L2' boundary/comparator faults over 77,601 typed quantities. Bill lint of six bills. Contains 23 .catala_en files, i.e. mixes in Catala for some rules."
    },
    "derived_projects": [],
-   "reuse": "Interesting mix of Lean (references) and Catala (rules); no licence, so read only.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -869,7 +847,6 @@
     "summary": "Python checks every record and link; Lean encodes selected provisions (e.g., two fine ranges for the same motorcycle offence). Honest scope statement: no case found where obeying one binding rule forces breaking another. Has a 'what Lean proves' note."
    },
    "derived_projects": [],
-   "reuse": "Good model of honest reporting: notes/proof-coverage.md says exactly what Lean proves and what Python found.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": {
@@ -973,7 +950,6 @@
     "summary": "Reference and numbering checks across both language versions, then Lean case models for specific legal readings (e.g., a recycling subsidy)."
    },
    "derived_projects": [],
-   "reuse": "Bilingual comparison is analogous to comparing the language versions (EN/FR/ES) of UN or treaty texts.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": {
@@ -1055,7 +1031,6 @@
     "summary": "Four layers: tamper-evident corpus, normative skeleton (numbering and references proved), typed rules for thresholds and ordering (finds 'cliffs' such as one yuan more salary), and explicit reserved zones for open-texture terms ('serious circumstances', 'reasonable period') that the machine must not decide."
    },
    "derived_projects": [],
-   "reuse": "Explicit 'reserved for human judgment' zones are a pattern worth copying.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1135,7 +1110,6 @@
     "summary": "Pre-wave project. Choose any two articles and Lean checks whether their conditions imply, exclude or can co-occur; local website shows links between articles."
    },
    "derived_projects": [],
-   "reuse": "Pairwise 'can both apply?' checks resemble overlap questions between treaty obligations; no licence.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1217,7 +1191,6 @@
     "summary": "Lexifina-style reference layer; in addition the kernel reads each penalty from the words and computes consequences (prescription, small-claims court, suspension of proceedings, non-prosecution agreement, pre-trial detention). Rules typed by one reader and checked by a second."
    },
    "derived_projects": [],
-   "reuse": "Penalty-to-consequence computation shows how a route-A corpus can grow a small route-B layer.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1307,7 +1280,6 @@
     "summary": "Same template; typed rules (duties, prohibitions, permissions, definitions, invalidities) by two readers; each fault checked against the enacted text."
    },
    "derived_projects": [],
-   "reuse": "'Law or implementation?' section: each fault is verified against the enacted text before it is reported, which is the right practice for any automated citation or consistency audit.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1397,7 +1369,6 @@
     "summary": "Dangling-reference audit; details to read."
    },
    "derived_projects": [],
-   "reuse": "Low.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Read the seferu.com write-up; check for a repo.",
@@ -1470,7 +1441,6 @@
     "summary": "Bounded, deterministic rules anchored to promulgated sources, tested on boundary cases, returning explicit Unknown when facts, scope or readings are missing. Cites Bommarito's levels; also holds .l4 files (L4 legal DSL)."
    },
    "derived_projects": [],
-   "reuse": "Design principles (pin official sources; 'a green build is not legal authority'; explicit Unknown) are directly reusable in other legal-data tools.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1569,7 +1539,6 @@
     "summary": "Hand/LLM-written semantic models per topic: predicates for conditions (e.g., unworthiness to inherit under §§ 539–542 ABGB) and theorems about properties ('a non-owner cannot transfer ownership except under § 367 ABGB'). Discretion and court interpretation are parameters, not decided. Models deliberately simplified, with a strong disclaimer. Started 3 Dec, before the Lexifina wave."
    },
    "derived_projects": [],
-   "reuse": "Closest to what a human-rights lawyer would call formalisation: rules with conditions and exceptions, case law cited per rule, discretion as a parameter. Apache-2.0. Good model for encoding, e.g., limitation clauses with 'necessary in a democratic society' as a parameter.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1636,7 +1605,6 @@
     "summary": "Python extracts explicit, range and relative references (前条, 同項...) and generates Lean files whose Bool checker is evaluated by native_decide (so the trusted base includes the compiler)."
    },
    "derived_projects": [],
-   "reuse": "Resolution of relative references ('the preceding paragraph') is the hard part of reference extraction; the parser is worth reading.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -1703,7 +1671,6 @@
     "summary": "'Same idea as lexifina (data generated, kernel hand-written)'; proves mismatches in deemed-reading clauses (読み替え) with native_decide."
    },
    "derived_projects": [],
-   "reuse": "Low.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": {
@@ -1780,7 +1747,6 @@
     "summary": "Copy of the US experiment; notable because the author is a legislator."
    },
    "derived_projects": [],
-   "reuse": "Signal that legislators take this up; watch for a repo.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Check for a public Lean repo.",
@@ -1832,7 +1798,6 @@
     "summary": "Began as a residency proof of concept: a four-valued Verdict (yes / no / unknown / conflict) in which unknown is never treated as false, with an implementation and an independent formal spec, and soundness and consistency theorems. It has grown into an inventory of 327 tax instruments (325 pinned by hash), a structural audit of 42,584 articles that reports 0 verified anomalies and 3,438 unreviewed candidates, and about 180 modules the README lists as rule models (taxable persons, special measures, rates). Explicit disclaimer that Lean proves only propositions inside the model."
    },
    "derived_projects": [],
-   "reuse": "The many-valued verdict (unknown ≠ false) and the split between specification and implementation are good patterns for any legal checker.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": {
@@ -1915,7 +1880,6 @@
     "summary": "Constitution and 1,176 acts as Markdown (ISAP, state of 2026-11-05) and as generated Lean constants with status; each cross-reference becomes a theorem about its target, and 585 dead references in 232 acts are listed. A separate hourly AI analysis per act (Claude, with quote checking) looks for process gaps. Lean files are generated, not hand-written."
    },
    "derived_projects": [],
-   "reuse": "Example of a whole national corpus checked for dead references in one build; the AI-analysis layer reports quote-match rates per act.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Licence not stated. Counts are the author's; not re-run.",
@@ -1994,7 +1958,6 @@
     "summary": "Pre-wave. Decidable formal prerequisites (enforceable title, standing, deadlines such as the 6-month rule in art. 598^20 k.p.c.) as Bool predicates; vague concepts (pojęcia nieostre, VaguePL) and judicial discretion marked as explicit open texture; zero sorry, standard axioms only."
    },
    "derived_projects": [],
-   "reuse": "Only Polish project with real semantic encoding, and a Polish vocabulary for open texture. Small.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -2061,7 +2024,6 @@
    "derived_projects": [
     "poland-polishlawlean"
    ],
-   "reuse": "Most reusable conceptual vocabulary for human-rights law: obligations (respect/protect/fulfil) as Deontic, limitation clauses as defeaters, vague standards as FormalisationBoundary. MIT.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": null,
@@ -2126,7 +2088,6 @@
     "summary": "Reference layer, bilingual contradictions proved from both enacted texts, and one rule-level theorem (a landlord's break clause cannot end an ordinary contract before term, except for tenancies starting 30/31 August). Includes negative controls: false claims that must fail."
    },
    "derived_projects": [],
-   "reuse": "Negative controls are the single best practice to copy: they show the checker can say no.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -2203,7 +2164,6 @@
     "summary": "Modelled on lexifina/lean-us-law 'without its Gödel part'; LLM read layers for logic and wording faults in twelve core Acts."
    },
    "derived_projects": [],
-   "reuse": "Low.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -2282,7 +2242,6 @@
     "summary": "Every rule is a decidable Lean function over typed records (pH and water activity as scaled integers); the same functions back a JSON CLI and the proofs."
    },
    "derived_projects": [],
-   "reuse": "Low.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -2347,7 +2306,6 @@
     "summary": "Clause-by-clause executable model with a CLI evaluator and mutation tests; proposes a submodule architecture for global-law."
    },
    "derived_projects": [],
-   "reuse": "Low.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -2406,7 +2364,6 @@
     "summary": "Pre-wave. Proved that Indian tax is not monotonic (at 51 lakh, take-home pay is Rs 4,000 lower than at 50 lakh; up to Rs 36,416 near 2 crore) because marginal relief excludes cess; proved monotonicity after the fix."
    },
    "derived_projects": [],
-   "reuse": "Clean example of what a Lean proof adds over testing: a property (monotonicity, fairness) proved for all inputs.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -2466,7 +2423,6 @@
     "summary": "Reference layer over decisions of treaty bodies (COP/CMP/CMA)."
    },
    "derived_projects": [],
-   "reuse": "High for international law: the only international-law corpus seen so far, and structurally the same problem as a citation audit of treaty-body documents (decisions citing earlier decisions). Worth watching for code.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Watch for a repo; check his later posts.",
@@ -2533,7 +2489,6 @@
     "summary": "Proves properties of a deontic logic itself, not of any statute. The only 'deontic logic embedded in Lean' found so far with real proofs."
    },
    "derived_projects": [],
-   "reuse": "The formal base for reasoning about obligations (e.g. conflicting state obligations); no licence, so cite rather than copy.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null,
@@ -2585,7 +2540,6 @@
     "summary": "Hand-encoded doctrine as types and theorems, compared with Z3 in Python."
    },
    "derived_projects": [],
-   "reuse": "Teaching example (Lean vs SMT on the same rule).",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": null,
@@ -2675,7 +2629,6 @@
     "summary": "Default logic built into the language (exceptions override general rules), code interleaved with the statute text; the established 'rules as code' route that the Lean wave mostly ignores. lean-qc-law mixes in .catala_en files."
    },
    "derived_projects": [],
-   "reuse": "For executable rules, Catala's default-logic model of exceptions is more mature than any Lean project here.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -2719,7 +2672,6 @@
     "summary": "Rules as solver constraints: sat/unsat/unknown, with replay of models. Reports negative results honestly: a $3,000 vs $300,000 unit bug that passed LLM review and formal checks; compiled rules matched the answer key less often (68.3%) than a direct LLM reading (93.1%) on the Title 3 pilot."
    },
    "derived_projects": [],
-   "reuse": "The five-level ladder is the best frame for comparing projects and for teaching; the pre-registered benchmark is a model for evaluating any formalisation.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -2769,7 +2721,6 @@
     "summary": "L0 official text and provenance; L1 outline and cross-reference graph (Lexifina's proved core); L2 typed quantities, dates, definitions; L3 executable rules and solver checks (Catala, French tax compiler); L4 facts, judgment and legal weight (no compiler). Four targets to align on: official versioned sources; open lawyer-reviewed rule libraries with boundary tests; honest 'unknown'; rules for contestability and the weight of machine output. Drafts with Riehl, Katz, Hartung: 'Formalizing Law', 'Is Law a Verifiable Domain for AI?', 'Verifiable Law'."
    },
    "derived_projects": [],
-   "reuse": "Adopted as the classification frame of this log.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null
@@ -2879,7 +2830,6 @@
     "summary": "Mainstream technical critique of route A; consistent with what the code shows (CaLaw/Basic.lean, Lexifina's Norm strings)."
    },
    "derived_projects": [],
-   "reuse": "The counter-position to put next to the enthusiasm.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null
@@ -2924,7 +2874,6 @@
     "summary": "Proposes the UDHR as the root axiom, constitutional rights as derived axioms, and every statute and judgment checked for consistency; a public, Mathlib-style library built by volunteers with AI doing most formalising; example: M.P. Sharma / Kharak Singh vs later privacy cases before Puttaswamy."
    },
    "derived_projects": [],
-   "reuse": "A human-rights-as-axioms claim that international human-rights law scholarship can test: indivisibility, limitation clauses and the margin of appreciation are not axiomatic.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null
@@ -3034,7 +2983,6 @@
     "summary": "Pointers to alternatives the Lean wave mostly ignores: deontic/paraconsistent logics, institutional grammar, L4, Catala."
    },
    "derived_projects": [],
-   "reuse": "Institutional Grammar (who may/must do what under which conditions) fits treaty obligations and could be a lighter alternative to Lean.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": null
@@ -3081,7 +3029,6 @@
     "summary": "Lexifina-style kernel (fault evidence checked with decide +kernel on parsed article trees) for dangling, inactive and not-yet-in-force references, duplicate labels and numbering gaps. Around it a TypeScript tool adds cross-law checks, Constitutional Court follow-up, bill linting with amendment replay and AI reading for logic faults; those parts are not proved in Lean."
    },
    "derived_projects": [],
-   "reuse": "Useful as a model for linting amendments before a vote and for tracking what a constitutional court struck out; the AI-reading layer is checked only by quote matching.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "todo": "Repository github.com/arazorda/lean-ge-law returns 404 since 10 Dec 2026 (last seen 9 Dec, 20:53 UTC); not renamed among arazorda's public repositories. Figures are as read on 9 Dec. No licence was stated. Counts in the README came from the author and were not re-run.",
@@ -3169,7 +3116,6 @@
     "summary": "Rust compiler that parses amendments and applies them to statute XML, with a Lean patch algebra (commutativity of independent amendments, checked consolidation of real revisions, relying on native_decide) and Z3 for property checks. The README's roadmap marks the Lean semantics milestones done: an evaluator (Sem.lean), 8 hand-encoded articles of the lease act with 6 properties, a frame theorem that carries 5 properties across a real amendment without re-proof, and Lean compiled to C and WASM for the checker and the browser playground."
    },
    "derived_projects": [],
-   "reuse": "The amendment-as-patch idea is relevant to tracking how a treaty text or national implementing law changes over time. Non-commercial licence limits reuse.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "todo": "Last commit 27 Sept; pushes after that exist (4 Oct). Check whether the LICENSE applies to the whole repo. The README's document table still labels the Lean semantics 'plan' while its roadmap marks it done.",
@@ -3238,7 +3184,6 @@
     "summary": "A typed DSL where definitions have one body that the interpreter, a reader and citing provisions share; norms (must, may, power) with evidence conditions, open questions kept as branches, a legal-English parser and SMT export. Theorems cover membership over arbitrary record books within the model. Reading choices are flagged as drafting decisions."
    },
    "derived_projects": [],
-   "reuse": "A worked example of writing a statute as checked code with evidence questions and open branches; the legal-English phrasebook and 'open question' mechanism could be adapted to treaty-style provisions.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "No licence stated.",
@@ -3309,7 +3254,6 @@
     "summary": "Executable tax and benefit calculators in exact pence with proofs of properties (monotone income tax, optimal allowance placement, cliff map) stated for any rates meeting conditions, plus golden cases and a differential harness against PolicyEngine. Strong on L3; no judgment layer."
    },
    "derived_projects": [],
-   "reuse": "Low for human-rights law; a good example of proving properties over parameters rather than one year's figures.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "No licence stated. README mentions draft issues on PolicyEngine kept private; not followed up.",
@@ -3372,7 +3316,6 @@
     "summary": "Two small slices built to test a chain from source provision to theorem to audit. Premises are labelled textual, interpretive or institutional, and a checker rejects theorems that do not use a hypothesis. A first finding showed the model claimed more than the text said. Little legal content, strong method."
    },
    "derived_projects": [],
-   "reuse": "The premise-classification and unused-hypothesis check are directly reusable for any formalisation of vague standards: they make interpretive choices visible.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Inspection says Mathlib used; lakefile comment says no external dependencies. Recheck.",
@@ -3435,7 +3378,6 @@
     "summary": "Whole constitutional text as data, with typed quorums, dates, appointment and delegation structures and consistency theorems across articles. Open phrases (proportionality, dignity) are opaque predicates with discussion-based hypotheses. Open-text articles are explicitly kept apart from provable ones."
    },
    "derived_projects": [],
-   "reuse": "Good template for a constitution with open norms: the A/B/C classification and the hypotheses taken as parameters. Relevant to rights chapters treated as open predicates.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "No licence stated.",
@@ -3516,7 +3458,6 @@
     "summary": "Catalogue and article inventories checked by the kernel, plus theorems on schedule windows, date ranges, voting thresholds with two denominators and numeric limits at exact boundaries. Findings include duplicate by-law numbers and a doubled section in the Charter. Data analytics sections are outside Lean."
    },
    "derived_projects": [],
-   "reuse": "The voting-denominator and strict-boundary theorems show how ambiguity in thresholds can be made explicit; method adapted from the Canadian and Montreal projects.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -3592,7 +3533,6 @@
     "summary": "Mostly structural: do penalty citations resolve to printed sections, are by-law numbers repealed. Findings: 28 citations miss the text, at least 34 more cite the wrong paragraph (read by hand or AI, not by Lean), nine wording mismatches. A few small rule models (idling, yard and lot) exist."
    },
    "derived_projects": [],
-   "reuse": "Low; the audit-with-an-AI-agent prompt and corrections log are a reusable pattern for publishing checked findings.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Counts are the author's.",
@@ -3673,7 +3613,6 @@
     "summary": "Sections, text, cross-references and defined terms as data, plus punishment clauses as structured rules (min, max, fine) with generated theorems such as minimum not above maximum, solved by decide. Every cross-reference resolves and the numbering runs in sequence. The six machine-found defects are two references to the wrong sub-section (a definition instead of the punishment), a circular definition (s. 111), a gap in the grades of punishment (ss. 249 and 259), a term with no maximum (s. 310(3)) and a minimum term beside a fine-only alternative (s. 320); three verbal slips come from reading."
    },
    "derived_projects": [],
-   "reuse": "Pattern of punishment clauses as typed rules and checks that aggravated offences carry at least the base punishment is relevant to proportionality of penalties.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": {
@@ -3755,7 +3694,6 @@
     "summary": "A one-file experiment: Kleene three-valued verdict (satisfied, violated, undetermined), evaluative requirements as assumptions bounded by case law, application date as a parameter and treaty-versus-statute ordering with a self-executing flag. Notes also analyse another site's pipeline."
    },
    "derived_projects": [],
-   "reuse": "The three-valued verdict with undetermined plus what must be proved is close to how open-textured human-rights tests could be modelled.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Case-law boundaries are examples, not real citations (per the README).",
@@ -3826,7 +3764,6 @@
     "summary": "A domain-specific language with a Lean evaluator and proof toolchain for institutions. It separates whether an act occurred, was lawful and took effect, adds Hohfeldian immunities, expiring facts and deadlines, and binds rules to verbatim clauses. Properties of traces and the evaluator are discharged in Lean."
    },
    "derived_projects": [],
-   "reuse": "Separating lawful from valid and first-class immunities fits rights and limitation clauses; a candidate vocabulary for institutional rules.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "todo": "README claims are not independently run.",
@@ -3900,7 +3837,6 @@
     "summary": "Lexifina-style structural layer. The kernel proves that parsed references point to a missing or repealed provision. The README separates what is proved about the parsed law from a hand-read sample showing that 64-87 percent of listed faults are real loose ends, and logs corrections to earlier numbers in CORRECTIONS.md."
    },
    "derived_projects": [],
-   "reuse": "Low. A useful model of how to report precision of a citation parser next to the kernel-proved counts.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Licence file is MIT although GitHub detection says NOASSERTION; no CI; counters to be filled by script.",
@@ -3979,7 +3915,6 @@
     "summary": "Structure and citation layer for 587 texts, with a repeal-aware check at fraction level and a list of confirmed defects with official gazette dates. Hand-written modules (e.g. the 2027 workweek transition, payroll subsidy cliffs, CFF fines) prove universally quantified statements over exact arithmetic. A complete audit of the 136 articles of the Constitution types 499 rules and proves 8 Lean theorems (e.g. a vacuous pay exception, off-by-one citations, duplicate labels); since the evening of 9 Dec a 272-article audit of the Ley de Amparo adds 5 theorems (602 Lean modules per README)."
    },
    "derived_projects": [],
-   "reuse": "Low. The defect table and the bill-linter idea (check a draft against live references) transfer to any codified corpus.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "todo": "No licence file in the repository; no Lean CI.",
@@ -4060,7 +3995,6 @@
     "summary": "Lexifina-type structure and reference layer with a handwritten kernel. Faults are separated into proved, unproved candidates and hand-checked samples. A small rules pilot on the holiday act proves entitlement and rounding properties. No language model is used in the pipeline."
    },
    "derived_projects": [],
-   "reuse": "Low to moderate. The separation of proved, candidate and AI-flagged findings is a clean reporting pattern.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": {
@@ -4138,7 +4072,6 @@
     "summary": "Same structural-reference design as the Lexifina template, with Norwegian parsing and an extra check on legal-basis (hjemmel) references. The repository holds the kernel, fixtures and result files; the large generated Lean is built on demand. Mechanical findings are separated from an AI reading, with a precision note."
    },
    "derived_projects": [],
-   "reuse": "Low. The hjemmel check (does the enabling provision really give rule-making power) is the part worth borrowing.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Licence: code CC0, but Lovdata data under NLOD 2.0 and not covered by LICENSE.",
@@ -4223,7 +4156,6 @@
     "summary": "Lexifina-style reference and fault layer extended to three official languages, with certificates that Lean checks and a clear line between kernel-proved and merely extracted findings (structural parity of the three language versions is proved; 146 text and meaning divergences between them are extracted and reported, not proved). Precision is measured on held-out samples. Showcase findings include number differences between language versions."
    },
    "derived_projects": [],
-   "reuse": "Moderate. Comparing authentic language versions is directly relevant to treaties and other multilingual texts.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": {
@@ -4305,7 +4237,6 @@
     "summary": "Inspired by a Lexifina post on the US tax code. Section-level modelling plus an executable calculator whose results come with Lean witnesses. Only about a quarter of versions have a recomputation entry and none has external human sign-off, so the proved rung is partial. Disagreements with other engines are traced back to statute."
    },
    "derived_projects": [],
-   "reuse": "Low. The idea of recording per-provision review status (modelled, recomputable, externally reviewed) could be adopted elsewhere.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "geo": {
@@ -4377,7 +4308,6 @@
     "summary": "A working calculator where Lean proves arithmetic and consistency properties for all inputs, for example that a return never shows both a refund and a balance due. The law itself is written in Catala; a comparison with Direct File lists 33 candidate divergences, one confirmed by running the engine. The README separates proved, verified, tested and trusted."
    },
    "derived_projects": [],
-   "reuse": "Low to moderate. The separation of proved, verified, tested and trusted claims is a useful template.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Repo says it is a research and hackathon project, not tax advice; Catala part not examined.",
@@ -4444,7 +4374,6 @@
     "summary": "Text kept verbatim with a proof that slices recompose the source, then hand-written decidable models of, for instance, how a bill passes between the two houses. The project states that representation of text and semantic formalisation are separate measures and that fidelity needs legal review. Written in Portuguese."
    },
    "derived_projects": [],
-   "reuse": "Low. The two-measure progress table (text as data, meaning formalised) is a clear way to report coverage.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Licence is MIT in LICENSE; GitHub shows NOASSERTION.",
@@ -4512,7 +4441,6 @@
     "summary": "Hand-written rule structures per article with explicit general rule, exceptions and a consequence (a defeasible-rule type), plus small decision procedures such as age categories and deadline counting. Outputs separate internal justification, interpretive choice and critical questions. Large benchmark percentages in the README are self-reported."
    },
    "derived_projects": [],
-   "reuse": "Moderate. The three-layer output (what Lean verifies, which reading was chosen, what could defeat it) fits legal reasoning in rights cases.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "README claims (100 percent blind benchmark, 1,000/1,000 differential vectors) not independently checked; failing workflows should be re-checked.",
@@ -4589,7 +4517,6 @@
     "summary": "Mostly a document archive and coverage data. The single Lean file defines effect windows and assessment states with a few decide-based checks, and is marked as uncompiled and needing legal review. Closest label is a plan or vision rather than a working formalisation."
    },
    "derived_projects": [],
-   "reuse": "Low.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "README and files in Chinese; no licence stated; nothing compiled.",
@@ -4647,7 +4574,6 @@
     "summary": "Statute excerpts are formalised by hand in markdown frontmatter (allowed, prohibited or required, with conditions). A stdlib-only Python pipeline reads them, pre-filters candidate pairs and generates a Lean file that derives a contradiction from two declared exclusion axioms, or from a field-preemption axiom. The Lean step is a one-line derivation over placeholder propositions, and jurisdiction checks happen in Python, so the verification claim is narrow. An optional LLM drafter (extract.py) is not part of the verification and was never run on the corpus. The README compares tool output with the court outcomes for each pairing."
    },
    "derived_projects": [],
-   "reuse": "Moderate as a concept: checking a state or national rule against a higher-ranking rule is analogous to conformity with international obligations.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "todo": "Uses custom axioms by design; the dedicated Lean build was not inspected beyond Deontic.lean.",
@@ -4710,7 +4636,6 @@
     "summary": "Deontic norms (prohibition, obligation, permission) with conditions as syntax trees and open concepts as parameters. Lean checks consistency and drafting signs such as dead or non-subsuming norms; results are three-valued (conflict, consistent on the coded part, unknown). A candidate conflict was rejected by the human reviewer. Only standard axioms; a statement of what is not proved goes with each result."
    },
    "derived_projects": [],
-   "reuse": "Moderate. Treating vague terms as parameters, three-valued outcomes and a recorded reviewer status for each norm are reusable for any statute.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "No licence file; Level 2 (several documents, hierarchy) not done; one reviewer only. Notes in the repo are in Vietnamese.",
@@ -4791,7 +4716,6 @@
     "summary": "Executable payroll rules with universally quantified invariants (net equals gross minus employee part, apportionment across bodies conserves the total, general reduction is zero above the ceiling). The official numerical examples are checked with native_decide, which relies on compiled evaluation and not the kernel alone."
    },
    "derived_projects": [],
-   "reuse": "Low. Shows the split between universal theorems and examples used as anchors.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "No licence file; native_decide used for the example anchors.",
@@ -4854,7 +4778,6 @@
     "summary": "Python pipeline extracts provisions and citations, generates Lean data and kernel-checked theorems (corpus size, status tally, every citation resolves). A DeepSeek stage extracts structured rules with verified text offsets. Contradiction detection is only planned; an LLM judge reviews samples."
    },
    "derived_projects": [],
-   "reuse": "Low; shows the Lexifina-style layer applied to UK statutes plus a rule-extraction step with offset checks. No licence, so no reuse rights.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Stages 4 and 5 (impossible pairs) are marked planned; check later whether they appear. Add licence status if one is added.",
@@ -4927,7 +4850,6 @@
     "summary": "Models of tax scales, indexation and penalties written from the statutes and compared with published ARCA tables; theorems cover absence of cliffs, monotonicity, and rebuilding the tables from the statute's rule. A second library lists dead references between statutes. FINDINGS.md records what the models flag. Integer centavos with explicit rounding."
    },
    "derived_projects": [],
-   "reuse": "Medium as a pattern: checking published figures against the statutory rule and proving properties of the schedule. Little for non-tax law.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": {
@@ -4998,7 +4920,6 @@
     "summary": "Lexifina-style structure and reference layer across four layers of the federation (federal laws, federal regulations, states and the Federal District, state capitals), with fault certificates (3,394 proved, per README), semantic checks in five Lexifina categories, an extracted Hohfeldian norm layer with coverage checks, and 13 theorems on the entrenched-clauses problem in the 1988 Constitution. A linter runs on bills before the Chamber."
    },
    "derived_projects": [],
-   "reuse": "Some: the cross-layer view (federal, state, municipal) and the entrenchment-clause theorems are relevant to constitutional and rights law. CC0.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "todo": "Counts come from the README; not verified. Check how the 13 clausulas petreas theorems are built before relying on them.",
@@ -5073,7 +4994,6 @@
     "summary": "Python importer builds a bilingual structural corpus, resolves references and screens numbers, then exports Lean certificates. A small Lean kernel models duties, permissions and powers abstractly; eight review modules cover specific cases (e.g. a bill amendment that changed a reference, an English/French mismatch in the Income Tax Act). The README says review candidates are not confirmed errors."
    },
    "derived_projects": [],
-   "reuse": "Moderate: bilingual consistency checks are a pattern for multilingual instruments. No licence yet.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Second Canadian project next to canada-federal (richardsondx). The LinkedIn post by Charles Backman (Blockscore.ca) is not confirmed by the repo (no mention found), so he is not named in who. If the post is wanted, add it under posts after reading it. Re-check for a licence.",
@@ -5160,7 +5080,6 @@
     "summary": "Explicit-input models of five provisions: when marital status is assessed and what a qualifying separation decree does (§ 7703(a)), the basic and additional standard deduction (§ 63), signed realized gain or loss in cents (§ 1001), gain and loss bases for a cash purchase or a gift, and Form 8949 column (h). Missing evidence, such as a blank basis, stays 'unresolved'. Examples are equalities checked at build; there are no theorems over all inputs. Each source reference is pinned to a hashed manifest, and a script checks every reference against it; domain review is still pending."
    },
    "derived_projects": [],
-   "reuse": "Low as content; the explicit 'unresolved' state and pinned-source manifest are a tidy convention for rule encodings.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "todo": "No LICENSE file. Domain review is pending for every entry point (coverage/rules.json).",
@@ -5223,7 +5142,6 @@
     "summary": "Executable tax formulas in Lean (e.g. the financial-income comparison tax in Income Tax Act art. 62) with invariants such as monotonicity and cliff checks, plus Lean certificates for a subset of dead references and sunset references found by a Python audit. A differential harness compares Python and Lean outputs."
    },
    "derived_projects": [],
-   "reuse": "Medium as a pattern: Python audit finds candidates, Lean certifies a selected few, differential tests tie the two. Korean-language README.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "geo": {
@@ -5304,7 +5222,6 @@
     "summary": "Models the collision of two provisions across 16 readings of four interpretive questions. Proves that no admissible reading leaves an unresolved collision, that precedence cannot be decided from the text, and that a pseudonymised log with a separately erasable mapping is the only robust design if one stated assumption holds. Adds a Banzhaf-style influence measure over readings."
    },
    "derived_projects": [],
-   "reuse": "Good template for human-rights work: reading choices as parameters, show which question decides the outcome, rather than deciding it. Small and easy to copy. README is in German with an English summary.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Check the 'admissible readings' definition (V and A true) as a modelling choice before citing it.",
@@ -5367,7 +5284,6 @@
     "summary": "Level 1: citation graph over the corpus with stale-reference checks. Levels 1.5-2: seven executable engines (holidays, procedural deadlines, notice and leave, juvenile sentence reductions with time-of-offence selection, income tax brackets, intestate shares) with theorems and 115 golden vectors. Open-textured standards are declared out of scope."
    },
    "derived_projects": [],
-   "reuse": "Medium: the three-level separation is a useful honesty device, and the temporal-applicability and deadline models are reusable patterns.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Live explorer at derleme.mfurkan.dev not opened.",
@@ -5453,7 +5369,6 @@
     "summary": "Lexifina method applied to the national corpus: structure, proved cross-references, kernel-checked structural faults (532, of which 206 judged genuine after triage). A small kernel of typed Hohfeld norms covers a few rules; a bill linter runs on a repeal bill; web explorer with source quotes."
    },
    "derived_projects": [],
-   "reuse": "Low to moderate; the triage of mechanical faults into genuine, PDF-defect and parser artefact is a useful reporting practice.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Licence absent; the web explorer on GitHub Pages was not opened.",
@@ -5536,7 +5451,6 @@
     "summary": "Each rule is a decidable definition with theorems and cases; votes, organs, procedures and succession are modelled, with real examples from parliamentary records. 26 interpretive criteria are parametrised where the text is silent, with 425 interpretation notes, gaps and frictions listed in an audit file. Seven drafting errors in internal references are certified with theorems."
    },
    "derived_projects": [],
-   "reuse": "High for constitutional work: interpretive choices as named parameters, explicit 'not formalised' markers with reasons, and per-paragraph coverage. Apache-2.0.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "The README cites a contrast with an external AI tool for legal checks; read revision/ before relying on the interpretation notes.",
@@ -5611,7 +5525,6 @@
     "summary": "Lexifina-style structure and reference layer at national scale; logic faults are tagged as readings, not proofs. A separate module proves exact conditions for a coalition to control the Art. 368 amendment route over time, including anti-defection rules, and contrasts pre- and post-Kesavananda law. Quote-verified Hohfeldian norms are extracted for Central Acts."
    },
    "derived_projects": [],
-   "reuse": "Useful as a pattern: separating what is proved from what is a reading, and the constitutional-amendment theory as a model of procedure and entrenchment. Heavy to build.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Different from india-pramaana. The 84 Basic Structure theorems and the Hohfeldian extraction were not inspected beyond the Theory.lean header. README also advertises a local AI feature; not looked at.",
@@ -5699,7 +5612,6 @@
     "summary": "Python indexes every sentence and element of the archive across revisions, finds structural and citation candidates with grades, and generates Lean certificates for selected claims. A semantic core types duties, prohibitions, permissions, rights and powers with validity windows and precedence, but is small compared with the corpus."
    },
    "derived_projects": [],
-   "reuse": "Moderate: evidence grades, hashed provenance and the temporal model of validity windows with precedence edges are reusable ideas.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Check whether CI covers lake build; compare with existing Japanese entries to avoid overlap.",
@@ -5778,7 +5690,6 @@
     "summary": "Rules as data with dated figures and citations, two reference calculators that agree, and a Lean model per rule: the amount of the allowance over time under substitutions and modifications, the taper, and the 60 percent band for 2026-27. A conformance checker tests other tax software on published and generated cases."
    },
    "derived_projects": [],
-   "reuse": "Moderate: the way amendments over time (text substitution versus modification) are modelled, and conformance testing of implementations against cited cases.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-10",
    "todo": "The README states the cases were not reviewed by a tax professional.",
@@ -5845,7 +5756,6 @@
     "summary": "Compiler turns the words of the chapter PDFs into Lean values that keep pages, sections and clause labels. An audit layer lists where City publications disagree or where citations do not lead to the expected rule; the README states that a build does not certify meaning or completeness and that a discrepancy is not a legal contradiction. A few rules (e.g. a combined rabbit and guinea-pig cap) are modelled with explicit facts and an interpretation."
    },
    "derived_projects": [],
-   "reuse": "Useful as a pattern for municipal or other non-statute sources captured from PDFs, with hashes and an explicit statement of what the proof does and does not certify. The citation-audit idea transfers to any corpus with cross-references. No explicit licence file.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "No licence file; text reuse rests on a NOTICE statement. Repo is a few hours old at check time.",
@@ -5922,7 +5832,6 @@
     "summary": "Each article becomes a Lean structure of facts plus a record of 'readings' for open terms (Bool per vague phrase); verdicts quantify over the readings, so the result shows which open terms decide the outcome. Pipeline then looks for conflicts, dead rules and dead references. Research question is how much law resists formalisation. Pilot stage: one commit, silver annotations, aimed at a JURIX 2027 paper."
    },
    "derived_projects": [],
-   "reuse": "The idea of making each vague term an explicit parameter and ranking which ones are decisive is directly reusable for limitation clauses and standards such as proportionality. Needs a licence before reuse.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "No licence file. Check later whether CI and the case-law layer ('veredictoBajo') appear.",
@@ -6004,7 +5913,6 @@
     "summary": "Two layers: article corpus and cross-references as Lean inductive data with an audit of dangling and circular references, and 23 hand-modelled tax calculators with theorems about cliffs and marginal rates (for example a combined marginal rate above 100 percent in one band). Adds a site, fuzzers, a Senate bill linter and unrelated extras (browser vault, WebAssembly sandbox) described in the README."
    },
    "derived_projects": [],
-   "reuse": "Cliff and marginal-rate theorems and the dangling-reference audit are reusable patterns for any codified law. Treat headline counts as unverified while CI fails.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "CI failing on latest runs; recheck. README claims (304 theorems) not confirmed. Large non-Lean web and crypto content, outside scope.",
@@ -6081,7 +5989,6 @@
     "summary": "Follows the Lexifina US template: structure, references with theorems that each cited provision exists and is in force, and a fault layer in five families. Adds a Rules layer of typed norms (Constitution only) and a Loopholes file where each tax-Act defect is a small propositional model with a kernel-checked theorem that a case falls through every branch or a condition can never be met."
    },
    "derived_projects": [],
-   "reuse": "Another jurisdiction on the Lexifina template; the loophole models show how a drafting defect can be stated as a checked theorem. CC0.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Repo created and last pushed within hours at check time; recheck CI and counts.",
@@ -6164,7 +6071,6 @@
     "summary": "Lean implementation of a defeasible deontic calculus with directed (Hohfeldian) obligations, compensatory chains, defeaters, superiority, violations and unresolved conflicts, plus abduction of which fact sets make a goal hold. Positioned as a reasoning layer for LLM legal workflows. Rules are written by hand in .ddl; Lean files include proof-condition and tagging modules."
    },
    "derived_projects": [],
-   "reuse": "A ready vocabulary for obligations with remedies, defeaters and rule priority, and the abduction query is a useful 'what facts would make this permitted' tool. Check the missing licence before reuse.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "No licence file. Not examined whether the engine itself is proved sound in Lean.",
@@ -6226,7 +6132,6 @@
     "summary": "Executable models for tax and benefit rules with universal theorems about cliffs (for example a 5 percent VAT triggered by one rouble above a revenue limit), a ValidDate type for five temporal regimes, and a blanket-reference and amendment-collision graph. Surrounded by a long set of Russian-language essays and a web studio. Lean numbers in the README differ from the repo description."
    },
    "derived_projects": [],
-   "reuse": "Temporal validity regimes and collision checks between amendments are reusable ideas; the cliff-proof method is shared with other tax projects. Documents are in Russian.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "CI failing; recheck. Counts differ between description (91) and README (132).",
@@ -6297,7 +6202,6 @@
     "summary": "Parameterised calculators and process state machines for several taxes: income classification, cumulative withholding, deductions, VAT input credit and refund caps, invoicing, filing and appeal states. Rates and eligibility are inputs, so the repo is an auditable calculation kernel, and LEGAL_SCOPE.md says it does not replace tax software or advice."
    },
    "derived_projects": [],
-   "reuse": "Low.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Whether any proved properties exist beyond test evaluations was not checked in all files. Overlaps with existing China entries only by country.",
@@ -6361,7 +6265,6 @@
     "summary": "A reasoning-framework repo rather than a statute formalisation. Premises are explicit hypotheses tagged by kind (definition, fact, moral premise), verdict types are VALID, INVALID, INCONSISTENT, CONSISTENT and CONDITIONAL, and each has a negative control. Court rulings are formalised as arguments from law to holding, so a reader can see which premise a conclusion depends on. Zenodo DOI is given."
    },
    "derived_projects": [],
-   "reuse": "Premise-tagging, verdict vocabulary and negative controls are a good model for formalising court reasoning and balancing arguments, including Italian rulings on end-of-life law. Code MIT, texts CC BY 4.0.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Not statute-based, so it sits outside the strict ladder. Level-2 premise grading is partial per the README.",
@@ -6419,7 +6322,6 @@
     "summary": "A Rule structure with deontic kind, actors, conditions, exceptions, deadlines and citations, filled by an LLM pilot over Kodeks pracy, plus a simple conflict check (same actor and condition with an obligation and a prohibition). The reference graph itself is computed in Python, not in Lean. Sits on top of the existing Lexifina Polish corpus."
    },
    "derived_projects": [],
-   "reuse": "Low beyond the Rule schema; shows a minimal deontic record for statute provisions.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "No licence file. Ignoring README steps that call for an API key; nothing run. Related to existing Lexifina Poland and poland-sobczak entries.",
@@ -6486,7 +6388,6 @@
     "summary": "Marginal-rate cliffs are proved for all households in a region, with exact rational money, and checked against a separate TypeScript engine on thousands of households. A Reform folder proves the effect of five proposed changes. Companion to a working paper; the engine of the planning product is partly outside the repo."
    },
    "derived_projects": [],
-   "reuse": "The 'prove it for every case in a region' method and the proof that a reform creates no losers are a strong template for checking policy changes; low direct relevance to human-rights law.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "TypeScript cross-check engine is not public per the README.",
@@ -6549,7 +6450,6 @@
     "summary": "Proves that marginal relief alone gives a cliff-free schedule (Lipschitz argument), and that any positive cess applied after marginal relief creates a cliff, with a witness near 12 lakh rupees; also proved for the Indian slabs. The same rules are in a Catala file, whose tests check specific incomes only."
    },
    "derived_projects": [],
-   "reuse": "A compact example of a general theorem about how rule layers interact (cap plus proportional levy), with a Catala comparison. Low relevance to human-rights law.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "Existing entry india-pramaana covers another Indian project; no link found between them.",
@@ -6608,7 +6508,6 @@
     "summary": "A generated census (articles, paragraphs, cross-references, threshold phrases) is tied to a hand model by theorems: every threshold phrase must have a matching decision in the model and vice versa. The model covers who decides what, with what majority and deadline, and what follows when the text is silent, and a collision search reports structural issues. Distinct from the existing hungary entry, which formalises ordinary Acts."
    },
    "derived_projects": [],
-   "reuse": "Closest to constitutional-law work: institutional rules, majorities and deadlines as definitions with proved consequences. The threshold-matching audit is a neat consistency check against the source text.",
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-09",
    "todo": "No licence file.",

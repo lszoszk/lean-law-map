@@ -33,3 +33,7 @@ A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://
 The entries come from public X posts and public GitHub repositories, found by keyword and language search on both, and cross-checked against the [Legalese list of legal formalisations](https://github.com/legalese/legal-formalization-resources). The map is still a sample and not a census: most new projects appear on GitHub without any post. X content is stored as post URLs, authors, dates, counters and short notes in my own words. Country shapes on the map are from Natural Earth (public domain).
 
 Corrections are welcome: open an issue.
+
+## Licence
+
+The data and texts of this map (`log.json`, `LOG.md`, `SYNTHESIS.md`, `stats.json`, `spotted.json`, the inspection snapshots in `repos/` and the texts on the site) are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please cite as given on the site's About page. The short README excerpts quoted in `repos/` remain under the licences of the projects they come from, and country shapes are from Natural Earth (public domain).

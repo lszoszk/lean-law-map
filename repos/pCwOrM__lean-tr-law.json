@@ -1,0 +1,112 @@
+{
+ "repo": "pCwOrM/lean-tr-law",
+ "url": "https://github.com/pCwOrM/lean-tr-law",
+ "checked_at": "2026-12-11T05:37+00:00",
+ "description": "Machine-checked formal verification of Turkish legislation in Core Lean 4 (zero Mathlib, 0 sorry) with Gunes Dili deterministic parser, Kelsen hierarchy, AYM m.153/3 engine, and WERR architecture.",
+ "homepage": "https://pcworm.github.io/lean-tr-law/",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-10T23:49:42Z",
+ "pushed_at": "2026-12-11T00:31:52Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 81,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T00:31:47Z",
+  "message": "docs: refine lean-tr-law slogan, de-number team roster, add docs/ecosystem.html corpus subpage"
+ },
+ "commit_count": 3,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CITATION.cff",
+  "LICENSE",
+  "NOTICE",
+  "README.md",
+  "README_TR.md",
+  "TrLaw.lean",
+  "TrLaw",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "tests",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.21.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-tr-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"TrLaw\"]\n\n[[lean_lib]]\nname = \"TrLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-tr-law **Machine-Checked Formal Verification of Turkish Legislation in Core Lean 4** [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE) [![Lean 4.21.0](https://img.shields.io/badge/Lean-v4.21.0_(Zero_Mathlib)-purple.svg)](lean-toolchain) [![Theorems: 1",
+ "tree_truncated": false,
+ "n_files": 39,
+ "n_lean_files": 22,
+ "lean_bytes": 119470,
+ "ext_counts": {
+  ".lean": 22,
+  "(none)": 4,
+  ".py": 4,
+  ".md": 2,
+  ".html": 2,
+  ".json": 2,
+  ".yml": 1,
+  ".cff": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "TrLaw.lean",
+  "TrLaw/Acts/Anayasa1982.lean",
+  "TrLaw/Acts/KVKK6698.lean",
+  "TrLaw/Acts/TCK5237.lean",
+  "TrLaw/Logic/AYM.lean",
+  "TrLaw/Logic/Amend.lean",
+  "TrLaw/Logic/Comply.lean",
+  "TrLaw/Logic/DeonticTR.lean",
+  "TrLaw/Logic/Grid.lean",
+  "TrLaw/Logic/Hierarchy.lean",
+  "TrLaw/Logic/Law.lean",
+  "TrLaw/Logic/Measure.lean",
+  "TrLaw/Logic/Norm.lean",
+  "TrLaw/Logic/Reading.lean",
+  "TrLaw/Logic/Refine.lean"
+ ],
+ "workflows": [
+  "Lean 4 & Python CI",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean 4 & Python CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:31:54Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:31:54Z"
+  },
+  {
+   "name": "Lean 4 & Python CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:00:49Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:00:48Z"
+  },
+  {
+   "name": "Lean 4 & Python CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T23:50:23Z"
+  }
+ ]
+}

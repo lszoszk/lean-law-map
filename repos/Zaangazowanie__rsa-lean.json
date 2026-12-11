@@ -1,0 +1,118 @@
+{
+ "repo": "Zaangazowanie/rsa-lean",
+ "url": "https://github.com/Zaangazowanie/rsa-lean",
+ "checked_at": "2026-12-11T05:36+00:00",
+ "description": "The Constitution of the Republic of South Africa, 1996, formalised in Lean 4 — rsalean.michaelponcana.com",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-11T03:26:08Z",
+ "pushed_at": "2026-12-11T04:57:21Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 865,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T04:57:20Z",
+  "message": "Pin law-lean-core at the merged shared core (PR #1: Bytes, Versioned, Mutation, Requirement, audit)"
+ },
+ "commit_count": 11,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "RsaLean.lean",
+  "RsaLean",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "site",
+  "sources",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"RsaLean\"\ndefaultTargets = [\"RsaLean\"]\n\n[[require]]\nname = \"LawLean\"\ngit = \"https://github.com/Zaangazowanie/law-lean-core\"\nrev = \"main\"\n\n[[lean_lib]]\nname = \"RsaLean\"",
+ "lake_deps": [
+  {
+   "name": "LawLean",
+   "rev": "e78e7791e2b8",
+   "inputRev": "main",
+   "url": "https://github.com/Zaangazowanie/law-lean-core"
+  }
+ ],
+ "uses_mathlib": false,
+ "readme_head": "# RSA Lean **The Constitution of the Republic of South Africa, 1996, as code a computer can check.** Written in Lean 4. Site: <https://rsalean.michaelponcana.com> Every section of all 14 chapters and every schedule is here, in the official words, with its cross-references and the 18 amendment Acts a",
+ "tree_truncated": false,
+ "n_files": 75,
+ "n_lean_files": 29,
+ "lean_bytes": 440473,
+ "ext_counts": {
+  ".lean": 29,
+  ".txt": 23,
+  ".json": 8,
+  ".py": 6,
+  "(none)": 3,
+  ".yml": 1,
+  ".md": 1,
+  ".toml": 1,
+  ".svg": 1,
+  ".js": 1,
+  ".css": 1
+ },
+ "sample_lean_paths": [
+  "RsaLean.lean",
+  "RsaLean/Amendments.lean",
+  "RsaLean/Checks/Anchors.lean",
+  "RsaLean/Checks/History.lean",
+  "RsaLean/Checks/Refs.lean",
+  "RsaLean/Constitution.lean",
+  "RsaLean/Eighteenth.lean",
+  "RsaLean/Model/Amending.lean",
+  "RsaLean/Model/Emergency.lean",
+  "RsaLean/Model/Limitation.lean",
+  "RsaLean/Model/Powers.lean",
+  "RsaLean/Text/Ch01.lean",
+  "RsaLean/Text/Ch02.lean",
+  "RsaLean/Text/Ch03.lean",
+  "RsaLean/Text/Ch04.lean"
+ ],
+ "workflows": [
+  "build"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T04:57:23Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T04:56:01Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T04:08:36Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T04:05:36Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T03:56:53Z"
+  }
+ ]
+}

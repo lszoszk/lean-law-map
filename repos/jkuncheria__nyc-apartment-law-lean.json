@@ -1,0 +1,65 @@
+{
+ "repo": "jkuncheria/nyc-apartment-law-lean",
+ "url": "https://github.com/jkuncheria/nyc-apartment-law-lean",
+ "checked_at": "2026-12-11T05:36+00:00",
+ "description": "The worst apartment you can legally rent in New York, proved in Lean 4 from the city and state housing codes.",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-11T02:46:13Z",
+ "pushed_at": "2026-12-11T02:46:18Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 126,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T02:46:06Z",
+  "message": "The worst legal apartment in New York, proved in Lean"
+ },
+ "commit_count": 1,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "ApartmentLaw.lean",
+  "LICENSE",
+  "README.md",
+  "apartment.png",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.0-rc2",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"nyc-apartment-law\"\nversion = \"1.0.0\"\ndefaultTargets = [\"ApartmentLaw\"]\n\n[[lean_lib]]\nname = \"ApartmentLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# The worst legal apartment in New York I turned 15 of New York's housing rules into [Lean](https://lean-lang.org), the software mathematicians use to check proofs, and looked for the worst apartment that breaks none of them. It has **75 square feet, a 5 ft 4 in ceiling and a toilet down the hall**.",
+ "tree_truncated": false,
+ "n_files": 9,
+ "n_lean_files": 1,
+ "lean_bytes": 10791,
+ "ext_counts": {
+  "(none)": 3,
+  ".yml": 1,
+  ".lean": 1,
+  ".md": 1,
+  ".png": 1,
+  ".json": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "ApartmentLaw.lean"
+ ],
+ "workflows": [
+  "Check the proof"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Check the proof",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T02:46:24Z"
+  }
+ ]
+}

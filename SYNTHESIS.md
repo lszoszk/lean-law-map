@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 3 (10 December 2026, evening; Legalese list diffed). 124 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 4 (11 December 2026). 138 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -61,6 +61,12 @@ Licensing of sources became an issue: the Quebec government's terms require auth
 - **route C gained a conflict-tolerant framework** (lean-lex: four-valued truth, two time axes, contrary-to-duty chains), and a Russian project formalises a doctrinal textbook rather than a code.
 
 Criticism on X grew louder after an Indian constitution post passed 500,000 views: the 2,955 "errors" in that launch were synthetic mutations used to test the checker, and the faults came from scripts and LLMs, not Lean. Others ask for a function from legal facts to legal consequences before calling anything "formalised". In the other direction, Sweden's Ministry of Finance confirmed two income-tax formula kinks reported from a Lean project within 18 hours.
+
+**What run 4 (11 Dec) changed.** About 40 more law repositories appeared on 10–11 December; 13 were added and the rest are queued. What is new rather than more of the same:
+- **constitution replay** became a pattern of its own: Russia (157 edits by 20 laws), Kazakhstan (nine redactions, two languages), France (370 edits across 25 revision laws) and South Africa (with a shared kernel reused for Botswana) rebuild today's official text from the original plus dated edits, and each quotation compiles only if the text says it on that day; Kazakhstan's project also proves that an "unchangeable" clause is not itself protected;
+- **the UK got a namespace trick**: Lean's own name resolution reads a relative citation such as "paragraph (a)" the way a reader would, so unknown, deprecated and duplicate names stand for missing, repealed and duplicated provisions;
+- **small executable models spread beyond tax**: a Jewish marriage contract (ketubah), New York apartment rules (the worst legal apartment, with a city-versus-state conflict), Cameroonian payroll proved against two language editions, Czech self-employed taxes with quotes checked against the official open data.
+Pakistan (962 statutes plus a constitutional state-machine layer with interpretive regimes and court postures) and Peru (with a live Congress bill monitor) show structural projects growing extra layers. Critique on X kept its shape: ambiguity, "Lean can prove anything", and the question whether anything beyond cross-references is formalised.
 
 ## Where they converge, where they diverge
 

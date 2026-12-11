@@ -1,14 +1,68 @@
 {
- "checked": "2026-12-10T18:20:03Z",
+ "checked": "2026-12-11T00:20:03Z",
  "repos": [
+  {
+   "created": "2026-12-10",
+   "description": "Machine-checked formal verification of Turkish legislation in Core Lean 4 (zero Mathlib, 0 sorry) with Gunes Dili deterministic parser, Kelsen hierarchy, AYM m.153/3 engine, and WERR architecture.",
+   "language": "Lean",
+   "name": "pCwOrM/lean-tr-law",
+   "pushed": "2026-12-11",
+   "stars": 0,
+   "url": "https://github.com/pCwOrM/lean-tr-law"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "First Pan-LATAM formalization of statutory law in Lean 4 (5 countries: MX, CO, CL, AR, UY — 340 statutes, 59,013 articles, cross-border tax cliff proofs, 0 sorry)",
+   "language": "Lean",
+   "name": "santiberis/lean-latam-law",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/santiberis/lean-latam-law"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "Swiss federal law (de/fr/it) as Lean 4 data: kernel-checked cross-references and cross-language consistency",
+   "language": "Lean",
+   "name": "apapez/swiss-law-lean",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/apapez/swiss-law-lean"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "Slovak Republic statutory law (Zbierka zákonov SR / Slov-Lex) formalized in Lean 4: 4,865 active instruments, 100% kernel-certified non-membership proofs, stratified precision audit, L3 Labour Code pi",
+   "language": "Lean",
+   "name": "MartinMikusat/lean-slovak-law",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/MartinMikusat/lean-slovak-law"
+  },
   {
    "created": "2026-12-10",
    "description": "",
    "language": "Lean",
-   "name": "RYucel/lean-kktc-law",
+   "name": "JuliBD/lean-german-law",
    "pushed": "2026-12-10",
    "stars": 0,
-   "url": "https://github.com/RYucel/lean-kktc-law"
+   "url": "https://github.com/JuliBD/lean-german-law"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "French Law in Lean",
+   "language": "Lean",
+   "name": "EytanRozenblum/loi_francaise_lean",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/EytanRozenblum/loi_francaise_lean"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "Lithuanian law in Lean 4: 9 codes formalised from official e-TAR texts, cross-reference checks with kernel theorems (5 verified broken references)",
+   "language": "Lean",
+   "name": "Friebay/lt-law",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/Friebay/lt-law"
   },
   {
    "created": "2026-12-10",
@@ -21,12 +75,12 @@
   },
   {
    "created": "2026-12-10",
-   "description": "",
+   "description": "Work in progress: source-linked Lean models for selected Indian law provisions.",
    "language": "Lean",
-   "name": "attila-aranyi/hungarian-law",
+   "name": "prajwalsouza/indian-laws-in-lean",
    "pushed": "2026-12-10",
    "stars": 0,
-   "url": "https://github.com/attila-aranyi/hungarian-law"
+   "url": "https://github.com/prajwalsouza/indian-laws-in-lean"
   },
   {
    "created": "2026-12-10",
@@ -39,12 +93,48 @@
   },
   {
    "created": "2026-12-10",
+   "description": "Core Lean 4 formal structural & cross-reference verification of all 10,142 valid Danish laws and executive orders (154,055 paragraphs, 33,991 kernel-checked theorems). Published by Ainders.",
+   "language": "Lean",
+   "name": "joangorting/lean-danish-law",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/joangorting/lean-danish-law"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "Indian law in Lean 4: the Constitution and central Acts, checked by a proof checker",
+   "language": "Lean",
+   "name": "sk1122/pramana",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/sk1122/pramana"
+  },
+  {
+   "created": "2026-12-10",
    "description": "Open-source formal verification (Lean 4, #![no_std] Rust, WebAssembly) and structural audit of German federal law.",
    "language": "Lean",
    "name": "KhalilouKarl/normvm",
    "pushed": "2026-12-10",
    "stars": 0,
    "url": "https://github.com/KhalilouKarl/normvm"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "",
+   "language": "Lean",
+   "name": "RYucel/lean-kktc-law",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/RYucel/lean-kktc-law"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "",
+   "language": "Lean",
+   "name": "attila-aranyi/hungarian-law",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/attila-aranyi/hungarian-law"
   },
   {
    "created": "2026-12-10",
@@ -106,7 +196,7 @@
    "language": "Lean",
    "name": "OdeenChang/cn-law-lean",
    "pushed": "2026-12-10",
-   "stars": 2,
+   "stars": 3,
    "url": "https://github.com/OdeenChang/cn-law-lean"
   },
   {
@@ -126,15 +216,6 @@
    "pushed": "2026-12-10",
    "stars": 0,
    "url": "https://github.com/sime443/lean-croatian-law"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Work in progress: source-linked Lean models for selected Indian law provisions.",
-   "language": "Lean",
-   "name": "prajwalsouza/indian-laws-in-lean",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/prajwalsouza/indian-laws-in-lean"
   },
   {
    "created": "2026-12-10",
@@ -187,143 +268,8 @@
    "language": "Lean",
    "name": "CodeBBakGoSu/krlaw",
    "pushed": "2026-12-10",
-   "stars": 21,
+   "stars": 30,
    "url": "https://github.com/CodeBBakGoSu/krlaw"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Every UK Act on legislation.gov.uk checked in Lean 4: 412,488 internal cross-references across 3,511 Acts in force. Lean's name resolution flags dead references, citations of repealed text and duplica",
-   "language": "Lean",
-   "name": "modikalch42-oss/uk-lean-formalation",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/modikalch42-oss/uk-lean-formalation"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Formal Verification & Synchronous Product-DFA Conflict Engine for the Constitution of Bangladesh (1972-2026) — Lean 4.36, Z3 SMT, TLA+ TLC, RTX 4060 Ti Ada CUDA",
-   "language": "Lean",
-   "name": "Faustus-Faber/StateMachineBD",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/Faustus-Faber/StateMachineBD"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "A Lean 4 formalization of the U.S. Constitution and its 27 amendments",
-   "language": "Lean",
-   "name": "Godeloop/us-constitution-lean",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/Godeloop/us-constitution-lean"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "The Constitution of Pakistan in Lean 4: every Article as data, faults proved exact by the kernel",
-   "language": "Lean",
-   "name": "bharara/lean-pakistan-constitution",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/bharara/lean-pakistan-constitution"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Verificación formal en Lean 4 de 122 leyes fiscales y laborales vigentes en México (14 módulos, 91 teoremas, 0 sorry)",
-   "language": "Lean",
-   "name": "fiscalisto/leyes-mexico-lean",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/fiscalisto/leyes-mexico-lean"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Formalización en Lean 4 de la Constitución del Ecuador y el Código del Trabajo",
-   "language": "Lean",
-   "name": "dsanchezp18/leyes-ecuador-lean",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/dsanchezp18/leyes-ecuador-lean"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Native macOS menu bar control plane for contributing spare AI compute (Claude, Gemini/AGY, Codex) to Lean Canadian Law",
-   "language": "Swift",
-   "name": "IntoTheDerk/lean-law-bar",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/IntoTheDerk/lean-law-bar"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "",
-   "language": "Python",
-   "name": "ovodilen/RF-Election-Law-Lean",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/ovodilen/RF-Election-Law-Lean"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "",
-   "language": "Python",
-   "name": "yanadsl/tw-law-lean",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/yanadsl/tw-law-lean"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Indonesian regulation graph in Lean 4: kernel-checked consistency against UU 12/2011, traced to the promulgated text (WIP; mirror of git.rasyidanaf.com)",
-   "language": "Python",
-   "name": "0xrsydn/lean-indonesian-law",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/0xrsydn/lean-indonesian-law"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "e-Govの日本法令をLean 4で検査し、条文の参照先、定義の違い、条件の矛盾候補を調べるプロジェクト。",
-   "language": "HTML",
-   "name": "andoseiryu-atlassupport/jp-law-lean",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/andoseiryu-atlassupport/jp-law-lean"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "",
-   "language": null,
-   "name": "EdibleMass/lean-Vancouver-law",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/EdibleMass/lean-Vancouver-law"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "",
-   "language": null,
-   "name": "freialx/german-law-in-lean",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/freialx/german-law-in-lean"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Brazilian tax law in Lean 4: official text pinned, cross-references proven, computation as theorems.",
-   "language": "HTML",
-   "name": "underlabs-ai/lean-br-tax-law",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/underlabs-ai/lean-br-tax-law"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Empty placeholder, superseded by the renamed fork.",
-   "language": null,
-   "name": "aaronher1030-glitch/lean-ph-law-empty-placeholder",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/aaronher1030-glitch/lean-ph-law-empty-placeholder"
   },
   {
    "created": "2026-12-09",
@@ -380,85 +326,13 @@
    "url": "https://github.com/VKappaKV/Lupo"
   },
   {
-   "created": "2026-12-09",
-   "description": "The Constitution of India (10 Sept 2026 official edition) in pure Lean 4: 506 articles, 12 schedules, 444 kernel-checked cross-refs, 50 audited faults, 1,992 typed norms, 6 formal logic proof models, ",
-   "language": "Lean",
-   "name": "syedazeez337/lean-indian-constitution",
-   "pushed": "2026-12-09",
-   "stars": 0,
-   "url": "https://github.com/syedazeez337/lean-indian-constitution"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "Lean 4 proofs of the structure and citation targets of the U.S. Internal Revenue Code and federal tax regulations.",
-   "language": "Lean",
-   "name": "platonicsocrates/lean-us-tax-code",
-   "pushed": "2026-12-09",
-   "stars": 0,
-   "url": "https://github.com/platonicsocrates/lean-us-tax-code"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "Verificação formal da Reforma Tributária Brasileira (LC 214/2025 & Decreto 12.955/2026) em Lean 4 | Formal verification of Brazilian Tax Reform in Lean 4 (12 modules, 205 machine-checked theorems, ~24",
-   "language": "Lean",
-   "name": "kalbornoz-vibe/br-tax-lean",
-   "pushed": "2026-12-09",
-   "stars": 1,
-   "url": "https://github.com/kalbornoz-vibe/br-tax-lean"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "Formal verification and structural auditing for Australian Commonwealth legislation in Lean 4 (zero axioms)",
-   "language": "Python",
-   "name": "l0cka/lean-aus-law",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/l0cka/lean-aus-law"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "Swedish agency regulations in Lean 4: machine-checked references to repealed law",
-   "language": "Python",
-   "name": "SirMacke/sweden-agency-regulations",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/SirMacke/sweden-agency-regulations"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "Lawlean turns the Korean statute corpus (legalize-kr: statutes, administrative rules, local ordinances, precedents, and the full amendment history) into a reference graph, rule-based analyses, LLM-pro",
-   "language": "Python",
-   "name": "Isaac-Kwon/lawlean",
-   "pushed": "2026-12-10",
-   "stars": 2,
-   "url": "https://github.com/Isaac-Kwon/lawlean"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "Projects that formalise law so a machine can check it, and draft shared standards for them",
-   "language": "Python",
-   "name": "lexifina/awesome-formal-law",
-   "pushed": "2026-12-10",
-   "stars": 2,
-   "url": "https://github.com/lexifina/awesome-formal-law"
-  },
-  {
    "created": "2026-12-08",
-   "description": "",
+   "description": "China's first open-source Lean 4 formalization & machine-checked legislative verification of PRC statutory law | 中国首个面向成文法体系的开源 Lean 4 形式化与机器验证项目",
    "language": "Lean",
-   "name": "jnmarti/lean-tax-sv",
+   "name": "lean-cn-law/lean-cn-law",
    "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/jnmarti/lean-tax-sv"
-  },
-  {
-   "created": "2026-12-08",
-   "description": "Instant zero-server TreeDB WASM search & legal fault atlas for lexifina/lean-us-law (law.treedb.dev)",
-   "language": "Go",
-   "name": "snissn/lean-us-law-index",
-   "pushed": "2026-12-08",
-   "stars": 0,
-   "url": "https://github.com/snissn/lean-us-law-index"
+   "stars": 41,
+   "url": "https://github.com/lean-cn-law/lean-cn-law"
   },
   {
    "created": "2026-12-06",
@@ -468,60 +342,6 @@
    "pushed": "2026-12-10",
    "stars": 1,
    "url": "https://github.com/lexifina/lean-brazil-law"
-  },
-  {
-   "created": "2026-12-06",
-   "description": "Romanian law in force, in Lean 4 · Part of global law",
-   "language": "Lean",
-   "name": "lexifina/lean-romania-law",
-   "pushed": "2026-12-06",
-   "stars": 0,
-   "url": "https://github.com/lexifina/lean-romania-law"
-  },
-  {
-   "created": "2026-12-04",
-   "description": "Test cases and results for checking tax calculators against Lean tax models · Part of global law",
-   "language": "Python",
-   "name": "lexifina/tax-calculator-benchmarks",
-   "pushed": "2026-12-05",
-   "stars": 0,
-   "url": "https://github.com/lexifina/tax-calculator-benchmarks"
-  },
-  {
-   "created": "2026-11-25",
-   "description": "Independent research preprint: Lean 4 study of parole-revocation procedural independence, evidence integrity, and correction.",
-   "language": "Lean",
-   "name": "tdarshan0917-hub/ConstitutionalParoleFormalization-Public",
-   "pushed": "2026-11-25",
-   "stars": 0,
-   "url": "https://github.com/tdarshan0917-hub/ConstitutionalParoleFormalization-Public"
-  },
-  {
-   "created": "2026-11-16",
-   "description": "A linter for Japanese statutes (e-Gov law XML): quotations, references, numbers, tables of contents, brackets and defined terms that do not agree with the text. Rules for reading provisions are writte",
-   "language": "Rust",
-   "name": "conao3/rust-ritsulint",
-   "pushed": "2026-12-07",
-   "stars": 1,
-   "url": "https://github.com/conao3/rust-ritsulint"
-  },
-  {
-   "created": "2026-11-10",
-   "description": "",
-   "language": "Lean",
-   "name": "praxisfoundry001/Constitutional_Maintenance_Program_Stage_A",
-   "pushed": "2026-11-10",
-   "stars": 0,
-   "url": "https://github.com/praxisfoundry001/Constitutional_Maintenance_Program_Stage_A"
-  },
-  {
-   "created": "2026-10-15",
-   "description": "Layered Event Modelling in Lean 4 — typed layers, typed edges, Δt only on causal edges, deontic state-partition test (P4), machine-checked.",
-   "language": "Lean",
-   "name": "Barnes70/lem-lean",
-   "pushed": "2026-11-14",
-   "stars": 1,
-   "url": "https://github.com/Barnes70/lem-lean"
   }
  ],
  "window_days": 60

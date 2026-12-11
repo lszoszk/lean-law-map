@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11T17:20:03Z",
+ "checked": "2026-12-11T23:20:03Z",
  "entries": {
   "alberta": {
    "c": {
@@ -40,16 +40,16 @@
   },
   "austria": {
    "c": {
-    "commits": 872,
-    "contributors": 5,
+    "commits": 1012,
+    "contributors": 6,
     "forks": 3,
-    "issues": 355,
+    "issues": 511,
     "last": "2026-12-11",
     "stars": 6,
     "watchers": 1
    },
-   "ci": "green",
-   "t": "2026-12-11T01:20:03Z"
+   "ci": "failing",
+   "t": "2026-12-11T19:20:03Z"
   },
   "brazil-br-law": {
    "c": {
@@ -61,7 +61,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "brazil-civil": {
    "c": {
@@ -70,10 +70,10 @@
     "forks": 6,
     "issues": 1,
     "last": "2026-12-09",
-    "stars": 98,
+    "stars": 99,
     "watchers": 1
    },
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "brazil-constitution": {
    "c": {
@@ -85,7 +85,7 @@
     "stars": 5,
     "watchers": 0
    },
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "brazil-criminal": {
    "c": {
@@ -121,7 +121,7 @@
     "stars": 1,
     "watchers": 0
    },
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "canada-federal": {
    "c": {
@@ -208,7 +208,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "china-law-lean-atlas": {
    "c": {
@@ -253,10 +253,10 @@
     "forks": 1,
     "issues": 0,
     "last": "2026-12-10",
-    "stars": 15,
+    "stars": 18,
     "watchers": 0
    },
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "contract-law-student": {
    "c": {
@@ -293,7 +293,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "deontic-flecart": {
    "c": {
@@ -317,7 +317,7 @@
     "stars": 2,
     "watchers": 1
    },
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "el-salvador": {
    "c": {
@@ -329,7 +329,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "eu-ai-act-gdpr": {
    "c": {
@@ -342,7 +342,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "france-codes-fr": {
    "c": {
@@ -355,7 +355,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "france-cotisations": {
    "c": {
@@ -384,7 +384,7 @@
   },
   "georgia-lint": {
    "gone": true,
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "germany-federal": {
    "c": {
@@ -400,7 +400,7 @@
   },
   "halifax": {
    "c": {
-    "commits": 105,
+    "commits": 112,
     "contributors": 1,
     "forks": 0,
     "issues": 0,
@@ -408,7 +408,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "hkm3-hohfeld": {
    "c": {
@@ -421,7 +421,7 @@
     "watchers": 0
    },
    "ci": "failing",
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "hungary": {
    "c": {
@@ -445,7 +445,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "india-bns": {
    "c": {
@@ -454,10 +454,10 @@
     "forks": 0,
     "issues": 0,
     "last": "2026-12-10",
-    "stars": 0,
+    "stars": 1,
     "watchers": 0
    },
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "india-dhaal": {
    "c": {
@@ -583,7 +583,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "korea-constitution": {
    "c": {
@@ -628,11 +628,11 @@
     "contributors": 2,
     "forks": 0,
     "issues": 0,
-    "last": "2026-12-10",
+    "last": "2026-12-11",
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "legalean-preemption": {
    "c": {
@@ -662,14 +662,14 @@
   },
   "lexifina-global-law": {
    "c": {
-    "commits": 348397,
-    "forks": 235,
-    "issues": 4,
-    "last": "2026-12-10",
-    "stars": 2496,
+    "commits": 348398,
+    "forks": 236,
+    "issues": 5,
+    "last": "2026-12-11",
+    "stars": 2505,
     "watchers": 9
    },
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "lexifina-tax-models": {
    "c": {
@@ -706,7 +706,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "malaysia": {
    "c": {
@@ -722,15 +722,15 @@
   },
   "mexico": {
    "c": {
-    "commits": 24,
+    "commits": 44,
     "contributors": 1,
-    "forks": 8,
-    "issues": 4,
+    "forks": 12,
+    "issues": 1,
     "last": "2026-12-11",
-    "stars": 65,
+    "stars": 89,
     "watchers": 1
    },
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "montreal": {
    "c": {
@@ -760,14 +760,14 @@
    "c": {
     "commits": 8,
     "contributors": 1,
-    "forks": 13,
-    "issues": 3,
+    "forks": 15,
+    "issues": 5,
     "last": "2026-12-10",
-    "stars": 111,
+    "stars": 120,
     "watchers": 1
    },
    "ci": "green",
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "new-zealand-employment": {
    "c": {
@@ -785,13 +785,13 @@
    "c": {
     "commits": 43,
     "contributors": 1,
-    "forks": 0,
-    "issues": 0,
+    "forks": 1,
+    "issues": 1,
     "last": "2026-12-09",
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "ontario": {
    "c": {
@@ -829,7 +829,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "poland-sobczak": {
    "c": {
@@ -845,15 +845,15 @@
   },
   "portugal-portugalean": {
    "c": {
-    "commits": 9,
+    "commits": 12,
     "contributors": 1,
-    "forks": 3,
+    "forks": 9,
     "issues": 0,
     "last": "2026-12-11",
-    "stars": 27,
-    "watchers": 1
+    "stars": 54,
+    "watchers": 2
    },
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "quebec": {
    "c": {
@@ -862,10 +862,10 @@
     "forks": 0,
     "issues": 0,
     "last": "2026-12-09",
-    "stars": 10,
+    "stars": 11,
     "watchers": 0
    },
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "russia-rflaw": {
    "c": {
@@ -878,7 +878,7 @@
     "watchers": 0
    },
    "ci": "failing",
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "selden-precedent": {
    "c": {
@@ -912,10 +912,10 @@
     "forks": 1,
     "issues": 0,
     "last": "2026-12-08",
-    "stars": 1,
+    "stars": 2,
     "watchers": 0
    },
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "sweden": {
    "c": {
@@ -967,7 +967,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "toronto": {
    "c": {
@@ -1003,7 +1003,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "uk-tax-household": {
    "c": {
@@ -1028,7 +1028,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "un-treaty-series": {
    "c": {
@@ -1040,7 +1040,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-11T01:20:03Z"
+   "t": "2026-12-11T19:20:03Z"
   },
   "us-ca-tax-trinkle": {
    "c": {
@@ -1064,7 +1064,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-11T05:20:03Z"
+   "t": "2026-12-11T23:20:03Z"
   },
   "us-retirement-cliffs": {
    "c": {

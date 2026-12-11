@@ -373,6 +373,12 @@ td.jur > span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient:
 .bpill.b-green { border-color: color-mix(in srgb, var(--good) 45%, var(--line)); color: var(--good); background: color-mix(in srgb, var(--good) 12%, var(--surface)); }
 .bpill.b-failing { border-color: color-mix(in srgb, var(--crit) 45%, var(--line)); color: var(--crit); background: color-mix(in srgb, var(--crit) 10%, var(--surface)); }
 .bpill.b-no_repo, .bpill.b-na { color: var(--muted); font-weight: 500; background: transparent; }
+.tfilters { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; padding: 8px 2px 4px; font-size: 12px; color: var(--ink-2); }
+.tfilters .link-btn { border: 0; background: none; color: var(--accent); cursor: pointer; padding: 3px 4px; font-size: 12px; font-weight: 600; }
+.tfilters .link-btn:hover { text-decoration: underline; }
+.tfilters[hidden] { display: none; }
+.tfilters label { display: inline-flex; align-items: center; gap: 6px; }
+.tfilters select { font: inherit; font-size: 12px; padding: 3px 6px; max-width: 200px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--ink); }
 .tabs .note { margin-left: auto; font-size: 12px; color: var(--muted); padding: 0 4px 8px; }
 
 .grpbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; padding: 10px 12px; background: var(--surface);
@@ -693,6 +699,12 @@ footer.flash { animation: flash 1.1s ease-out; }
         <button role="tab" id="tab-threads" aria-controls="tablewrap" data-tab="threads">X threads</button>
         <span class="note" id="tabnote"></span>
         <button type="button" class="sc-toggle" id="sc-toggle" aria-pressed="false" hidden>Show all scores</button>
+      </div>
+      <div class="tfilters" id="tfilters" hidden>
+        <label>Build <select id="tf-ci"></select></label>
+        <label>Approach <select id="tf-route"></select></label>
+        <label>Country <select id="tf-place"></select></label>
+        <button type="button" class="link-btn" id="tf-clear" hidden>Clear</button>
       </div>
       <div class="grpbar" id="faults-bar" hidden>
         <div class="gctl">
@@ -1043,13 +1055,19 @@ const LENSES = [
 ];
 let lensMore = false;
 const CI = {
-  green: { t: 'CI green', i: '✓', long: 'goals accomplished', tail: 'a Lean build passes in GitHub Actions' },
-  failing: { t: 'CI failing', i: '✕', long: 'error', tail: 'the last Lean builds in GitHub Actions failed' },
-  none: { t: 'no CI', i: 'sorry', long: 'sorry', tail: 'no Lean build in CI, so the build is not verified' },
-  no_repo: { t: 'no code yet', i: '∅', long: 'sorry', tail: 'no public repository found' },
-  na: { t: 'not applicable', i: '–', long: 'not applicable', tail: 'nothing to build in Lean' }
+  green: { t: 'CI green', i: '✓', long: 'goals accomplished', tail: 'a Lean build passes in GitHub Actions', rank: 4,
+    law: 'Automatic check passed: each time the authors change the project, GitHub runs Lean on it, and the last run accepted every file. This shows the formal text is consistent and its proofs go through – not that the law was translated into Lean correctly.' },
+  failing: { t: 'CI failing', i: '✕', long: 'error', tail: 'the last Lean builds in GitHub Actions failed', rank: 3,
+    law: 'Automatic check failed: GitHub runs Lean on the project after each change, but the last run rejected at least one file (an error or an unfinished proof).' },
+  none: { t: 'no CI', i: 'sorry', long: 'sorry', tail: 'no Lean build in CI, so the build is not verified', rank: 2,
+    law: 'No automatic check: the code is public, but nothing runs Lean on it after changes. Whether Lean accepts it is unverified.' },
+  no_repo: { t: 'no code yet', i: '∅', long: 'sorry', tail: 'no public repository found', rank: 1,
+    law: 'No public code: the project was announced (e.g. on X), but there is nothing yet to check.' },
+  na: { t: 'not applicable', i: '–', long: 'not applicable', tail: 'nothing to build in Lean', rank: 0,
+    law: 'Nothing to check: a commentary or a project that does not use Lean.' }
 };
 
+const CI_HEAD = 'Does Lean accept the project\'s files? Checked automatically on GitHub (CI = continuous integration).';
 const RMAX = 33, RMIN = 5;
 const state = {
   metric: 'attention', sel: null, back: null, lens: 'all', hoverRoute: null, hoverId: null,
@@ -1520,7 +1538,7 @@ function renderInfo() {
       `<div class="badges">` +
         `<span class="bdg"><span class="dot" style="${dotStyle(e)}"></span>Route ${esc(e.route)}</span>` +
         (shortLv && !/^n\/a$/i.test(shortLv) ? `<span class="bdg" title="${esc(e.level || '')}">${esc(shortLv)}</span>` : '') +
-        `<span class="bdg ci-${esc(e.rep.ci)}">${ci.i === 'sorry' ? '!' : ci.i} ${ci.t}</span>` +
+        `<span class="bdg ci-${esc(e.rep.ci)}" title="${esc(ci.law)}">${ci.i === 'sorry' ? '!' : ci.i} ${ci.t}</span>` +
         (shortLic ? `<span class="bdg" title="${esc(r.licence || '')}">${esc(shortLic)}</span>` : '') +
       `</div></div>` +
     (e.summary ? `<p class="summary-box">${esc(e.summary)}</p>` : '') +
@@ -1554,7 +1572,7 @@ function renderInfo() {
       (e.level ? `<div class="prose" style="color:var(--muted);font-size:12px">Levels (<a href="https://michaelbommarito.com/blog/compiling-the-law/" target="_blank" rel="noopener">Bommarito</a>): L0 official text · L1 structure and cross-references · L2 typed quantities and dates · L3 executable rules · L4 facts and judgment (not machine-checkable).</div>` : '') +
       hyp('corpus', e.corpus) + hyp('size', e.size) + hyp('lean', e.rep.lean) + hyp('mathlib', e.rep.mathlib) + hyp('licence', r && r.licence) +
       `<div class="ts"><b>⊢</b> builds</div></div>` +
-      `<div class="status s-${esc(e.rep.ci)}"><span class="ic">${ci.i === 'sorry' ? '!' : ci.i}</span><span><code>${ci.long}</code> · ${ci.tail}.` +
+      `<div class="status s-${esc(e.rep.ci)}" title="${esc(ci.law)}"><span class="ic">${ci.i === 'sorry' ? '!' : ci.i}</span><span><code>${ci.long}</code> · ${ci.tail}.` +
       (e.rep.builds ? ` ${esc(e.rep.builds)}` : '') + `</span></div></details>` +
     (e.posts.length ? `<details open><summary>X threads (${e.posts.length})</summary><ul class="threads">${threads}</ul></details>` : '') +
     `<details><summary>Replication &amp; sources</summary>` +
@@ -1567,7 +1585,7 @@ function renderInfo() {
 const COLS = {
   projects: [
     { k: 'title', label: 'Project', get: e => e.title }, { k: 'jur', label: 'Jurisdiction', get: e => e.jur }, { k: 'route', label: 'Approach', get: e => e.route },
-    { k: 'ci', label: 'Build', get: e => e.rep.ci },
+    { k: 'ci', label: 'Build', title: CI_HEAD, desc: 1, get: e => (CI[e.rep.ci] || CI.na).rank },
     { k: 'attention', label: 'Attention', n: 1, g: 'Score' }, { k: 'uptake', label: 'Uptake', n: 1, g: 'Score', sc: 1 }, { k: 'buzz', label: 'Buzz', n: 1, g: 'Score', sc: 1 }, { k: 'peak', label: 'Peak/day', n: 1, g: 'Score', sc: 1 }, { k: 'starPeak', label: 'Peak ★/day', n: 1, g: 'Score', sc: 1 },
     { k: 'first', label: 'Added', get: e => e.first, desc: 1 }
   ],
@@ -1686,6 +1704,7 @@ function renderFaultsBar(allAud, shownGroupCount) {
   } else pills.innerHTML = '';
 }
 function renderTable() {
+  renderTableFilters();
   if (state.tab === 'tech') return renderTech();
   const tab = state.tab, allCols = COLS[tab], s = state.sort[tab];
   if (tab !== 'audits') $('faults-bar').hidden = true;
@@ -1709,11 +1728,12 @@ function renderTable() {
     : POSTS.filter(p => visible(p.e));
   const rows = baseRows.slice().sort((a, b) => {
     const x = get(a), y = get(b);
+    if (tab === 'projects' && s.k === 'ci' && x === y) return (b.sc.attention || 0) - (a.sc.attention || 0);
     if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;
     return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y))) * s.dir;
   });
   const th = c => c.nosort ? `<th>${c.label}</th>` :
-    `<th class="${c.n ? 'n' : ''}"${s.k === c.k ? ` aria-sort="${s.dir < 0 ? 'descending' : 'ascending'}"` : ''}><button type="button" data-sort="${c.k}">${c.label}${s.k === c.k ? (s.dir < 0 ? ' ↓' : ' ↑') : ''}</button></th>`;
+    `<th class="${c.n ? 'n' : ''}"${s.k === c.k ? ` aria-sort="${s.dir < 0 ? 'descending' : 'ascending'}"` : ''}><button type="button" data-sort="${c.k}"${c.title ? ` title="${esc(c.title)}"` : ''}>${c.label}${s.k === c.k ? (s.dir < 0 ? ' ↓' : ' ↑') : ''}</button></th>`;
   let grp = '';
   if (tab === 'projects') if (state.scores) grp = `<tr class="grp"><th colspan="4"></th><th colspan="5" class="n">Scores, 0–100 (Peak: per day; ★ = new GitHub stars)</th><th></th></tr>`;
   const routeCell = e => `<span class="rt"><span class="dot" style="${dotStyle(e)}"></span>${esc(e.route)}</span>`;
@@ -1723,7 +1743,7 @@ function renderTable() {
       return `<tr data-id="${e.id}" class="${e.id === state.sel ? 'sel' : ''}"><td class="t"><b>${esc(e.title)}</b>${isNew(e) ? '<span class="newpill">New</span>' : ''}<span class="sub">${esc(e.who)}` +
         (e.repo ? ` · <a href="${esc(e.repo.url)}" target="_blank" rel="noopener">repo ↗</a>` : '') + `</span></td>` +
         `<td class="jur" title="${esc(e.jur)}">${flagImg(e)}<span>${esc(e.jur)}</span></td><td title="${esc(routeText(e))}">${routeCell(e)}</td>` +
-        `<td><span class="bpill b-${esc(e.rep.ci)}">${e.rep.ci === 'green' ? '✓ ' : e.rep.ci === 'failing' ? '✕ ' : ''}${ci.t}</span></td>` +
+        `<td><span class="bpill b-${esc(e.rep.ci)}" title="${esc(ci.law)}">${e.rep.ci === 'green' ? '✓ ' : e.rep.ci === 'failing' ? '✕ ' : ''}${ci.t}</span></td>` +
         `<td class="n">${e.ref ? '<span title="Reference point, not ranked">ref.</span>' : '<b>' + e.sc.attention + '</b>'}</td>` +
         (state.scores ? `<td class="n">${e.sc.uptake}</td><td class="n">${e.sc.buzz}</td><td class="n" title="${e.sc.peakDay ? 'ending ' + esc(e.sc.peakDay) : ''}">${e.sc.peak ? '+' + e.sc.peak : '–'}</td><td class="n" title="${e.sc.starPeakDay ? 'on ' + esc(e.sc.starPeakDay) : ''}">${e.sc.starPeak ? '+' + full(e.sc.starPeak) : '–'}</td>` : '') +
         `<td class="d">${esc(e.first || '')}</td></tr>`;
@@ -1740,7 +1760,7 @@ function renderTable() {
       return `<tr data-id="${e.id}" class="${e.id === state.sel ? 'sel' : ''}"><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)} ↗</a></td>` +
         `<td><span class="rt"><span class="dot" style="${dotStyle(e)}"></span>${esc(e.short)}</span></td><td title="${esc(r.licence || '')}">${esc((r.licence || 'none stated').split(/[ ;(]/)[0])}</td>` +
         ['stars', 'forks', 'contributors'].map(k => `<td class="n">${full(r[k])}</td>`).join('') +
-        `<td class="n" style="text-align:left">${esc(r.last || '—')}</td><td><span class="pill s-${esc(e.rep.ci)}"><span class="ic">${ci.i === 'sorry' ? '!' : ci.i}</span>${ci.t}</span></td></tr>`;
+        `<td class="n" style="text-align:left">${esc(r.last || '—')}</td><td><span class="pill s-${esc(e.rep.ci)}" title="${esc(ci.law)}"><span class="ic">${ci.i === 'sorry' ? '!' : ci.i}</span>${ci.t}</span></td></tr>`;
     }
     const p = x, m = p.m || {};
     return `<tr data-id="${p.e.id}" class="${p.e.id === state.sel ? 'sel' : ''}"><td class="n" style="text-align:left">${esc(p.date)}</td><td>${esc(p.author)}</td>` +
@@ -1887,11 +1907,24 @@ function showMore(open) {
   $('f-extra').hidden = !open; $('f-more').setAttribute('aria-expanded', String(open));
   $('f-more').textContent = open ? 'Less ▴' : 'More ▾';
 }
-function renderFilters() {
-  const opt = (v, t, cur) => `<option value="${esc(v)}"${v === cur ? ' selected' : ''}>${esc(t)}</option>`;
+const opt = (v, t, cur, tip) => `<option value="${esc(v)}"${v === cur ? ' selected' : ''}${tip ? ` title="${esc(tip)}"` : ''}>${esc(t)}</option>`;
+function placeOptions() {
   const isos = [...new Set(E.filter(e => e.iso).map(e => e.iso))].sort((a, b) => (D.countries[a] || a).localeCompare(D.countries[b] || b));
-  $('f-place').innerHTML = opt('', 'All countries', state.place) + isos.map(i => opt(i, `${D.countries[i] || i} (${E.filter(e => e.iso === i).length})`, state.place)).join('') +
+  return opt('', 'All countries', state.place) + isos.map(i => opt(i, `${D.countries[i] || i} (${E.filter(e => e.iso === i).length})`, state.place)).join('') +
     (E.some(e => !e.iso && /European Union/.test(e.jur || '')) ? opt('EU', `European Union (${E.filter(e => !e.iso && /European Union/.test(e.jur || '')).length})`, state.place) : '') + opt('∅', 'No single jurisdiction', state.place);
+}
+function renderTableFilters() {
+  const bar = $('tfilters'); bar.hidden = state.tab !== 'projects';
+  if (bar.hidden) return;
+  const all = Object.keys(ROUTES), rt = state.routes.size === all.length ? '' : state.routes.size === 1 ? [...state.routes][0] : '*';
+  $('tf-ci').innerHTML = opt('', 'All', state.ci) + Object.entries(CI).filter(([k]) => k !== 'na').map(([k, c]) => opt(k, `${c.t} (${E.filter(e => e.rep.ci === k).length})`, state.ci, c.law)).join('');
+  $('tf-route').innerHTML = opt('', 'All', rt) + (rt === '*' ? opt('*', 'Several (set elsewhere)', rt) : '') +
+    all.map(k => opt(k, `${k} ${ROUTES[k].short} (${E.filter(e => routesOf(e).includes(k)).length})`, rt, ROUTES[k].desc)).join('');
+  $('tf-place').innerHTML = placeOptions();
+  $('tf-clear').hidden = !(state.ci || state.place || rt);
+}
+function renderFilters() {
+  $('f-place').innerHTML = placeOptions();
   $('f-tech').innerHTML = opt('', 'Any technique', state.tech) + TECH.map(t => opt(t.id, `${t.name} (${E.filter(e => e.tech.some(x => x.id === t.id)).length})`, state.tech)).join('');
   $('f-level').innerHTML = opt('', 'All Bommarito levels', state.level) + ['0', '1', '2', '3', '4'].map(l => opt(l, 'Level L' + l, state.level)).join('');
   $('f-ci').innerHTML = opt('', 'Any build status', state.ci) + Object.entries(CI).map(([k, c]) => opt(k, c.t, state.ci)).join('');
@@ -1902,6 +1935,10 @@ function renderFilters() {
 }
 function refilter() { renderFilters(); renderMap(); renderTable(); renderGrowth(); }
 $('f-q').addEventListener('input', ev => { state.q = ev.target.value.trim().toLowerCase(); refilter(); });
+$('tf-ci').addEventListener('change', ev => { state.ci = ev.target.value; refilter(); });
+$('tf-place').addEventListener('change', ev => { state.place = ev.target.value; refilter(); });
+$('tf-route').addEventListener('change', ev => { const v = ev.target.value; if (v === '*') return; state.routes = v ? new Set([v]) : new Set(Object.keys(ROUTES)); state.lens = 'all'; state.hoverRoute = null; renderLenses(); renderControls(); refilter(); });
+$('tf-clear').addEventListener('click', () => { state.ci = ''; state.place = ''; state.routes = new Set(Object.keys(ROUTES)); renderControls(); refilter(); });
 $('f-more').addEventListener('click', () => showMore($('f-extra').hidden));
 for (const [id, k] of [['f-place', 'place'], ['f-level', 'level'], ['f-ci', 'ci'], ['f-tech', 'tech']]) {
   $(id).addEventListener('change', ev => { state[k] = ev.target.value; refilter(); });

@@ -1,0 +1,98 @@
+{
+ "repo": "kaminskypavel/lean-israeli-law",
+ "url": "https://github.com/kaminskypavel/lean-israeli-law",
+ "checked_at": "2026-12-11T09:49+00:00",
+ "description": "Israel's Open Law Book as Lean 4: 6,204 laws and regulations, with kernel-checked proofs of which references resolve",
+ "homepage": "https://lean-israeli-law.vercel.app",
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-11T09:20:18Z",
+ "pushed_at": "2026-12-11T09:39:25Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 0,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "master",
+ "last_commit": {
+  "date": "2026-12-11T09:39:22Z",
+  "message": "feat(viewer): add an author page and redraw the share cards"
+ },
+ "commit_count": 30,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  ".python-version",
+  "LICENSE",
+  "LICENSE-DATA.md",
+  "README.md",
+  "assets",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "pyproject.toml",
+  "src",
+  "tests",
+  "tools",
+  "uv.lock"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-israeli-law\"\nsrcDir = \"src\"\nversion = \"0.1.0\"\ndefaultTargets = [\"IlLaw\"]\n\n[[lean_lib]]\nname = \"IlLaw\"\n\n# The generated law book: one module per law plus the Cross shards. Not a default\n# target and not built in CI: it is proved locally with tools/build_serial.py --all,\n# one module at a time.\n[[lean_lib]]\nname = \"Book\"\nglobs = [\"Book.+\"]",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p align=\"center\"><img src=\"assets/hero.webp\" alt=\"Israeli law in Lean\" width=\"720\"></p> # Israeli law in Lean Israel's consolidated law book, the Open Law Book (ספר החוקים הפתוח) of Hebrew Wikisource, as Lean 4 values: <!-- laws --> 6,204 laws and regulations, each with its text, its defined terms ",
+ "tree_truncated": false,
+ "n_files": 6358,
+ "n_lean_files": 6248,
+ "lean_bytes": 190329491,
+ "ext_counts": {
+  ".lean": 6248,
+  ".ts": 22,
+  ".tsx": 21,
+  ".md": 18,
+  ".py": 13,
+  "(none)": 6,
+  ".csv": 6,
+  ".json": 6,
+  ".svg": 4,
+  ".ttf": 3,
+  ".toml": 2,
+  ".txt": 2
+ },
+ "sample_lean_paths": [
+  "src/Book/Cross/C000.lean",
+  "src/Book/Cross/C001.lean",
+  "src/Book/Cross/C002.lean",
+  "src/Book/Cross/C003.lean",
+  "src/Book/Cross/C004.lean",
+  "src/Book/Cross/C005.lean",
+  "src/Book/Cross/C006.lean",
+  "src/Book/Cross/C007.lean",
+  "src/Book/Cross/C008.lean",
+  "src/Book/Cross/C009.lean",
+  "src/Book/Cross/C010.lean",
+  "src/Book/Cross/C011.lean",
+  "src/Book/Cross/C012.lean",
+  "src/Book/Cross/C013.lean",
+  "src/Book/Cross/C014.lean"
+ ],
+ "workflows": [
+  "build"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T09:39:27Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T09:20:39Z"
+  }
+ ]
+}

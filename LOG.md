@@ -1,6 +1,6 @@
 # Lean & law watch – log
 
-Updated 2026-12-11. 138 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
+Updated 2026-12-11. 153 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
 
 Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typed quantities and definitions, L3 executable rules and solver checks, L4 judgment and legal weight.
 
@@ -144,6 +144,21 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [lean-cz-taxes: Czech personal income tax and self-employed c](#czech-taxes-darwin) | Czechia | B | L3 | [repo](https://github.com/darwin/lean-cz-taxes) | MIT | v4.36.0 | GitHub Actions model check: success |
 | [Lean Pakistani Law: federal statutes, the 1973 Constitution ](#pakistan-lean) | Pakistan | A | L1 | [repo](https://github.com/BuildIndus/PakistanLawFormalized) | MIT | v4.23.0 | no CI runs on GitHub |
 | [lean-tr-law (pCwOrM): Turkish legislation in core Lean with ](#turkey-pcworm) | Turkey | A | L1 | [repo](https://github.com/pCwOrM/lean-tr-law) | Apache-2.0 | v4.21.0 | GitHub Actions Lean 4 and Python CI: success |
+| [lean-colombian-law: Colombian statutes](#colombia-cgarciae) | Colombia | A | L1 + L3 (claimed) | [repo](https://github.com/cgarciae/lean-colombian-law) | MIT | v4.36.0 | GitHub Actions CI: success |
+| [lean-israeli-law: Israel's Open Law Book](#israel-open-law-book) | Israel | A | L1 | [repo](https://github.com/kaminskypavel/lean-israeli-law) | Apache-2.0 | v4.23.0 | GitHub Actions CI: success |
+| [lean-china-law: central PRC statutes (ctf714)](#china-ctf714) | China | A | L1 + L2 (claimed) | [repo](https://github.com/ctf714/lean-china-law) | NOASSERTION | v4.36.0 | GitHub Actions CI: success |
+| [lean-slovak-law: Zbierka zákonov SR](#slovakia-mikusat) | Slovakia | A | L1 + L3 pilot | [repo](https://github.com/MartinMikusat/lean-slovak-law) | None | v4.23.0 | GitHub Actions CI: success |
+| [lean-saskatchewan-law](#saskatchewan-richardsondx) | Saskatchewan (Canada) | A | L1 | [repo](https://github.com/richardsondx/lean-saskatchewan-law) | NOASSERTION | v4.23.0 | GitHub Actions CI: success |
+| [lean-manitoba-law (C.C.S.M.)](#manitoba-richardsondx) | Manitoba (Canada) | A | L1 | [repo](https://github.com/richardsondx/lean-manitoba-law) | NOASSERTION | v4.23.0 | GitHub Actions CI: success |
+| [lean-icelandic-law: Lagasafn 158a](#iceland-legalcode) | Iceland | A | L1 | [repo](https://github.com/legalcode-md/lean-icelandic-law) | NOASSERTION | v4.36.0 | GitHub Actions CI: success |
+| [finnishlawlean: Finlex consolidated legislation](#finland-docceri) | Finland | A | L1 | [repo](https://github.com/docceri/finnishlawlean) | None | v4.19.0 | no CI runs |
+| [LtLaw: nine Lithuanian codes](#lithuania-friebay) | Lithuania | A | L1 | [repo](https://github.com/Friebay/lt-law) | NOASSERTION | v4.36.0 | no CI runs |
+| [lean-danish-law (Ainders)](#denmark-ainders) | Denmark | A | L1 | [repo](https://github.com/joangorting/lean-danish-law) | NOASSERTION | v4.33.1 | GitHub Actions CI: success |
+| [lean-croatian-law: dated statute index](#croatia-sime443) | Croatia | A | L1 | [repo](https://github.com/sime443/lean-croatian-law) | None | v4.8.0 | GitHub Actions CI: success |
+| [Sambidhancheck: Constitution of Nepal 2072](#nepal-sambidhancheck) | Nepal | A | L0 | [repo](https://github.com/pratikkuikel/sambidhancheck) | Apache-2.0 | v4.36.0 | GitHub Actions CI: success |
+| [calculemus_lean_it: errors in Italian law](#italy-calculemus) | Italy | A | L1 | [repo](https://github.com/MorkMindy74/calculemus_lean_it) | MIT | v4.35.0 | no CI runs |
+| [lean-german-law (JuliBD)](#germany-julibd) | Germany | A | L1 | [repo](https://github.com/JuliBD/lean-german-law) | MIT | v4.36.0 | no CI runs |
+| [gesetz-lean: German law as definitions and theorems](#germany-kreh) | Germany | B | L3 (small) | [repo](https://github.com/KarstenKreh/gesetz-lean) | Apache-2.0 | v4.36.0 | GitHub Actions CI: success |
 
 ## A. Structural reference layer (the Lexifina template)
 
@@ -1006,6 +1021,180 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Approach (A, L1):** Core modules adapted from the US template (deontic consistency, reference graph), plus a hierarchy-of-norms module and a Constitutional Court engine. 75 of 116 theorems come from CC0 code, so the original share is small.
 - First seen 2026-12-11, last checked 2026-12-11.
 
+<a id="colombia-cgarciae"></a>
+### lean-colombian-law: Colombian statutes
+
+- **Who:** cgarciae (GitHub)
+- **Jurisdiction / domain:** Colombia – Colombian statutes with extracted citations
+- **Corpus:** Colombian statute texts, citations extracted. Size: 441 Lean files (6.2 MB). Official source: yes.
+- **Repository:** https://github.com/cgarciae/lean-colombian-law – licence MIT, created 2026-12-11, last commit 2026-12-11, 2 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: GitHub Actions CI: success. Verdict: CI green.
+- **Techniques:** ref-resolve (citations extracted and checked); calc-properties (statutory proofs and cliff simulator named in README)
+- **Approach (A, L1 + L3 (claimed)):** README promises structure, citations and statutory proofs plus a web explorer, a tax-cliff simulator and a bill linter. CI on GitHub Actions green; classification from README and description only.
+- Post: [@cgarciae88, 2026-12-11](https://x.com/cgarciae88/status/2131271243672559678) – Post says the author had a model formalise Colombian law (text truncated in the search view).
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="israel-open-law-book"></a>
+### lean-israeli-law: Israel's Open Law Book
+
+- **Who:** kaminskypavel (GitHub)
+- **Jurisdiction / domain:** Israel – Israeli consolidated laws and regulations (Hebrew Wikisource)
+- **Corpus:** Open Law Book of Hebrew Wikisource, 1 Dec 2026 snapshot. Size: 6,204 laws and regulations. Official source: yes.
+- **Repository:** https://github.com/kaminskypavel/lean-israeli-law – licence Apache-2.0, created 2026-12-11, last commit 2026-12-11, 30 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: see README. Status: GitHub Actions CI: success. Verdict: CI green.
+- **Corpus and faults (as reported):** 6,204 laws and regulations; 264,846 references checked; 1,346 faults proved in Lean; 4 confirmed genuine; n/a found by reading. Basis: README of 2026-12-11. 1,346 references point to something the book does not hold; the source is Wikisource, and a person checked only four faults.
+- **Techniques:** ref-resolve (unresolved references proved by decide +kernel); source-fidelity (states that text is Wikisource, not official); proved-vs-read (only four faults checked by a person, says README)
+- **Approach (A, L1):** Follows the Lexifina template. One Lean file per law; unresolved references are stated as theorems proved with decide +kernel. Text is Wikisource, not the official Reshumot text; the README says a person checked only four faults.
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="china-ctf714"></a>
+### lean-china-law: central PRC statutes (ctf714)
+
+- **Who:** ctf714 (GitHub)
+- **Jurisdiction / domain:** China – Central PRC statutory law, Legislation Law hierarchy
+- **Corpus:** Central PRC statutes. Size: 33 Lean files (4.9 MB). Official source: yes.
+- **Repository:** https://github.com/ctf714/lean-china-law – licence NOASSERTION, created 2026-12-11, last commit 2026-12-11, 2 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: GitHub Actions CI: success. Verdict: CI green.
+- **Techniques:** ref-resolve (cross-tier reference proofs); conflicts (hierarchy of norms modelled as a partial order)
+- **Approach (A, L1 + L2 (claimed)):** Models the hierarchy of the Legislation Law as a partial order and checks cross-tier references; CI also runs an axiom audit. Licence not detected (NOASSERTION). Classified from README only.
+- **To do:** Read licence file; open core .lean to check hierarchy proofs.
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="slovakia-mikusat"></a>
+### lean-slovak-law: Zbierka zákonov SR
+
+- **Who:** MartinMikusat (GitHub)
+- **Jurisdiction / domain:** Slovakia – Slovak consolidated acts, regulations, decrees, constitutional laws
+- **Corpus:** Slov-Lex consolidated texts. Size: 4,865 active instruments; 434 Lean files (259 MB). Official source: yes.
+- **Repository:** https://github.com/MartinMikusat/lean-slovak-law – licence None, created 2026-12-10, last commit 2026-12-11, 22 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: see README. Status: GitHub Actions CI: success. Verdict: CI green; no licence.
+- **Techniques:** ref-resolve (non-membership proofs for references); proved-vs-read (stratified precision audit named in README); calc-properties (Labour Code pilot)
+- **Approach (A, L1 + L3 pilot):** Core Lean only. Claims kernel-certified non-membership proofs, a stratified precision audit and a Labour Code pilot at L3. Latest runs mixed (one cancelled, the Pages deploy failing). No licence.
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="saskatchewan-richardsondx"></a>
+### lean-saskatchewan-law
+
+- **Who:** richardsondx (GitHub)
+- **Jurisdiction / domain:** Saskatchewan (Canada) – Provincial Acts and regulations
+- **Corpus:** Freelaw consolidations of the King's Printer. Size: 24 Lean files (6.3 MB). Official source: yes.
+- **Repository:** https://github.com/richardsondx/lean-saskatchewan-law – licence NOASSERTION, created 2026-12-10, last commit 2026-12-11, 8 commits, 1 stars
+- **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: see README. Status: GitHub Actions CI: success. Verdict: CI green.
+- **Techniques:** ref-resolve (kernel-proved cross-references); source-fidelity (official consolidation as data)
+- **Approach (A, L1):** Same author and template as the Canadian federal project: law as data with a kernel-proved reference layer. Licence detection NOASSERTION.
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="manitoba-richardsondx"></a>
+### lean-manitoba-law (C.C.S.M.)
+
+- **Who:** richardsondx (GitHub)
+- **Jurisdiction / domain:** Manitoba (Canada) – Provincial Acts and consolidated regulations, English and French
+- **Corpus:** Continuing Consolidation of the Statutes of Manitoba. Size: 47 Lean files (12.7 MB). Official source: yes.
+- **Repository:** https://github.com/richardsondx/lean-manitoba-law – licence NOASSERTION, created 2026-12-10, last commit 2026-12-10, 2 commits, 2 stars
+- **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: see README. Status: GitHub Actions CI: success. Verdict: CI green.
+- **Techniques:** ref-resolve (kernel-proved reference layer); multilingual (English and French titles)
+- **Approach (A, L1):** Provincial instance of richardsondx's Canadian project, bilingual banner, kernel-proved reference layer.
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="iceland-legalcode"></a>
+### lean-icelandic-law: Lagasafn 158a
+
+- **Who:** legalcode-md (GitHub)
+- **Jurisdiction / domain:** Iceland – Icelandic laws and regulations
+- **Corpus:** Lagasafn 158a (1 Oct 2026) with regulations. Size: 1,724 laws, 777 acts, 3,303 regulations; 871 Lean files (192 MB). Official source: yes.
+- **Repository:** https://github.com/legalcode-md/lean-icelandic-law – licence NOASSERTION, created 2026-12-10, last commit 2026-12-10, 1 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: GitHub Actions CI: success. Verdict: CI green.
+- **Techniques:** ref-resolve (references and relations checked); source-fidelity (single frozen official release)
+- **Approach (A, L1):** README (Icelandic): Lean kernel verifies positions, references, relations, counts and faults; built on one frozen release of the law book.
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="finland-docceri"></a>
+### finnishlawlean: Finlex consolidated legislation
+
+- **Who:** docceri (GitHub)
+- **Jurisdiction / domain:** Finland – Finnish-language Finlex consolidated legislation
+- **Corpus:** Finlex XML snapshot of 9 Dec 2026. Size: 65 Lean files (9 MB). Official source: yes.
+- **Repository:** https://github.com/docceri/finnishlawlean – licence None, created 2026-12-10, last commit 2026-12-10, 4 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.19.0; Mathlib: no. Build: see README. Status: no CI runs. Verdict: no CI to observe; no licence.
+- **Techniques:** ref-resolve (reference audit of Finlex); source-fidelity (XML snapshot released with results)
+- **Approach (A, L1):** Cross-reference audit credited to the Dutch project of Ruben de Groot; catalogue and findings on Pages. Only the Pages deployment appears in CI; no Lean CI; no licence.
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="lithuania-friebay"></a>
+### LtLaw: nine Lithuanian codes
+
+- **Who:** Friebay (GitHub)
+- **Jurisdiction / domain:** Lithuania – Nine core codes and acts
+- **Corpus:** Official e-TAR consolidated texts. Size: 9 codes; 18 Lean files. Official source: yes.
+- **Repository:** https://github.com/Friebay/lt-law – licence NOASSERTION, created 2026-12-10, last commit 2026-12-11, 17 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: no CI runs. Verdict: no CI to observe.
+- **Corpus and faults (as reported):** 9 codes and acts; n/a references checked; 5 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README of 2026-12-11. Five broken references verified, as the project states.
+- **Techniques:** ref-resolve (kernel theorems for references)
+- **Approach (A, L1):** Experiment inspired by the Italian DVNS and Lexifina projects; kernel theorems for cross-references. No CI.
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="denmark-ainders"></a>
+### lean-danish-law (Ainders)
+
+- **Who:** joangorting / Ainders (GitHub)
+- **Jurisdiction / domain:** Denmark – Danish laws and executive orders
+- **Corpus:** Retsinformation catalogue entries, 10 Dec 2026. Size: 10,142 laws and orders; 154,055 paragraphs; 16,515 Lean files. Official source: yes.
+- **Repository:** https://github.com/joangorting/lean-danish-law – licence NOASSERTION, created 2026-12-10, last commit 2026-12-10, 5 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.33.1; Mathlib: no. Build: see README. Status: GitHub Actions CI: success. Verdict: CI green.
+- **Techniques:** ref-resolve (kernel-checked reference theorems); source-fidelity (source audit and tamper controls in CI)
+- **Approach (A, L1):** Second Danish project (different author from the earlier UALNT entry). Core Lean 4; 33,991 kernel-checked theorems; CI adds a tamper-control and source audit.
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="croatia-sime443"></a>
+### lean-croatian-law: dated statute index
+
+- **Who:** sime443 (GitHub)
+- **Jurisdiction / domain:** Croatia – Croatian national legislation
+- **Corpus:** Narodne novine editions as of 10 Dec 2026. Size: 7,112 records; 42 Lean files. Official source: yes.
+- **Repository:** https://github.com/sime443/lean-croatian-law – licence None, created 2026-12-10, last commit 2026-12-10, 1 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.8.0; Mathlib: no. Build: see README. Status: GitHub Actions CI: success. Verdict: CI green; no licence.
+- **Techniques:** ref-resolve (article and paragraph references checked); versions (dated index with later changes)
+- **Approach (A, L1):** Dated index with source evidence and article-level citation checks. Toolchain pinned to Lean v4.8.0, much older than the other projects.
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="nepal-sambidhancheck"></a>
+### Sambidhancheck: Constitution of Nepal 2072
+
+- **Who:** pratikkuikel (GitHub)
+- **Jurisdiction / domain:** Nepal – Constitution of Nepal and both amendments
+- **Corpus:** Constitution text and amendments against official texts. Size: 84 Lean files. Official source: yes.
+- **Repository:** https://github.com/pratikkuikel/sambidhancheck – licence Apache-2.0, created 2026-12-10, last commit 2026-12-10, 11 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: GitHub Actions CI: success. Verdict: CI green.
+- **Techniques:** source-fidelity (letter-by-letter replay against official texts); versions (amendments replayed)
+- **Approach (A, L0):** Replays the constitution and its amendments letter by letter and compares them with official texts; the README says it checks wording, not meaning. Fits the constitution-replay pattern of the Russia and Kazakhstan projects.
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="italy-calculemus"></a>
+### calculemus_lean_it: errors in Italian law
+
+- **Who:** MorkMindy74 (GitHub)
+- **Jurisdiction / domain:** Italy – Errors in force Italian legislation
+- **Corpus:** Official text of Italian laws in force. Size: 16 Lean files. Official source: yes.
+- **Repository:** https://github.com/MorkMindy74/calculemus_lean_it – licence MIT, created 2026-12-10, last commit 2026-12-10, 1 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no. Build: see README. Status: no CI runs. Verdict: no CI to observe.
+- **Techniques:** ref-resolve (references to repealed articles); proved-vs-read (claims checked on official text)
+- **Approach (A, L1):** Claims to find references to repealed articles, vanished paragraphs, 31 April dates and repeated words, 'proved in Lean'. No CI; faults not triaged by a lawyer as far as the README head says.
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="germany-julibd"></a>
+### lean-german-law (JuliBD)
+
+- **Who:** Julian D. (X: @JulianD58219936)
+- **Jurisdiction / domain:** Germany – German federal statutes
+- **Corpus:** Federal statutes, 6,153 statutes. Size: 6,153 statutes, 109k norms, 220k cross-references (as the post states). Official source: yes.
+- **Repository:** https://github.com/JuliBD/lean-german-law – licence MIT, created 2026-12-10, last commit 2026-12-10, 2 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: no CI runs. Verdict: no CI to observe.
+- **Techniques:** ref-resolve (220k cross-references audited, per post); llm-extraction (built by a model in one session)
+- **Approach (A, L1):** Built with a model in one session; post says the audit ran in 37 seconds and found bugs in brand-new 2026 laws. MIT; no CI.
+- Post: [@JulianD58219936, 2026-12-11](https://x.com/JulianD58219936/status/2131158712765063414) – Reports a Lean verifier over all German federal statutes written with a model and found live bugs in 2026 laws.
+- Post: [@JulianD58219936, 2026-12-11](https://x.com/JulianD58219936/status/2131304611050827855) – Reply giving the repository link.
+- First seen 2026-12-11, last checked 2026-12-11.
+
 ## A+B. Reference layer plus some executable rules
 
 <a id="china-lean-cn-law"></a>
@@ -1563,6 +1752,18 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build; CLI to compare JSON scenarios. Status: GitHub Actions model check: success. Verdict: CI green.
 - **Techniques:** calc-properties (Proofs on selected thresholds and rules); differential (Scenarios checked against rows of the official forms); source-fidelity (Each amount carries a verbatim citation checked against e-Sbírka)
 - **Approach (B, L3):** Tax and premium calculations with proofs for selected rules and thresholds; a script checks each quoted amount against the e-Sbírka text and reference scenarios against rows of the official forms. Sister to the Czech cross-reference project and cites Catala and the Canadian work.
+- First seen 2026-12-11, last checked 2026-12-11.
+
+<a id="germany-kreh"></a>
+### gesetz-lean: German law as definitions and theorems
+
+- **Who:** KarstenKreh (GitHub)
+- **Jurisdiction / domain:** Germany – German statutes, legal consequences as checked theorems
+- **Corpus:** German statutes. Size: 9 Lean files (0.1 MB). Official source: yes.
+- **Repository:** https://github.com/KarstenKreh/gesetz-lean – licence Apache-2.0, created 2026-12-10, last commit 2026-12-10, 31 commits, 1 stars
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: GitHub Actions CI: success. Verdict: CI green.
+- **Techniques:** calc-properties (consequences as checked theorems)
+- **Approach (B, L3 (small)):** Different from the corpus-wide German audits: norms as definitions and legal consequences as checked theorems (route B/C style, small scale).
 - First seen 2026-12-11, last checked 2026-12-11.
 
 ## C. Legal-reasoning frameworks and semantic rule models

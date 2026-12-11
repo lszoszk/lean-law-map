@@ -1,0 +1,117 @@
+{
+ "repo": "legalcode-md/lean-icelandic-law",
+ "url": "https://github.com/legalcode-md/lean-icelandic-law",
+ "checked_at": "2026-12-11T09:49+00:00",
+ "description": "Gildandi íslensk lög og reglugerðir (Lagasafn 158a) formfærð í Lean 4: 1.724 lög í vísi, 777 lög og 3.303 reglugerðir. Lean-kjarninn sannreynir staðsetningar, tilvísanir, tengsl, talningar og villuvottorð. CC BY-NC 4.0.",
+ "homepage": "https://lean-icelandic-law.vercel.app/",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-10T11:35:19Z",
+ "pushed_at": "2026-12-10T16:48:52Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 25476,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T16:48:46Z",
+  "message": "Íslensk lög og reglugerðir formfærð í Lean 4"
+ },
+ "commit_count": 1,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "CITATION.cff",
+  "CONTRIBUTING.md",
+  "IsLaw.lean",
+  "IsLaw",
+  "LICENSE",
+  "NOTICE",
+  "README.md",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "site",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"IsLaw\"\ndefaultTargets = [\"IsLaw\"]\n\n[[lean_lib]]\nname = \"IsLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-icelandic-law Gildandi íslensk lög og reglugerðir formfærð í Lean 4 og yfirfarin af Lean-kjarnanum. Safnið byggist á einni fastri útgáfu íslensks réttar, **Lagasafni 158a (1. október 2026)**, ásamt gildandi reglugerðum. Lög og reglugerðir eru sett fram sem Lean-gögn: lög, greinar, málsgreinar",
+ "tree_truncated": false,
+ "n_files": 910,
+ "n_lean_files": 871,
+ "lean_bytes": 192510993,
+ "ext_counts": {
+  ".lean": 871,
+  ".json": 13,
+  "(none)": 5,
+  ".md": 5,
+  ".csv": 5,
+  ".sh": 3,
+  ".yml": 2,
+  ".txt": 2,
+  ".cff": 1,
+  ".toml": 1,
+  ".jsonl": 1,
+  ".html": 1
+ },
+ "sample_lean_paths": [
+  "IsLaw.lean",
+  "IsLaw/Amend/Lint.lean",
+  "IsLaw/Generated.lean",
+  "IsLaw/Generated/Faults/F00.lean",
+  "IsLaw/Generated/Faults/F01.lean",
+  "IsLaw/Generated/Faults/F02.lean",
+  "IsLaw/Generated/Laws/Index.lean",
+  "IsLaw/Generated/Laws/S00.lean",
+  "IsLaw/Generated/Laws/S01.lean",
+  "IsLaw/Generated/Laws/S02.lean",
+  "IsLaw/Generated/Laws/S03.lean",
+  "IsLaw/Generated/Laws/S04.lean",
+  "IsLaw/Generated/Laws/S05.lean",
+  "IsLaw/Generated/Laws/S06.lean",
+  "IsLaw/Generated/Laws/S07.lean"
+ ],
+ "workflows": [
+  "Sannprófun",
+  "Niðurstöðuvefur"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Niðurstöðuvefur",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T16:48:58Z"
+  },
+  {
+   "name": "Sannprófun",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T16:48:55Z"
+  },
+  {
+   "name": "Niðurstöðuvefur",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T15:14:28Z"
+  },
+  {
+   "name": "Sannprófun",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T15:14:27Z"
+  },
+  {
+   "name": "Niðurstöðuvefur",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T14:57:14Z"
+  }
+ ]
+}

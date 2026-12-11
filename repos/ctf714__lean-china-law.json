@@ -1,0 +1,98 @@
+{
+ "repo": "ctf714/lean-china-law",
+ "url": "https://github.com/ctf714/lean-china-law",
+ "checked_at": "2026-12-11T09:49+00:00",
+ "description": "Formalizing and mechanically verifying PRC statutory law in Lean 4: partial-order Legislation Law (立法法) hierarchy, cross-tier reference proofs, and STANDARDS.md-compliant fault audit.",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-11T07:06:01Z",
+ "pushed_at": "2026-12-11T09:39:43Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 640,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T09:39:50Z",
+  "message": "feat(v0.2): full central PRC corpus in Lean 4 (1,327 acts, 55,026 articles, 11,252 proved refs, 165 proved faults, 98.3% audited precision, STANDARDS.md 0.1)"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CnLaw.lean",
+  "CnLaw",
+  "LICENSE",
+  "Logic.lean",
+  "Logic",
+  "README.md",
+  "REPORT.md",
+  "REPRODUCE.md",
+  "data",
+  "formalisation.json",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tests",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"LeanChinaLaw\"\ndefaultTargets = [\"CnLaw\", \"Logic\"]\n\n[[lean_lib]]\nname = \"CnLaw\"\n\n[[lean_lib]]\nname = \"Logic\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-china-law **Full Central PRC Statutory Law in Pure Lean 4: Mechanized Cross-Tier Verification, Legislation Law (`《立法法》`) Partial-Order Calculus & Machine-Verified Multiplex Citation Network** [![CI](https://github.com/ctf714/lean-china-law/actions/workflows/ci.yml/badge.svg)](https://github.c",
+ "tree_truncated": false,
+ "n_files": 62,
+ "n_lean_files": 33,
+ "lean_bytes": 4874002,
+ "ext_counts": {
+  ".lean": 33,
+  ".py": 10,
+  ".json": 6,
+  "(none)": 3,
+  ".md": 3,
+  ".csv": 2,
+  ".yml": 1,
+  ".toml": 1,
+  ".jsonl": 1,
+  ".graphml": 1,
+  ".html": 1
+ },
+ "sample_lean_paths": [
+  "CnLaw.lean",
+  "CnLaw/Generated/Corpus.lean",
+  "CnLaw/Generated/Faults.lean",
+  "CnLaw/Generated/Norms.lean",
+  "CnLaw/Generated/Refs.lean",
+  "CnLaw/Generated/S00.lean",
+  "CnLaw/Generated/S01.lean",
+  "CnLaw/Generated/S02.lean",
+  "CnLaw/Generated/S03.lean",
+  "CnLaw/Generated/S04.lean",
+  "CnLaw/Generated/S05.lean",
+  "CnLaw/Generated/S06.lean",
+  "CnLaw/Generated/S07.lean",
+  "CnLaw/Generated/S08.lean",
+  "CnLaw/Generated/S09.lean"
+ ],
+ "workflows": [
+  "CI (Lean 4 Full Central Corpus + Zero-Trust Axiom Audit + Pytest)"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI (Lean 4 Full Central Corpus + Zero-Trust Axiom Audit + Pytest)",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T09:39:45Z"
+  },
+  {
+   "name": "CI (Lean 4 Kernel + Zero-Trust Axiom Audit + Pytest)",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T08:41:00Z"
+  }
+ ]
+}

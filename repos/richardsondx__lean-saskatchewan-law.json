@@ -1,0 +1,117 @@
+{
+ "repo": "richardsondx/lean-saskatchewan-law",
+ "url": "https://github.com/richardsondx/lean-saskatchewan-law",
+ "checked_at": "2026-12-11T09:49+00:00",
+ "description": "Saskatchewan law in Lean 4: Acts and regulations as data, cross-references proved in the kernel. A Steward run of the provincial law in Lean program.",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-10T17:24:51Z",
+ "pushed_at": "2026-12-11T08:17:41Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 2630,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T08:17:33Z",
+  "message": "feat: closing build: final generation, measurements, build and verification record"
+ },
+ "commit_count": 8,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CHARTER.md",
+  "CONTRIBUTING.md",
+  "Gen",
+  "LICENSE",
+  "MODEL.md",
+  "README.md",
+  "REPRODUCE.md",
+  "SkLaw.lean",
+  "SkLaw",
+  "VERIFICATION.md",
+  "assets",
+  "golden",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-saskatchewan-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"SkLaw\"]\n\n[[lean_lib]]\nname = \"SkLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "![Saskatchewan Law in Lean](assets/banner.svg) # Lean Saskatchewan Law Saskatchewan law, written in Lean 4, so a proof checker can check what the law says about itself and find where it fails. Every current Freelaw consolidation the Office of the King's Printer for Saskatchewan publishes, Acts and r",
+ "tree_truncated": false,
+ "n_files": 1061,
+ "n_lean_files": 24,
+ "lean_bytes": 6324410,
+ "ext_counts": {
+  ".txt": 989,
+  ".lean": 24,
+  ".json": 13,
+  ".md": 10,
+  ".py": 10,
+  ".csv": 7,
+  "(none)": 3,
+  ".svg": 2,
+  ".yml": 1,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "Gen/acts-01.lean",
+  "Gen/acts-02.lean",
+  "Gen/acts-03.lean",
+  "Gen/acts-04.lean",
+  "Gen/acts-05.lean",
+  "Gen/acts-06.lean",
+  "Gen/acts-07.lean",
+  "Gen/acts-08.lean",
+  "Gen/acts-09.lean",
+  "Gen/acts-10.lean",
+  "Gen/acts-11.lean",
+  "Gen/acts-12.lean",
+  "Gen/regs-01.lean",
+  "Gen/regs-02.lean",
+  "Gen/regs-03.lean"
+ ],
+ "workflows": [
+  "lean"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T08:17:43Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T21:59:06Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T21:13:11Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T19:30:59Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T19:21:20Z"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "repo": "cgarciae/lean-colombian-law",
+ "url": "https://github.com/cgarciae/lean-colombian-law",
+ "checked_at": "2026-12-11T09:49+00:00",
+ "description": "Colombian law structure, extracted citations, and formal statutory proofs in Lean 4",
+ "homepage": "https://cgarciae.github.io/lean-colombian-law/",
+ "licence": "MIT",
+ "created_at": "2026-12-11T05:51:02Z",
+ "pushed_at": "2026-12-11T06:02:47Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 948,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T06:02:45Z",
+  "message": "Expand corpus to 426 statutes, add 4 formal proof modules, and deploy interactive explorer"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Audit.lean",
+  "CoLaw.lean",
+  "CoLaw",
+  "DATA-LICENSE.md",
+  "FINDINGS.md",
+  "LICENSE",
+  "README.md",
+  "data",
+  "examples",
+  "faults",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "site",
+  "summary.json",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"CoLaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"CoLaw\"]\n\n[[lean_lib]]\nname = \"CoLaw\"\nglobs = [\"CoLaw\", \"CoLaw.Basic\", \"CoLaw.Gen.+\"]",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Colombian Law in Lean 4 (`lean-colombian-law`) [![Lean 4 CI](https://github.com/cgarciae/lean-colombian-law/actions/workflows/lean.yml/badge.svg)](https://github.com/cgarciae/lean-colombian-law/actions/workflows/lean.yml) > **Interactive Explorer, Cliff Simulator & Live Bill Linter:** [cgarciae.gi",
+ "tree_truncated": false,
+ "n_files": 469,
+ "n_lean_files": 441,
+ "lean_bytes": 6223604,
+ "ext_counts": {
+  ".lean": 441,
+  ".csv": 8,
+  ".json": 5,
+  ".py": 4,
+  "(none)": 3,
+  ".md": 3,
+  ".yml": 2,
+  ".toml": 1,
+  ".html": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "Audit.lean",
+  "CoLaw.lean",
+  "CoLaw/Basic.lean",
+  "CoLaw/BillLinter.lean",
+  "CoLaw/ConstitucionAuditoria.lean",
+  "CoLaw/EstatutoTributario.lean",
+  "CoLaw/Gen/L_acto_legislativo_01_1993.lean",
+  "CoLaw/Gen/L_acto_legislativo_01_1995.lean",
+  "CoLaw/Gen/L_acto_legislativo_01_1996.lean",
+  "CoLaw/Gen/L_acto_legislativo_01_1997.lean",
+  "CoLaw/Gen/L_acto_legislativo_01_2000.lean",
+  "CoLaw/Gen/L_acto_legislativo_01_2002.lean",
+  "CoLaw/Gen/L_acto_legislativo_01_2003.lean",
+  "CoLaw/Gen/L_acto_legislativo_01_2004.lean",
+  "CoLaw/Gen/L_acto_legislativo_01_2005.lean"
+ ],
+ "workflows": [
+  "Lean 4 CI",
+  "Deploy Interactive Explorer to GitHub Pages"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Deploy Interactive Explorer to GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T06:02:49Z"
+  },
+  {
+   "name": "Lean 4 CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T06:02:49Z"
+  },
+  {
+   "name": "Lean 4 CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T05:51:13Z"
+  }
+ ]
+}

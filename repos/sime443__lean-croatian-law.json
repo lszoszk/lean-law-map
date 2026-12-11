@@ -1,0 +1,89 @@
+{
+ "repo": "sime443/lean-croatian-law",
+ "url": "https://github.com/sime443/lean-croatian-law",
+ "checked_at": "2026-12-11T09:50+00:00",
+ "description": "Croatian national law in Lean 4: a dated statute index, source evidence, and article-level citation checks.",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-10T14:26:42Z",
+ "pushed_at": "2026-12-10T14:26:51Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 7389,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T14:21:19Z",
+  "message": "Prepare the 10 December 2026 Croatian law corpus"
+ },
+ "commit_count": 1,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "CheckCross.lean",
+  "CheckNational.lean",
+  "CroatianLaw.lean",
+  "CroatianLaw",
+  "README.md",
+  "data",
+  "docs",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.8.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-croatian-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"CroatianLaw\"]\n\n[[lean_lib]]\nname = \"CroatianLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Croatian law in Lean 4 This project indexes Croatian national legislation as of **10 December 2026** and checks article and paragraph references against identified editions. Look up a statute in the dated index to find its original publication, status evidence and later changes. Its 7,112 records ",
+ "tree_truncated": false,
+ "n_files": 248,
+ "n_lean_files": 42,
+ "lean_bytes": 419872,
+ "ext_counts": {
+  ".json": 64,
+  ".py": 46,
+  ".lean": 42,
+  ".txt": 40,
+  ".gz": 22,
+  ".md": 16,
+  ".tsv": 10,
+  "(none)": 3,
+  ".yml": 2,
+  ".sha256": 1,
+  ".toml": 1,
+  ".cjs": 1
+ },
+ "sample_lean_paths": [
+  "CheckCross.lean",
+  "CheckNational.lean",
+  "CroatianLaw.lean",
+  "CroatianLaw/CensusReceipt.lean",
+  "CroatianLaw/Cutoff.lean",
+  "CroatianLaw/Gazette.lean",
+  "CroatianLaw/Model.lean",
+  "CroatianLaw/National.lean",
+  "CroatianLaw/National/Batch00.lean",
+  "CroatianLaw/National/Batch01.lean",
+  "CroatianLaw/National/Batch02.lean",
+  "CroatianLaw/National/Batch03.lean",
+  "CroatianLaw/National/Batch04.lean",
+  "CroatianLaw/National/Batch05.lean",
+  "CroatianLaw/National/Batch06.lean"
+ ],
+ "workflows": [
+  "Check Croatian corpus"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Check Croatian corpus",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T14:26:57Z"
+  }
+ ]
+}

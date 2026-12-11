@@ -1,0 +1,116 @@
+{
+ "repo": "pratikkuikel/sambidhancheck",
+ "url": "https://github.com/pratikkuikel/sambidhancheck",
+ "checked_at": "2026-12-11T09:50+00:00",
+ "description": "Nepal's Constitution of 2072 and both amendments, replayed letter by letter and compared with the official texts; the checks are written in Lean 4, and they check the wording, not what the law means.",
+ "homepage": "https://pratikkuikel.github.io/sambidhancheck/",
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-10T11:14:44Z",
+ "pushed_at": "2026-12-10T15:14:18Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 2616,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T15:14:16Z",
+  "message": "A simpler page: the findings first"
+ },
+ "commit_count": 11,
+ "root_files": [
+  ".gitignore",
+  "Audit.lean",
+  "FINDINGS.md",
+  "LICENSE",
+  "Leanbidhan.lean",
+  "Leanbidhan",
+  "NOTICE",
+  "README.md",
+  "data",
+  "docs",
+  "fonts",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "requirements.txt",
+  "sources",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"Leanbidhan\"\ndefaultTargets = [\"Leanbidhan\"]\n\n[[lean_lib]]\nname = \"Leanbidhan\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Sambidhancheck The Constitution of Nepal and its amendments, replayed letter by letter and compared with the official texts. *Sambidhan* (संविधान) is Nepali for constitution. The checks are written in Lean, a proof checker. The project was first called Leanbidhan, and the Lean library keeps that n",
+ "tree_truncated": false,
+ "n_files": 119,
+ "n_lean_files": 84,
+ "lean_bytes": 2184217,
+ "ext_counts": {
+  ".lean": 84,
+  ".json": 10,
+  ".py": 8,
+  "(none)": 5,
+  ".md": 2,
+  ".png": 2,
+  ".jpg": 2,
+  ".html": 1,
+  ".css": 1,
+  ".js": 1,
+  ".toml": 1,
+  ".txt": 1
+ },
+ "sample_lean_paths": [
+  "Audit.lean",
+  "Leanbidhan.lean",
+  "Leanbidhan/Const.lean",
+  "Leanbidhan/Const/Part01.lean",
+  "Leanbidhan/Const/Part02.lean",
+  "Leanbidhan/Const/Part03.lean",
+  "Leanbidhan/Const/Part04.lean",
+  "Leanbidhan/Const/Part05.lean",
+  "Leanbidhan/Const/Part06.lean",
+  "Leanbidhan/Const/Part07.lean",
+  "Leanbidhan/Const/Part08.lean",
+  "Leanbidhan/Const/Part09.lean",
+  "Leanbidhan/Const/Part10.lean",
+  "Leanbidhan/Const/Part11.lean",
+  "Leanbidhan/Const/Part12.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T15:20:01Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T15:14:19Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T15:05:50Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-12-10T15:05:45Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T14:42:49Z"
+  }
+ ]
+}

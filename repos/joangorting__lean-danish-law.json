@@ -1,0 +1,117 @@
+{
+ "repo": "joangorting/lean-danish-law",
+ "url": "https://github.com/joangorting/lean-danish-law",
+ "checked_at": "2026-12-11T09:50+00:00",
+ "description": "Core Lean 4 formal structural & cross-reference verification of all 10,142 valid Danish laws and executive orders (154,055 paragraphs, 33,991 kernel-checked theorems). Published by Ainders.",
+ "homepage": "https://joangorting.github.io/lean-danish-law/",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-10T18:54:30Z",
+ "pushed_at": "2026-12-10T20:32:59Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 7182,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T20:32:53Z",
+  "message": "Release v1.0.1: address multi-model review (CFF 1.2.0 schema, Lovtidende § 3 framing, alphabetical ressort explorer, REPRODUCE CLI fixes, Atomskadeerstatningslo"
+ },
+ "commit_count": 5,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AUTHORS.md",
+  "CITATION.cff",
+  "DkLaw.lean",
+  "DkLaw",
+  "LICENSE",
+  "README.md",
+  "REPRODUCE.md",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tests",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.33.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean_danish_law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"DkLaw\"]\n\n[[lean_lib]]\nname = \"DkLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# `lean-danish-law` 🇩🇰 > **Dansk resumé:** Et åbent, ikke-kommercielt forskningsprojekt fra [Ainders](https://ainders.dk), som i core Lean 4 (`v4.33.1`) maskinelt kontrollerer struktur og krydshenvisninger i de 10.142 katalogposter i fem gældende hoveddokumenttyper på Retsinformation.dk (pr. 10. dec",
+ "tree_truncated": false,
+ "n_files": 16561,
+ "n_lean_files": 16515,
+ "lean_bytes": 28545576,
+ "ext_counts": {
+  ".lean": 16515,
+  ".md": 12,
+  ".json": 9,
+  ".py": 8,
+  ".csv": 5,
+  "(none)": 4,
+  ".sha256": 3,
+  ".yml": 1,
+  ".cff": 1,
+  ".js": 1,
+  ".html": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "DkLaw.lean",
+  "DkLaw/Basic.lean",
+  "DkLaw/Batch/B_0.lean",
+  "DkLaw/Batch/B_1.lean",
+  "DkLaw/Batch/B_10.lean",
+  "DkLaw/Batch/B_11.lean",
+  "DkLaw/Batch/B_12.lean",
+  "DkLaw/Batch/B_13.lean",
+  "DkLaw/Batch/B_14.lean",
+  "DkLaw/Batch/B_15.lean",
+  "DkLaw/Batch/B_16.lean",
+  "DkLaw/Batch/B_17.lean",
+  "DkLaw/Batch/B_18.lean",
+  "DkLaw/Batch/B_19.lean",
+  "DkLaw/Batch/B_2.lean"
+ ],
+ "workflows": [
+  "Verify Lean Core, Source Audit & Tamper Controls",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify Lean Core, Source Audit & Tamper Controls",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T20:32:58Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T20:32:57Z"
+  },
+  {
+   "name": "Verify Lean Core, Source Audit & Tamper Controls",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T20:00:04Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T20:00:03Z"
+  },
+  {
+   "name": "Verify Lean Core, Source Audit & Tamper Controls",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T19:52:18Z"
+  }
+ ]
+}

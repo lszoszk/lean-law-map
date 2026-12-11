@@ -1,0 +1,115 @@
+{
+ "repo": "MartinMikusat/lean-slovak-law",
+ "url": "https://github.com/MartinMikusat/lean-slovak-law",
+ "checked_at": "2026-12-11T09:49+00:00",
+ "description": "Slovak Republic statutory law (Zbierka zákonov SR / Slov-Lex) formalized in Lean 4: 4,865 active instruments, 100% kernel-certified non-membership proofs, stratified precision audit, L3 Labour Code pilot, and bilingual web explorer.",
+ "homepage": "https://slovak-law.vercel.app",
+ "licence": null,
+ "created_at": "2026-12-10T21:15:29Z",
+ "pushed_at": "2026-12-11T07:55:18Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 47701,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T07:55:17Z",
+  "message": "feat(lean,web): complete Tax Act L3 (§§ 46b, 46a, 43) and add Criminal Code L3 (300/2005 Z. z.)"
+ },
+ "commit_count": 22,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  ".vercelignore",
+  "CORRECTIONS.md",
+  "Makefile",
+  "PRECISION.md",
+  "README.md",
+  "SkLaw.lean",
+  "SkLaw",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-slovak-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"SkLaw\"]\n\n[[lean_lib]]\nname = \"SkLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Slovenské právo v Lean 4 (*Lean Slovak Law*) Consolidated acts, regulations, decrees, and constitutional laws of the Slovak Republic (*Zbierka zákonov SR*), formalized in **Lean 4** (core Lean only, no Mathlib) so the Lean 4 kernel machine-checks structure, internal references, cross-statute ancho",
+ "tree_truncated": false,
+ "n_files": 494,
+ "n_lean_files": 434,
+ "lean_bytes": 259222436,
+ "ext_counts": {
+  ".lean": 434,
+  ".py": 16,
+  ".json": 11,
+  ".csv": 9,
+  ".svelte": 5,
+  "(none)": 4,
+  ".ts": 4,
+  ".md": 3,
+  ".yml": 2,
+  ".toml": 1,
+  ".jsonl": 1,
+  ".lock": 1
+ },
+ "sample_lean_paths": [
+  "SkLaw.lean",
+  "SkLaw/Acts/Shard000.lean",
+  "SkLaw/Acts/Shard001.lean",
+  "SkLaw/Acts/Shard002.lean",
+  "SkLaw/Acts/Shard003.lean",
+  "SkLaw/Acts/Shard004.lean",
+  "SkLaw/Acts/Shard005.lean",
+  "SkLaw/Acts/Shard006.lean",
+  "SkLaw/Acts/Shard007.lean",
+  "SkLaw/Acts/Shard008.lean",
+  "SkLaw/Acts/Shard009.lean",
+  "SkLaw/Acts/Shard010.lean",
+  "SkLaw/Acts/Shard011.lean",
+  "SkLaw/Acts/Shard012.lean",
+  "SkLaw/Acts/Shard013.lean"
+ ],
+ "workflows": [
+  "Lean 4 & Web Verification",
+  "Weekly Slov-Lex Law Sync"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean 4 & Web Verification",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T07:55:21Z"
+  },
+  {
+   "name": "Lean 4 & Web Verification",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-12-11T07:48:15Z"
+  },
+  {
+   "name": "Deploy SvelteKit Site to GitHub Pages",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-11T06:27:33Z"
+  },
+  {
+   "name": "Lean 4 & Web Verification",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T06:27:33Z"
+  },
+  {
+   "name": "Deploy SvelteKit Site to GitHub Pages",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-12-11T06:27:22Z"
+  }
+ ]
+}

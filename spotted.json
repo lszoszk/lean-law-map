@@ -3,15 +3,6 @@
  "repos": [
   {
    "created": "2026-12-10",
-   "description": "Machine-checked formal verification of Turkish legislation in Core Lean 4 (zero Mathlib, 0 sorry) with Gunes Dili deterministic parser, Kelsen hierarchy, AYM m.153/3 engine, and WERR architecture.",
-   "language": "Lean",
-   "name": "pCwOrM/lean-tr-law",
-   "pushed": "2026-12-11",
-   "stars": 0,
-   "url": "https://github.com/pCwOrM/lean-tr-law"
-  },
-  {
-   "created": "2026-12-10",
    "description": "First Pan-LATAM formalization of statutory law in Lean 4 (5 countries: MX, CO, CL, AR, UY — 340 statutes, 59,013 articles, cross-border tax cliff proofs, 0 sorry)",
    "language": "Lean",
    "name": "santiberis/lean-latam-law",
@@ -30,48 +21,12 @@
   },
   {
    "created": "2026-12-10",
-   "description": "Slovak Republic statutory law (Zbierka zákonov SR / Slov-Lex) formalized in Lean 4: 4,865 active instruments, 100% kernel-certified non-membership proofs, stratified precision audit, L3 Labour Code pi",
-   "language": "Lean",
-   "name": "MartinMikusat/lean-slovak-law",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/MartinMikusat/lean-slovak-law"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "",
-   "language": "Lean",
-   "name": "JuliBD/lean-german-law",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/JuliBD/lean-german-law"
-  },
-  {
-   "created": "2026-12-10",
    "description": "French Law in Lean",
    "language": "Lean",
    "name": "EytanRozenblum/loi_francaise_lean",
    "pushed": "2026-12-10",
    "stars": 0,
    "url": "https://github.com/EytanRozenblum/loi_francaise_lean"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Lithuanian law in Lean 4: 9 codes formalised from official e-TAR texts, cross-reference checks with kernel theorems (5 verified broken references)",
-   "language": "Lean",
-   "name": "Friebay/lt-law",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/Friebay/lt-law"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Saskatchewan law in Lean 4: Acts and regulations as data, cross-references proved in the kernel. A Steward run of the provincial law in Lean program.",
-   "language": "Lean",
-   "name": "richardsondx/lean-saskatchewan-law",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/richardsondx/lean-saskatchewan-law"
   },
   {
    "created": "2026-12-10",
@@ -90,15 +45,6 @@
    "pushed": "2026-12-10",
    "stars": 0,
    "url": "https://github.com/mammut001/lean-law-cn"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Core Lean 4 formal structural & cross-reference verification of all 10,142 valid Danish laws and executive orders (154,055 paragraphs, 33,991 kernel-checked theorems). Published by Ainders.",
-   "language": "Lean",
-   "name": "joangorting/lean-danish-law",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/joangorting/lean-danish-law"
   },
   {
    "created": "2026-12-10",
@@ -138,60 +84,6 @@
   },
   {
    "created": "2026-12-10",
-   "description": "Manitoba law in Lean 4: C.C.S.M. Acts and consolidated regulations as data, with a kernel-proved reference layer. A public, non-commercial research artifact.",
-   "language": "Lean",
-   "name": "richardsondx/lean-manitoba-law",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/richardsondx/lean-manitoba-law"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Gildandi íslensk lög og reglugerðir (Lagasafn 158a) formfærð í Lean 4: 1.724 lög í vísi, 777 lög og 3.303 reglugerðir. Lean-kjarninn sannreynir staðsetningar, tilvísanir, tengsl, talningar og villuvot",
-   "language": "Lean",
-   "name": "legalcode-md/lean-icelandic-law",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/legalcode-md/lean-icelandic-law"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Lean 4 formalization of Pakistani federal legislation and the 1973 Constitution (27th Amendment), with kernel-checked reference audits and a formal constitutional state-machine model",
-   "language": "Lean",
-   "name": "BuildIndus/PakistanLawFormalized",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/BuildIndus/PakistanLawFormalized"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Errori nelle leggi italiane in vigore, verificati sul testo ufficiale e dimostrati in Lean 4 / Errors in Italian law, proved in Lean 4",
-   "language": "Lean",
-   "name": "MorkMindy74/calculemus_lean_it",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/MorkMindy74/calculemus_lean_it"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Finlex consolidated legislation in Lean 4. A Finnish reference audit inspired by Ruben de Groot’s lean-dutch-law.",
-   "language": "Lean",
-   "name": "docceri/finnishlawlean",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/docceri/finnishlawlean"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Nepal's Constitution of 2072 and both amendments, replayed letter by letter and compared with the official texts; the checks are written in Lean 4, and they check the wording, not what the law means.",
-   "language": "Lean",
-   "name": "pratikkuikel/sambidhancheck",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/pratikkuikel/sambidhancheck"
-  },
-  {
-   "created": "2026-12-10",
    "description": "Static cross-reference auditing and Lean 4 formal verification for Chinese statutory texts (built on LawRefBook/Laws)",
    "language": "Lean",
    "name": "OdeenChang/cn-law-lean",
@@ -207,24 +99,6 @@
    "pushed": "2026-12-10",
    "stars": 0,
    "url": "https://github.com/rnlwpql0928-ui/kr-law-atlas"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Croatian national law in Lean 4: a dated statute index, source evidence, and article-level citation checks.",
-   "language": "Lean",
-   "name": "sime443/lean-croatian-law",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/sime443/lean-croatian-law"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Deutsches Recht in Lean 4: Normen als Definitionen, Rechtsfolgen als geprüfte Sätze. German law formalised in Lean 4.",
-   "language": "Lean",
-   "name": "KarstenKreh/gesetz-lean",
-   "pushed": "2026-12-10",
-   "stars": 1,
-   "url": "https://github.com/KarstenKreh/gesetz-lean"
   },
   {
    "created": "2026-12-10",

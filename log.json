@@ -1173,7 +1173,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Explicit copy of Lexifina's method ('Method credit'). Each instrument is a Lean structure of sections (label, subdivisions as 'kind:label' strings) and reference triples (site, target, precomputed position); the kernel checks each reference with one list lookup and one string comparison, proving resolution or failure. On top sit a rules layer (a 63-rule pilot on the Criminal Code and Income Tax Act; the Canada Workers Benefit, 42 rules, drafted by machine and fully re-read; the README roadmap now says 36 of 53 rules blocks are done, with non-refundable credits as 194 rules) and a bill (C-43, Part 1) checked before it passes. The README says the rules are not proof of the law's meaning and the full-Act decision is the author's."
+    "summary": "Explicit copy of Lexifina's method ('Method credit'). Each instrument is a Lean structure of sections (label, subdivisions as 'kind:label' strings) and reference triples (site, target, precomputed position); the kernel checks each reference with one list lookup and one string comparison, proving resolution or failure. On top sit a rules layer (a 63-rule pilot on the Criminal Code and Income Tax Act; the Canada Workers Benefit, 42 rules, drafted by machine and fully re-read; the README roadmap now says 36 of 53 rules blocks are done, with non-refundable credits as 194 rules) and a bill (C-43, Part 1) checked before it passes. The README says the rules are not proof of the law's meaning and the full-Act decision is the author's. Same author on this map: Lean Ontario Law; Lean Alberta Law; Lean British Columbia Law; lean-saskatchewan-law; lean-manitoba-law."
    },
    "derived_projects": [
     "ontario",
@@ -1341,7 +1341,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Same design as canada-federal."
+    "summary": "Same design as canada-federal. Same author on this map: Lean Canadian Law; Lean Alberta Law; Lean British Columbia Law; lean-saskatchewan-law; lean-manitoba-law."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
@@ -2158,7 +2158,7 @@
    "approach": {
     "route": "A+B",
     "bommarito_level": "L1 + L3 (penalties)",
-    "summary": "Lexifina-style reference layer; in addition the kernel reads each penalty from the words and computes consequences (prescription, small-claims court, suspension of proceedings, non-prosecution agreement, pre-trial detention). Rules typed by one reader and checked by a second."
+    "summary": "Lexifina-style reference layer; in addition the kernel reads each penalty from the words and computes consequences (prescription, small-claims court, suspension of proceedings, non-prosecution agreement, pre-trial detention). Rules typed by one reader and checked by a second. Same author on this map: Lean Brazilian Civil Code; Brazil Constitution."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
@@ -2265,7 +2265,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1 + typed rules by reading",
-    "summary": "Same template; typed rules (duties, prohibitions, permissions, definitions, invalidities) by two readers; each fault checked against the enacted text."
+    "summary": "Same template; typed rules (duties, prohibitions, permissions, definitions, invalidities) by two readers; each fault checked against the enacted text. Same author on this map: Lean Brazilian Criminal Code; Brazil Constitution."
    },
    "derived_projects": [
     "paraguay-civil-code"
@@ -7135,7 +7135,7 @@
    "approach": {
     "route": "A+B",
     "bommarito_level": "L1; L3 for one act (Semesterlagen, 13 theorems)",
-    "summary": "Lexifina-type structure and reference layer with a handwritten kernel. Faults are separated into proved, unproved candidates and hand-checked samples. Two handwritten rules pilots: the income tax act (two negative kinks in the job tax credit, confirmed by the Ministry of Finance) and the holiday act (entitlement and rounding properties). No language model is used in the pipeline."
+    "summary": "Lexifina-type structure and reference layer with a handwritten kernel. Faults are separated into proved, unproved candidates and hand-checked samples. Two handwritten rules pilots: the income tax act (two negative kinks in the job tax credit, confirmed by the Ministry of Finance) and the holiday act (entitlement and rounding properties). No language model is used in the pipeline. Same author on this map: EU law (Fredrikson)."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
@@ -8572,7 +8572,7 @@
    "approach": {
     "route": "A+B",
     "bommarito_level": "L3 (seven bounded calculators)",
-    "summary": "Level 1: citation graph over the corpus with stale-reference checks. Levels 1.5-2: ten executable engines (e.g. holidays, procedural deadlines, notice, leave and severance, juvenile sentence reductions with time-of-offence selection, income tax brackets, succession and abatement, sentence enforcement) with 155 theorems. Level 3: 19 reasoning modules (1,310 theorems) with an explicit open-texture boundary. Open-textured standards are declared out of scope."
+    "summary": "Level 1: citation graph over the corpus with stale-reference checks. Levels 1.5-2: ten executable engines (e.g. holidays, procedural deadlines, notice, leave and severance, juvenile sentence reductions with time-of-offence selection, income tax brackets, succession and abatement, sentence enforcement) with 155 theorems. Level 3: 19 reasoning modules (1,310 theorems) with an explicit open-texture boundary. Open-textured standards are declared out of scope. Same author on this map: ECHR (lean-echr)."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
@@ -9091,7 +9091,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1 (text and clause structure as data); a handful of selected rules have input/outcome checks, closer to L3 but very small",
-    "summary": "Compiler turns the words of the chapter PDFs into Lean values that keep pages, sections and clause labels. An audit layer lists where City publications disagree or where citations do not lead to the expected rule; the README states that a build does not certify meaning or completeness and that a discrepancy is not a legal contradiction. A few rules (e.g. a combined rabbit and guinea-pig cap) are modelled with explicit facts and an interpretation."
+    "summary": "Compiler turns the words of the chapter PDFs into Lean values that keep pages, sections and clause labels. An audit layer lists where City publications disagree or where citations do not lead to the expected rule; the README states that a build does not certify meaning or completeness and that a discrepancy is not a legal contradiction. A few rules (e.g. a combined rabbit and guinea-pig cap) are modelled with explicit facts and an interpretation. Same author on this map: San Francisco."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
@@ -10704,7 +10704,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L2",
-    "summary": "Same author as the Brazilian criminal and civil code entries. Lexifina's fault kinds applied to the Constitution: conflicting figures, vacuous conditions, gaps; plus a cross-check of ordinary law against the Constitution. Bilingual EN/PT, searchable site."
+    "summary": "Lexifina's fault kinds applied to the Constitution: conflicting figures, vacuous conditions, gaps; plus a cross-check of ordinary law against the Constitution. Bilingual EN/PT, searchable site. Same author on this map: Lean Brazilian Criminal Code; Lean Brazilian Civil Code."
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
@@ -10850,7 +10850,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Companion to lean-canadian-law. States up front that Alberta does not tag references, so Lean proves the fault lists exact for the extracted data, while extraction quality is measured separately."
+    "summary": "Companion to lean-canadian-law. States up front that Alberta does not tag references, so Lean proves the fault lists exact for the extracted data, while extraction quality is measured separately. Same author on this map: Lean Canadian Law; Lean Ontario Law; Lean British Columbia Law; lean-saskatchewan-law; lean-manitoba-law."
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
@@ -10923,7 +10923,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Tagged reference classes form the kernel-proved layer; extracted internal references (59,525) are checked separately with a sampled accuracy check of 120."
+    "summary": "Tagged reference classes form the kernel-proved layer; extracted internal references (59,525) are checked separately with a sampled accuracy check of 120. Same author on this map: Lean Canadian Law; Lean Ontario Law; Lean Alberta Law; lean-saskatchewan-law; lean-manitoba-law."
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
@@ -12474,7 +12474,7 @@
    "approach": {
     "route": "B",
     "bommarito_level": "L3",
-    "summary": "Executable models of USMCA chapter rules (e.g. regional value content) with kernel-checked theorems; positions itself on the Bommarito ladder and states that L4 is not claimed. Same author: lean-latam-law (340 Latin American statutes), godel-americas (OAS constitutional amendment rules), lean-lex."
+    "summary": "Executable models of USMCA chapter rules (e.g. regional value content) with kernel-checked theorems; positions itself on the Bommarito ladder and states that L4 is not claimed. Same author on this map: lean-lex; Latin America (5 countries); Mexico (RMF SAT); also godel-americas (OAS constitutional amendment rules), not on the map."
    },
    "geo": null,
    "techniques": [
@@ -12532,7 +12532,7 @@
    "approach": {
     "route": "C",
     "bommarito_level": "L3",
-    "summary": "Belnap-Dunn four-valued truth so that conflicting norms do not explode; two time axes (known-at vs valid-at) for ex tunc/ex nunc invalidity; reparation chains for contrary-to-duty obligations after Governatori; lex superior/specialis/posterior; non-vacuity witnesses; 13 invariants over arbitrary lists of norms and all chain states; a macro DSL. README states it does not claim full Mexican coverage or a solution to Chisholm's paradox. Compares itself with Catala and L4."
+    "summary": "Belnap-Dunn four-valued truth so that conflicting norms do not explode; two time axes (known-at vs valid-at) for ex tunc/ex nunc invalidity; reparation chains for contrary-to-duty obligations after Governatori; lex superior/specialis/posterior; non-vacuity witnesses; 13 invariants over arbitrary lists of norms and all chain states; a macro DSL. README states it does not claim full Mexican coverage or a solution to Chisholm's paradox. Compares itself with Catala and L4. Same author on this map: USMCA (lean-usmca); Latin America (5 countries); Mexico (RMF SAT)."
    },
    "geo": null,
    "techniques": [
@@ -13254,7 +13254,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Proves 265,962 valid cross-references and 18,452 references from acts in force to repealed acts, split by whether a repeal clause redirects them (e.g. Directive 95/46/EC still cited after the GDPR); a second check finds delegated and implementing acts whose parent act was repealed. Called reference anomalies, not contradictions."
+    "summary": "Proves 265,962 valid cross-references and 18,452 references from acts in force to repealed acts, split by whether a repeal clause redirects them (e.g. Directive 95/46/EC still cited after the GDPR); a second check finds delegated and implementing acts whose parent act was repealed. Called reference anomalies, not contradictions. Same author on this map: Sweden."
    },
    "audit": {
     "units": 47957,
@@ -13953,7 +13953,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Dated versions: each edit must find the exact words it removes, and the replay has to equal the current official text. Every inserted word is quoted from the amending law. Theorems on the amendment procedure (which chapters can be changed, the term-limit wording in 1993 and 2020) are proved for the text, not for its meaning; the README says so."
+    "summary": "Dated versions: each edit must find the exact words it removes, and the replay has to equal the current official text. Every inserted word is quoted from the amending law. Theorems on the amendment procedure (which chapters can be changed, the term-limit wording in 1993 and 2020) are proved for the text, not for its meaning; the README says so. Same author on this map: Kazakhstan Constitution."
    },
    "audit": {
     "units": 1,
@@ -14030,7 +14030,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Same replay design as the Russian sister project, in two languages. Findings are proved statements about the text on given days: the unchangeable one-term clause does not protect itself, a referendum removed words called unchangeable, a cross-reference pointed to the wrong article for ten years. 23 of 445 Russian edits were not found in any amending act. A mutation test rejects all 3,463 broken edits."
+    "summary": "Same replay design as the Russian sister project, in two languages. Findings are proved statements about the text on given days: the unchangeable one-term clause does not protect itself, a referendum removed words called unchangeable, a cross-reference pointed to the wrong article for ten years. 23 of 445 Russian edits were not found in any amending act. A mutation test rejects all 3,463 broken edits. Same author on this map: Russian Federation Constitution (zakonlean)."
    },
    "audit": {
     "units": 1,
@@ -15475,7 +15475,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Same author and template as the Canadian federal project: law as data with a kernel-proved reference layer. Licence detection NOASSERTION."
+    "summary": "Same template as the Canadian federal project: law as data with a kernel-proved reference layer. Licence detection NOASSERTION. Same author on this map: Lean Canadian Law; Lean Ontario Law; Lean Alberta Law; Lean British Columbia Law; lean-manitoba-law."
    },
    "derived_projects": [],
    "first_seen": "2026-12-11",
@@ -15541,7 +15541,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Provincial instance of richardsondx's Canadian project, bilingual banner, kernel-proved reference layer."
+    "summary": "Provincial instance of richardsondx's Canadian project, bilingual banner, kernel-proved reference layer. Same author on this map: Lean Canadian Law; Lean Ontario Law; Lean Alberta Law; Lean British Columbia Law; lean-saskatchewan-law."
    },
    "derived_projects": [],
    "first_seen": "2026-12-11",
@@ -17239,7 +17239,7 @@
    "approach": {
     "route": "B",
     "bommarito_level": "L3 (small)",
-    "summary": "Separates index, body compiler and executable rules; checks ordinance numbers together with Board file numbers and effective dates, and models selected clauses as executable rules on facts."
+    "summary": "Separates index, body compiler and executable rules; checks ordinance numbers together with Board file numbers and effective dates, and models selected clauses as executable rules on facts. Same author on this map: lean-toronto-law."
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
@@ -17766,7 +17766,7 @@
    "approach": {
     "route": "A+B",
     "bommarito_level": "L1 corpus; L3 small modules",
-    "summary": "Index and intra-law reference checks across five countries with 65 kernel-checked theorems (30 fault theorems, boundary-math holes, cross-border tax cliffs) and a Mexican payroll engine; a daily workflow re-lints Mexican federal statutes when their reform date changes and opens an issue. Same author as lean-usmca and lean-lex."
+    "summary": "Index and intra-law reference checks across five countries with 65 kernel-checked theorems (30 fault theorems, boundary-math holes, cross-border tax cliffs) and a Mexican payroll engine; a daily workflow re-lints Mexican federal statutes when their reform date changes and opens an issue. Same author on this map: USMCA (lean-usmca); lean-lex; Mexico (RMF SAT)."
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
@@ -20126,7 +20126,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Structure and reference layer: each instrument as a module, numbering proved gap-free, versions chained, and 1,493 references proved sound on a stated date. Faults and rule readings are announced as later phases. Fork of lexifina/lean-us-law."
+    "summary": "Structure and reference layer: each instrument as a module, numbering proved gap-free, versions chained, and 1,493 references proved sound on a stated date. Faults and rule readings are announced as later phases. Fork of lexifina/lean-us-law. Same author on this map: Philippines (NIRC core)."
    },
    "geo": {
     "lat": 14.6,
@@ -21172,7 +21172,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L3",
-    "summary": "Act text as dated, replayable edits checked against the Gazette; a bill language that tests proposed amendments against 21 stated tests; hand-written theorems on penalty bands, deadlines and an inverted-duty refund formula; reference faults stated as theorems."
+    "summary": "Act text as dated, replayable edits checked against the Gazette; a bill language that tests proposed amendments against 21 stated tests; hand-written theorems on penalty bands, deadlines and an inverted-duty refund formula; reference faults stated as theorems. Same author on this map: India (Income-tax Act)."
    },
    "geo": {
     "lat": 28.61,
@@ -22514,7 +22514,7 @@
    "approach": {
     "route": "C",
     "bommarito_level": "L3 (executable defeasible rules, deadline arithmetic); interpretive divergence kept as explicit readings, not judged",
-    "summary": "A Lean library for the Convention, its Protocols and the Rules of Court. A four-valued verdict (compliant, violation, undetermined, unresolved collision) keeps missing facts apart from evaluative open texture and carries a reason trace. A defeasible engine (grounded extension of an argument graph, with a proved fixpoint theorem) runs nine reasoning modules, each under 16 interpretive readings that encode documented Strasbourg doctrinal axes. Core invariants, for example the non-derogable rights of Art. 15 para. 2, are proved across all 16 readings, and real divergence is shown. Lean outputs are compared with a TypeScript port and with HUDOC-verified cases; case frequency is not treated as validity."
+    "summary": "A Lean library for the Convention, its Protocols and the Rules of Court. A four-valued verdict (compliant, violation, undetermined, unresolved collision) keeps missing facts apart from evaluative open texture and carries a reason trace. A defeasible engine (grounded extension of an argument graph, with a proved fixpoint theorem) runs nine reasoning modules, each under 16 interpretive readings that encode documented Strasbourg doctrinal axes. Core invariants, for example the non-derogable rights of Art. 15 para. 2, are proved across all 16 readings, and real divergence is shown. Lean outputs are compared with a TypeScript port and with HUDOC-verified cases; case frequency is not treated as validity. Same author on this map: lean-turkish-law."
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
@@ -22814,7 +22814,7 @@
    "approach": {
     "route": "B",
     "bommarito_level": "L3",
-    "summary": "Work in progress, first chapter. The tax under each Act is a function of income, and every rate and threshold must be tied to the section's words by a quotation that the kernel checks byte for byte. Theorems cover every income and gain. Reading section 198(3) of the 2025 Act as written, the Rs 1,25,000 threshold on long-term listed-equity gains is lost for residents whose other income is below Rs 4,00,000 (up to Rs 15,625 a year, and a one-rupee cliff); the purposive reading restoring the 1961 result is also proved, and agreement on slabs, rebate and short-term gains is proved. Nine wrong claims are shown rejected. The README lists what is left out: surcharge, cess, the old regime, losses and how a court would read the text."
+    "summary": "Work in progress, first chapter. The tax under each Act is a function of income, and every rate and threshold must be tied to the section's words by a quotation that the kernel checks byte for byte. Theorems cover every income and gain. Reading section 198(3) of the 2025 Act as written, the Rs 1,25,000 threshold on long-term listed-equity gains is lost for residents whose other income is below Rs 4,00,000 (up to Rs 15,625 a year, and a one-rupee cliff); the purposive reading restoring the 1961 result is also proved, and agreement on slabs, rebate and short-term gains is proved. Nine wrong claims are shown rejected. The README lists what is left out: surcharge, cess, the old regime, losses and how a court would read the text. Same author on this map: India (CGST Act)."
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
@@ -23359,7 +23359,7 @@
    "approach": {
     "route": "B",
     "bommarito_level": "L3 for the reading semantics (kernel-checked functions and certificates); the statutes themselves are not formalised",
-    "summary": "A linter whose rules for reading a provision (kanji numerals, splitting a paragraph into read-as clauses, resolving the words before 中 to provisions) are written in Lean 4 and compiled to Rust by leanfran, while Rust reads the XML and decides most of the 13 rules. A theorem shows that replacing clause by clause equals reading all clauses at once whenever the clauses are independent, and two further theorems show cases where they differ. Of 4,854 provisions read under two or more clauses, 4,602 are independent, 219 read differently in the two orders and 12 get a read-as-overlap warning. Each high-confidence read-as-quote warning whose quoted words are absent gets a kernel-checked certificate (36 for 35 warnings). The README lists what is trusted and not proved, and says a warning is not a finding of error in the law."
+    "summary": "A linter whose rules for reading a provision (kanji numerals, splitting a paragraph into read-as clauses, resolving the words before 中 to provisions) are written in Lean 4 and compiled to Rust by leanfran, while Rust reads the XML and decides most of the 13 rules. A theorem shows that replacing clause by clause equals reading all clauses at once whenever the clauses are independent, and two further theorems show cases where they differ. Of 4,854 provisions read under two or more clauses, 4,602 are independent, 219 read differently in the two orders and 12 get a read-as-overlap warning. Each high-confidence read-as-quote warning whose quoted words are absent gets a kernel-checked certificate (36 for 35 warnings). The README lists what is trusted and not proved, and says a warning is not a finding of error in the law. Same author on this map: Japan (lean-ritsuryo)."
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
@@ -23843,7 +23843,7 @@
    "approach": {
     "route": "B",
     "bommarito_level": "L3 (executable rules with proved properties)",
-    "summary": "A library and CLI that compute periods, ages, holidays and several taxes under Japanese law. Each provision is first written as a spec following its structure; where the spec is too slow a separate implementation is proved equal, or the spec fixes a condition that the result is proved to meet. Examples are the bracket-by-bracket income tax agreeing with the NTA quick formula for every amount, holiday rollover of expiry dates, and a 2025 basic-deduction experiment that rechecks eight reversals. A separate experiment reproduces a spelling mismatch across two Immigration Act revisions and an order-dependent substitution chain in a read-as clause. docs/interpretation.md records how provisions were read."
+    "summary": "A library and CLI that compute periods, ages, holidays and several taxes under Japanese law. Each provision is first written as a spec following its structure; where the spec is too slow a separate implementation is proved equal, or the spec fixes a condition that the result is proved to meet. Examples are the bracket-by-bracket income tax agreeing with the NTA quick formula for every amount, holiday rollover of expiry dates, and a 2025 basic-deduction experiment that rechecks eight reversals. A separate experiment reproduces a spelling mismatch across two Immigration Act revisions and an order-dependent substitution chain in a read-as clause. docs/interpretation.md records how provisions were read. Same author on this map: Japan (ritsulint)."
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
@@ -24320,7 +24320,7 @@
    "approach": {
     "route": "B",
     "bommarito_level": "L3",
-    "summary": "Executable models with kernel-checked theorems. A tax rule of the miscellaneous resolution is lawful only if it creates no heavier burden and no stricter disqualification than the statute; the model proves when it is ultra vires. A RESICO example shows a taxpayer with uneven income paying 15,000 MXN under the resolution against 6,600 MXN under the statute's annual reconciliation. A state machine for CSD restriction with a 40-business-day window, and CFDI 4.0 export invoices that lose the 0% rate if one attribute is wrong. The README states its modelling assumptions and that no L4 claim is made."
+    "summary": "Executable models with kernel-checked theorems. A tax rule of the miscellaneous resolution is lawful only if it creates no heavier burden and no stricter disqualification than the statute; the model proves when it is ultra vires. A RESICO example shows a taxpayer with uneven income paying 15,000 MXN under the resolution against 6,600 MXN under the statute's annual reconciliation. A state machine for CSD restriction with a 40-business-day window, and CFDI 4.0 export invoices that lose the 0% rate if one attribute is wrong. The README states its modelling assumptions and that no L4 claim is made. Same author on this map: USMCA (lean-usmca); lean-lex; Latin America (5 countries)."
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
@@ -24473,7 +24473,7 @@
    "approach": {
     "route": "B",
     "bommarito_level": "L3 (executable rules with proved properties and a proved certificate checker)",
-    "summary": "Seven NIRC sections in part are exact arithmetic in Lean with 59 theorems. A small checker, proved sound and complete against the specification, accepts a tax engine's line-by-line certificate only if every line follows the statute; 766 certificates from 16 engines were judged with 0 false accepts. The BIR withholding calculator was replayed on 34 cases: 27 identical to the centavo, 7 divergences (two arithmetic, the rest readings of the form). The README says the specification awaits a Philippine tax practitioner (review packet unsigned), soundness is relative to the specification, inputs are not guarded and coverage is small."
+    "summary": "Seven NIRC sections in part are exact arithmetic in Lean with 59 theorems. A small checker, proved sound and complete against the specification, accepts a tax engine's line-by-line certificate only if every line follows the statute; 766 certificates from 16 engines were judged with 0 false accepts. The BIR withholding calculator was replayed on 34 cases: 27 identical to the centavo, 7 divergences (two arithmetic, the rest readings of the form). The README says the specification awaits a Philippine tax practitioner (review packet unsigned), soundness is relative to the specification, inputs are not guarded and coverage is small. Same author on this map: Philippines (Lexifina layer)."
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",

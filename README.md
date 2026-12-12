@@ -12,7 +12,7 @@ A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://
 
 **Browse it: <https://lszoszk.github.io/lean-law-map/>** (map, filters, search, one panel per project, and the synthesis).
 
-**Last update: 12 December 2026.** 250 entries, 64 countries, 240 repositories, 152 X threads.
+**Last update: 12 December 2026.** 251 entries, 64 countries, 241 repositories, 153 X threads.
 
 ## Where to start
 

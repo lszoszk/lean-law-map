@@ -1143,6 +1143,10 @@
     {
      "url": "https://github.com/gmann14/lean-nova-scotia-law",
      "title": "Nova Scotia statutes-only pilot (MIT, CI green), adapted from the Saskatchewan build."
+    },
+    {
+     "title": "Outside recheck by VLRS (Checkable Law), trial run under no annex, not reviewed: the 149 references resolving only to a repealed section and the 132 dangling ones (11 Dec 2026): 95 resolved at another date, 101 dangling, 54 undetermined, 31 at act level",
+     "url": "https://github.com/checkablelaw/vlrs/blob/main/runs/ca/REPORT.md"
     }
    ],
    "corpus": {
@@ -3751,6 +3755,10 @@
     {
      "url": "https://github.com/PrinceOfWales-1/welsh-law-lean",
      "title": "Paper 'Dangling references in the statute law of Wales' (Dutfield, Dec 2026), from the author"
+    },
+    {
+     "title": "Outside recheck by VLRS (Checkable Law), trial run under no annex, not reviewed: the 11 reference faults (9 Dec 2026): 6 resolved at another date, 5 dangling",
+     "url": "https://github.com/checkablelaw/vlrs/blob/main/runs/uk/REPORT.md"
     }
    ],
    "corpus": {
@@ -7595,6 +7603,10 @@
     {
      "title": "Further Swiss repositories, not reviewed (three-language comparison)",
      "url": "https://github.com/apapez/swiss-law-lean"
+    },
+    {
+     "title": "Outside recheck by VLRS (Checkable Law), trial run under no annex, not reviewed: the 304 reference faults, read in German (11 Dec 2026): 218 resolved at another date, 33 dangling, 53 undetermined",
+     "url": "https://github.com/checkablelaw/vlrs/blob/main/runs/ch/REPORT.md"
     }
    ],
    "corpus": {
@@ -10430,7 +10442,12 @@
      ]
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "title": "Outside recheck by VLRS (Checkable Law), trial run under no annex, not reviewed: the 682 flagged references in state law in force (8 Dec 2026): 670 resolved at another date, 9 resolved, 2 dangling, 1 undetermined",
+     "url": "https://github.com/checkablelaw/vlrs/blob/main/runs/it/REPORT.md"
+    }
+   ],
    "corpus": {
     "description": "Official Italian legislation as of 8 Dec 2026 (state and regional)",
     "size": "README: 96.9% of Italian law analysed (95.4% of law in force); v2 also checked all 116,748 state subsections",
@@ -10710,7 +10727,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Only references the official dataset tags are checked, so no text extraction errors; README numbers are generated from a counts file, not typed by hand. Lean proves per regeling the exact list of dangling references. Since 12 Dec 2026 a merged recheck (VLRS draft standard, Mischa Sigtermans) dates each dangling reference: when its target ended, by which act, and whether it was already broken when the source text took effect."
+    "summary": "Only references the official dataset tags are checked, so no text extraction errors; README numbers are generated from a counts file, not typed by hand. Lean proves per regeling the exact list of dangling references. Since 12 Dec 2026 a merged recheck (VLRS draft standard, Mischa Sigtermans) dates each dangling reference: when its target ended, by which act, and whether it was already broken when the source text took effect. The standard behind it is on this map as VLRS (Checkable Law)."
    },
    "derived_projects": [
     "france-loi-francaise",
@@ -10758,6 +10775,76 @@
      "evidence": "recheck reads every register version since 2002, hash-pinned"
     }
    ]
+  },
+  {
+   "id": "vlrs-checkablelaw",
+   "kind": "reference",
+   "title": "VLRS: Verified Legal Reference Standard (Checkable Law)",
+   "short": "VLRS (Checkable Law)",
+   "who": "Steddle, Amsterdam (Checkable Law); core and Dutch annex drafted by Mischa Sigtermans (@mischamartijn)",
+   "jurisdiction": "Netherlands (Annex NL); trial runs for Canada, the EU, Italy, Wales and Switzerland",
+   "legal_domain": "Citation of law to the publisher's bytes and dated resolution of cross-references (provenance and the reference graph)",
+   "posts": [],
+   "sources": [
+    {
+     "title": "VLRS website",
+     "url": "https://vlrs.org"
+    },
+    {
+     "title": "VLRS run NL: the 1,079 rechecked",
+     "url": "https://vlrs.org/runs/nl"
+    },
+    {
+     "title": "Lexifina, shared standards for formal-law projects, draft 0.1 (9 Dec 2026), which VLRS extends",
+     "url": "https://github.com/lexifina/awesome-formal-law/blob/main/STANDARDS.md"
+    }
+   ],
+   "corpus": {
+    "description": "Dutch Basiswettenbestand (BWB, KOOP), every version since 2002; trial runs on the reference-fault lists of five Lean projects",
+    "size": "NL run: 1,079 references; 32 publisher documents and 16 manifests cached (64 MB). Trial runs: 281 references (Canada), 879 (EU), 682 (Italy), 11 (Wales), 304 (Switzerland)",
+    "official_source": "yes (BWB repository, CC0 1.0)"
+   },
+   "repo": {
+    "url": "https://github.com/checkablelaw/vlrs",
+    "licence": "CC BY 4.0 (standard; Checkable CLI and vcrs-php under Apache-2.0)",
+    "created": "2026-12-11",
+    "last_commit": "2026-12-12",
+    "commits": 13,
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": [
+     [
+      "2026-12-12T19:40Z",
+      1
+     ]
+    ]
+   },
+   "replication": {
+    "lean": "n/a (Python checker; Rust CLI)",
+    "mathlib": "n/a",
+    "build": "checker/run (Python 3 + jsonschema) or check law (Checkable CLI, one binary)",
+    "builds": "no CI runs on GitHub; the README says the two independently written checkers print the same lines on the vectors and on the Dutch run",
+    "verdict": "draft for consultation (0.1.0-beta.1), published 11 Dec 2026; frozen test vectors from the Dutch register with the publisher's files",
+    "ci": "na"
+   },
+   "approach": {
+    "route": "E",
+    "bommarito_level": "L1",
+    "summary": "Not Lean: a draft standard for stating a reference fault so that anyone can check it. Every answer names two dates (the day whose text is asked for and the day whose view of the register counts), cites the text by the SHA-256 of the publisher's document and a byte span, and resolves a reference as resolved, undetermined, dangling or resolved at another date (five cases, e.g. ended after or before the source took its text). It extends Lexifina's shared standards draft 0.1 (formalisation.json, fault rows), covers Bommarito's L0–L1 and never calls a result proved; word checks are done by AI models and named as reading. The NL run re-dates the 1,079 dangling references of lean-dutch-law (merged into that repository on 12 Dec 2026); trial runs under no annex, not reviewed, recheck the reference faults of lean-canadian-law, eu-law-lean (Strach), dvns-law, welsh-law-lean and lean-ch-law."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "geo": {
+    "lat": 52.37,
+    "lon": 4.9,
+    "place": "Netherlands",
+    "iso3": "NLD"
+   }
   },
   {
    "id": "malaysia",
@@ -12615,7 +12702,12 @@
      ]
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "title": "Outside recheck by VLRS (Checkable Law), trial run under no annex, not reviewed: the 879 references between EU acts (11 Dec 2026): 851 point at an act that had ended, 399 of them with no clause carrying the reference to an act in force; 28 undetermined",
+     "url": "https://github.com/checkablelaw/vlrs/blob/main/runs/eu/REPORT.md"
+    }
+   ],
    "corpus": {
     "description": "EU basic regulations and directives in force on 10 Dec 2026 (EUR-Lex), with CJEU case law cited by ECLI",
     "size": "922 of 1,974 acts started in Lean (46.7%) per README progress bar; articles: 8,011 of 34,199 in modelled acts covered (23.4%); 80 acts complete",

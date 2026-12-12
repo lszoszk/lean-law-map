@@ -1,6 +1,6 @@
 # Lean & law watch – log
 
-Updated 2026-12-12. 250 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
+Updated 2026-12-12. 251 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
 
 Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typed quantities and definitions, L3 executable rules and solver checks, L4 judgment and legal weight.
 
@@ -93,6 +93,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [formal-fundamental-law: Hungary's Fundamental Law as a Lean ](#hungary-fundamental-law) | Hungary | A+B | L3 (decision rules, thresholds and proce | [repo](https://github.com/tgergo1/formal-fundamental-law) | none (no LICENSE file) | v4.25.0 | no CI |
 | [DVNS Law: Italian state and regional law in Lean 4](#italy-dvns) | Italy | A | L1 | [repo](https://github.com/dg996/dvns-law) | MIT (code); CC BY 4.0 (data) | v4.36.0 | GitHub Actions Lean workflow on the default branch: success  |
 | [lean-dutch-law: every Dutch national regeling in force](#netherlands-dutch-law) | Netherlands | A | L1 | [repo](https://github.com/degrootruben/lean-dutch-law) | MIT | v4.36.0 | GitHub Actions Lean workflow: success (latest run 12 Dec 202 |
+| [VLRS: Verified Legal Reference Standard (Checkable Law)](#vlrs-checkablelaw) | Netherlands (Annex NL); trial runs for C | E | L1 | [repo](https://github.com/checkablelaw/vlrs) | CC BY 4.0 (standard; Checkable CLI and vcrs-php under Apache-2.0) | n/a (Python checker; Rust CLI) | no CI runs on GitHub |
 | [Malaysian federal law in Lean 4 (Constitution and six Acts)](#malaysia) | Malaysia | A | L1 | [repo](https://github.com/shinnc/malaysia-law-lean) | MIT | v4.31.0 | no CI |
 | [klaw-lean4: deterministic compiler and Lean verifier for Kor](#korea-klaw) | Republic of Korea | A | L2 | [repo](https://github.com/klaw-lean4/klaw-lean4) | Apache-2.0 | v4.35.0 | GitHub Actions 'check' workflow on main: success (last six r |
 | [SeldenLean: Horty's precedential constraint in Lean 4, with ](#selden-precedent) | General (case-law reasoning); empirical  | C | L3 (within the model) | [repo](https://github.com/vinicius-pi/SeldenLean) | Apache-2.0 | v4.35.0 | GitHub Actions on the default branch: SeldenLean proof and p |
@@ -313,6 +314,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Source: [Same author, territories: New Brunswick, Northwest Territories, Nunavut, Yukon (11 Dec)](https://github.com/richardsondx/lean-nunavut-law)
 - Source: [Same author, territories: New Brunswick, Northwest Territories, Nunavut, Yukon (11 Dec)](https://github.com/richardsondx/lean-yukon-law)
 - Source: [Nova Scotia statutes-only pilot (MIT, CI green), adapted from the Saskatchewan build.](https://github.com/gmann14/lean-nova-scotia-law)
+- Source: [Outside recheck by VLRS (Checkable Law), trial run under no annex, not reviewed: the 149 references resolving only to a repealed section and the 132 dangling ones (11 Dec 2026): 95 resolved at another date, 101 dangling, 54 undetermined, 31 at act level](https://github.com/checkablelaw/vlrs/blob/main/runs/ca/REPORT.md)
 - Post: [@RichardsonDx, 2026-12-08](https://x.com/RichardsonDx/status/2130363393156739131) – 266,332 sections EN/FR; 987,199 subdivisions; 207,638 cross-references checked by the kernel; 2,854 failing references.
 - Post: [@RichardsonDx, 2026-12-08](https://x.com/RichardsonDx/status/2130415946640621990) – List of his Lean projects (law, physics, astronomy).
 - Post: [@RichardsonDx, 2026-12-08](https://x.com/RichardsonDx/status/2130383752190693644) – No loopholes yet: 'needs the ability to combine rules'; definitions next.
@@ -576,6 +578,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Approach (A, L1):** Lexifina-style reference and fault layer extended to three official languages, with certificates that Lean checks and a clear line between kernel-proved and merely extracted findings (structural parity of the three language versions is proved; 140 text comparisons between them are extracted and reported, not proved). Precision is measured on held-out samples. Showcase findings include number differences between language versions.
 - Source: [Interactive Explorer](https://swissspidy.github.io/lean-ch-law/)
 - Source: [Further Swiss repositories, not reviewed (three-language comparison)](https://github.com/apapez/swiss-law-lean)
+- Source: [Outside recheck by VLRS (Checkable Law), trial run under no annex, not reviewed: the 304 reference faults, read in German (11 Dec 2026): 218 resolved at another date, 33 dangling, 53 undetermined](https://github.com/checkablelaw/vlrs/blob/main/runs/ch/REPORT.md)
 - First seen 2026-12-09, last checked 2026-12-12.
 
 <a id="uk-social-security"></a>
@@ -686,6 +689,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Corpus and faults (as reported):** 245,190 acts analysed (96.9% of about 252,900); n/a references checked; 4,681 faults proved in Lean; 1,588 confirmed genuine; n/a found by reading. Basis: README of 2026-12-12 (commit 0c65246) and contributi/v2/REPORT.md. 4,681 Lean theorems: 1,647 from v1 (1,588 certain, confirmed on the official text, and 59 probable) and 3,034 from v2, which found a fault in 3,002 state subsections, none already among the 1,647. The v2 report says every counted fault was confirmed on Normattiva. The project calls both counts a lower bound and separately estimates about 17,400 faulty commi from a sample, with a wide interval (9,000 to 32,900). In v2 language models read 29,813 subsections; a repealed reference counts only when two different models agree.
 - **Techniques:** ref-resolve (Lean theorem for each broken reference); in-force (targets checked for repeal; median 12.7 years broken); proved-vs-read (certain (checked on official text) vs probable faults); llm-extraction (v2: a model read 29,813 subsections and a second model judged each flag)
 - **Approach (A, L1):** Lexifina-style reference layer; focus on references to repealed provisions. Each published fault has a Lean theorem; "certain" faults are confirmed against the official text, "probable" ones still pending. Version 2 (12 Dec 2026) checks all 116,748 state subsections and adds 3,034 theorems (repealed references, wrong or impossible dates, missing articles or acts, repeated words). Separate data licence (CC BY 4.0).
+- Source: [Outside recheck by VLRS (Checkable Law), trial run under no annex, not reviewed: the 682 flagged references in state law in force (8 Dec 2026): 670 resolved at another date, 9 resolved, 2 dangling, 1 undetermined](https://github.com/checkablelaw/vlrs/blob/main/runs/it/REPORT.md)
 - Post: [@betterhn20, 2026-12-10](https://x.com/betterhn20/status/2131133863715815544) – Hacker News front-page bot: "We formalized the Italian law using Lean and found 1,658 errors".
 - First seen 2026-12-10, last checked 2026-12-12.
 
@@ -699,7 +703,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: GitHub Actions Lean workflow: success (latest run 12 Dec 2026, after the recheck merge); full build manual only. Verdict: reproducible; CI green; large (about 110 MB of Lean).
 - **Corpus and faults (as reported):** 22,377 regelingen in force; 581,242 references checked; 1,079 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README (generated from results/counts.json), 9 Dec 2026. Lean checked 217,351 references within a regeling and 363,891 to another one; 1,079 point at nothing (31 internal, 1,048 external). A dated recheck merged on 12 Dec 2026 (rechecks/vlrs, VLRS 0.1.0-beta.1, outside Lean) reads every version since 2002: 499 targets ended after the source took its text, 68 on that day and 168 before it, 61 have only the register's 'vervallen' marker, 137 stay dangling, 98 cannot be decided (mostly sources older than 2002) and 48 tags cite another unit than their words (errors in the register's own tags). So 499 worked when written and broke later, and 236 were broken on the day the source took effect. AI models (Grok 4.7, Claude Opus 5.5) did every reading; on 150 sampled results Claude judged 136 right and Grok 130; no person checked them.
 - **Techniques:** ref-resolve (kernel proves exact list of dangling tagged references); source-fidelity (only officially tagged links used; counts generated from data); in-force (merged VLRS recheck dates each dangling target against versions since 2002); versions (recheck reads every register version since 2002, hash-pinned)
-- **Approach (A, L1):** Only references the official dataset tags are checked, so no text extraction errors; README numbers are generated from a counts file, not typed by hand. Lean proves per regeling the exact list of dangling references. Since 12 Dec 2026 a merged recheck (VLRS draft standard, Mischa Sigtermans) dates each dangling reference: when its target ended, by which act, and whether it was already broken when the source text took effect.
+- **Approach (A, L1):** Only references the official dataset tags are checked, so no text extraction errors; README numbers are generated from a counts file, not typed by hand. Lean proves per regeling the exact list of dangling references. Since 12 Dec 2026 a merged recheck (VLRS draft standard, Mischa Sigtermans) dates each dangling reference: when its target ended, by which act, and whether it was already broken when the source text took effect. The standard behind it is on this map as VLRS (Checkable Law).
 - **Copied by:** france-loi-francaise, hungary-aranyi
 - Source: [A dated recheck of the 1,079 dangling references (rechecks/vlrs, PR #5 by Mischa Sigtermans, merged 12 Dec 2026)](https://github.com/degrootruben/lean-dutch-law/tree/main/rechecks/vlrs)
 - Source: [VLRS run NL: the 1,079 rechecked (draft Verified Legal Reference Standard, Steddle / Checkable Law)](https://vlrs.org/runs/nl)
@@ -1962,6 +1966,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Techniques:** ref-resolve (unresolved references listed by checks and proved); in-force (references to repealed provisions among eleven faults); multilingual (ten English-Welsh contradictions proved from enacted texts); proved-vs-read (theorems on model, faults hand-checked against official print)
 - **Approach (A+B, L1 + one L3 result):** Reference layer, bilingual contradictions proved from both enacted texts, and one rule-level theorem (a landlord's break clause cannot end an ordinary contract before term, except for tenancies starting 30/31 August). Includes negative controls: false claims that must fail.
 - Source: [Paper 'Dangling references in the statute law of Wales' (Dutfield, Dec 2026), from the author](https://github.com/PrinceOfWales-1/welsh-law-lean)
+- Source: [Outside recheck by VLRS (Checkable Law), trial run under no annex, not reviewed: the 11 reference faults (9 Dec 2026): 6 resolved at another date, 5 dangling](https://github.com/checkablelaw/vlrs/blob/main/runs/uk/REPORT.md)
 - First seen 2026-12-09, last checked 2026-12-09.
 
 <a id="japan-lawean"></a>
@@ -3531,6 +3536,20 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Source: [Axeyum rules-as-code page](https://axeyum.com/rules-as-code)
 - First seen 2026-12-09, last checked 2026-12-10.
 
+<a id="vlrs-checkablelaw"></a>
+### VLRS: Verified Legal Reference Standard (Checkable Law)
+
+- **Who:** Steddle, Amsterdam (Checkable Law); core and Dutch annex drafted by Mischa Sigtermans (@mischamartijn)
+- **Jurisdiction / domain:** Netherlands (Annex NL); trial runs for Canada, the EU, Italy, Wales and Switzerland – Citation of law to the publisher's bytes and dated resolution of cross-references (provenance and the reference graph)
+- **Corpus:** Dutch Basiswettenbestand (BWB, KOOP), every version since 2002; trial runs on the reference-fault lists of five Lean projects. Size: NL run: 1,079 references; 32 publisher documents and 16 manifests cached (64 MB). Trial runs: 281 references (Canada), 879 (EU), 682 (Italy), 11 (Wales), 304 (Switzerland). Official source: yes (BWB repository, CC0 1.0).
+- **Repository:** https://github.com/checkablelaw/vlrs – licence CC BY 4.0 (standard; Checkable CLI and vcrs-php under Apache-2.0), created 2026-12-11, last commit 2026-12-12, 13 commits, 1 stars
+- **Replication:** Lean n/a (Python checker; Rust CLI); Mathlib: n/a. Build: checker/run (Python 3 + jsonschema) or check law (Checkable CLI, one binary). Status: no CI runs on GitHub; the README says the two independently written checkers print the same lines on the vectors and on the Dutch run. Verdict: draft for consultation (0.1.0-beta.1), published 11 Dec 2026; frozen test vectors from the Dutch register with the publisher's files.
+- **Approach (E, L1):** Not Lean: a draft standard for stating a reference fault so that anyone can check it. Every answer names two dates (the day whose text is asked for and the day whose view of the register counts), cites the text by the SHA-256 of the publisher's document and a byte span, and resolves a reference as resolved, undetermined, dangling or resolved at another date (five cases, e.g. ended after or before the source took its text). It extends Lexifina's shared standards draft 0.1 (formalisation.json, fault rows), covers Bommarito's L0–L1 and never calls a result proved; word checks are done by AI models and named as reading. The NL run re-dates the 1,079 dangling references of lean-dutch-law (merged into that repository on 12 Dec 2026); trial runs under no annex, not reviewed, recheck the reference faults of lean-canadian-law, eu-law-lean (Strach), dvns-law, welsh-law-lean and lean-ch-law.
+- Source: [VLRS website](https://vlrs.org)
+- Source: [VLRS run NL: the 1,079 rechecked](https://vlrs.org/runs/nl)
+- Source: [Lexifina, shared standards for formal-law projects, draft 0.1 (9 Dec 2026), which VLRS extends](https://github.com/lexifina/awesome-formal-law/blob/main/STANDARDS.md)
+- First seen 2026-12-12, last checked 2026-12-12.
+
 ## V. Vision and critique
 
 <a id="commentary-bommarito-levels"></a>
@@ -3719,6 +3738,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Techniques:** calc-properties (Monotonicity and fixed amounts proved for Regulation 261/2004); versions (Old and amended passenger-rights regimes compared by departure date); ref-resolve (Coverage tool checks cross-references of acts in force)
 - **Approach (B+A, L3):** Executable models of EU acts with property proofs, e.g. Regulation 261/2004 with Sturgeon: more delay never gives less compensation and amounts are always 0/250/400/600; comparison with amending Regulation 2026/2202 by departure date (a 3-hour delay gives 250 euros before and 0 after); GDPR deadlines computed under Regulation 1182/71; AI Act classification and GPAI compute thresholds. Modelling assumptions are stated per file; a coverage tool also checks cross-references of the statute book. CI checks that every declaration uses only the standard axioms (no sorry, no native_decide).
 - **To do:** Statute-book checks (cross-references) not inspected in code; reports folder has the dangling-reference write-ups. Two other EU projects reviewed separately: eu-lean-eu-law (Fredrikson) and eu-law-pzauner.
+- Source: [Outside recheck by VLRS (Checkable Law), trial run under no annex, not reviewed: the 879 references between EU acts (11 Dec 2026): 851 point at an act that had ended, 399 of them with no clause carrying the reference to an act in force; 28 undetermined](https://github.com/checkablelaw/vlrs/blob/main/runs/eu/REPORT.md)
 - Post: [@val_strch, 2026-12-10](https://x.com/val_strch/status/2131066440975343952) – Starts EU law in Lean; first module on air passenger rights ('a pilot for pilots'); later quote: 3.2% done.
 - Post: [@val_strch, 2026-12-10](https://x.com/val_strch/status/2131044532204761549) – Update: checker flagged 20 references in EU digital law to acts no longer in force without a replacement rule; all 20 checked by hand.
 - Post: [@val_strch, 2026-12-10](https://x.com/val_strch/status/2131061767715295734) – Part 3: agriculture and fisheries, 20 flagship acts, 582 acts reached, 820 citations; reports real dangling references.

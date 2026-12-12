@@ -1296,7 +1296,7 @@
    "sources": [],
    "corpus": {
     "description": "Ontario e-Laws consolidated statutes and regulations, EN/FR",
-    "size": "136,170 sections; 778,742 subdivisions; 193,502 references",
+    "size": "137,426 sections; 779,210 subdivisions; 211,224 references",
     "official_source": "yes (consolidations)"
    },
    "repo": {
@@ -1349,12 +1349,12 @@
     "iso3": "CAN"
    },
    "audit": {
-    "units": 136170,
+    "units": 137426,
     "unit": "sections",
-    "refs_checked": 193502,
-    "faults_proved": 25876,
-    "basis": "README, results (fetched 2026-12-08)",
-    "note": "Proved = 12,178 internal + 12,566 external unresolved + 1,132 definition references; README: mostly extraction artefacts. A 200-row sample read by the project puts genuine faults at about 0.5% of the internal rows (roughly 60): an estimate, not a confirmed count.",
+    "refs_checked": 211224,
+    "faults_proved": 26293,
+    "basis": "README, fix run of 2026-12-09 (commit 560dff1)",
+    "note": "Proved = 8,756 internal + 16,405 external unresolved + 1,132 definition references; README: mostly extraction artefacts. A 200-row sample of the internal list read by the project puts genuine dangling references at about 2% (roughly 175 rows): an estimate, not a confirmed count.",
     "mostly_artefacts": true
    },
    "techniques": [
@@ -1878,7 +1878,7 @@
    ],
    "corpus": {
     "description": "National laws and regulations database text, SHA-256 fingerprinted",
-    "size": "pilot: 6 texts, 284 articles, 90 internal cross-references; later 6 + 26 judicial interpretations",
+    "size": "300 of 300 national laws (23,257 articles) checked for structure; 23,256 articles compiled to 48,546 rights, duties and penalty rules; deeper verification of 103 laws and regulations (4,842 articles)",
     "official_source": "yes"
    },
    "repo": {
@@ -1959,20 +1959,21 @@
     "iso3": "CHN"
    },
    "audit": {
-    "units": 4294,
-    "unit": "numbered articles (90 texts)",
-    "refs_checked": 1163,
-    "basis": "README of 2026-12-12 (repo moved to lean-cn-law organisation)",
-    "note": "1,163 valid internal references; 2,372 public theorems pass the axiom audit; 22 registered findings, 16 qualified and 6 awaiting review. Not split into proved and read."
+    "units": 23257,
+    "unit": "articles (300 national laws)",
+    "basis": "README of 2026-12-12 (commit ac9c009; repo now in the lean-cn-law organisation)",
+    "note": "Project's status table: 34 faults proved across the 300-law audit; 16 of 22 deep-audit findings reviewed and confirmed, 6 under review; 393 blind-screened candidates await legal-expert review (148 high priority); 799 false alarms and intentional gaps already filtered out. Figures are an auto-synced status table.",
+    "faults_proved": 34,
+    "confirmed": 16
    },
    "techniques": [
     {
      "id": "ref-resolve",
-     "evidence": "90 internal cross-references proved valid"
+     "evidence": "Kernel proves live internal cross-references across the corpus"
     },
     {
      "id": "numbering",
-     "evidence": "Kernel proves 284 articles numbered consecutively"
+     "evidence": "Kernel proves contiguous article numbering; structural check of all 300 national laws"
     },
     {
      "id": "source-fidelity",
@@ -6767,7 +6768,7 @@
    "sources": [],
    "corpus": {
     "description": "gesetze-im-internet.de, fetched 9 Dec 2026; citations found by a text parser because the German XML does not tag references",
-    "size": "6,153 instruments; 109,342 units; 688,035 citations; 96 check shards with 24,038 theorems; 185 .lean files",
+    "size": "6,153 instruments; 109,342 units; 688,155 citations found; 452,289 references checked by the kernel; 96 check shards with 24,033 theorems; 185 .lean files",
     "official_source": "yes (gesetze-im-internet.de)"
    },
    "repo": {
@@ -6808,12 +6809,12 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Lexifina-style structural layer. The kernel proves that parsed references point to a missing or repealed provision. The README separates what is proved about the parsed law from a hand-read sample showing that 64-87 percent of listed faults are real loose ends, and logs corrections to earlier numbers in CORRECTIONS.md."
+    "summary": "Lexifina-style structural layer. The kernel proves that parsed references point to a missing or repealed provision. The README separates what is proved about the parsed law from hand-read samples (in a fresh sample 63-68 percent of two fault lists are real loose ends) and logs corrections to earlier numbers in CORRECTIONS.md."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-12",
-   "todo": "Licence file is MIT although GitHub detection says NOASSERTION; no CI; counters to be filled by script.",
+   "todo": "Licence file is MIT although GitHub detection says NOASSERTION; no CI.",
    "geo": {
     "lat": 52.52,
     "lon": 13.405,
@@ -6823,10 +6824,10 @@
    "audit": {
     "units": 109342,
     "unit": "units (§§, Artikel, Anlagen, Anhänge, Eingangsformeln) in 6,153 instruments",
-    "refs_checked": 452305,
-    "faults_proved": 4828,
-    "basis": "README, data fetched 2026-12-09",
-    "note": "Proved faults are on the parsed law; independent sample judged 64-87% real. Hand-read verdicts cover samples only."
+    "refs_checked": 452289,
+    "faults_proved": 4431,
+    "basis": "README of 2026-12-12 (commit 0bdc8a4); data fetched 2026-12-09",
+    "note": "Proved on the parsed law: 495 missing section, 1,407 missing paragraph or item, 2,521 repealed target, 8 duplicate designations. A fresh independent sample judged 68% (13 of 19) and 63% (12 of 19) of the first two lists to be real loose ends (95% intervals 46-85% and 41-81%); the repealed list was not resampled. Hand-read verdicts cover samples only."
    },
    "techniques": [
     {
@@ -6924,7 +6925,7 @@
    "sources": [],
    "corpus": {
     "description": "824 statutes (475 federal + 349 state, all 32 state constitutions), 261,217 articles",
-    "size": "587 texts; 208,151 articles; 50,141 citations checked; 601 .lean files",
+    "size": "824 statutes (475 federal, 349 state); 261,217 articles; 67,591 kernel-verified citations; 847 Lean modules (824 generated, 23 hand-written)",
     "official_source": "yes (DOF / SCJN compilations)"
    },
    "repo": {
@@ -6981,7 +6982,7 @@
    "approach": {
     "route": "A+B",
     "bommarito_level": "L1 (corpus); L3 in about 8 small rule modules",
-    "summary": "Structure and citation layer for 587 texts, with a repeal-aware check at fraction level and a list of confirmed defects with official gazette dates. Hand-written modules (e.g. the 2027 workweek transition, payroll subsidy cliffs, CFF fines) prove universally quantified statements over exact arithmetic. A complete audit of the 136 articles of the Constitution types 499 rules and proves 8 Lean theorems (e.g. a vacuous pay exception, off-by-one citations, duplicate labels); since the evening of 9 Dec a 272-article audit of the Ley de Amparo adds 5 theorems (602 Lean modules per README). Update of 11 Dec (maintainers' issue #2 and README): MIT/CC0 licences, green CI with axiom audit on 130 theorems, about 20 formal modules (retirement matrix, condominium quorums, verified legislative patches, payroll optimality)."
+    "summary": "Structure and citation layer for 824 texts, with a repeal-aware check at fraction level and a list of confirmed defects with official gazette dates. Hand-written modules (e.g. the 2027 workweek transition, payroll subsidy cliffs, CFF fines) prove universally quantified statements over exact arithmetic. A complete audit of the 136 articles of the Constitution types 499 rules and proves 8 Lean theorems (e.g. a vacuous pay exception, off-by-one citations, duplicate labels); a 272-article audit of the Ley de Amparo adds 5 theorems and a 490-article audit of the criminal procedure code adds 7. README of 12 Dec: MIT/CC0 licences, green CI with axiom audit on 130 theorems, 20 formal modules (retirement matrix, condominium quorums, verified legislative patches, payroll optimality)."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
@@ -6997,13 +6998,13 @@
     "unit": "articles (824 statutes)",
     "refs_checked": 67591,
     "confirmed": 255,
-    "basis": "README of 2026-12-11 (maintainers' update, issue #2)",
+    "basis": "README of 2026-12-12 (commit 729275f)",
     "note": "67,591 kernel-verified citations (52,017 within a law, 15,574 across laws); 255 confirmed live citation defects in 114 families. The earlier proved/confirmed split (1,159 / 127) is no longer stated."
    },
    "techniques": [
     {
      "id": "ref-resolve",
-     "evidence": "Structure and citation index over 587 laws, kernel-checked"
+     "evidence": "Structure and citation index over 824 laws, 67,591 citations kernel-checked"
     },
     {
      "id": "in-force",
@@ -7022,7 +7023,7 @@
    "short": "Sweden",
    "who": "GustavFredrikson (GitHub)",
    "jurisdiction": "Sweden",
-   "legal_domain": "All SFS acts: structure, cross-references, statutory definitions, temporal lifespans; constitutional and legal-basis (bemyndigande) audits of ordinances; one rules-as-code pilot (Semesterlagen)",
+   "legal_domain": "All SFS acts: structure, cross-references, statutory definitions, temporal lifespans; constitutional and legal-basis (bemyndigande) audits of ordinances; two rules-as-code pilots (Inkomstskattelagen, Semesterlagen)",
    "posts": [
     {
      "url": "https://x.com/GustavFredr/status/2131037889052246389",
@@ -7057,7 +7058,7 @@
    ],
    "corpus": {
     "description": "Svensk författningssamling, text in force on 28 Oct 2026; Riksdagen open data for time limits",
-    "size": "11,437 acts (4,732 in force); 85,002 sound references and 919 proved faults; 2,296 definitions; 413 .lean files",
+    "size": "11,437 acts (4,732 in force); 85,040 sound references and 922 proved faults; 2,296 definitions; 413 .lean files",
     "official_source": "yes (SFS)"
    },
    "repo": {
@@ -7090,7 +7091,7 @@
    "approach": {
     "route": "A+B",
     "bommarito_level": "L1; L3 for one act (Semesterlagen, 13 theorems)",
-    "summary": "Lexifina-type structure and reference layer with a handwritten kernel. Faults are separated into proved, unproved candidates and hand-checked samples. A small rules pilot on the holiday act proves entitlement and rounding properties. No language model is used in the pipeline."
+    "summary": "Lexifina-type structure and reference layer with a handwritten kernel. Faults are separated into proved, unproved candidates and hand-checked samples. Two handwritten rules pilots: the income tax act (two negative kinks in the job tax credit, confirmed by the Ministry of Finance) and the holiday act (entitlement and rounding properties). No language model is used in the pipeline."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
@@ -7105,9 +7106,9 @@
     "units": 11437,
     "unit": "acts",
     "refs_checked": 85921,
-    "faults_proved": 919,
-    "basis": "README (pilot release 8 December 2026)",
-    "note": "References checked = 85,002 proved sound + 919 proved faults. Unproved candidates are kept separate and not counted; no language model used."
+    "faults_proved": 922,
+    "basis": "README of 2026-12-12 (commit 35a4cef; pilot release 8 December 2026)",
+    "note": "Lean proves 922 references to repealed or expired law in acts in force (303 in provisions that still read as live law), next to 85,040 references proved to point at law in force. These are reference anomalies, not proven legal contradictions. Unproved candidates are kept separate and not counted; no language model used. No lawyer has reviewed the results."
    },
    "techniques": [
     {
@@ -7220,7 +7221,7 @@
    "short": "Switzerland (federal)",
    "who": "swissspidy (GitHub)",
    "jurisdiction": "Switzerland (federal)",
-   "legal_domain": "2,128 active federal enactments in DE/FR/IT: references, trilingual structure parity, delegation (ingress) checks, scheduled-consolidation linter",
+   "legal_domain": "2,129 active federal enactments in DE/FR/IT: references, trilingual structure parity, delegation (ingress) checks, scheduled-consolidation linter",
    "posts": [],
    "sources": [
     {
@@ -7233,8 +7234,8 @@
     }
    ],
    "corpus": {
-    "description": "Fedlex Akoma Ntoso XML, snapshot 2026-12-08, plus upcoming consolidations",
-    "size": "2,128 of 2,137 active acts; 52,023 valid references; 658 model-proved faults; 172 .lean files",
+    "description": "Fedlex Akoma Ntoso XML, snapshot 2026-12-11, plus the 223 scheduled consolidations",
+    "size": "2,129 of 2,130 active acts; 6,387 live and 667 scheduled XML files; 52,035 resolved citations; 507 kernel-checked structural findings among 945 in all",
     "official_source": "yes (Fedlex)"
    },
    "repo": {
@@ -7271,7 +7272,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Lexifina-style reference and fault layer extended to three official languages, with certificates that Lean checks and a clear line between kernel-proved and merely extracted findings (structural parity of the three language versions is proved; 146 text and meaning divergences between them are extracted and reported, not proved). Precision is measured on held-out samples. Showcase findings include number differences between language versions."
+    "summary": "Lexifina-style reference and fault layer extended to three official languages, with certificates that Lean checks and a clear line between kernel-proved and merely extracted findings (structural parity of the three language versions is proved; 140 text comparisons between them are extracted and reported, not proved). Precision is measured on held-out samples. Showcase findings include number differences between language versions."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
@@ -7288,13 +7289,13 @@
     "refs_checked": 52035,
     "faults_proved": 507,
     "confirmed": 383,
-    "basis": "README, Fedlex snapshot 2026-12-11",
+    "basis": "README, Fedlex snapshot 2026-12-11 (commit 5804585)",
     "note": "52,035 resolved citations proved sound; 507 kernel-checked structural findings out of 945; 383 confirmed (56 substantive), reviewed by an AI assistant, not a lawyer; some kernel-checked findings were parser false positives."
    },
    "techniques": [
     {
      "id": "ref-resolve",
-     "evidence": "Ref.all_sound proves 52,023 cross-references point to existing articles"
+     "evidence": "Ref.all_sound proves 52,035 cross-references point to existing articles"
     },
     {
      "id": "in-force",
@@ -8489,7 +8490,7 @@
    ],
    "corpus": {
     "description": "mevzuat.gov.tr texts; 949 primary instruments and 9,451 secondary regulations",
-    "size": "35,025 articles, 37,986 checked citations; 38 .lean files, 7.5 MB; 176 theorem declarations per README",
+    "size": "35,025 articles, 38,147 checked citations; 1,523 public theorems audited for axioms; 949 primary instruments and 9,451 secondary regulations",
     "official_source": "yes (mevzuat.gov.tr)"
    },
    "repo": {
@@ -8519,14 +8520,14 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
     "build": "lake build in lean/ (117 jobs per README); REPRODUCE.md; golden vectors checked against a TypeScript implementation",
-    "builds": "GitHub Actions: Lean 4 & Differential CI = success (axiom audit of 252 theorems, 19 negative controls, Lean–TypeScript parity vectors)",
+    "builds": "GitHub Actions: Lean 4 & Differential CI = success (axiom audit of 1,523 theorems, 51 negative controls, 323 golden vectors incl. 315 Lean–TypeScript parity)",
     "verdict": "CI green; README separates kernel-proved, linter-found and manually confirmed faults",
     "ci": "green"
    },
    "approach": {
     "route": "A+B",
     "bommarito_level": "L3 (seven bounded calculators)",
-    "summary": "Level 1: citation graph over the corpus with stale-reference checks. Levels 1.5-2: seven executable engines (holidays, procedural deadlines, notice and leave, juvenile sentence reductions with time-of-offence selection, income tax brackets, intestate shares) with theorems and 115 golden vectors. Open-textured standards are declared out of scope. Update of 11 Dec (author's issue #4): green CI, 19 negative controls the kernel must reject, 323 parity vectors, and a bounded reasoning layer (39 theorems) with an explicit open-texture boundary."
+    "summary": "Level 1: citation graph over the corpus with stale-reference checks. Levels 1.5-2: ten executable engines (e.g. holidays, procedural deadlines, notice, leave and severance, juvenile sentence reductions with time-of-offence selection, income tax brackets, succession and abatement, sentence enforcement) with 155 theorems. Level 3: 19 reasoning modules (1,310 theorems) with an explicit open-texture boundary. Open-textured standards are declared out of scope."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
@@ -8545,7 +8546,7 @@
     "faults_proved": 8,
     "confirmed": 72,
     "faults_read": 4,
-    "basis": "README verified snapshot of 2026-12-11",
+    "basis": "README verified snapshot of 2026-12-12 (commit 4792edf)",
     "note": "8 kernel-proved faults; 72 confirmed by hand against the official text; 4 found by reading only. The 2,584 linter anomalies are not claimed as proved."
    },
    "techniques": [
@@ -8683,7 +8684,7 @@
    "sources": [],
    "corpus": {
     "description": "BOE texts via legalize-es, pinned to a commit with fingerprints",
-    "size": "425 cited paragraphs (389 formalised, 36 marked not formalised); 68 .lean files, 4.5 MB; 1,026 theorems per README",
+    "size": "Constitution: 425 cited paragraphs (389 formalised, 36 marked not formalised), 1,026 theorems; income tax law 35/2006: 641 paragraphs (290 formalised, 351 not), 1,456 theorems; further tax and finance block; 272 modules in all",
     "official_source": "yes (BOE via legalize-es)"
    },
    "repo": {
@@ -8710,17 +8711,17 @@
     "mathlib": "no",
     "build": "lake build; scripts/comprobar.sh (rejects sorry, axiom and native_decide, checks coverage and source fingerprints)",
     "builds": "CI: success",
-    "verdict": "reproducible; 159 commits; no Mathlib",
+    "verdict": "reproducible; 191 commits; no Mathlib; 2 orphan modules outside lake build (README)",
     "ci": "green"
    },
    "approach": {
     "route": "B+C",
     "bommarito_level": "L3",
-    "summary": "Each rule is a decidable definition with theorems and cases; votes, organs, procedures and succession are modelled, with real examples from parliamentary records. 26 interpretive criteria are parametrised where the text is silent, with 425 interpretation notes, gaps and frictions listed in an audit file. Seven drafting errors in internal references are certified with theorems."
+    "summary": "Each rule is a decidable definition with theorems and cases; votes, organs, procedures and succession are modelled, with real examples from parliamentary records. 26 interpretive criteria are parametrised where the text is silent, with 425 interpretation notes, gaps and frictions listed in an audit file. Eight drafting errors in internal references are certified with theorems. The repository now also covers the income tax law and a wider tax and finance block (272 modules in all)."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "todo": "The README cites a contrast with an external AI tool for legal checks; read revision/ before relying on the interpretation notes.",
    "geo": {
     "lat": 40.42,
@@ -8732,14 +8733,14 @@
     "units": 425,
     "unit": "cited paragraphs (apartados); 389 formalised",
     "refs_checked": 3437,
-    "faults_proved": 7,
-    "basis": "README",
-    "note": "3,437 internal references checked across 18 norms; 7 drafting errors certified by theorem; 7 gaps and 8 frictions are interpretive, not faults."
+    "faults_proved": 8,
+    "basis": "README of 2026-12-12 (commit 0098f40)",
+    "note": "3,437 internal references checked across 18 norms; 8 drafting errors certified by theorem; 7 gaps and 8 frictions in the Constitution notes are interpretive, not faults."
    },
    "techniques": [
     {
      "id": "ref-resolve",
-     "evidence": "Seven internal-reference errors certified by theorems"
+     "evidence": "Eight internal-reference errors certified by theorems"
     },
     {
      "id": "procedure",
@@ -10252,7 +10253,7 @@
    ],
    "corpus": {
     "description": "English reprints (PDF) from the Attorney General's Chambers, parsed with pdftotext",
-    "size": "Federal Constitution + 6 Acts; 3,016 cross-references",
+    "size": "Federal Constitution + 6 Acts; 3,156 extracted reference rows",
     "official_source": "yes (official reprints)"
    },
    "repo": {
@@ -10289,7 +10290,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "geo": {
     "lat": 3.14,
     "lon": 101.69,
@@ -10298,10 +10299,10 @@
    },
    "audit": {
     "refs_checked": 3016,
-    "faults_proved": 26,
+    "faults_proved": 25,
     "confirmed": 9,
-    "basis": "README, Dec 2026",
-    "note": "26 records flagged; review classed 9 as apparent drafting faults, 16 as historical references, 1 as an editorial note."
+    "basis": "README and docs/VERIFICATION.md of 2026-12-12 (commit 0109f8b)",
+    "note": "26 records flagged; review classed 9 as apparent drafting faults (8 distinct printed citations), 16 as historical references, 1 as an editorial note. Lean verifies table lookups for 25 of the findings; the editorial note rests on PDF evidence. Review was AI-assisted; no lawyer has reviewed it."
    },
    "techniques": [
     {
@@ -10468,7 +10469,7 @@
    "title": "H-KM3 Calculus: Hohfeldian legal relations as a type system",
    "who": "titusng0110 (GitHub)",
    "jurisdiction": "General",
-   "legal_domain": "Hohfeldian jural relations (rights, duties, powers, immunities) with three-valued logic",
+   "legal_domain": "Hohfeldian jural relations (rights, duties, powers, immunities) with a four-valued status (TDNU)",
    "posts": [],
    "sources": [
     {
@@ -10512,7 +10513,7 @@
    "approach": {
     "route": "D",
     "bommarito_level": "n/a (logic)",
-    "summary": "Constructive, axiom-free type system for Hohfeldian relations with three-valued query results and explicit normative abstention at a snapshot. A companion repo (law-from-game-theory) gives a representation theorem."
+    "summary": "Evaluates one legal snapshot: rules establish Hohfeldian relations, and each relation query returns one of four statuses (active, defeated, dormant, undefined). Haskell frontend with a Lean 4 translation and proofs of the evaluator. A companion repo (law-from-game-theory) gives a representation theorem."
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
@@ -10526,7 +10527,7 @@
     },
     {
      "id": "three-valued",
-     "evidence": "three-valued results; explicit abstention"
+     "evidence": "four statuses: active, defeated, dormant, undefined"
     }
    ]
   },
@@ -10653,7 +10654,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "geo": {
     "lat": -15.79,
     "lon": -47.88,
@@ -10662,9 +10663,10 @@
    },
    "short": "Brazil Constitution",
    "audit": {
-    "faults_read": 122,
-    "basis": "README description, 9 Dec 2026",
-    "note": "122 faults in the law itself (2 conflicting figures, 2 vacuous conditions, 3 gaps, 115 others) plus 55 compilation slips; cross-check of the Civil Code and criminal laws: 24 faults, 10 conflicting rules, 8 provisions held unconstitutional. The README does not say how many Lean proves."
+    "faults_read": 53,
+    "basis": "README of 2026-12-12 (commit 9fd3076; compilation of 9 Dec 2026)",
+    "note": "177 faults: 122 in the Constitution itself (45 citations that lead nowhere, 64 wording slips, 7 logical faults, 6 outdated provisions) and 55 in the official compilation only. By evidence over all 177: 97 proved, 27 mechanical, 53 by reading. Cross-check of the Civil Code and criminal laws against the Constitution: 24 faults, including 10 conflicting rules and 8 provisions held unconstitutional or not received.",
+    "faults_proved": 97
    },
    "techniques": [
     {
@@ -11151,7 +11153,7 @@
    "approach": {
     "route": "B",
     "bommarito_level": "L3",
-    "summary": "Whole-corpus reference analysis in Soufflé Datalog (45,013 dangling references reported, outside Lean); a small Lean layer (14 theorems, rational arithmetic and default logic) on labour-code entitlements, compared three ways with Prolog and the official Publicodes model on 15,000 test vectors."
+    "summary": "Whole-corpus reference analysis in Soufflé Datalog (45,013 dangling references), reproduced bit for bit by a Lean library of 77 shards (45,013 dangling, 4,287 abrogated targets, 1,185 external missing, 132 definition leaks); a Lean layer (14 theorems, rational arithmetic and default logic) on labour-code entitlements, compared three ways with Prolog and the official Publicodes model on 15,000 test vectors."
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
@@ -11652,7 +11654,7 @@
     "mathlib": "no",
     "build": "lake build; tools/audit.sh checks for sorry, native_decide and non-standard axioms",
     "builds": "GitHub Actions build: success (observed via API, not built locally)",
-    "verdict": "README states 405 theorems, 0 sorry, standard axioms only; mutation test: 2,955 of 2,974 deliberately broken edits rejected, the 19 accepted all in deleted articles; a JavaScript twin is checked against Lean",
+    "verdict": "README states 415 theorems, 0 sorry, standard axioms only; mutation test: 2,955 of 2,974 deliberately broken edits rejected, the 19 accepted all in deleted articles; a JavaScript twin is checked against Lean",
     "ci": "green"
    },
    "approach": {
@@ -11675,9 +11677,9 @@
    "audit": {
     "units": 507,
     "unit": "provisions",
-    "faults_proved": 1198,
-    "basis": "README and data/faults.json (10 Dec 2026)",
-    "note": "The README reports 2,321 places where Indian law is out of date or broken (2,328 in its chart). Its fault list grades 142 faults by how each is known: 35 'proved' (a Lean theorem states the fault) cover 1,198 places, of which 1,166 are sections of central Acts that still cite the repealed IPC, CrPC 1973 and Evidence Act (kernel-checked lists of quotations; the project notes that s. 8 of the General Clauses Act, 1897 carries such references over to the new codes); 53 'mechanical' faults cover 709 places, and 36 are read, 14 official and 4 proved only of a model. 16 of the 23 articles where the official 2026 edition differs from the replayed text are among the proved faults (Findings.lean).",
+    "faults_proved": 35,
+    "basis": "README (commit 9759355, 10 Dec 2026) and data/faults.json (142 faults)",
+    "note": "The README reports 2,321 places where Indian law is out of date or broken (2,328 in its chart). Its fault list grades 142 faults by how each is known: 35 proved (a Lean theorem states the fault, incl. kernel-checked lists of sections of central Acts that still cite the repealed IPC, CrPC 1973 and Evidence Act; the project notes that s. 8 of the General Clauses Act, 1897 carries such references over to the new codes), 53 mechanical, 36 read, 14 official and 4 proved only of a model. 16 of the 23 articles where the official 2026 edition differs from the replayed text are proved in Findings.lean.",
     "faults_read": 36
    },
    "techniques": [
@@ -12481,7 +12483,7 @@
    "sources": [],
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "id": "poland-konstytucja",
    "title": "lean-pl-konstytucja: the Polish Constitution of 1997 in Lean 4",
    "short": "Poland: Constitution",
@@ -12529,9 +12531,10 @@
     "units": 243,
     "unit": "articles",
     "refs_checked": 122,
-    "faults_proved": 0,
-    "basis": "README (10 Dec 2026)",
-    "note": "No reference or numbering faults: all 122 references resolve and numbering has no gaps or repeats. Other faults are listed as read, not proved."
+    "faults_proved": 8,
+    "basis": "README (commit 8025f5e, 10 Dec 2026; checked 2026-12-12)",
+    "note": "No reference or numbering faults: all 122 references resolve and numbering has no gaps or repeats. Eight transitional deadlines that have long expired are proved (Lean checks the quoted words and that the period has passed); the README notes that such provisions are normal drafting practice and counts them following lean-us-law. Six further faults (two institutions that no longer exist, four gaps) are read, not proved.",
+    "faults_read": 6
    },
    "geo": {
     "lat": 52.23,
@@ -12602,7 +12605,7 @@
    "legal_domain": "Constitution, Civil, Penal, Labour, Civil and Criminal Procedure codes, three tax codes",
    "corpus": {
     "description": "Consolidated text from the Diário da República Eletrónico (no legal value, per README)",
-    "size": "9 instruments, 28,467 provisions, 12,812 references extracted (9,415 resolved)",
+    "size": "9 instruments, 28,467 provisions, 12,812 references extracted (9,406 resolved)",
     "official_source": "yes (DRE consolidated text)"
    },
    "repo": {
@@ -12905,7 +12908,7 @@
    "sources": [],
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "id": "hungary-szilagyi",
    "title": "lean-hungarian-law: structure of the Hungarian statute book (Szilágyi)",
    "short": "Hungary (Szilágyi)",
@@ -12914,7 +12917,7 @@
    "legal_domain": "All Acts and the Fundamental Law",
    "corpus": {
     "description": "Lexifina hungary-law snapshot (b98b5f0) of the National Legislation Database; text itself not copied because of its terms of use",
-    "size": "2,048 Acts, 433,450 provisions, 247,186 references kept",
+    "size": "2,048 Acts, 433,397 provisions, 247,186 references kept",
     "official_source": "indirect (NJT via a Lexifina snapshot)"
    },
    "repo": {
@@ -13065,10 +13068,10 @@
    "short": "EU law (Zauner)",
    "who": "pzauner (GitHub)",
    "jurisdiction": "European Union",
-   "legal_domain": "35 EU acts incl. eIDAS, DMA, NIS-2, AI Act, passenger rights, package travel",
+   "legal_domain": "66 EU acts incl. eIDAS, DMA, NIS-2, AI Act, passenger rights, package travel",
    "corpus": {
     "description": "German texts from the Publications Office; every quote checked verbatim",
-    "size": "35 acts; 116 Lean files",
+    "size": "66 acts; 116 Lean files",
     "official_source": "yes (EU Publications Office, German version)"
    },
    "repo": {
@@ -13107,7 +13110,7 @@
     "units": 66,
     "unit": "acts",
     "faults_proved": 346,
-    "basis": "README of 2026-12-11",
+    "basis": "README of 2026-12-11 (commit 765994f)",
     "note": "491 findings, including loopholes and interpretive points: 346 proved in Lean and 145 backed by the source text."
    },
    "geo": null,
@@ -13201,7 +13204,7 @@
    "sources": [],
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "id": "switzerland-johnb",
    "title": "lean-swiss-law (johnb8005): Swiss federal law in German, French and Italian",
    "short": "Switzerland (trilingual)",
@@ -13210,7 +13213,7 @@
    "legal_domain": "Classified Compilation (SR/RS) in force, incl. treaties published in it",
    "corpus": {
     "description": "Fedlex, every instrument in force in DE/FR/IT",
-    "size": "174,008 article citations and 444,284 links checked; 165 Lean files, 51 MB",
+    "size": "5,065 instruments, 406,457 articles in three languages; 174,008 article citations and 444,284 links checked; 165 Lean files, 51 MB",
     "official_source": "yes (Fedlex)"
    },
    "repo": {
@@ -13246,12 +13249,12 @@
     "summary": "Structure and citations per language; kernel proves dead links (39) and citations of missing articles (3,792). Most of the latter sit in international instruments published with protocols, so the README warns against reading the total as errors; 294 domestic in-range cases are the list worth reading. Separate from the swissspidy entry."
    },
    "audit": {
-    "units": 444284,
-    "unit": "links",
-    "refs_checked": 174008,
+    "units": 406457,
+    "unit": "articles (5,065 instruments, counted in all three language versions)",
+    "refs_checked": 618292,
     "faults_proved": 3831,
-    "basis": "README results table (10 Dec 2026)",
-    "note": "39 dead links plus 3,792 citations of a missing article, in three languages; 2,983 of the latter are in international law and mostly not errors. One case checked by hand (a lower-case l for 1)."
+    "basis": "README results table (commit 7e4ed5b, 2026-12-10)",
+    "note": "39 dead links plus 3,792 citations of a missing article, in three languages, among 618,292 references checked (174,008 article citations and 444,284 links); 2,983 of the citations are in international law and mostly not errors; 294 domestic in-range cases are the list worth reading. README: precision of the citation finder not measured on a judged sample. One case checked by hand (a lower-case l for 1)."
    },
    "geo": {
     "lat": 46.95,
@@ -13454,7 +13457,7 @@
    "sources": [],
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "id": "argentina-lucasputer",
    "title": "Derecho argentino en Lean (lucasputer): references across InfoLEG versions",
    "short": "Argentina (InfoLEG)",
@@ -13501,8 +13504,8 @@
    "audit": {
     "units": 3928,
     "unit": "articles",
-    "basis": "README (10 Dec 2026)",
-    "note": "Nine findings in six laws; the README does not say which are proved in Lean."
+    "basis": "README of 2026-12-12 (commit 9e87a5d; audit copy 10 Dec 2026)",
+    "note": "Nine findings in six laws: two references without a literal match, five to repealed articles and two to historical decrees absent from the index. The README tabulates 980 internal references and 108 external citations in the six laws; it says Lean's theorems give the exact lists of discrepancies of the model, but does not state that the nine findings are themselves proved."
    },
    "geo": {
     "lat": -34.6,
@@ -13625,7 +13628,7 @@
    ],
    "corpus": {
     "description": "e-Laws API, every current statute and regulation",
-    "size": "2,376 texts, 33,939 citations (5,419 citing pairs); 5,812 Lean files, 31 MB",
+    "size": "3,084 current texts (857 statutes, 2,227 regulations); 70,166 sections parsed; 198,760 citations emitted to Lean; the published citation graph holds 2,376 texts and 33,939 citations; 5,812 Lean files, 31 MB",
     "official_source": "yes (Ontario e-Laws)"
    },
    "repo": {
@@ -13661,17 +13664,17 @@
     "summary": "A script flags suspect citations, two independent AI readings triage them, and a third AI check against the raw e-Laws text keeps the survivors; Lean re-checks each lookup. A critique file lists which criticisms of the projects it copies also apply to it. Separate from the richardsondx Ontario entry."
    },
    "audit": {
-    "units": 2376,
-    "unit": "texts",
+    "units": 3084,
+    "unit": "texts (857 statutes, 2,227 regulations)",
     "refs_checked": 33939,
     "confirmed": 386,
     "faults_read": 386,
-    "basis": "README, version 2 (9 Dec 2026)",
+    "basis": "README, version 2, Numbers table (commit 3d1ff31, 2026-12-09)",
     "note": "1,390 citations flagged by script; 412 passed two AI readers; 386 held after a third AI check against the raw text (5 refuted, 21 undecided). Lean re-checks lookups; no person has reviewed the findings."
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "geo": {
     "lat": 43.65,
     "lon": -79.38,
@@ -14261,7 +14264,7 @@
    ],
    "corpus": {
     "description": "85 norms from the Ministry of Justice database with SHA-256 pins, plus a live monitor of bills",
-    "size": "85 norms, 10,980 articles; 28 Lean files; 453 theorems (README)",
+    "size": "85 norms, 11,029 articles; 401 theorems (README)",
     "official_source": "MINJUSDH SPIJ; Congreso SPLey"
    },
    "repo": {
@@ -15103,7 +15106,7 @@
    "corpus": {
     "description": "Open Law Book of Hebrew Wikisource, 1 Dec 2026 snapshot",
     "size": "6,204 laws and regulations",
-    "official_source": "yes"
+    "official_source": "no (Hebrew Wikisource; the README says the official text is the one published in Reshumot)"
    },
    "repo": {
     "url": "https://github.com/kaminskypavel/lean-israeli-law",
@@ -15165,9 +15168,8 @@
     "unit": "laws and regulations",
     "refs_checked": 264846,
     "faults_proved": 1346,
-    "confirmed": 4,
     "basis": "README of 2026-12-11",
-    "note": "1,346 references point to something the book does not hold; the source is Wikisource, and a person checked only four faults."
+    "note": "1,346 references point to something the book does not hold (450 internal, 617 to other laws, 279 to sections of other laws); 4,252 borrowed definitions not found in the cited law are counted separately. The source is Wikisource, not the official Reshumot text. A person compared only four faults with other published copies: one is an error in the law, two are Wikisource typos, one is open."
    }
   },
   {
@@ -16479,8 +16481,8 @@
    "audit": {
     "faults_read": 24,
     "unit": "findings (523 theorems)",
-    "basis": "README of 2026-12-11",
-    "note": "24 findings of three kinds (drafting mistakes, gaps, easily missed powers); the README does not split them into proved and read."
+    "basis": "README of 2026-12-12 (commit 9a4f639; repository commit 11 Dec 2026)",
+    "note": "24 findings (drafting mistakes, gaps, easily missed powers), each labelled by how sure the authors are: 11 'in the text', 8 'follows from our model' (Lean proves it of the rules as written down), 5 'our interpretation'. Lean cannot check that the model reads the text correctly."
    },
    "short": "Pakistan (Constitution)"
   },
@@ -16575,7 +16577,7 @@
    "corpus": {
     "description": "78 dated versions of the Penal Code 1932–2022, 379 articles; amendments replayed",
     "size": "74 Lean files (1.3 MB)",
-    "official_source": "yes (official gazette texts, with 39 recorded corrections)"
+    "official_source": "no (Lawphil and Wikisource; the README says the repository is not an official edition)"
    },
    "repo": {
     "url": "https://github.com/lxsmnsyc/ph-law-lean",
@@ -17388,7 +17390,7 @@
     },
     {
      "id": "proved-vs-read",
-     "evidence": "868 confirmed by second reading, 600 proved"
+     "evidence": "868 confirmed by second reading, each proved in Lean from the text; 600 of them structural"
     }
    ],
    "audit": {
@@ -17446,7 +17448,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Reference checks proved by decide +kernel on archived texts; 75 suspicious references in 41 articles reviewed; a Labour Code question set where conditions can be changed. README says a full translation into logic is not attempted."
+    "summary": "Reference checks proved by decide +kernel on archived texts; 75 suspicious references in 41 articles flagged for review; a Labour Code question set where conditions can be changed. README says a full translation into logic is not attempted."
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
@@ -17557,7 +17559,7 @@
     }
    ],
    "corpus": {
-    "description": "341 statutes, 61,347 indexed article IDs (Colombia 5 codes, Uruguay 3, Argentina 6, Chile 7, Mexico 319 federal statutes)",
+    "description": "341 statutes, 61,347 indexed article IDs (Colombia 5 codes, Uruguay 4, Argentina 6, Chile 7, Mexico 319 federal statutes)",
     "size": "353 Lean files (3.0 MB)",
     "official_source": "yes (Secretaría del Senado, IMPO, InfoLEG, BCN LeyChile, Cámara de Diputados)"
    },

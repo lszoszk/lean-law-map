@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 6 (12 December 2026). 170 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 6b (12 December 2026). 181 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -74,6 +74,11 @@ Pakistan (962 statutes plus a constitutional state-machine layer with interpreti
 - **read first, Lean second** is now said openly: Poland (Kardaś) uses a multi-model agent pipeline to read every statute and puts only selected findings into Lean; Ireland tags each finding as found by Lean, by script, or already known from courts;
 - **constitutions as timelines**: Taiwan models which constitutional articles apply, are modified or suspended on a given date, including a court ruling that voided an amendment; Pakistan's Constitution checks 168 quotations letter for letter against the official edition.
 Austria's technical paper is now available in English. Critique on X stays on semantic fidelity: who checks that an autoformalised statement says what the provision says.
+
+**Spotted queue triage (run 6b, 12 Dec).** Clearing the remaining 24 repositories in the GitHub spotted queue added 11 projects (bringing Paraguay and Northern Cyprus onto the map, and archiving darwin/lean-czech-law under Czech taxes). Notable technical steps:
+- **kernel-proved "not found" without strings**: France (loi_francaise_lean, 119,861 LEGI texts, 754,170 refs, CI green) encodes every identifier and article number as `Nat` and has the kernel search well-formed sorted indexes (`Texte.wf`) directly with zero axioms, plus a 6,355-row SQL spot-check;
+- **silent renumbering & retraction logs**: China (mammut001/lean-law-cn, 1,713 national texts, CI green) replays 13 Criminal Law editions (1997–2024) to catch 248 still-resolving references that now point verbatim at a different article and an unmerged 2024 amendment; Korea (KrLaw, 54★) pairs 164 kernel proofs with double-blind reading, third-reader adjudication and a public `retracted.json`; Korea (kr-law-atlas) runs two independent LLM families per article to catch misreadings;
+- **explicit conflict & format alignment**: Paraguay (lean-py-law) proves an intestate-succession clash between the Civil Code and Law 1/92 and resolves it via a `Reading` parameter plus `unspecified` on gaps; India (prajwalsouza) aligns Akoma Ntoso, LegalRuleML and Lean 4 side by side; lean-corpus-template packages lean-canadian-law into an MIT reusable template (CI green).
 
 ## Where they converge, where they diverge
 

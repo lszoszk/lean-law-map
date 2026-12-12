@@ -1,0 +1,108 @@
+{
+ "repo": "prajwalsouza/indian-laws-in-lean",
+ "url": "https://github.com/prajwalsouza/indian-laws-in-lean",
+ "checked_at": "2026-12-12T00:26+00:00",
+ "description": "Work in progress: source-linked Lean models for selected Indian law provisions.",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-10T10:40:56Z",
+ "pushed_at": "2026-12-11T08:15:00Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 447,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T08:14:58Z",
+  "message": "Publish checked Constitution slices in three formats"
+ },
+ "commit_count": 8,
+ "root_files": [
+  ".gitignore",
+  "README.md",
+  "SOURCES.md",
+  "docs",
+  "examples",
+  "explorer",
+  "lean-toolchain",
+  "models",
+  "scripts",
+  "sources.json",
+  "support"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.19.0",
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Indian Laws in Lean [**Open the Evidence Explorer**](https://prajwalsouza.github.io/indian-laws-in-lean/) · [Browse Constitution in three formats](https://prajwalsouza.github.io/indian-laws-in-lean/#/formats) · [See what we checked](https://prajwalsouza.github.io/indian-laws-in-lean/#/progress) **",
+ "tree_truncated": false,
+ "n_files": 227,
+ "n_lean_files": 54,
+ "lean_bytes": 568358,
+ "ext_counts": {
+  ".xml": 94,
+  ".lean": 54,
+  ".md": 50,
+  ".json": 8,
+  ".py": 6,
+  ".css": 5,
+  "(none)": 3,
+  ".js": 3,
+  ".html": 2,
+  ".sh": 1,
+  ".cjs": 1
+ },
+ "sample_lean_paths": [
+  "examples/checked-formats/article-10/CitizenshipContinuation.lean",
+  "examples/checked-formats/article-100/Model.lean",
+  "examples/checked-formats/article-11/CitizenshipContinuation.lean",
+  "examples/checked-formats/article-12/StateAndEquality.lean",
+  "examples/checked-formats/article-14/StateAndEquality.lean",
+  "examples/checked-formats/article-5/CitizenshipAtCommencement.lean",
+  "examples/checked-formats/article-59/Model.lean",
+  "examples/checked-formats/article-7/Model.lean",
+  "examples/checked-formats/article-9/CitizenshipMigration.lean",
+  "examples/checked-formats/article17/UntouchabilityTitles.lean",
+  "examples/checked-formats/article18/UntouchabilityTitles.lean",
+  "examples/checked-formats/article19-assembly/SpeechMovementProfession.lean",
+  "examples/checked-formats/article19-association/SpeechMovementProfession.lean",
+  "examples/checked-formats/article19-former-f/SpeechMovementProfession.lean",
+  "examples/checked-formats/article19-movement/SpeechMovementProfession.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T08:15:01Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T21:43:01Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T13:53:14Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T11:37:40Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T11:03:57Z"
+  }
+ ]
+}

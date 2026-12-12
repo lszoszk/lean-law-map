@@ -1,0 +1,113 @@
+{
+ "repo": "mammut001/lean-law-cn",
+ "url": "https://github.com/mammut001/lean-law-cn",
+ "checked_at": "2026-12-12T00:27+00:00",
+ "description": null,
+ "homepage": "https://lean-law-cn.vercel.app",
+ "licence": null,
+ "created_at": "2026-12-10T08:30:52Z",
+ "pushed_at": "2026-12-10T21:16:00Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 26027,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T21:15:55Z",
+  "message": "README：定理总数"
+ },
+ "commit_count": 27,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Audit.lean",
+  "LeanLawCn.lean",
+  "LeanLawCn",
+  "README.md",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "sources",
+  "third_party",
+  "tools",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean_law_cn\"\nversion = \"0.1.0\"\ndefaultTargets = [\"LeanLawCn\", \"Audit\"]\n\n[[lean_lib]]\nname = \"LeanLawCn\"\n\n# 打印主要定理用到的公理\n[[lean_lib]]\nname = \"Audit\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-law-cn：用 Lean 4 检查中国法律 [![Lean](https://github.com/mammut001/lean-law-cn/actions/workflows/lean.yml/badge.svg)](https://github.com/mammut001/lean-law-cn/actions/workflows/lean.yml) 把中国法律写成 Lean 4 代码，让证明检查器检查法律文本\"对自己说的话\"是否成立： 被引用的条、款、项是否存在，引用文字是否真出自原文，条号是否连续，以及一些可以计算的条文是否具有我们期望的性质。 全部文本都来自[国家法",
+ "tree_truncated": false,
+ "n_files": 4296,
+ "n_lean_files": 2405,
+ "lean_bytes": 46655570,
+ "ext_counts": {
+  ".lean": 2405,
+  ".json": 1798,
+  ".tsx": 45,
+  ".py": 18,
+  ".csv": 12,
+  "(none)": 4,
+  ".ts": 4,
+  ".md": 3,
+  ".docx": 2,
+  ".yml": 1,
+  ".toml": 1,
+  ".mjs": 1
+ },
+ "sample_lean_paths": [
+  "Audit.lean",
+  "LeanLawCn.lean",
+  "LeanLawCn/CivilCode/Refs.lean",
+  "LeanLawCn/CivilCode/Skeleton.lean",
+  "LeanLawCn/CivilCode/Text/Book1General.lean",
+  "LeanLawCn/CivilCode/Text/Book2Property.lean",
+  "LeanLawCn/CivilCode/Text/Book3Contract.lean",
+  "LeanLawCn/CivilCode/Text/Book4Personality.lean",
+  "LeanLawCn/CivilCode/Text/Book5Family.lean",
+  "LeanLawCn/CivilCode/Text/Book6Succession.lean",
+  "LeanLawCn/CivilCode/Text/Book7Tort.lean",
+  "LeanLawCn/CivilCode/Text/Supplementary.lean",
+  "LeanLawCn/Computable/IncomeTax.lean",
+  "LeanLawCn/Computable/IncomeTaxText.lean",
+  "LeanLawCn/Computable/Severance.lean"
+ ],
+ "workflows": [
+  "Lean"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T21:16:02Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T18:37:44Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T17:44:47Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T11:35:57Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T11:10:28Z"
+  }
+ ]
+}

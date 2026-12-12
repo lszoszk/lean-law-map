@@ -1,0 +1,88 @@
+{
+ "repo": "EytanRozenblum/loi_francaise_lean",
+ "url": "https://github.com/EytanRozenblum/loi_francaise_lean",
+ "checked_at": "2026-12-12T00:26+00:00",
+ "description": "French Law in Lean",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-10T15:24:33Z",
+ "pushed_at": "2026-12-10T22:50:44Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 78559,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T22:39:42Z",
+  "message": "French law in force on 2026-12-10 as Lean 4 data, with kernel-checked references"
+ },
+ "commit_count": 1,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CONTRIBUTING.md",
+  "CORRECTIONS.md",
+  "FrLaw.lean",
+  "FrLaw",
+  "LICENSE",
+  "README.md",
+  "REPRODUCE.md",
+  "ROADMAP.md",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"loi_francaise_lean\"\nversion = \"0.1.0\"\ndefaultTargets = [\"FrLaw\"]\n\n[[lean_lib]]\nname = \"FrLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<!-- Generated from tools/README.template.md by tools/render_readme.py. Edit the template. --> # loi_francaise_lean French law in Lean 4. Every text in force on 2026-12-10 in LEGI, the French government's database of consolidated law, from the Constitution and the 76 codes to décrets and arrêtés, tu",
+ "tree_truncated": false,
+ "n_files": 544,
+ "n_lean_files": 509,
+ "lean_bytes": 409147502,
+ "ext_counts": {
+  ".lean": 509,
+  ".py": 10,
+  ".md": 9,
+  ".json": 5,
+  ".yml": 3,
+  "(none)": 3,
+  ".gz": 3,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "FrLaw.lean",
+  "FrLaw/Basic.lean",
+  "FrLaw/C/C00000.lean",
+  "FrLaw/C/C00001.lean",
+  "FrLaw/C/C00002.lean",
+  "FrLaw/C/C00003.lean",
+  "FrLaw/C/C00004.lean",
+  "FrLaw/C/C00005.lean",
+  "FrLaw/C/C00006.lean",
+  "FrLaw/C/C00007.lean",
+  "FrLaw/C/C00008.lean",
+  "FrLaw/C/C00009.lean",
+  "FrLaw/C/C00010.lean",
+  "FrLaw/C/C00011.lean",
+  "FrLaw/C/C00012.lean"
+ ],
+ "workflows": [
+  "Full build",
+  "Lean"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T22:50:50Z"
+  }
+ ]
+}

@@ -19,3 +19,11 @@ tomaszkania/no-universal-banach-algebra
 vangogh7777/c202-lean
 zxc676767/fixed-denominator-dedekind-sums
 aaronher1030-glitch/lean-ph-law-empty-placeholder
+# Covered in log.json under another entry's sources or archived alias
+apapez/swiss-law-lean
+darwin/lean-czech-law
+lexifina/lean-brazil-law
+OdeenChang/ca-law-lean
+OdeenChang/cn-law-lean
+OdeenChang/de-law-lean
+OdeenChang/jp-law-lean

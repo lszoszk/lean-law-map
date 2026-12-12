@@ -1,0 +1,107 @@
+{
+ "repo": "kayarabettu-gif/Lean-Madison-Law",
+ "url": "https://github.com/kayarabettu-gif/Lean-Madison-Law",
+ "checked_at": "2026-12-12T00:27+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-10T00:43:33Z",
+ "pushed_at": "2026-12-10T00:56:19Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 1075,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T00:46:16Z",
+  "message": "Add files via upload"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "LICENSE",
+  "MadisonLaw.lean",
+  "MadisonLaw",
+  "NOTICE.md",
+  "README.md",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "madison-lean-report.pdf",
+  "requirements.txt",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.33.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-madison-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"MadisonLaw\"]\n\n[[lean_lib]]\nname = \"MadisonLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Madison law in Lean 4 To remove an alder, Madison's Common Council rules say, in consecutive paragraphs, that the motion needs **the affirmative vote of all members** and that removal needs **three quarters** of the members. On a council of **20**, every tally from **15** to **19** in favour passe",
+ "tree_truncated": false,
+ "n_files": 96,
+ "n_lean_files": 41,
+ "lean_bytes": 410440,
+ "ext_counts": {
+  ".lean": 41,
+  ".csv": 22,
+  ".py": 17,
+  ".json": 5,
+  "(none)": 4,
+  ".md": 3,
+  ".yml": 1,
+  ".toml": 1,
+  ".pdf": 1,
+  ".txt": 1
+ },
+ "sample_lean_paths": [
+  "MadisonLaw.lean",
+  "MadisonLaw/Catalogue.lean",
+  "MadisonLaw/Catalogue/Basic.lean",
+  "MadisonLaw/Catalogue/Enactments.lean",
+  "MadisonLaw/Catalogue/Shard00.lean",
+  "MadisonLaw/Catalogue/Shard01.lean",
+  "MadisonLaw/Catalogue/Shard02.lean",
+  "MadisonLaw/Catalogue/Shard03.lean",
+  "MadisonLaw/Drafting.lean",
+  "MadisonLaw/Drafting/Basic.lean",
+  "MadisonLaw/Drafting/Pairs0.lean",
+  "MadisonLaw/Drafting/Pairs1.lean",
+  "MadisonLaw/Drafting/Pairs2.lean",
+  "MadisonLaw/Drafting/Pairs3.lean",
+  "MadisonLaw/Drafting/Ranges.lean"
+ ],
+ "workflows": [
+  "Verify"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-10T00:56:21Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-10T00:53:46Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-10T00:46:19Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-12-10T00:45:31Z"
+  }
+ ]
+}

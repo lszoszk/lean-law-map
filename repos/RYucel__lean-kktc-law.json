@@ -1,0 +1,124 @@
+{
+ "repo": "RYucel/lean-kktc-law",
+ "url": "https://github.com/RYucel/lean-kktc-law",
+ "checked_at": "2026-12-12T00:27+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-10T04:53:26Z",
+ "pushed_at": "2026-12-11T16:41:22Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 3490,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T16:41:20Z",
+  "message": "README: L4 API ve MCP adresi"
+ },
+ "commit_count": 72,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CORRECTIONS.md",
+  "Gen",
+  "KKTCLaw.lean",
+  "KKTCLaw",
+  "LICENSE",
+  "README.md",
+  "REPRODUCE.md",
+  "deploy",
+  "docs",
+  "fixes",
+  "l4",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tests",
+  "tools",
+  "verifications"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-kktc-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"KKTCLaw\"]\n\n[[lean_lib]]\nname = \"KKTCLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-kktc-law KKTC mevzuatının (Anayasa, yasalar, tüzükler) yapısal modeli, Lean 4'te. Her belge için madde listesi ve atıflar Lean değeri olarak üretilir; kırık atıf, mükerrer ya da geriye giden madde numarası, mülga maddeye atıf ve dayanak yasası bulunamayan tüzük gibi bulgular Lean çekirdeğinde",
+ "tree_truncated": false,
+ "n_files": 148,
+ "n_lean_files": 79,
+ "lean_bytes": 7387677,
+ "ext_counts": {
+  ".lean": 79,
+  ".py": 16,
+  ".json": 15,
+  ".yml": 8,
+  ".md": 8,
+  ".jsonl": 8,
+  "(none)": 6,
+  ".sh": 4,
+  ".js": 1,
+  ".txt": 1,
+  ".l4": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "Gen/anayasa-001.lean",
+  "Gen/tuzuk-001.lean",
+  "Gen/tuzuk-002.lean",
+  "Gen/tuzuk-003.lean",
+  "Gen/tuzuk-004.lean",
+  "Gen/tuzuk-005.lean",
+  "Gen/tuzuk-006.lean",
+  "Gen/tuzuk-007.lean",
+  "Gen/tuzuk-008.lean",
+  "Gen/tuzuk-009.lean",
+  "Gen/tuzuk-010.lean",
+  "Gen/tuzuk-011.lean",
+  "Gen/tuzuk-012.lean",
+  "Gen/tuzuk-013.lean",
+  "Gen/tuzuk-014.lean"
+ ],
+ "workflows": [
+  "build",
+  "L4 yayını",
+  "evidence",
+  "L4",
+  "sample",
+  "second-opinion",
+  "triage"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "L4 yayını",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T16:38:31Z"
+  },
+  {
+   "name": "second-opinion",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T09:05:42Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T09:01:35Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-12-11T08:59:34Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T08:57:52Z"
+  }
+ ]
+}

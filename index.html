@@ -181,6 +181,7 @@ button { font: inherit; color: inherit; }
 .mk .edge { fill: none; stroke: var(--ink); stroke-opacity: .28; stroke-width: .55; }
 .mk .ciring { fill: none; stroke: var(--good); pointer-events: none; }
 .mk .selring { fill: none; stroke: var(--ink); stroke-width: 1.9; }
+.mk .cnt { fill: #fff; font-weight: 700; text-anchor: middle; dominant-baseline: central; pointer-events: none; paint-order: stroke; stroke: rgba(0,0,0,.28); }
 .mk.dim { opacity: .11; }
 .mk.hdim { opacity: .16; }
 .mk:focus-visible { outline: none; }
@@ -733,7 +734,7 @@ footer.flash { animation: flash 1.1s ease-out; }
   <div class="syn-wrap" id="view-syn" hidden>
     <nav class="syn-toc" id="syn-toc" aria-label="Synthesis contents"></nav>
     <article class="syn" id="syn-body"><h1>Lean &amp; law – synthesis</h1>
-<p>State after run 6 (12 December 2026). 170 entries in <a href="https://github.com/lszoszk/lean-law-map/blob/main/LOG.md" rel="noopener">LOG.md</a>. This file is rewritten, not appended, at each run; the date above says when.</p>
+<p>State after run 6b (12 December 2026). 181 entries in <a href="https://github.com/lszoszk/lean-law-map/blob/main/LOG.md" rel="noopener">LOG.md</a>. This file is rewritten, not appended, at each run; the date above says when.</p>
 <h2>Short answer</h2>
 <p>Mostly one approach, copied fast, but sitting on top of three older and genuinely different routes.</p>
 <p>Between 5 and 9 December 2026 Lexifina's "US federal law in Lean" went viral, and within 72 hours at least 15 projects copied its design for other jurisdictions (Canada, Ontario, Quebec, Montréal, Macau, Japan ×2, Hungary, Brazil ×2, Wales, China, Poland, UNFCCC decisions). A wider sweep of GitHub the same evening found 49 more, nearly all created on 8–9 December and almost none announced on X: Germany, Switzerland, Sweden, Norway, Spain, Georgia, the UK, France, Russia, Mexico, El Salvador, Chile, Argentina, Australia, Turkey, India, Korea, Vietnam, more from Brazil, China and Japan, and three Canadian cities. The <a href="https://github.com/legalese/legal-formalization-resources" rel="noopener">Legalese list</a> tracks the same field and was the best single source for them. Several READMEs say so outright ("Modelled on lexifina/lean-us-law", "Method credit"), and some reuse Lexifina's sentence almost word for word: the law "written in Lean 4, so that a proof checker can check what the text says about itself and find where it fails".</p>
@@ -816,6 +817,14 @@ critiques got sharper on X: the same word means different things in different ar
 <b>constitutions as timelines</b>: Taiwan models which constitutional articles apply, are modified or suspended on a given date, including a court ruling that voided an amendment; Pakistan's Constitution checks 168 quotations letter for letter against the official edition.
 </li></ul>
 <p>Austria's technical paper is now available in English. Critique on X stays on semantic fidelity: who checks that an autoformalised statement says what the provision says.</p>
+<p><b>Spotted queue triage (run 6b, 12 Dec).</b> Clearing the remaining 24 repositories in the GitHub spotted queue added 11 projects (bringing Paraguay and Northern Cyprus onto the map, and archiving darwin/lean-czech-law under Czech taxes). Notable technical steps:</p>
+<ul><li>
+<b>kernel-proved "not found" without strings</b>: France (loi_francaise_lean, 119,861 LEGI texts, 754,170 refs, CI green) encodes every identifier and article number as <code>Nat</code> and has the kernel search well-formed sorted indexes (<code>Texte.wf</code>) directly with zero axioms, plus a 6,355-row SQL spot-check;
+</li><li>
+<b>silent renumbering &amp; retraction logs</b>: China (mammut001/lean-law-cn, 1,713 national texts, CI green) replays 13 Criminal Law editions (1997–2024) to catch 248 still-resolving references that now point verbatim at a different article and an unmerged 2024 amendment; Korea (KrLaw, 54★) pairs 164 kernel proofs with double-blind reading, third-reader adjudication and a public <code>retracted.json</code>; Korea (kr-law-atlas) runs two independent LLM families per article to catch misreadings;
+</li><li>
+<b>explicit conflict &amp; format alignment</b>: Paraguay (lean-py-law) proves an intestate-succession clash between the Civil Code and Law 1/92 and resolves it via a <code>Reading</code> parameter plus <code>unspecified</code> on gaps; India (prajwalsouza) aligns Akoma Ntoso, LegalRuleML and Lean 4 side by side; lean-corpus-template packages lean-canadian-law into an MIT reusable template (CI green).
+</li></ul>
 <h2>Where they converge, where they diverge</h2>
 <p>Converge:</p>
 <ul><li>
@@ -1084,7 +1093,7 @@ const CI_HEAD = 'Does Lean accept the project\'s files? Checked automatically on
 const RMAX = 33, RMIN = 5;
 const state = {
   metric: 'attention', sel: null, back: null, lens: 'all', hoverRoute: null, hoverId: null,
-  lineage: false, region: 'world', vb: [0, 0, D.map.w, D.map.h],
+  lineage: false, region: 'world', vb: [0, 0, D.map.w, D.map.h], open: '',
   cutoff: null, playing: false,
   routes: new Set(Object.keys(ROUTES)), tab: 'projects', scores: false, q: '', place: '', level: '', ci: '', tech: '',
   sort: { projects: { k: 'attention', dir: -1 }, threads: { k: 'likes', dir: -1 }, github: { k: 'stars', dir: -1 }, audits: { k: 'refs', dir: -1 } },
@@ -1197,7 +1206,7 @@ function zoomBy(factor) {
 }
 function setRegion(k) {
   const r = REGIONS.find(x => x.k === k) || REGIONS[0];
-  state.region = r.k;
+  state.region = r.k; state.open = '';
   renderControls();
   animateViewBox(r.vb.slice(), renderMap);
 }
@@ -1228,16 +1237,35 @@ window.addEventListener('pointerup', () => {
 
 /* map layout & rendering */
 let nodes = [], nodeById = new Map();
+function countryVal(ms, k) {
+  if (k === 'peak') return Math.max(0, ...ms.map(e => val(e, k) || 0));
+  const sum = list => list.reduce((acc, o) => { for (const c in o || {}) if (typeof o[c] === 'number') acc[c] = (acc[c] || 0) + o[c]; return acc; }, {});
+  const withPosts = ms.filter(e => e.posts.length);
+  const up = scoreOf(sum(ms.map(e => e.repo)), SCORE.uptake), bz = withPosts.length ? scoreOf(sum(withPosts.map(e => e.x)), SCORE.buzz) : 0;
+  return k === 'uptake' ? up : k === 'buzz' ? bz : Math.round(SCORE.mix.uptake * up + SCORE.mix.buzz * bz);
+}
+const nVis = n => n.agg ? n.ms.some(visible) : visible(n.e);
 function currentZoom() { return D.map.w / state.vb[2]; }
 function layout() {
   const k = state.metric, z = currentZoom();
   const rmax = RMAX / Math.pow(z, 0.48), rmin = Math.max(2.6, RMIN / Math.pow(z, 0.42)), pad = 2.6 / Math.pow(z, 0.35);
-  const geo = E.filter(e => e.xy);
-  const vmax = Math.max(1, ...geo.map(e => val(e, k) || 0));
-  nodes = geo.map(e => {
-    const v = val(e, k) || 0;
-    return { e, v, ax: e.xy[0], ay: e.xy[1], x: e.xy[0], y: e.xy[1], r: Math.max(rmin, rmax * Math.sqrt(v / vmax)) };
-  });
+  /* One circle per country; a country with several projects opens into its projects when clicked, when it is the selected
+     country or holds the selected project, or when the map is zoomed in far. A country's value is the same score computed
+     on the summed raw counters of its projects, so ten unstarred copies do not outweigh one widely used project. */
+  const geo = E.filter(e => e.xy && inCutoff(e)), groups = new Map();
+  for (const e of geo) { const g = e.iso || e.id; if (!groups.has(g)) groups.set(g, []); groups.get(g).push(e); }
+  const selE = byId(state.sel), open = new Set([state.open, state.place, selE && selE.iso].filter(Boolean));
+  nodes = [];
+  for (const [iso, ms] of groups) {
+    if (ms.length === 1 || open.has(iso) || z >= 6) { for (const e of ms) nodes.push({ e, v: val(e, k) || 0, ax: e.xy[0], ay: e.xy[1], x: e.xy[0], y: e.xy[1] }); continue; }
+    const xyc = new Map(); for (const e of ms) { const c = e.xy.join(','); xyc.set(c, (xyc.get(c) || 0) + 1); }
+    const [ax, ay] = [...xyc].sort((a, b) => b[1] - a[1])[0][0].split(',').map(Number);
+    const scored = ms.filter(e => !e.ref);
+    nodes.push({ agg: true, iso, ms, e: { id: 'iso:' + iso, short: D.countries[iso] || iso, cdate: ms.map(e => e.cdate).filter(Boolean).sort()[0] },
+      v: scored.length ? countryVal(scored, k) : 0, ax, ay, x: ax, y: ay });
+  }
+  const vmax = Math.max(1, ...nodes.map(n => n.v));
+  for (const n of nodes) n.r = Math.max(n.agg ? rmin * 1.7 : (state.open && n.e.iso === state.open ? rmin * 1.7 : rmin), rmax * Math.sqrt(n.v / vmax));
   const collide = () => {
     for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++) {
       const a = nodes[i], b = nodes[j];
@@ -1253,6 +1281,7 @@ function layout() {
   for (let it = 0; it < 28; it++) collide();
   for (const n of nodes) { n.x = Math.min(D.map.w - n.r - 2, Math.max(n.r + 2, n.x)); n.y = Math.min(D.map.h - n.r - 2, Math.max(n.r + 2, n.y)); }
   nodeById = new Map(nodes.map(n => [n.e.id, n]));
+  for (const n of nodes) if (n.agg) for (const e of n.ms) nodeById.set(e.id, n);
   return vmax;
 }
 function renderArcs() {
@@ -1260,8 +1289,8 @@ function renderArcs() {
   const showAll = state.lineage;
   const edges = LINEAGE_EDGES.filter(([a, b]) => {
     const na = nodeById.get(a), nb = nodeById.get(b);
-    if (!na || !nb) return false;
-    if (!visible(na.e) && !visible(nb.e)) return false;
+    if (!na || !nb || na === nb) return false;
+    if (!nVis(na) && !nVis(nb)) return false;
     return showAll || a === focusId || b === focusId;
   });
   const z = currentZoom();
@@ -1277,10 +1306,42 @@ function renderArcs() {
 }
 function paintCountryHighlight() {
   const selE = byId(state.sel);
-  const activeIso = state.place && state.place !== '∅' ? state.place : (selE && selE.iso ? selE.iso : null);
+  const activeIso = state.place && state.place !== '∅' ? state.place : state.open || (selE && selE.iso ? selE.iso : null);
   for (const p of $('world').querySelectorAll('.land.on')) {
     p.classList.toggle('active', p.dataset.iso === activeIso);
   }
+}
+function aggMark(n, z, m, order) {
+  const N = n.ms.length, R = n.r, cnt = {};
+  for (const e of n.ms) { const r0 = routesOf(e)[0]; cnt[r0] = (cnt[r0] || 0) + 1; }
+  let a0 = -Math.PI / 2, pie = '';
+  const keys = Object.keys(ROUTES).filter(k => cnt[k]);
+  if (keys.length === 1) pie = `<circle r="${R.toFixed(1)}" style="fill:var(--r${keys[0]})"/>`;
+  else for (const k of keys) {
+    const a1 = a0 + 2 * Math.PI * cnt[k] / N, big = a1 - a0 > Math.PI ? 1 : 0;
+    pie += `<path d="M0,0L${(R * Math.cos(a0)).toFixed(2)},${(R * Math.sin(a0)).toFixed(2)}A${R.toFixed(2)},${R.toFixed(2)} 0 ${big} 1 ${(R * Math.cos(a1)).toFixed(2)},${(R * Math.sin(a1)).toFixed(2)}Z" style="fill:var(--r${k})"/>`;
+    a0 = a1;
+  }
+  const g = n.ms.filter(e => e.rep.ci === 'green').length, cr = R + 1.4 / Math.pow(z, 0.35), cw = (2.5 / Math.pow(z, 0.35)).toFixed(2);
+  let ci = '';
+  if (g === N) ci = `<circle class="ciring" r="${cr.toFixed(1)}" style="stroke-width:${cw}"/>`;
+  else if (g) { const a = -Math.PI / 2 + 2 * Math.PI * g / N; ci = `<path class="ciring" style="stroke-width:${cw}" d="M0,${(-cr).toFixed(2)}A${cr.toFixed(2)},${cr.toFixed(2)} 0 ${g / N > 0.5 ? 1 : 0} 1 ${(cr * Math.cos(a)).toFixed(2)},${(cr * Math.sin(a)).toFixed(2)}"/>`; }
+  const vis = nVis(n), hdim = (state.hoverRoute && !n.ms.some(e => routesOf(e).includes(state.hoverRoute))) || !!state.open;
+  const fs = Math.max(6 / Math.pow(z, 0.5), Math.min(R * 0.95, 13 / Math.pow(z, 0.45)));
+  return `<g class="mk agg${vis ? '' : ' dim'}${hdim ? ' hdim' : ''}" data-id="${n.e.id}" tabindex="${n.e.id === (state.sel || order[0].e.id) ? 0 : -1}" role="button" ` +
+    `aria-label="${esc(n.e.short)}: ${N} projects, ${m.label} ${full(n.v)}. Press Enter to show them" style="transform:translate(${n.x.toFixed(1)}px,${n.y.toFixed(1)}px)">` +
+    `<circle r="${Math.max(R, 10 / Math.pow(z, 0.4)).toFixed(1)}" fill="transparent"/>${pie}` +
+    `<circle class="ring" r="${R.toFixed(1)}" style="stroke-width:${(1.6 / Math.pow(z, 0.35)).toFixed(2)}"/>${ci}<circle class="edge" r="${Math.max(1, R - 0.8).toFixed(1)}"/>` +
+    `<text class="cnt" style="font-size:${fs.toFixed(2)}px;stroke-width:${(1.2 / Math.pow(z, 0.4)).toFixed(2)}px">${N}</text></g>`;
+}
+function openCountry(id) {
+  const n = nodeById.get(id); if (!n || !n.agg) return;
+  state.open = n.iso;
+  if (currentZoom() < D.map.w / 230) {
+    const w = 200, h = w * D.map.h / D.map.w;
+    state.region = ''; renderControls();
+    animateViewBox(clampVB([n.ax - w / 2, n.ay - h / 2, w, h]), renderMap);
+  } else renderMap();
 }
 let shelfAll = false;
 function renderMap(pulseIds) {
@@ -1289,15 +1350,16 @@ function renderMap(pulseIds) {
   paintCountryHighlight();
   renderArcs();
   $('leaders').innerHTML = nodes.map(n => {
-    if (!inCutoff(n.e)) return '';
+    if (!inCutoff(n.e) || (state.open && n.e.iso !== state.open)) return '';
     const moved = Math.hypot(n.x - n.ax, n.y - n.ay) > Math.max(3.5 / z, n.r * 0.6);
     return moved ? `<line class="leader" x1="${n.ax}" y1="${n.ay}" x2="${n.x.toFixed(1)}" y2="${n.y.toFixed(1)}"/><circle class="anchor" cx="${n.ax}" cy="${n.ay}" r="${(1.3 / Math.pow(z, 0.35)).toFixed(2)}"/>` : '';
   }).join('');
   $('marks').innerHTML = order.map(n => {
     if (!inCutoff(n.e)) return '';
+    if (n.agg) return aggMark(n, z, m, order);
     const rs = routesOf(n.e), r = n.r.toFixed(1), sel = n.e.id === state.sel;
     const vis = visible(n.e);
-    const hdim = state.hoverRoute && !rs.includes(state.hoverRoute);
+    const hdim = (state.hoverRoute && !rs.includes(state.hoverRoute)) || (state.open && n.e.iso !== state.open);
     const sw = (1.6 / Math.pow(z, 0.35)).toFixed(2);
     return `<g class="mk${vis ? '' : ' dim'}${hdim ? ' hdim' : ''}" data-id="${n.e.id}" tabindex="${n.e.id === (state.sel || order[0].e.id) ? 0 : -1}" role="button" ` +
       `aria-label="${esc(n.e.short)}, ${esc(n.e.jur)}, ${m.label} ${full(n.v)}" style="transform:translate(${n.x.toFixed(1)}px,${n.y.toFixed(1)}px)">` +
@@ -1317,12 +1379,12 @@ function renderMap(pulseIds) {
   const [vx, vy, vw, vh] = state.vb;
   const inView = n => n.x >= vx - 10 && n.x <= vx + vw + 10 && n.y >= vy - 10 && n.y <= vy + vh + 10;
   const maxLbls = z > 1.5 ? 20 : 8;
-  const cand = order.filter(n => inCutoff(n.e) && visible(n.e) && inView(n) && (n.v > 0 || z > 1.5)).slice(0, maxLbls);
+  const cand = order.filter(n => inCutoff(n.e) && nVis(n) && inView(n) && (n.v > 0 || z > 1.5) && (!state.open || n.e.iso === state.open)).slice(0, maxLbls);
   const selNode = nodeById.get(state.sel);
   if (selNode && inCutoff(selNode.e)) { const i = cand.indexOf(selNode); if (i >= 0) cand.splice(i, 1); cand.unshift(selNode); }
   const placed = [], fs = 10.8 / Math.pow(z, 0.58), cw = fs * 0.54, hh = fs * 0.62;
   const hitBox = b => placed.some(p => b[0] < p[2] && b[2] > p[0] && b[1] < p[3] && b[3] > p[1]);
-  const hitDot = (b, n) => nodes.some(o => o !== n && inCutoff(o.e) && o.x + o.r * 0.85 > b[0] && o.x - o.r * 0.85 < b[2] && o.y + o.r * 0.85 > b[1] && o.y - o.r * 0.85 < b[3] && o.r > 4.5 / Math.pow(z, 0.45));
+  const hitDot = (b, n) => nodes.some(o => o !== n && inCutoff(o.e) && (!state.open || o.e.iso === state.open) && o.x + o.r * 0.85 > b[0] && o.x - o.r * 0.85 < b[2] && o.y + o.r * 0.85 > b[1] && o.y - o.r * 0.85 < b[3] && o.r > 4.5 / Math.pow(z, 0.45));
   $('labels').innerHTML = cand.map(n => {
     const w = n.e.short.length * cw + 4 / z, gap = 4.5 / Math.pow(z, 0.5);
     const tries = n.x > vx + vw * 0.72
@@ -1345,6 +1407,7 @@ function renderMap(pulseIds) {
       `<circle cx="${lx}" cy="${by - r}" r="${r}"/><line x1="${lx}" y1="${by - 2 * r}" x2="${lx + RMAX + 10}" y2="${by - 2 * r}"/>` +
       `<text x="${lx + RMAX + 13}" y="${by - 2 * r}" dy=".35em">${compact(v)}</text>`).join('') +
       `<text x="${lx - RMAX}" y="${by - 2 * RMAX - 8}">${m.label} (circle area)</text>` +
+      `<text x="${lx - RMAX}" y="${by - 2 * RMAX - 44}">Number = projects in a country; click to show them</text>` +
       `<circle cx="${lx - RMAX + 5}" cy="${by - 2 * RMAX - 26}" r="5" style="stroke:var(--good);stroke-width:2.5"/><text x="${lx - RMAX + 14}" y="${by - 2 * RMAX - 26}" dy=".35em">Lean build passes in CI</text>`;
   } else {
     $('legend').innerHTML = '';
@@ -1358,8 +1421,12 @@ function renderMap(pulseIds) {
 }
 
 function tipShow(g, ev) {
-  const e = byId(g.dataset.id), m = mLabel(state.metric), tip = $('tip');
-  tip.innerHTML = `<b>${esc(e.short)}</b>${esc(e.jur)} · Route ${esc(e.route)}<br>${m.label} ${full(val(e, state.metric))} · ${CI[e.rep.ci] ? CI[e.rep.ci].t : ''}` +
+  const e = byId(g.dataset.id), m = mLabel(state.metric), tip = $('tip'), an = !e && nodeById.get(g.dataset.id);
+  if (an) {
+    const rc = {}; for (const x of an.ms) { const r0 = routesOf(x)[0]; rc[r0] = (rc[r0] || 0) + 1; }
+    tip.innerHTML = `<b>${esc(an.e.short)}</b>${an.ms.length} projects · ` + Object.keys(ROUTES).filter(k => rc[k]).map(k => `${rc[k]} ${esc(ROUTES[k].short)}`).join(', ') +
+      `<br>${m.label} of the country ${full(an.v)} · CI green ${an.ms.filter(x => x.rep.ci === 'green').length}/${an.ms.length}<br>Click to show the projects`;
+  } else tip.innerHTML = `<b>${esc(e.short)}</b>${esc(e.jur)} · Route ${esc(e.route)}<br>${m.label} ${full(val(e, state.metric))} · ${CI[e.rep.ci] ? CI[e.rep.ci].t : ''}` +
     (e.derived.length ? `<br>⤴ Copied by ${e.derived.length} projects` : '');
   tip.style.display = 'block';
   const box = svg.parentElement.getBoundingClientRect(), gb = g.getBoundingClientRect();
@@ -1385,7 +1452,7 @@ svg.addEventListener('focusin', ev => { const g = ev.target.closest('.mk'); if (
 svg.addEventListener('focusout', () => { $('tip').style.display = 'none'; });
 svg.addEventListener('click', ev => {
   const g = ev.target.closest('.mk');
-  if (g) { select(g.dataset.id, false, 'map'); return; }
+  if (g) { if (g.classList.contains('agg')) openCountry(g.dataset.id); else select(g.dataset.id, false, 'map'); return; }
   const land = ev.target.closest('.land.on');
   if (land && land.dataset.iso) {
     const iso = land.dataset.iso;
@@ -1408,8 +1475,9 @@ svg.addEventListener('click', ev => {
   }
 });
 svg.addEventListener('keydown', ev => {
+  if (ev.key === 'Escape' && state.open) { state.open = ''; renderMap(); return; }
   const g = ev.target.closest('.mk'); if (!g) return;
-  if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); select(g.dataset.id, true); return; }
+  if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); if (g.classList.contains('agg')) openCountry(g.dataset.id); else select(g.dataset.id, true); return; }
   const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[ev.key]; if (!step) return;
   ev.preventDefault();
   const ms = [...svg.querySelectorAll('.mk')].sort((a, b) => { const p = n => nodeById.get(n.dataset.id); return p(a).x - p(b).x || p(a).y - p(b).y; });
@@ -2004,7 +2072,7 @@ function renderAbout() {
     `“Proved in Lean” means the project says Lean’s kernel checked the fault against its parsed copy of the law — in several projects most proved faults are extraction artefacts, not errors in the enacted statute.</p>` +
 
     `<h2 id="about-scores">How scores work (0–100)</h2>` +
-    `<p>Circle area on the map shows <b>Attention</b>; <b>Uptake</b>, <b>Buzz</b> and <b>Peak</b> are in each project’s card and, sortable, in the Tables. Each raw counter is log-scaled against a cap, following Rob Pike’s <a href="https://github.com/ossf/criticality_score" target="_blank" rel="noopener">OpenSSF criticality score</a>, so no single metric dominates:</p>` +
+    `<p>Circle area on the map shows <b>Attention</b>. A country with several projects is one circle, split by route and numbered; its Attention is the same score computed on the summed counters of all its projects (so many unstarred copies count for little), and a click shows the projects one by one; <b>Uptake</b>, <b>Buzz</b> and <b>Peak</b> are in each project’s card and, sortable, in the Tables. Each raw counter is log-scaled against a cap, following Rob Pike’s <a href="https://github.com/ossf/criticality_score" target="_blank" rel="noopener">OpenSSF criticality score</a>, so no single metric dominates:</p>` +
     `<div class="tw"><table><thead><tr><th>Score</th><th>Inputs &amp; weights</th><th>Caps</th></tr></thead><tbody>` +
       `<tr><td><b>Uptake (GitHub)</b></td><td>Forks ×2, Contributors ×2, Stars ×1, Watchers ×0.5 (commits shown, not scored)</td><td>100 forks · 20 contributors · 1,000 stars · 50 watchers</td></tr>` +
       `<tr><td><b>Buzz (X)</b></td><td>Reposts ×2, Bookmarks ×1, Likes ×1, Replies ×0.5, Views ×0.5 (sum over logged threads)</td><td>1,000 reposts · 2,000 bookmarks · 10,000 likes · 300 replies · 1M views</td></tr>` +

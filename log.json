@@ -10611,9 +10611,42 @@
        "views": 120
       }
      ]
+    },
+    {
+     "url": "https://x.com/mischamartijn/status/2131806632224985571",
+     "author": "@mischamartijn",
+     "date": "2026-12-12",
+     "note": "Mischa Sigtermans: the 1,079 dangling references re-run against every version the Dutch register holds since 2002 (VLRS draft standard); 499 worked when written and broke later, 236 were broken on day one, 48 are errors in the register's own tags; merged into the repo the same day.",
+     "metrics": {
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "views": 6,
+      "checked": "2026-12-12"
+     },
+     "history": [
+      {
+       "t": "2026-12-12T20:00+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 6
+      }
+     ]
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "title": "A dated recheck of the 1,079 dangling references (rechecks/vlrs, PR #5 by Mischa Sigtermans, merged 12 Dec 2026)",
+     "url": "https://github.com/degrootruben/lean-dutch-law/tree/main/rechecks/vlrs"
+    },
+    {
+     "title": "VLRS run NL: the 1,079 rechecked (draft Verified Legal Reference Standard, Steddle / Checkable Law)",
+     "url": "https://vlrs.org/runs/nl"
+    }
+   ],
    "corpus": {
     "description": "wetten.overheid.nl open data (BWB), tagged cross-references",
     "size": "22,377 regelingen; 365,000 articles; 662,794 tagged references",
@@ -10623,13 +10656,13 @@
     "url": "https://github.com/degrootruben/lean-dutch-law",
     "licence": "MIT",
     "created": "2026-12-10",
-    "last_commit": "2026-12-10",
-    "commits": 8,
-    "stars": 121,
+    "last_commit": "2026-12-12",
+    "commits": 12,
+    "stars": 122,
     "forks": 15,
     "watchers": 1,
-    "open_issues": 5,
-    "contributors": 1,
+    "open_issues": 3,
+    "contributors": 3,
     "stats_checked": "2026-12-12",
     "star_series": [
      [
@@ -10659,6 +10692,10 @@
      [
       "2026-12-12T07:37Z",
       121
+     ],
+     [
+      "2026-12-12T19:30Z",
+      122
      ]
     ]
    },
@@ -10666,14 +10703,14 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
     "build": "see README",
-    "builds": "GitHub Actions Lean workflow: success; full build manual only",
+    "builds": "GitHub Actions Lean workflow: success (latest run 12 Dec 2026, after the recheck merge); full build manual only",
     "verdict": "reproducible; CI green; large (about 110 MB of Lean)",
     "ci": "green"
    },
    "approach": {
     "route": "A",
     "bommarito_level": "L1",
-    "summary": "Only references the official dataset tags are checked, so no text extraction errors; README numbers are generated from a counts file, not typed by hand. Lean proves per regeling the exact list of dangling references."
+    "summary": "Only references the official dataset tags are checked, so no text extraction errors; README numbers are generated from a counts file, not typed by hand. Lean proves per regeling the exact list of dangling references. Since 12 Dec 2026 a merged recheck (VLRS draft standard, Mischa Sigtermans) dates each dangling reference: when its target ended, by which act, and whether it was already broken when the source text took effect."
    },
    "derived_projects": [
     "france-loi-francaise",
@@ -10694,7 +10731,7 @@
     "refs_checked": 581242,
     "faults_proved": 1079,
     "basis": "README (generated from results/counts.json), 9 Dec 2026",
-    "note": "Lean checked 217,351 references within a regeling and 363,891 to another one; 1,079 point at nothing (31 internal, 1,048 external).",
+    "note": "Lean checked 217,351 references within a regeling and 363,891 to another one; 1,079 point at nothing (31 internal, 1,048 external). A dated recheck merged on 12 Dec 2026 (rechecks/vlrs, VLRS 0.1.0-beta.1, outside Lean) reads every version since 2002: 499 targets ended after the source took its text, 68 on that day and 168 before it, 61 have only the register's 'vervallen' marker, 137 stay dangling, 98 cannot be decided (mostly sources older than 2002) and 48 tags cite another unit than their words (errors in the register's own tags). So 499 worked when written and broke later, and 236 were broken on the day the source took effect. AI models (Grok 4.7, Claude Opus 5.5) did every reading; on 150 sampled results Claude judged 136 right and Grok 130; no person checked them.",
     "fault_types": {
      "dead_refs": {
       "quote": "1,079 dangling references in the law text ... 31 point within the same regeling and 1,048 to another one.",
@@ -10711,6 +10748,14 @@
     {
      "id": "source-fidelity",
      "evidence": "only officially tagged links used; counts generated from data"
+    },
+    {
+     "id": "in-force",
+     "evidence": "merged VLRS recheck dates each dangling target against versions since 2002"
+    },
+    {
+     "id": "versions",
+     "evidence": "recheck reads every register version since 2002, hash-pinned"
     }
    ]
   },

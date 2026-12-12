@@ -1,0 +1,101 @@
+{
+ "repo": "santiberis/godel-americas",
+ "url": "https://github.com/santiberis/godel-americas",
+ "checked_at": "2026-12-12T00:26+00:00",
+ "description": "Formalizing Gödel's Constitutional Loophole across all 35 OAS sovereign states of the Americas in core Lean 4.36.0 (64 theorems, zero Mathlib, 0 sorry, 6-page PDF)",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-10T18:50:17Z",
+ "pushed_at": "2026-12-11T01:20:59Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 622,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "master",
+ "last_commit": {
+  "date": "2026-12-11T01:20:58Z",
+  "message": "Label textual-only entrenchment accurately without judicial review in lab and diff"
+ },
+ "commit_count": 14,
+ "root_files": [
+  ".gitignore",
+  "GodelAmericas.lean",
+  "GodelAmericas",
+  "LICENSE",
+  "README.md",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "paper"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"godel-americas\"\nversion = \"2.0.0\"\ndefaultTargets = [\"GodelAmericas\"]\n\n[[lean_lib]]\nname = \"GodelAmericas\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# godel-americas (v2.0) A compact, pure **Lean 4.36.0** formal state-machine encoding of **Kurt Gödel's 1947 Constitutional Loophole**, quantitative legislative supermajority arithmetic, and electoral-cycle term-limit transitions over **textual amendment rules** (11 structural parameters per constit",
+ "tree_truncated": false,
+ "n_files": 21,
+ "n_lean_files": 11,
+ "lean_bytes": 157152,
+ "ext_counts": {
+  ".lean": 11,
+  "(none)": 3,
+  ".html": 2,
+  ".md": 1,
+  ".json": 1,
+  ".toml": 1,
+  ".pdf": 1,
+  ".tex": 1
+ },
+ "sample_lean_paths": [
+  "GodelAmericas.lean",
+  "GodelAmericas/Americas.lean",
+  "GodelAmericas/AmericasExtended.lean",
+  "GodelAmericas/Hemisphere35.lean",
+  "GodelAmericas/Kernel.lean",
+  "GodelAmericas/Provenance35.lean",
+  "GodelAmericas/Quantitative.lean",
+  "GodelAmericas/Theorems.lean",
+  "GodelAmericas/Theorems35.lean",
+  "GodelAmericas/TheoremsExtended.lean",
+  "GodelAmericas/VerifyAxioms.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T01:21:01Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T01:04:26Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:50:12Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:38:54Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:24:24Z"
+  }
+ ]
+}

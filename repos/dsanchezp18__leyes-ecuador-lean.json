@@ -1,0 +1,113 @@
+{
+ "repo": "dsanchezp18/leyes-ecuador-lean",
+ "url": "https://github.com/dsanchezp18/leyes-ecuador-lean",
+ "checked_at": "2026-12-12T00:26+00:00",
+ "description": "Formalización en Lean 4 de la Constitución del Ecuador y el Código del Trabajo",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-10T00:18:22Z",
+ "pushed_at": "2026-12-11T23:51:16Z",
+ "stars": 7,
+ "forks": 0,
+ "size_kb": 1120,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T23:51:16Z",
+  "message": "Merge pull request #8 from dsanchezp18/claude/codigo-trabajo"
+ },
+ "commit_count": 103,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "LICENSE",
+  "LeyesEcuador.lean",
+  "LeyesEcuador",
+  "README.md",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "scripts",
+  "sitio"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"LeyesEcuador\"\nversion = \"0.1.0\"\ndefaultTargets = [\"LeyesEcuador\"]\n\n[[lean_lib]]\nname = \"LeyesEcuador\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p align=\"center\"><img src=\"sitio/sello.svg\" alt=\"Sello de Montecristi.lean: una balanza apoyada en el Chimborazo, bajo el sol\" width=\"200\"></p> # Montecristi.lean Formalización de normas ecuatorianas en [Lean 4](https://lean-lang.org/). Página del proyecto: <https://danielstats.io/montecristi/>. La",
+ "tree_truncated": false,
+ "n_files": 107,
+ "n_lean_files": 61,
+ "lean_bytes": 563140,
+ "ext_counts": {
+  ".lean": 61,
+  ".csv": 15,
+  ".py": 13,
+  ".md": 5,
+  ".json": 4,
+  "(none)": 3,
+  ".yml": 2,
+  ".toml": 1,
+  ".html": 1,
+  ".svg": 1,
+  ".png": 1
+ },
+ "sample_lean_paths": [
+  "LeyesEcuador.lean",
+  "LeyesEcuador/Acuerdos/SalarioBasico.lean",
+  "LeyesEcuador/Basico.lean",
+  "LeyesEcuador/CodigoTrabajo/Aprendices.lean",
+  "LeyesEcuador/CodigoTrabajo/Capacidad.lean",
+  "LeyesEcuador/CodigoTrabajo/CausasTerminacion.lean",
+  "LeyesEcuador/CodigoTrabajo/ClasesContrato.lean",
+  "LeyesEcuador/CodigoTrabajo/ContratoGrupo.lean",
+  "LeyesEcuador/CodigoTrabajo/Contratos.lean",
+  "LeyesEcuador/CodigoTrabajo/Decimos.lean",
+  "LeyesEcuador/CodigoTrabajo/Descansos.lean",
+  "LeyesEcuador/CodigoTrabajo/DespidoIneficaz.lean",
+  "LeyesEcuador/CodigoTrabajo/FondoReserva.lean",
+  "LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean",
+  "LeyesEcuador/CodigoTrabajo/Jornada.lean"
+ ],
+ "workflows": [
+  "Build",
+  "Página"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Página",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T23:51:19Z"
+  },
+  {
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T23:51:19Z"
+  },
+  {
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T22:05:27Z"
+  },
+  {
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T21:30:54Z"
+  },
+  {
+   "name": "Página",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T21:29:59Z"
+  }
+ ]
+}

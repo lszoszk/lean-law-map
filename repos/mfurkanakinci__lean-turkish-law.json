@@ -1,69 +1,107 @@
 {
  "repo": "mfurkanakinci/lean-turkish-law",
  "url": "https://github.com/mfurkanakinci/lean-turkish-law",
- "checked_at": "2026-12-09T20:55+00:00",
+ "checked_at": "2026-12-12T00:26+00:00",
  "description": "Formal verification experiments, statutory citation-graph auditing, and executable deterministic legal calculators for Turkish legislation in Lean 4 (0 sorry)",
- "homepage": "https://derleme.mfurkan.dev",
+ "homepage": "https://derleme.mfurkan.dev/?lang=en",
  "licence": "MIT",
  "created_at": "2026-12-09T14:51:33Z",
- "pushed_at": "2026-12-09T20:12:14Z",
- "stars": 0,
+ "pushed_at": "2026-12-11T19:41:22Z",
+ "stars": 1,
  "forks": 0,
- "size_kb": 856,
+ "size_kb": 2803,
  "archived": false,
  "is_fork_of": null,
  "default_branch": "main",
  "last_commit": {
-  "date": "2026-12-09T20:12:13Z",
-  "message": "KVKK ve Rekabet Kurumu kurul kararları katmanı, 5 takvim kanıtı ve 115 altın vektör ekle"
+  "date": "2026-12-11T19:41:21Z",
+  "message": "1921-2026 tarihsel kural kalibi taramasi ve ayni kanun karsilastirmasi"
  },
- "commit_count": 4,
+ "commit_count": 17,
  "root_files": [
+  ".github",
   ".gitignore",
   "CORRECTIONS.md",
   "LICENSE",
   "README.md",
   "REPRODUCE.md",
+  "assets",
+  "lean-toolchain",
   "lean",
   "results",
   "tools"
  ],
- "lean_toolchain": null,
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
  "lakefile_head": null,
  "lake_deps": [],
  "uses_mathlib": false,
- "readme_head": "# lean-turkish-law Formal verification experiments, statutory citation-graph auditing, and executable deterministic legal calculators for Turkish legislation in **Lean 4 (v4.36.0)**, zero `sorry`, zero Mathlib dependencies. Live interactive explorer: **[derleme.mfurkan.dev](https://derleme.mfurkan.d",
+ "readme_head": "# lean-turkish-law [![Lean 4 & Differential CI](https://github.com/mfurkanakinci/lean-turkish-law/actions/workflows/ci.yml/badge.svg)](https://github.com/mfurkanakinci/lean-turkish-law/actions/workflows/ci.yml) [![Lean 4.36.0](https://img.shields.io/badge/Lean-v4.36.0_(zero_Mathlib)-4b6cb7.svg)](lea",
  "tree_truncated": false,
- "n_files": 61,
- "n_lean_files": 38,
- "lean_bytes": 7526720,
+ "n_files": 108,
+ "n_lean_files": 66,
+ "lean_bytes": 7975024,
  "ext_counts": {
-  ".lean": 38,
-  ".json": 11,
-  "(none)": 3,
+  ".lean": 66,
+  ".json": 16,
+  ".jpg": 8,
+  "(none)": 4,
+  ".py": 4,
   ".md": 3,
+  ".mjs": 3,
   ".ts": 2,
-  ".mjs": 2,
-  ".toml": 1,
-  ".py": 1
+  ".yml": 1,
+  ".toml": 1
  },
  "sample_lean_paths": [
   "lean/Main.lean",
-  "lean/TrLaw.lean",
-  "lean/TrLaw/Codes/Gvk193.lean",
-  "lean/TrLaw/Codes/Hmk6100.lean",
-  "lean/TrLaw/Codes/IsKanunu4857.lean",
-  "lean/TrLaw/Codes/Tatiller2429.lean",
-  "lean/TrLaw/Codes/Tck5237.lean",
-  "lean/TrLaw/Codes/Tmk4721.lean",
-  "lean/TrLaw/CoreCodes.lean",
-  "lean/TrLaw/Corpus/Shard0.lean",
-  "lean/TrLaw/Corpus/Shard1.lean",
-  "lean/TrLaw/Corpus/Shard2.lean",
-  "lean/TrLaw/Corpus/Shard3.lean",
-  "lean/TrLaw/Corpus/Shard4.lean",
-  "lean/TrLaw/Corpus/Shard5.lean"
+  "lean/NegativeControls/NC01_HolidayNoRollover.lean",
+  "lean/NegativeControls/NC02_HmkRecessIgnored.lean",
+  "lean/NegativeControls/NC03_Tck31NonCatalogBypass.lean",
+  "lean/NegativeControls/NC04_Tck7_2PicksHarsherLaw.lean",
+  "lean/NegativeControls/NC05_GvkM23_18NaiveDeduction.lean",
+  "lean/NegativeControls/NC06_GvkM23_18SecondaryEmployer.lean",
+  "lean/NegativeControls/NC07_IsKanunuAge50FloorViolated.lean",
+  "lean/NegativeControls/NC08_TmkSpouseShareWithDescendants.lean",
+  "lean/NegativeControls/NC09_InfazChildM108_9Applied.lean",
+  "lean/NegativeControls/NC10_EmeklilikEytPartialAllowed.lean",
+  "lean/NegativeControls/NC11_ExactFaultListSilentDrop.lean",
+  "lean/NegativeControls/NC12_Under12CriminalLiability.lean",
+  "lean/NegativeControls/NC13_UndeterminedCoercedViolated.lean",
+  "lean/NegativeControls/NC14_ImmediateDeleteDuring5651.lean"
  ],
- "workflows": [],
- "recent_ci_runs": []
+ "workflows": [
+  "Lean 4 & Differential CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean 4 & Differential CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T19:41:24Z"
+  },
+  {
+   "name": "Lean 4 & Differential CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T19:25:42Z"
+  },
+  {
+   "name": "Lean 4 & Differential CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T18:33:40Z"
+  },
+  {
+   "name": "Lean 4 & Differential CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T18:03:15Z"
+  },
+  {
+   "name": "Lean 4 & Differential CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T16:38:11Z"
+  }
+ ]
 }

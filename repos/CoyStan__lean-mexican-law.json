@@ -1,25 +1,35 @@
 {
  "repo": "CoyStan/lean-mexican-law",
  "url": "https://github.com/CoyStan/lean-mexican-law",
- "checked_at": "2026-12-09T20:53+00:00",
+ "checked_at": "2026-12-12T00:26+00:00",
  "description": "Mexican law structure and extracted citations in Lean 4 (work in progress)",
  "homepage": "https://coystan.github.io/lean-mexican-law/ ",
- "licence": null,
+ "licence": "NOASSERTION",
  "created_at": "2026-12-09T01:24:55Z",
- "pushed_at": "2026-12-09T14:51:26Z",
- "stars": 1,
- "forks": 0,
- "size_kb": 10097,
+ "pushed_at": "2026-12-11T19:51:51Z",
+ "stars": 89,
+ "forks": 12,
+ "size_kb": 22134,
  "archived": false,
  "is_fork_of": null,
  "default_branch": "main",
  "last_commit": {
-  "date": "2026-12-09T14:50:31Z",
-  "message": "Add complete 136-article CPEUM logical audit (499 rules, 14 findings, 600th Lean module, Bloque E)"
+  "date": "2026-12-11T19:51:49Z",
+  "message": "Add verbatim evidence_es quotes and move Art. 73 enablement finding to policy_choice"
  },
- "commit_count": 9,
+ "commit_count": 44,
  "root_files": [
+  ".github",
   ".gitignore",
+  "Audit.lean",
+  "AuditIniciativas.lean",
+  "CITATION.cff",
+  "CONTRIBUTING.md",
+  "CORRECTIONS.md",
+  "DATA-LICENSE.md",
+  "FINDINGS.md",
+  "Iniciativas",
+  "LICENSE",
   "MxLaw.lean",
   "MxLaw",
   "README.md",
@@ -31,81 +41,85 @@
   "lakefile.toml",
   "lean-toolchain",
   "reviews",
+  "site",
   "summary.json",
   "tools"
  ],
  "lean_toolchain": "leanprover/lean4:v4.36.0",
  "lakefile_name": "lakefile.toml",
- "lakefile_head": "name = \"MxLaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"MxLaw\"]\n\n[[lean_lib]]\nname = \"MxLaw\"\nglobs = [\"MxLaw\", \"MxLaw.Basic\", \"MxLaw.Gen.+\"]",
+ "lakefile_head": "name = \"MxLaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"MxLaw\"]\n\n[[lean_lib]]\nname = \"MxLaw\"\nglobs = [\"MxLaw\", \"MxLaw.Basic\", \"MxLaw.Gen.+\"]\n\n[[lean_lib]]\nname = \"Iniciativas\"\nglobs = [\"Iniciativas.+\"]",
  "lake_deps": [],
  "uses_mathlib": false,
- "readme_head": "# Mexican Law in Lean 4 > **Work in progress:** This repository is an active, evolving research project. Comments, corrections, issues, and PRs are very welcome — we plan to keep expanding both the coverage of Mexican federal and state legislation and deeper Level-2 formal analyses. > > **Visual sho",
+ "readme_head": "# Mexican Law in Lean 4 [![Lean 4 CI](https://github.com/CoyStan/lean-mexican-law/actions/workflows/lean.yml/badge.svg)](https://github.com/CoyStan/lean-mexican-law/actions/workflows/lean.yml) > **Interactive platform & live law reader (Spanish):** [radar-normativo.com.mx](https://radar-normativo.co",
  "tree_truncated": false,
- "n_files": 640,
- "n_lean_files": 601,
- "lean_bytes": 41823932,
+ "n_files": 922,
+ "n_lean_files": 853,
+ "lean_bytes": 63720284,
  "ext_counts": {
-  ".lean": 601,
-  ".csv": 13,
-  ".json": 11,
-  ".py": 4,
-  ".md": 3,
-  ".jsonl": 3,
-  "(none)": 2,
-  ".html": 1,
+  ".lean": 853,
+  ".json": 28,
+  ".csv": 11,
+  ".py": 11,
+  ".md": 8,
+  "(none)": 3,
+  ".html": 2,
+  ".sh": 2,
+  ".yml": 1,
+  ".cff": 1,
   ".toml": 1,
-  ".sh": 1
+  ".jsonl": 1
  },
  "sample_lean_paths": [
+  "Audit.lean",
+  "AuditIniciativas.lean",
+  "Iniciativas/LeyGeneralIA_2026_12_10.lean",
+  "Iniciativas/LeyGeneralIA_2026_12_10_StressTest.lean",
   "MxLaw.lean",
   "MxLaw/AguinaldoPtu2026.lean",
+  "MxLaw/AmparoAuditoria.lean",
   "MxLaw/Art54Pluris.lean",
   "MxLaw/Basic.lean",
   "MxLaw/BillLinter.lean",
   "MxLaw/CffArt81_82.lean",
+  "MxLaw/CnppAuditoria.lean",
+  "MxLaw/CondominioMexico.lean",
   "MxLaw/CpeumAuditoria.lean",
-  "MxLaw/ErrorDeSaltoScjn.lean",
-  "MxLaw/Gen/L_aguascalientes_codigo_civil.lean",
-  "MxLaw/Gen/L_aguascalientes_codigo_de_procedimientos_civiles.lean",
-  "MxLaw/Gen/L_aguascalientes_codigo_fiscal.lean",
-  "MxLaw/Gen/L_aguascalientes_codigo_penal.lean",
-  "MxLaw/Gen/L_baja_california_codigo_civil.lean",
-  "MxLaw/Gen/L_baja_california_codigo_de_procedimientos_civiles.lean",
-  "MxLaw/Gen/L_baja_california_codigo_fiscal.lean"
+  "MxLaw/ErrorDeSaltoScjn.lean"
  ],
  "workflows": [
+  "Lean 4 Formal Modules & Site CI",
   "pages-build-deployment"
  ],
  "recent_ci_runs": [
   {
-   "name": "pages build and deployment",
+   "name": "Lean 4 Formal Modules & Site CI",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-09T14:51:27Z"
+   "date": "2026-12-11T19:51:54Z"
   },
   {
    "name": "pages build and deployment",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-09T14:18:15Z"
+   "date": "2026-12-11T19:51:54Z"
+  },
+  {
+   "name": "Lean 4 Formal Modules & Site CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T19:49:29Z"
   },
   {
    "name": "pages build and deployment",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-09T13:24:40Z"
+   "date": "2026-12-11T19:49:28Z"
   },
   {
-   "name": "pages build and deployment",
+   "name": "Lean 4 Formal Modules & Site CI",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-09T10:28:38Z"
-  },
-  {
-   "name": "pages build and deployment",
-   "status": "completed",
-   "conclusion": "success",
-   "date": "2026-12-09T10:00:35Z"
+   "date": "2026-12-11T19:05:52Z"
   }
  ]
 }

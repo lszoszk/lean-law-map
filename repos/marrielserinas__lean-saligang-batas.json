@@ -1,0 +1,123 @@
+{
+ "repo": "marrielserinas/lean-saligang-batas",
+ "url": "https://github.com/marrielserinas/lean-saligang-batas",
+ "checked_at": "2026-12-12T00:16+00:00",
+ "description": "Philippine law in Lean 4: Constitution, Codes and all Republic Acts as checked data, cross-references verified, logical errors hunted. Side project, not official.",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-11T16:46:45Z",
+ "pushed_at": "2026-12-11T18:27:10Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 16921,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "master",
+ "last_commit": {
+  "date": "2026-12-11T18:27:05Z",
+  "message": "Constitution scans: zero conflicts, recorded"
+ },
+ "commit_count": 44,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "Audit.lean",
+  "BLUEPRINT.md",
+  "CHANGELOG.md",
+  "CITATION.cff",
+  "CONTRIBUTING.md",
+  "Charter",
+  "Generated",
+  "LeanSaligangBatas.lean",
+  "LeanSaligangBatas",
+  "NOTICE",
+  "README.md",
+  "data",
+  "docs",
+  "faults",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "prompts",
+  "site",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-saligang-batas\"\nversion = \"0.1.0\"\ndefaultTargets = [\"LeanSaligangBatas\"]\n\n[[lean_lib]]\nname = \"LeanSaligangBatas\"\n\n[[lean_lib]]\nname = \"Generated\"\nsrcDir = \".\"\nglobs = [\"Generated.+\", \"Charter.+\"]\n\n[[lean_exe]]\nname = \"audit\"\nroot = \"Audit\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Suri Batas **Philippine law, checked against itself — in Lean 4.** *Suri* (to inspect/examine) + *Batas* (law). Written in Lean 4, with a companion Python corpus builder and a browser bill-linter, so that claims about the statute book — “this citation is dead”, “this amendment strands 40 reference",
+ "tree_truncated": false,
+ "n_files": 6404,
+ "n_lean_files": 58,
+ "lean_bytes": 20630117,
+ "ext_counts": {
+  ".txt": 5983,
+  ".json": 288,
+  ".lean": 58,
+  ".py": 29,
+  ".md": 24,
+  ".mjs": 6,
+  "(none)": 4,
+  ".jsonl": 3,
+  ".csv": 3,
+  ".yml": 1,
+  ".cff": 1,
+  ".yaml": 1
+ },
+ "sample_lean_paths": [
+  "Audit.lean",
+  "Charter/Structure.lean",
+  "Generated/Census.lean",
+  "Generated/Inventory.lean",
+  "Generated/Laws/Act3815_1.lean",
+  "Generated/Laws/Act3815_2.lean",
+  "Generated/Laws/Const1987_1.lean",
+  "Generated/Laws/Const1987_2.lean",
+  "Generated/Laws/Eo209_1.lean",
+  "Generated/Laws/Eo209_2.lean",
+  "Generated/Laws/Eo292.lean",
+  "Generated/Laws/Pd442_1.lean",
+  "Generated/Laws/Pd442_2.lean",
+  "Generated/Laws/Ra386_1.lean",
+  "Generated/Laws/Ra386_10.lean"
+ ],
+ "workflows": [
+  "build"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T18:27:12Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T17:40:53Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T17:38:11Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-11T17:34:50Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-11T17:30:30Z"
+  }
+ ]
+}

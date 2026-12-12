@@ -1,0 +1,125 @@
+{
+ "repo": "lean-cn-law/lean-cn-law",
+ "url": "https://github.com/lean-cn-law/lean-cn-law",
+ "checked_at": "2026-12-12T00:17+00:00",
+ "description": "China's first open-source Lean 4 formalization & machine-checked legislative verification of PRC statutory law | 中国首个面向成文法体系的开源 Lean 4 形式化与机器验证项目",
+ "homepage": "https://lean-cn-law.github.io/",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-08T20:31:05Z",
+ "pushed_at": "2026-12-12T00:05:29Z",
+ "stars": 113,
+ "forks": 32,
+ "size_kb": 15594,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-12T00:05:29Z",
+  "message": "Merge pull request #434 from WenjieChenfromChina/feat/civil-performance-deposit"
+ },
+ "commit_count": 1027,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "CONTRIBUTING.md",
+  "CONTRIBUTING_EN.md",
+  "CnLaw.lean",
+  "CnLaw",
+  "GOVERNANCE.md",
+  "LICENSE",
+  "Main.lean",
+  "NOTICE",
+  "README.md",
+  "README_EN.md",
+  "corpus",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "reports",
+  "results",
+  "scripts",
+  "site"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"CnLaw\"\ndefaultTargets = [\"CnLaw\", \"cnlaw-audit\"]\n\n# Put the pilots first so the full library retains module lookup precedence.\n[[lean_lib]]\nname = \"CnLawSocialLaw\"\nroots = [\"CnLaw.Generated.LaborContractLaw\"]\n\n[[lean_lib]]\nname = \"CnLawCivilCommercialLaw\"\nroots = [\"CnLaw.Generated.CivilCodeContracts\"]\n\n[[lean_lib]]\nname = \"CnLawCriminalLaw\"\nroots = [\"CnLaw.Generated.CriminalLawGeneral\"]\n\n[[lean_lib]]\nname = \"CnLawEconomicLaw\"\nroots = [\"CnLaw.Generated.IncomeTaxLaw\"]\n\n[[lean_lib]]\nname = \"CnLaw\"\n\n[[lean_exe]]\nname = \"cnlaw-audit\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p><img src=\"site/assets/logo.svg\" height=\"40\" alt=\"LEAN-CHINA-LAW 谕示裁定枢机\"></p> # 中国法律体系形式化建模与立法验证 [**在线阅读门户**](https://lean-cn-law.github.io/) | [**认识 Lean（原理导读）**](https://lean-cn-law.github.io/docs/about-lean.html) | [**第一期公众报告**](https://lean-cn-law.github.io/public/phase-1.html) | [**第一期研究报告**]",
+ "tree_truncated": false,
+ "n_files": 808,
+ "n_lean_files": 292,
+ "lean_bytes": 4476698,
+ "ext_counts": {
+  ".md": 337,
+  ".lean": 292,
+  ".py": 78,
+  ".html": 30,
+  ".json": 18,
+  ".svg": 12,
+  ".csv": 9,
+  ".jpg": 9,
+  "(none)": 6,
+  ".jsonl": 5,
+  ".yml": 4,
+  ".png": 4
+ },
+ "sample_lean_paths": [
+  "CnLaw.lean",
+  "CnLaw/AxiomAudit.lean",
+  "CnLaw/CivilCode.lean",
+  "CnLaw/Generated/AdministrativePenaltyLaw.lean",
+  "CnLaw/Generated/AnnualLeaveMeasures.lean",
+  "CnLaw/Generated/AnnualLeaveRegulation.lean",
+  "CnLaw/Generated/BankruptcyInterp2.lean",
+  "CnLaw/Generated/BankruptcyPendingCases.lean",
+  "CnLaw/Generated/BeneficialOwnershipMeasures.lean",
+  "CnLaw/Generated/BoundaryWitnesses.lean",
+  "CnLaw/Generated/BridePriceRules.lean",
+  "CnLaw/Generated/CivilCodeContractGeneralInterp.lean",
+  "CnLaw/Generated/CivilCodeContracts.lean",
+  "CnLaw/Generated/CivilCodeContracts/Part001.lean",
+  "CnLaw/Generated/CivilCodeContracts/Part002.lean"
+ ],
+ "workflows": [
+  "Verify Lean 4 Formalization & Corpus Sync",
+  "Sync Contributors Wall",
+  "Deploy Online Technical Report to GitHub Pages",
+  "Sync Status Dashboard & Module Registry"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Deploy Online Technical Report to GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T00:17:00Z"
+  },
+  {
+   "name": "Sync Contributors Wall",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T00:16:43Z"
+  },
+  {
+   "name": "Verify Lean 4 Formalization & Corpus Sync",
+   "status": "in_progress",
+   "conclusion": null,
+   "date": "2026-12-12T00:15:42Z"
+  },
+  {
+   "name": "Deploy Online Technical Report to GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T00:15:15Z"
+  },
+  {
+   "name": "Sync Contributors Wall",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T00:14:50Z"
+  }
+ ]
+}

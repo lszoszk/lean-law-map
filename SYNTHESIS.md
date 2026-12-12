@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 5 (11 December 2026). 153 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 6 (12 December 2026). 170 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -68,6 +68,13 @@ Criticism on X grew louder after an Indian constitution post passed 500,000 view
 - **small executable models spread beyond tax**: a Jewish marriage contract (ketubah), New York apartment rules (the worst legal apartment, with a city-versus-state conflict), Cameroonian payroll proved against two language editions, Czech self-employed taxes with quotes checked against the official open data.
 Pakistan (962 statutes plus a constitutional state-machine layer with interpretive regimes and court postures) and Peru (with a live Congress bill monitor) show structural projects growing extra layers. Critique on X kept its shape: ambiguity, "Lean can prove anything", and the question whether anything beyond cross-references is formalised.
 
+**What run 6 (12 Dec) changed.** About 30 more law repositories appeared on 11–12 December; 15 were added and the rest are queued. What is new rather than more of the same:
+- **a first shared library**: lean-law-core merges the foundations that the US, Canadian and Texas projects had each built (reference certificates with soundness theorems, deontic force with clash rules, exact amounts, computable dates, consistency and gap definitions), and lean-caselaw uses it to check Texas court hierarchy and citations between 635,896 cases and to statutes. Its author has asked other projects to adopt it; whether they do is open;
+- **the largest corpus so far**: Italy (lean-italian-law) judges 893,682 references across state law since 1861 and all regional law, and proves 36,855 point to repealed or absent text, reporting redirect-clause cases apart;
+- **read first, Lean second** is now said openly: Poland (Kardaś) uses a multi-model agent pipeline to read every statute and puts only selected findings into Lean; Ireland tags each finding as found by Lean, by script, or already known from courts;
+- **constitutions as timelines**: Taiwan models which constitutional articles apply, are modified or suspended on a given date, including a court ruling that voided an amendment; Pakistan's Constitution checks 168 quotations letter for letter against the official edition.
+Austria's technical paper is now available in English. Critique on X stays on semantic fidelity: who checks that an autoformalised statement says what the provision says.
+
 ## Where they converge, where they diverge
 
 Converge:
@@ -83,7 +90,7 @@ Diverge:
 - **Trust base:** Japan uses `native_decide`, which trusts the compiler. Lexifina, Austria and Indonesia forbid it.
 - **Structure or meaning:** route A stores rule content as strings, which Lean never checks. Route C encodes conditions as propositions.
 - **Open texture:** hidden inside strings (A), made a type or parameter (C), or returned as `Unknown` (B).
-- **Lean versions:** anywhere from 4.12 to 4.37-rc1 (and a floating `stable`), with no shared library at all. Each jurisdiction reinvents `Section`/`Ref`. Nothing like Mathlib for law exists yet; that is exactly what Bommarito and Matthan call for.
+- **Lean versions:** anywhere from 4.12 to 4.37-rc1 (and a floating `stable`), and until run 6 with no shared library: each jurisdiction reinvented `Section`/`Ref`. lean-law-core (Dec 11) is the first attempt at a common core; nothing like Mathlib for law exists yet, which is what Bommarito and Matthan call for.
 - **Licences:** mostly CC0/MIT/Apache, but Quebec, the China atlas and the deontic repo have none.
 
 Good practices worth copying whatever the route:
@@ -104,7 +111,8 @@ Human-rights and international law are no longer absent, but coverage is thin an
 - santiberis's lean-latam-law and godel-americas; opencompliance-foundation/lean4-controls (the only public code found using LegalLean's FormalisationBoundary);
 - a Lexifina page on formalising US case law, cited on X but not yet read;
 - the Legalese list, for projects this log has not yet seen;
-- Schilly's aixiv paper 2612.02726;
+- Schilly's aixiv paper 2612.02726 (now in English);
 - the Bommarito/Katz/Hartung/Riehl drafts ("Formalizing Law", "Is Law a Verifiable Domain for AI?", "Verifiable Law");
 - any EU, ECHR, UN or human-rights corpus;
-- whether a shared Lean library for law (a "Mathlib for law") starts.
+- whether other projects adopt lean-law-core, the first shared Lean library for law;
+- Open World Laws (lefttocodify), another world map of law in Lean.

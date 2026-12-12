@@ -1,0 +1,107 @@
+{
+ "repo": "santiberis/lean-latam-law",
+ "url": "https://github.com/santiberis/lean-latam-law",
+ "checked_at": "2026-12-12T00:26+00:00",
+ "description": "First Pan-LATAM formalization of statutory law in Lean 4 (5 countries: MX, CO, CL, AR, UY — 340 statutes, 59,013 articles, cross-border tax cliff proofs, 0 sorry)",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-10T18:43:44Z",
+ "pushed_at": "2026-12-11T01:07:52Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 308,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "master",
+ "last_commit": {
+  "date": "2026-12-11T01:07:50Z",
+  "message": "Remove false LISR Art. 59 claim, import S_UY_CC in UY.lean, reconcile 341 statutes / 61,347 indexed IDs, clarify CPF 289 & LFT 132 XIV"
+ },
+ "commit_count": 11,
+ "root_files": [
+  ".github",
+  "LICENSE",
+  "LatamLaw.lean",
+  "LatamLaw",
+  "README.md",
+  "data",
+  "docs",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-latam-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"LatamLaw\"]\n\n[[lean_lib]]\nname = \"LatamLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-latam-law `v2.0` **The first Pan-LATAM formalization of Latin American statutory law in Lean 4 — with a Live Daily DOF Reform Linter, 11 L0-verified statutory boundary-math holes, cross-law repealed-citation proofs, and a full L3 executable 2026 Mexican Payroll engine.** Formalizes **341 offi",
+ "tree_truncated": false,
+ "n_files": 370,
+ "n_lean_files": 353,
+ "lean_bytes": 2995149,
+ "ext_counts": {
+  ".lean": 353,
+  ".py": 6,
+  ".json": 4,
+  "(none)": 2,
+  ".md": 2,
+  ".yml": 1,
+  ".html": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "LatamLaw.lean",
+  "LatamLaw/AR.lean",
+  "LatamLaw/AR/S_AR_CCYC.lean",
+  "LatamLaw/AR/S_AR_CN.lean",
+  "LatamLaw/AR/S_AR_CP.lean",
+  "LatamLaw/AR/S_AR_LCT.lean",
+  "LatamLaw/AR/S_AR_LIG.lean",
+  "LatamLaw/AR/S_AR_LIVA.lean",
+  "LatamLaw/CL.lean",
+  "LatamLaw/CL/S_CL_CC.lean",
+  "LatamLaw/CL/S_CL_CCom.lean",
+  "LatamLaw/CL/S_CL_CP.lean",
+  "LatamLaw/CL/S_CL_CPR.lean",
+  "LatamLaw/CL/S_CL_CT.lean",
+  "LatamLaw/CL/S_CL_LIR.lean"
+ ],
+ "workflows": [
+  "Daily DOF Reform Linter",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T01:07:53Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:50:50Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T23:34:52Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T23:05:46Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T22:40:21Z"
+  }
+ ]
+}

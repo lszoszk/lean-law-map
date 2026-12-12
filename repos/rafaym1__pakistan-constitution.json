@@ -1,0 +1,102 @@
+{
+ "repo": "rafaym1/pakistan-constitution",
+ "url": "https://github.com/rafaym1/pakistan-constitution",
+ "checked_at": "2026-12-12T00:15+00:00",
+ "description": "The Constitution of Pakistan in Lean 4: checked quotations, graded findings and plain-language explainers",
+ "homepage": null,
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-11T20:15:21Z",
+ "pushed_at": "2026-12-11T20:34:22Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 260,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T20:34:20Z",
+  "message": "Explain on the front page what kind of thing the findings are"
+ },
+ "commit_count": 3,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "EXPLAINED.md",
+  "FINDINGS.md",
+  "LICENSE",
+  "LICENSES",
+  "NOTICE",
+  "Pakistan.lean",
+  "Pakistan",
+  "README.md",
+  "VERIFY.md",
+  "data",
+  "figures",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"pakistan-constitution\"\nversion = \"0.1.0\"\ndefaultTargets = [\"Pakistan\"]\n\n[[lean_lib]]\nname = \"Pakistan\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# The Constitution of Pakistan in Lean 4 We wrote parts of Pakistan’s Constitution (as amended through the 27th Amendment, November 2025) as precise rules in [Lean](https://lean-lang.org), a program that checks proofs, and asked what follows from them. The result is 24 findings: deadlines that canno",
+ "tree_truncated": false,
+ "n_files": 54,
+ "n_lean_files": 18,
+ "lean_bytes": 423603,
+ "ext_counts": {
+  ".lean": 18,
+  ".py": 9,
+  ".svg": 8,
+  ".json": 6,
+  "(none)": 4,
+  ".md": 4,
+  ".txt": 2,
+  ".yml": 1,
+  ".tsv": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "Pakistan.lean",
+  "Pakistan/Amendment.lean",
+  "Pakistan/Basic.lean",
+  "Pakistan/Coverage.lean",
+  "Pakistan/Elections.lean",
+  "Pakistan/Emergency.lean",
+  "Pakistan/Faults.lean",
+  "Pakistan/Federation.lean",
+  "Pakistan/Findings.lean",
+  "Pakistan/Islamic.lean",
+  "Pakistan/Judiciary.lean",
+  "Pakistan/Kernel/Cite.lean",
+  "Pakistan/Kernel/Text.lean",
+  "Pakistan/Legislation.lean",
+  "Pakistan/Offices.lean"
+ ],
+ "workflows": [
+  "check"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T20:34:24Z"
+  },
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T20:20:50Z"
+  },
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T20:15:33Z"
+  }
+ ]
+}

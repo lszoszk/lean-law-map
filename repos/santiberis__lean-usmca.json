@@ -1,23 +1,23 @@
 {
  "repo": "santiberis/lean-usmca",
  "url": "https://github.com/santiberis/lean-usmca",
- "checked_at": "2026-12-10T22:37+00:00",
- "description": "First Lean 4 formalization of an international trade treaty — USMCA / T-MEC 2026 Joint Review, Automotive Rules of Origin & Digital Trade (29 proven theorems, 0 sorry)",
+ "checked_at": "2026-12-12T00:26+00:00",
+ "description": "Formalization of 6 core USMCA / T-MEC chapters in core Lean 4.36.0 — Auto Origin, Energy ISDS, Digital Trade, RRM Labor & 2026 Review/2036 Sunset (59 theorems, 0 sorry)",
  "homepage": null,
  "licence": "MIT",
  "created_at": "2026-12-10T18:50:26Z",
- "pushed_at": "2026-12-10T22:08:13Z",
+ "pushed_at": "2026-12-11T02:08:49Z",
  "stars": 0,
  "forks": 0,
- "size_kb": 42,
+ "size_kb": 60,
  "archived": false,
  "is_fork_of": null,
  "default_branch": "main",
  "last_commit": {
-  "date": "2026-12-10T22:08:11Z",
-  "message": "docs: add L0-L4 formalization scope, anti-slop guarantee, and 5-repo compendium"
+  "date": "2026-12-11T02:08:47Z",
+  "message": "Fix Ch. 31 proportional preset consultation floor and wire panelReviewRequested"
  },
- "commit_count": 4,
+ "commit_count": 9,
  "root_files": [
   ".gitignore",
   "LICENSE",
@@ -35,11 +35,11 @@
  "uses_mathlib": false,
  "readme_head": "# lean-usmca (v1.0) **Full Machine-Checked Trade Treaty Enforcement Engine for the United States–Mexico–Canada Agreement (USMCA / T-MEC) in Lean 4.** - **59 kernel-verified theorems** across **6 USMCA chapters** - **Zero external dependencies** (`leanprover/lean4:v4.36.0`, no Mathlib) - **Zero `sorr",
  "tree_truncated": false,
- "n_files": 13,
- "n_lean_files": 7,
- "lean_bytes": 57883,
+ "n_files": 14,
+ "n_lean_files": 8,
+ "lean_bytes": 61583,
  "ext_counts": {
-  ".lean": 7,
+  ".lean": 8,
   "(none)": 3,
   ".md": 1,
   ".html": 1,
@@ -52,7 +52,8 @@
   "Usmca/Chapter23_RapidResponseLabor.lean",
   "Usmca/Chapter31_DisputeSettlement.lean",
   "Usmca/Chapter34_Review2026.lean",
-  "Usmca/Chapter4_AutoOrigin.lean"
+  "Usmca/Chapter4_AutoOrigin.lean",
+  "Usmca/VerifyAxioms.lean"
  ],
  "workflows": [
   "pages-build-deployment"
@@ -62,19 +63,31 @@
    "name": "pages build and deployment",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-10T22:08:14Z"
+   "date": "2026-12-11T02:08:53Z"
   },
   {
    "name": "pages build and deployment",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-10T21:28:55Z"
+   "date": "2026-12-11T01:01:19Z"
   },
   {
    "name": "pages build and deployment",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-10T20:53:36Z"
+   "date": "2026-12-10T23:34:35Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T23:07:10Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T22:40:23Z"
   }
  ]
 }

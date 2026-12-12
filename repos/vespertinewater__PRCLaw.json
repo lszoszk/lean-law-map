@@ -1,0 +1,83 @@
+{
+ "repo": "vespertinewater/PRCLaw",
+ "url": "https://github.com/vespertinewater/PRCLaw",
+ "checked_at": "2026-12-12T07:56+00:00",
+ "description": "PRCLaw: Machine-Checked Formalization of PRC Legislation Law & Civil Code Movable Security Priority in Lean 4",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-10T11:50:51Z",
+ "pushed_at": "2026-12-11T01:29:10Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 4550,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T01:29:09Z",
+  "message": "Release PRCLaw v2.0: 2,591 LOC / 91 theorems, ComparativeRegimes, n-claim waterfall & Art. 409(1) soundness, and ICAIL 2027 ACM sigconf package"
+ },
+ "commit_count": 3,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "LICENSE",
+  "Main.lean",
+  "PRCLaw.lean",
+  "PRCLaw",
+  "README.md",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "papers"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"PRCLaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"PRCLaw\", \"prclaw_demo\"]\n\n[leanOptions]\npp.unicode.fun = true\n\n[[lean_lib]]\nname = \"PRCLaw\"\n\n[[lean_exe]]\nname = \"prclaw_demo\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# PRCLaw: Machine-Checked Jurisprudence for Codified Priority Statutes in Lean 4 # 中国成文法规范体系与比较担保顺位制度的 Lean 4 交互式定理证明 **Author / 作者**: **Chenhao Ke (柯晨皓)** — Sun Yat-sen University, Shenzhen Campus (中山大学深圳校区) **E-mail**: `kechh6@mail2.sysu.edu.cn` · **ORCID**: [0009-0007-6829-549X](https://orcid.org",
+ "tree_truncated": false,
+ "n_files": 33,
+ "n_lean_files": 7,
+ "lean_bytes": 123388,
+ "ext_counts": {
+  ".pdf": 8,
+  ".tex": 8,
+  ".lean": 7,
+  "(none)": 3,
+  ".yml": 1,
+  ".md": 1,
+  ".json": 1,
+  ".toml": 1,
+  ".zip": 1,
+  ".txt": 1,
+  ".bib": 1
+ },
+ "sample_lean_paths": [
+  "Main.lean",
+  "PRCLaw.lean",
+  "PRCLaw/CivilCodeSecurity.lean",
+  "PRCLaw/ComparativeRegimes.lean",
+  "PRCLaw/ConflictsAndParadoxes.lean",
+  "PRCLaw/LegislationLaw.lean",
+  "PRCLaw/VerifiedRepair.lean"
+ ],
+ "workflows": [
+  "Lean Action CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T01:29:12Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T11:52:35Z"
+  }
+ ]
+}

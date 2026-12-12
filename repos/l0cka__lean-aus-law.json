@@ -1,0 +1,107 @@
+{
+ "repo": "l0cka/lean-aus-law",
+ "url": "https://github.com/l0cka/lean-aus-law",
+ "checked_at": "2026-12-12T07:55+00:00",
+ "description": "Formal verification and structural auditing for Australian Commonwealth legislation in Lean 4 (zero axioms)",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-09T13:03:02Z",
+ "pushed_at": "2026-12-11T03:30:17Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 11245,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T00:47:56Z",
+  "message": "Merge pull request #1 from l0cka/feat/scoped-definition-theory"
+ },
+ "commit_count": 26,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "AusLaw.lean",
+  "AusLaw",
+  "README.md",
+  "docs",
+  "lakefile.toml",
+  "lean-toolchain",
+  "pyproject.toml",
+  "python",
+  "results",
+  "scripts",
+  "tests"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.16.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"auslaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"AusLaw\", \"auslaw-verify\"]\n\n[[lean_lib]]\nname = \"AusLaw\"\n\n[[lean_lib]]\nname = \"AusLawGen\"\n\n[[lean_exe]]\nname = \"auslaw-verify\"\nroot = \"AusLaw.Main\"\n\n[[lean_exe]]\nname = \"auslaw-audit\"\nroot = \"AusLaw.AxiomAudit\"\nsupportInterpreter = true",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# `lean-aus-law` **Formal verification and structural auditing for Australian Commonwealth legislation in Lean 4**, inspired by [`lexifina/lean-us-law`](https://github.com/lexifina/lean-us-law). [![Lean 4](https://img.shields.io/badge/Lean_4-v4.16.0-0F223D?style=flat-square)](lean-toolchain) [![Zero",
+ "tree_truncated": false,
+ "n_files": 44,
+ "n_lean_files": 10,
+ "lean_bytes": 94083,
+ "ext_counts": {
+  ".py": 12,
+  ".lean": 10,
+  ".sh": 5,
+  ".md": 4,
+  ".csv": 3,
+  ".jsonl": 3,
+  "(none)": 2,
+  ".toml": 2,
+  ".yml": 1,
+  ".png": 1,
+  ".json": 1
+ },
+ "sample_lean_paths": [
+  "AusLaw.lean",
+  "AusLaw/AxiomAudit.lean",
+  "AusLaw/Kernel/Check.lean",
+  "AusLaw/Kernel/Scoped.lean",
+  "AusLaw/Kernel/Types.lean",
+  "AusLaw/Main.lean",
+  "AusLaw/SmokeTest.lean",
+  "AusLaw/Theory/Binding.lean",
+  "AusLaw/Theory/SmokeTest.lean",
+  "AusLaw/Theory/StatutoryVerification.lean"
+ ],
+ "workflows": [
+  "CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T03:30:23Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T02:11:15Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T01:46:17Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:47:59Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T23:33:53Z"
+  }
+ ]
+}

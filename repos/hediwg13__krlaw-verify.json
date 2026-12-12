@@ -1,0 +1,95 @@
+{
+ "repo": "hediwg13/krlaw-verify",
+ "url": "https://github.com/hediwg13/krlaw-verify",
+ "checked_at": "2026-12-12T07:55+00:00",
+ "description": "Formal verification of Korean tax statutes using Python AST, Z3 SMT solver, and Lean 4 (1,190 machine-checked theorems)",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-10T00:17:37Z",
+ "pushed_at": "2026-12-10T09:58:10Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 4798,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T09:58:07Z",
+  "message": "Upgrade NTFA v2: Civil-Code calendar library, cross-article theorems, paragraph-level coverage & Lean4-JS differential oracle"
+ },
+ "commit_count": 14,
+ "root_files": [
+  ".gitignore",
+  "README.md",
+  "data",
+  "docs",
+  "lean",
+  "pyproject.toml",
+  "reports",
+  "src",
+  "tests",
+  "uv.lock"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# KR-LAW VERIFY — 국세기본법 3계층(357조) 항·호 단위 형식화 & Lean 4 검증 (v2) [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0-blue)](https://lean-lang.org/) [![NTFA Theorems](https://img.shields.io/badge/Lean%204%20Theorems-29%2F29%20PASS%20(0%20sorry)-15803d)](https://hediwg13.github.io/krlaw-verify/) [![",
+ "tree_truncated": false,
+ "n_files": 29,
+ "n_lean_files": 5,
+ "lean_bytes": 41273,
+ "ext_counts": {
+  ".json": 9,
+  ".py": 7,
+  ".lean": 5,
+  "(none)": 2,
+  ".toml": 2,
+  ".md": 1,
+  ".html": 1,
+  ".js": 1,
+  ".lock": 1
+ },
+ "sample_lean_paths": [
+  "lean/KrLaw.lean",
+  "lean/KrLaw/Core.lean",
+  "lean/KrLaw/TaxBundle/Calendar.lean",
+  "lean/KrLaw/TaxBundle/EvalOracle.lean",
+  "lean/KrLaw/TaxBundle/NTFA.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T09:58:11Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T09:41:07Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T09:34:28Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T09:06:49Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T08:40:09Z"
+  }
+ ]
+}

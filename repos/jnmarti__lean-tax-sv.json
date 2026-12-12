@@ -1,0 +1,119 @@
+{
+ "repo": "jnmarti/lean-tax-sv",
+ "url": "https://github.com/jnmarti/lean-tax-sv",
+ "checked_at": "2026-12-12T07:55+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-08T05:19:18Z",
+ "pushed_at": "2026-12-11T00:37:23Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 1489,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T23:24:31Z",
+  "message": "Remove landing arrows and destination focus outline (#22)"
+ },
+ "commit_count": 73,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Actualizar.lean",
+  "Auditar.lean",
+  "CodigoTributario.lean",
+  "CodigoTributario",
+  "Ejemplos.lean",
+  "Investigar.lean",
+  "README.md",
+  "ROADMAP.md",
+  "Reglamentos.lean",
+  "Revisar.lean",
+  "fuentes",
+  "herramientas",
+  "informes",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "site"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-tax-sv\"\ndefaultTargets = [\"CodigoTributario\"]\n\n[[lean_lib]]\nname = \"CodigoTributario\"\n\n[[lean_exe]]\nname = \"auditar\"\nroot = \"Auditar\"\n\n[[lean_exe]]\nname = \"investigar\"\nroot = \"Investigar\"\n\n[[lean_exe]]\nname = \"revisar\"\nroot = \"Revisar\"\n\n[[lean_exe]]\nname = \"actualizar\"\nroot = \"Actualizar\"\n\n[[lean_exe]]\nname = \"reglamentos\"\nroot = \"Reglamentos\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Legislación tributaria de El Salvador en Lean 4 El proyecto incorpora el texto completo de la compilación histórica del Código Tributario y un modelo de sus seis títulos. El índice abarca 324 artículos del Decreto Legislativo n.º 230, incluidos los artículos con sufijo y los tres marcados como der",
+ "tree_truncated": false,
+ "n_files": 116,
+ "n_lean_files": 64,
+ "lean_bytes": 635798,
+ "ext_counts": {
+  ".lean": 64,
+  ".md": 16,
+  ".py": 11,
+  ".js": 8,
+  ".json": 4,
+  ".yml": 3,
+  "(none)": 3,
+  ".txt": 3,
+  ".css": 2,
+  ".toml": 1,
+  ".html": 1
+ },
+ "sample_lean_paths": [
+  "Actualizar.lean",
+  "Auditar.lean",
+  "CodigoTributario.lean",
+  "CodigoTributario/Auditoria.lean",
+  "CodigoTributario/Auditoria/CrucesIvaDatos.lean",
+  "CodigoTributario/Auditoria/CrucesRentaDatos.lean",
+  "CodigoTributario/Auditoria/Logica.lean",
+  "CodigoTributario/Auditoria/Multa.lean",
+  "CodigoTributario/Auditoria/Remision.lean",
+  "CodigoTributario/Auditoria/RemisionesDatos.lean",
+  "CodigoTributario/Auditoria/Texto.lean",
+  "CodigoTributario/Auditoria/Tramos.lean",
+  "CodigoTributario/Calculos.lean",
+  "CodigoTributario/Catalogo.lean",
+  "CodigoTributario/Clausulas.lean"
+ ],
+ "workflows": [
+  "Publish Lean tax audit",
+  "Lean tax audit",
+  "Publish Lex SV"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Publish Lean tax audit",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:38:55Z"
+  },
+  {
+   "name": "Lean tax audit",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:37:29Z"
+  },
+  {
+   "name": "Publish Lean tax audit",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:21:02Z"
+  },
+  {
+   "name": "Lean tax audit",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:19:47Z"
+  },
+  {
+   "name": "Publish Lean tax audit",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T00:14:46Z"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "repo": "SirMacke/sweden-agency-regulations",
+ "url": "https://github.com/SirMacke/sweden-agency-regulations",
+ "checked_at": "2026-12-12T07:55+00:00",
+ "description": "Swedish agency regulations in Lean 4: machine-checked references to repealed law",
+ "homepage": "https://sirmacke.github.io/sweden-agency-regulations/",
+ "licence": "MIT",
+ "created_at": "2026-12-09T19:48:42Z",
+ "pushed_at": "2026-12-12T04:42:32Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 28359,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-12T04:42:31Z",
+  "message": "Record selected municipal map design"
+ },
+ "commit_count": 212,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "AgencyLaw.lean",
+  "AgencyLaw",
+  "LICENSE",
+  "RAPPORT.md",
+  "README.md",
+  "REPORT.md",
+  "REPRODUCE.md",
+  "SOURCE_COMMIT",
+  "data",
+  "docs",
+  "incoming",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "site",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.35.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"AgencyLaw\"\ndefaultTargets = [\"AgencyLaw\"]\n\n[[require]]\nname = \"SweLaw\"\ngit = \"https://github.com/GustavFredrikson/lean-swedish-law\"\nrev = \"7f2ef8aff53571d3ad2522aa53cec388c7ca513a\"\n\n[[lean_lib]]\nname = \"AgencyLaw\"\n# one thread per Lean process, so builds fit under the 16 GB address-space cap (see README)\nmoreLeanArgs = [\"-j1\"]",
+ "lake_deps": [
+  {
+   "name": "SweLaw",
+   "rev": "7f2ef8aff535",
+   "inputRev": "7f2ef8aff53571d3ad2522aa53cec388c7ca513a",
+   "url": "https://github.com/GustavFredrikson/lean-swedish-law"
+  }
+ ],
+ "uses_mathlib": false,
+ "readme_head": "# sweden-agency-regulations Swedish agency regulations (myndighetsföreskrifter) checked for references to SFS acts and sections that are no longer in force, with every published agency finding proved in Lean 4. Built on Gustav Fredrikson's [lean-swedish-law](https://github.com/GustavFredrikson/lean-",
+ "tree_truncated": false,
+ "n_files": 2522,
+ "n_lean_files": 49,
+ "lean_bytes": 289786,
+ "ext_counts": {
+  ".txt": 1169,
+  ".csv": 977,
+  ".md": 196,
+  ".py": 102,
+  ".lean": 49,
+  ".png": 11,
+  ".json": 5,
+  "(none)": 4,
+  ".mjs": 3,
+  ".yml": 2,
+  ".toml": 1,
+  ".jsonl": 1
+ },
+ "sample_lean_paths": [
+  "AgencyLaw.lean",
+  "AgencyLaw/F/AAFS.lean",
+  "AgencyLaw/F/AFFS.lean",
+  "AgencyLaw/F/BFS.lean",
+  "AgencyLaw/F/BOLFS.lean",
+  "AgencyLaw/F/CSNFS.lean",
+  "AgencyLaw/F/DVFS.lean",
+  "AgencyLaw/F/EIFS.lean",
+  "AgencyLaw/F/FFFS.lean",
+  "AgencyLaw/F/FFS.lean",
+  "AgencyLaw/F/HVMFS.lean",
+  "AgencyLaw/F/KFS.lean",
+  "AgencyLaw/F/KIFS.lean",
+  "AgencyLaw/F/KVFS.lean",
+  "AgencyLaw/F/LIVSFS.lean"
+ ],
+ "workflows": [
+  "Lean",
+  "Pages"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T21:53:55Z"
+  },
+  {
+   "name": "Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T21:52:29Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T21:52:29Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T20:58:24Z"
+  },
+  {
+   "name": "Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T20:58:24Z"
+  }
+ ]
+}

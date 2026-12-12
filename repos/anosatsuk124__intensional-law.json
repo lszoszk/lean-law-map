@@ -1,0 +1,120 @@
+{
+ "repo": "anosatsuk124/intensional-law",
+ "url": "https://github.com/anosatsuk124/intensional-law",
+ "checked_at": "2026-12-12T07:55+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-09T03:44:30Z",
+ "pushed_at": "2026-12-09T03:44:44Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 1251,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-09-10T23:45:10Z",
+  "message": "fix: migrate audit presentation and record final verification"
+ },
+ "commit_count": 26,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "CONTRIBUTING.ja.md",
+  "CONTRIBUTING.md",
+  "Examples.lean",
+  "Examples",
+  "Intensional.lean",
+  "Intensional",
+  "IntensionalLaw.lean",
+  "LICENSE",
+  "Lawlib.lean",
+  "Lawlib",
+  "README.md",
+  "Tests.lean",
+  "Tests",
+  "audit",
+  "bin",
+  "docbuild",
+  "docs",
+  "history",
+  "intensional_law",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "mise.lock",
+  "mise.toml",
+  "ruff.toml",
+  "scripts",
+  "site",
+  "sources",
+  "tests"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.33.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"intensional-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"IntensionalLaw\", \"Lawlib\"]\n\n[[lean_lib]]\nname = \"IntensionalLaw\"\nroots = [\"IntensionalLaw\"]\n\n[[lean_lib]]\nname = \"Intensional\"\n\n[[lean_lib]]\nname = \"Lawlib\"\n\n[[lean_lib]]\nname = \"Examples\"\n\n[[lean_lib]]\nname = \"Tests\"\n\n[[lean_exe]]\nname = \"identity-runtime\"\nroot = \"Tests.Runtime\"\n\n[[require]]\nname = \"LeanPrism\"\ngit = \"https://codeberg.org/wvhulle/lean-prism.git\"\nrev = \"main\"",
+ "lake_deps": [
+  {
+   "name": "LeanPrism",
+   "rev": "00bdfbb3904d",
+   "inputRev": "main",
+   "url": "https://codeberg.org/wvhulle/lean-prism.git"
+  },
+  {
+   "name": "JsonSchemaToLean",
+   "rev": "6454c2607b60",
+   "inputRev": "main",
+   "url": "https://codeberg.org/wvhulle/json-schema-to-lean"
+  }
+ ],
+ "uses_mathlib": false,
+ "readme_head": "# Intensional.Law Lean 4 による、法概念・解釈・法源・具体的判断の identity を保存する知識・推論基盤と法域別ライブラリ。 [日本語の開発ガイド](CONTRIBUTING.ja.md) · [Development guide in English](CONTRIBUTING.md) · [Apache-2.0](LICENSE) ```bash mise trust mise install --locked github:leanprover/lean4 python ruff mise run format mise run check mise run",
+ "tree_truncated": false,
+ "n_files": 659,
+ "n_lean_files": 188,
+ "lean_bytes": 385098,
+ "ext_counts": {
+  ".log": 319,
+  ".lean": 188,
+  ".py": 47,
+  ".json": 44,
+  ".patch": 24,
+  ".md": 18,
+  "(none)": 6,
+  ".toml": 5,
+  ".jsonl": 2,
+  ".yml": 1,
+  ".txt": 1,
+  ".lock": 1
+ },
+ "sample_lean_paths": [
+  "Examples.lean",
+  "Examples/CivilAdult.lean",
+  "Examples/CoreMath.lean",
+  "Examples/最高裁判所/平成３０年（受）第１４１２号.lean",
+  "Intensional.lean",
+  "Intensional/Core.lean",
+  "Intensional/Core/Algebra.lean",
+  "Intensional/Core/Concept.lean",
+  "Intensional/Core/Elab/Concept.lean",
+  "Intensional/Core/Elab/Inspect.lean",
+  "Intensional/Core/Elab/Registry.lean",
+  "Intensional/Core/Expression.lean",
+  "Intensional/Core/History.lean",
+  "Intensional/Core/Version.lean",
+  "Intensional/Core/Witness.lean"
+ ],
+ "workflows": [
+  "Check library and static documentation"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Check library and static documentation",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-09T03:44:51Z"
+  }
+ ]
+}

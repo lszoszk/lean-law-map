@@ -1,0 +1,103 @@
+{
+ "repo": "fiscalisto/leyes-mexico-lean",
+ "url": "https://github.com/fiscalisto/leyes-mexico-lean",
+ "checked_at": "2026-12-12T07:55+00:00",
+ "description": "Verificación formal en Lean 4 de 122 leyes fiscales y laborales vigentes en México (14 módulos, 91 teoremas, 0 sorry)",
+ "homepage": "https://fiscalisto.com/verificacion-formal",
+ "licence": "MIT",
+ "created_at": "2026-12-10T16:58:01Z",
+ "pushed_at": "2026-12-10T20:03:31Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 63,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T20:03:29Z",
+  "message": "feat(lean): add ErrorDeSaltoScjn (SCJN P./J. 90/99), Audit.lean (#print axioms), and RISAT Art. 12 fr. XLV"
+ },
+ "commit_count": 6,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Audit.lean",
+  "Fiscalisto.lean",
+  "Fiscalisto",
+  "LICENSE",
+  "README.md",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"leyes-mexico-lean\"\nversion = \"1.0.0\"\ndefaultTargets = [\"Fiscalisto\"]\n\n[[lean_lib]]\nname = \"Fiscalisto\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Leyes Fiscales y Laborales de México en Lean 4 Verificación formal en **Lean 4.36.0** (sin Mathlib, `0 sorry`, `0 native_decide`, `0` axiomas personalizados) de **180 textos legales oficiales vigentes en México** (leyes federales, reglamentos SAT/IMSS/INFONAVIT/IEPS/Antilavado/LFEA y los **32 esta",
+ "tree_truncated": false,
+ "n_files": 25,
+ "n_lean_files": 18,
+ "lean_bytes": 126860,
+ "ext_counts": {
+  ".lean": 18,
+  "(none)": 3,
+  ".yml": 1,
+  ".md": 1,
+  ".json": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "Audit.lean",
+  "Fiscalisto.lean",
+  "Fiscalisto/AccountingAndRep.lean",
+  "Fiscalisto/AguinaldoFiniquito.lean",
+  "Fiscalisto/CfdiRounding.lean",
+  "Fiscalisto/CorporateCompliance.lean",
+  "Fiscalisto/CorporatePmAndCu.lean",
+  "Fiscalisto/CorpusAudit.lean",
+  "Fiscalisto/DividendsAndCufin.lean",
+  "Fiscalisto/ErrorDeSaltoScjn.lean",
+  "Fiscalisto/ImssPatron2030.lean",
+  "Fiscalisto/Isr2026.lean",
+  "Fiscalisto/IvaAndRecargos.lean",
+  "Fiscalisto/JornadaAndLabor2027.lean",
+  "Fiscalisto/PayrollImss2026.lean"
+ ],
+ "workflows": [
+  "Verify Lean 4 Proofs"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify Lean 4 Proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T20:03:34Z"
+  },
+  {
+   "name": "Verify Lean 4 Proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T18:32:02Z"
+  },
+  {
+   "name": "Verify Lean 4 Proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T18:18:05Z"
+  },
+  {
+   "name": "Verify Lean 4 Proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T17:14:08Z"
+  },
+  {
+   "name": "Verify Lean 4 Proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T17:02:36Z"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "repo": "andoseiryu-atlassupport/jp-law-lean",
+ "url": "https://github.com/andoseiryu-atlassupport/jp-law-lean",
+ "checked_at": "2026-12-12T07:56+00:00",
+ "description": "e-Govの日本法令をLean 4で検査し、条文の参照先、定義の違い、条件の矛盾候補を調べるプロジェクト。",
+ "homepage": "https://andoseiryu-atlassupport.github.io/jp-law-lean/",
+ "licence": null,
+ "created_at": "2026-12-10T05:06:37Z",
+ "pushed_at": "2026-12-10T10:50:55Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 137,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T10:50:32Z",
+  "message": "Trace item citations and report deferred rule checks"
+ },
+ "commit_count": 4,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "LawLint.lean",
+  "LexifinaNorm.lean",
+  "Proofs.lean",
+  "README.md",
+  "egov.py",
+  "examples",
+  "lean-toolchain",
+  "lexifina_defs.py",
+  "render.py",
+  "report.html",
+  "results",
+  "run.py",
+  "semantics.py",
+  "test_semantics.py",
+  "third_party"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.19.0",
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# 日本法の条文検査 e-Govの日本法令をデータ化し、参照先、条文同士の定義差や条件の矛盾、改正案を検査します。2026年12月10日基準の検査について、集計と条文の原文を確認できます。[公開検査レポート](https://andoseiryu-atlassupport.github.io/jp-law-lean/) ローカルで確認する場合は `results/index.html` をブラウザで開いてください。[検査結果のJSON](results/results.json) ## レポートの使い方 - 「条文同士の照合」で、定義の文言の差、数値条件や義務などの競合、適用条件が重ならない組",
+ "tree_truncated": false,
+ "n_files": 22,
+ "n_lean_files": 3,
+ "lean_bytes": 18886,
+ "ext_counts": {
+  ".py": 6,
+  ".json": 6,
+  "(none)": 3,
+  ".lean": 3,
+  ".html": 2,
+  ".yml": 1,
+  ".md": 1
+ },
+ "sample_lean_paths": [
+  "LawLint.lean",
+  "LexifinaNorm.lean",
+  "Proofs.lean"
+ ],
+ "workflows": [
+  "Publish law report"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Publish law report",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T10:50:57Z"
+  },
+  {
+   "name": "Publish law report",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T10:18:36Z"
+  },
+  {
+   "name": "Publish law report",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T07:16:08Z"
+  }
+ ]
+}

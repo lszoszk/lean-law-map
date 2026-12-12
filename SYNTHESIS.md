@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 7 (12 December 2026). 188 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 7b (12 December 2026). 217 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -84,6 +84,10 @@ Austria's technical paper is now available in English. Critique on X stays on se
 - **second and third projects per country now differ in method, not only in author**: a Swiss project goes deep on financial-market rules (calculators tested against Lean-generated vectors, mutation tests, dated future versions) beside the whole-statute Swiss audits; an Israeli one proves properties of four 2026 calculators; two Chinese ones add typed rule records for local regulations and a state machine for administrative-penalty procedure;
 - **headline counts keep being restated**: Taiwan now says Lean proves all 868 faults confirmed by an AI second reading (no lawyer reviewed them), and Peru states 122 certified inconsistencies.
 On X, the L4 project (Legalese) announced an independent re-test of the substantive findings in its own DSL, to separate the method from "Lean plus LLMs"; its report is pending.
+
+**Backlog review (run 7b, 12 Dec).** The queue of older candidates (50 lines, 9–12 December) was cleared: 29 projects added, 1 attached, 3 rejected (an abstract "structural flow" kernel, IT-security controls, and contract economics without legal rules), and 14 skipped as empty, deleted or without Lean files. New on the map: Bulgaria, Bangladesh and Croatia's second index, plus second or third projects for France (two on the labour code), Australia, Austria, Denmark, Russia (election law, Constitution), Sweden (agency regulations), Korea, India, Pakistan, Mexico, the Philippines and the US (tax code, Constitution, parole). Two patterns stand out:
+- **agency and sub-statutory layers**: Swedish agency regulations (406 references to repealed law, each matched to the printed text) and a Swiss audit of 846,244 federal and cantonal articles, which publishes a 160-item precision check alongside its 666 findings;
+- **version diffs as an object**: a Chinese framework (LawDiff) compares two versions of a rule set, and India's GST project replays 176 dated amendments.
 
 ## Where they converge, where they diverge
 

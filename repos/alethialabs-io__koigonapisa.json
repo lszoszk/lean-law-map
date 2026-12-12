@@ -1,0 +1,127 @@
+{
+ "repo": "alethialabs-io/koigonapisa",
+ "url": "https://github.com/alethialabs-io/koigonapisa",
+ "checked_at": "2026-12-12T07:55+00:00",
+ "description": "Мъртви членове — Къде води законът? Lean 4 verification of every cross-reference in Bulgarian law. Built by Alethia Labs.",
+ "homepage": "https://murtvichlenove.bg",
+ "licence": null,
+ "created_at": "2026-12-10T11:12:52Z",
+ "pushed_at": "2026-12-11T22:29:58Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 21074,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T21:48:51Z",
+  "message": "Merge remote-tracking branch 'origin/corpus-zdds' into web-work"
+ },
+ "commit_count": 144,
+ "root_files": [
+  ".dockerignore",
+  ".github",
+  ".gitignore",
+  ".nvmrc",
+  "CITATION.cff",
+  "CONTRIBUTING.md",
+  "Dockerfile",
+  "LICENSES",
+  "Makefile",
+  "README.md",
+  "REUSE.toml",
+  "SECURITY.md",
+  "apps",
+  "data",
+  "docs",
+  "kernel",
+  "package.json",
+  "packages",
+  "pipeline",
+  "pnpm-lock.yaml",
+  "pnpm-workspace.yaml",
+  "scripts",
+  "turbo.json"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<!-- SPDX-FileCopyrightText: 2026 Alethia Labs SPDX-License-Identifier: CC0-1.0 --> # koigonapisa.bg · Къде води законът? **Проверяваме всяка препратка в българското законодателство.** Кой член сочи към отменена, несъществуваща или обявена за противоконституционна разпоредба, от кога, и кой брой на ",
+ "tree_truncated": false,
+ "n_files": 424,
+ "n_lean_files": 14,
+ "lean_bytes": 56798,
+ "ext_counts": {
+  ".ts": 102,
+  ".py": 72,
+  ".json": 60,
+  ".tsx": 57,
+  ".txt": 36,
+  ".md": 19,
+  ".lean": 14,
+  ".yml": 12,
+  ".jsonl": 12,
+  "(none)": 9,
+  ".html": 6,
+  ".svg": 5
+ },
+ "sample_lean_paths": [
+  "kernel/Murtvi.lean",
+  "kernel/Murtvi/Core/Corpus.lean",
+  "kernel/Murtvi/Core/Date.lean",
+  "kernel/Murtvi/Core/Path.lean",
+  "kernel/Murtvi/Core/Time.lean",
+  "kernel/Murtvi/Defects/Blame.lean",
+  "kernel/Murtvi/Defects/Check.lean",
+  "kernel/Murtvi/Defects/Keyed.lean",
+  "kernel/Murtvi/Defects/Restrict.lean",
+  "kernel/Murtvi/Defects/Soundness.lean",
+  "kernel/Murtvi/Defects/Spec.lean",
+  "kernel/Murtvi/Defects/Timeline.lean",
+  "kernel/Murtvi/Test/Fixtures.lean",
+  "kernel/scripts/Axioms.lean"
+ ],
+ "workflows": [
+  "deploy-azure",
+  "heavy",
+  "kernel",
+  "pipeline",
+  "release-data",
+  "reuse",
+  "watch-dv",
+  "web"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "heavy",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T22:13:27Z"
+  },
+  {
+   "name": "reuse",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T22:13:27Z"
+  },
+  {
+   "name": "kernel",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T21:49:43Z"
+  },
+  {
+   "name": "pipeline",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-11T21:49:43Z"
+  },
+  {
+   "name": "reuse",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T21:49:43Z"
+  }
+ ]
+}

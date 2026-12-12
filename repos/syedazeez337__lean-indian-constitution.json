@@ -1,0 +1,98 @@
+{
+ "repo": "syedazeez337/lean-indian-constitution",
+ "url": "https://github.com/syedazeez337/lean-indian-constitution",
+ "checked_at": "2026-12-12T07:55+00:00",
+ "description": "The Constitution of India (10 Sept 2026 official edition) in pure Lean 4: 506 articles, 12 schedules, 444 kernel-checked cross-refs, 50 audited faults, 1,992 typed norms, 6 formal logic proof models, and Lean bill linting of 2024–2026 Amendment Bills (129th–132nd).",
+ "homepage": "https://syedazeez337.github.io/lean-indian-constitution/",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-09T17:42:24Z",
+ "pushed_at": "2026-12-09T17:42:33Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 4688,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-09T17:42:23Z",
+  "message": "Formalize Constitution of India (Sept 2026) in Lean 4 with fault audit, bill linter, and logic proofs"
+ },
+ "commit_count": 1,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "InConst.lean",
+  "InConst",
+  "LICENSE",
+  "LOGIC.md",
+  "README.md",
+  "REPORT.md",
+  "REPRODUCE.md",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-indian-constitution\"\nversion = \"0.1.0\"\ndefaultTargets = [\"InConst\"]\n\n[[lean_lib]]\nname = \"InConst\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Lean Indian Constitution (`lean-indian-constitution`) **The Constitution of India (As on 10th September, 2026), written in pure Lean 4 (no Mathlib), so a proof checker can verify what the Constitution says about itself, audit where the compiled text breaks, prove formal constitutional-logic theore",
+ "tree_truncated": false,
+ "n_files": 95,
+ "n_lean_files": 40,
+ "lean_bytes": 2746263,
+ "ext_counts": {
+  ".lean": 40,
+  ".py": 10,
+  ".json": 8,
+  ".csv": 7,
+  ".jsonl": 7,
+  ".md": 6,
+  ".pdf": 5,
+  ".txt": 5,
+  "(none)": 3,
+  ".yml": 1,
+  ".html": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "InConst.lean",
+  "InConst/Bill/Bills.lean",
+  "InConst/Bill/Engine.lean",
+  "InConst/Code.lean",
+  "InConst/Code/Shard00.lean",
+  "InConst/Code/Shard01.lean",
+  "InConst/Code/Shard02.lean",
+  "InConst/Code/Shard03.lean",
+  "InConst/Code/Shard04.lean",
+  "InConst/Code/Shard05.lean",
+  "InConst/Code/Shard06.lean",
+  "InConst/Code/Shard07.lean",
+  "InConst/Code/Shard08.lean",
+  "InConst/Code/Shard09.lean",
+  "InConst/Faults.lean"
+ ],
+ "workflows": [
+  "Verify Lean 4 Proofs",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify Lean 4 Proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T17:42:39Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T17:42:37Z"
+  }
+ ]
+}

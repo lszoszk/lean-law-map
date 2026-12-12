@@ -1,0 +1,114 @@
+{
+ "repo": "devskale/lean4austrianlaw",
+ "url": "https://github.com/devskale/lean4austrianlaw",
+ "checked_at": "2026-12-12T07:55+00:00",
+ "description": "Österreichisches Bundesrecht in Lean 4, an das RIS gebunden: Schwellenwerte und Bereiche nach §§ 12 bis 16 BVergG 2018",
+ "homepage": "https://devskale.github.io/lean4austrianlaw/docs/site/",
+ "licence": null,
+ "created_at": "2026-12-10T14:27:18Z",
+ "pushed_at": "2026-12-11T09:33:40Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 4986,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T09:33:38Z",
+  "message": "Schwellenwert-Tabelle in Lean aus dem Wortlaut gelesen, Gegenprobe mit zweiter Umsetzung"
+ },
+ "commit_count": 32,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AustrianLegalLean.lean",
+  "AustrianLegalLean",
+  "Main.lean",
+  "NOTES.md",
+  "README.md",
+  "STATUS.md",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "reports",
+  "scripts",
+  "sources"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.19.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"AustrianLegalLean\"\nversion = \"0.1.0\"\ndefaultTargets = [\"AustrianLegalLean\", \"legal-demo\"]\n\n[[lean_lib]]\nname = \"AustrianLegalLean\"\n\n[[lean_exe]]\nname = \"legal-demo\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# AustrianLegalLean AustrianLegalLean formalisiert österreichisches Bundesrecht in Lean 4 und bindet jede Aussage an den im RIS archivierten Gesetzestext. Erster Gegenstand ist das **Vergaberecht 2018**: Schwellenwerte und Bereichsbestimmung nach §§ 12 bis 16 BVergG 2018. Als allgemeines Zivilrecht ",
+ "tree_truncated": false,
+ "n_files": 3811,
+ "n_lean_files": 18,
+ "lean_bytes": 623440,
+ "ext_counts": {
+  ".xml": 3640,
+  ".json": 106,
+  ".md": 19,
+  ".lean": 18,
+  ".py": 10,
+  ".html": 8,
+  ".sh": 3,
+  "(none)": 2,
+  ".txt": 2,
+  ".yml": 1,
+  ".toml": 1,
+  ".pdf": 1
+ },
+ "sample_lean_paths": [
+  "AustrianLegalLean.lean",
+  "AustrianLegalLean/Analysis/Report.lean",
+  "AustrianLegalLean/Core.lean",
+  "AustrianLegalLean/Statutes/BVergG2018/Cases.lean",
+  "AustrianLegalLean/Statutes/BVergG2018/Estimation.lean",
+  "AustrianLegalLean/Statutes/BVergG2018/LotCases.lean",
+  "AustrianLegalLean/Statutes/BVergG2018/Lots.lean",
+  "AustrianLegalLean/Statutes/BVergG2018/Scope.lean",
+  "AustrianLegalLean/Statutes/BVergG2018/Thresholds.lean",
+  "AustrianLegalLean/Statutes/BVergG2018/Wortlaut.lean",
+  "AustrianLegalLean/Statutes/Generated/ABGBReferences.lean",
+  "AustrianLegalLean/Statutes/Generated/BVergG2018References.lean",
+  "AustrianLegalLean/Statutes/Generated/BVergGKonz2018References.lean",
+  "AustrianLegalLean/Statutes/Generated/BVergGVS2012References.lean",
+  "AustrianLegalLean/Statutes/Inventory.lean"
+ ],
+ "workflows": [
+  "Website"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Website",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T09:33:43Z"
+  },
+  {
+   "name": "Website",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T08:17:47Z"
+  },
+  {
+   "name": "Website",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T08:00:06Z"
+  },
+  {
+   "name": "Website",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T07:56:30Z"
+  },
+  {
+   "name": "Website",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T06:12:22Z"
+  }
+ ]
+}

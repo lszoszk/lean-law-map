@@ -1,0 +1,128 @@
+{
+ "repo": "lefttocodify/open-world-audits",
+ "url": "https://github.com/lefttocodify/open-world-audits",
+ "checked_at": "2026-12-12T07:55+00:00",
+ "description": "Corpus audits for Open World Laws: structural checks over a whole collection of legislation, in Lean 4.",
+ "homepage": "https://lefttocodify.com",
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-10T02:33:38Z",
+ "pushed_at": "2026-12-10T21:03:53Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 493,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T21:03:50Z",
+  "message": "docs(readme): say what a run of Spain's whole collection needs"
+ },
+ "commit_count": 43,
+ "root_files": [
+  ".editorconfig",
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  ".markdownlint-cli2.yaml",
+  ".pre-commit-config.yaml",
+  ".taplo.toml",
+  ".yamllint.yaml",
+  "AuditCore",
+  "AuditTests",
+  "CONTRIBUTING.md",
+  "Countries",
+  "DISCLAIMER.md",
+  "LICENSE",
+  "LICENSE-DATA",
+  "NOTICE",
+  "README.md",
+  "docs",
+  "fixtures",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "mypy.ini",
+  "publish.toml",
+  "ruff.toml",
+  "schemas",
+  "texts-pin.toml",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "# The Lean package of the corpus audits. It uses Lean's core library only: no\n# dependencies, and nothing imported from the main repository.\nname = \"OpenWorldAudits\"\ndefaultTargets = [\"AuditCore\", \"AuditTests\", \"ZZ\", \"ES\"]\n\n# Every variable is bound where it can be seen (docs/style.md).\n[leanOptions]\nautoImplicit = false\nrelaxedAutoImplicit = false\n\n# The model, the checks and the export, shared by every country.\n[[lean_lib]]\nname = \"AuditCore\"\nglobs = [\"AuditCore.+\"]\n\n# The tests of AuditCore, over small invented norms. Each test is a `#guard`\n# or a theorem, so building the library runs them.\n[[lean_lib]]\nname = \"AuditTests\"\nglobs = [\"AuditTests.+\"]\n\n# ZZ, the jurisdiction the project reserves for invented law: the parsed norms\n# of the fixture in fixtures/ZZ, the theorems of its findings, and the\n# executable that runs its audit. tools/audit/run_audit.py writes all but\n# Main.lean and audit.toml.\n[[lean_lib]]\nname = \"ZZ\"\nglobs = [\"Countries.ZZ.+\"]\n\n[[lean_exe]]\nname = \"audit-zz\"\nroot = \"Countries.ZZ.Main\"\n\n# Spain: the parsed norms of the fixture in fixtures/ES, ten norms of the\n# consolidated legislation of Spain's official gazette, the theorems of its\n# findings, and the executable that runs its audit. A run over the whole\n# collection writes over the generated files in its own jobs.\n#\n# One library per country, so that countries build apart: `lake build ES`.\n# A country's library is added with its first file under Countries/, because\n# Lake fails on a pattern whose folder does not exist yet.\n[[lean_lib]]\nname = \"ES\"\nglobs = [\"Countries.ES.+\"]\n\n[[lean_exe]]\nname = \"audit-es\"\nroot = \"Countries.ES.Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Open World Audits The corpus audits of [Open World Laws](https://github.com/lefttocodify/open-world-laws), written in Lean 4. A corpus audit reads a country's whole collection of legislation as structure, and reports what is broken in it. > Not legal advice, no warranty, and not an official public",
+ "tree_truncated": false,
+ "n_files": 143,
+ "n_lean_files": 50,
+ "lean_bytes": 225843,
+ "ext_counts": {
+  ".lean": 50,
+  ".py": 33,
+  ".json": 13,
+  ".xml": 10,
+  "(none)": 8,
+  ".toml": 8,
+  ".md": 7,
+  ".yml": 6,
+  ".jsonl": 4,
+  ".yaml": 3,
+  ".ini": 1
+ },
+ "sample_lean_paths": [
+  "AuditCore/Candidate.lean",
+  "AuditCore/Checks.lean",
+  "AuditCore/Export.lean",
+  "AuditCore/Facts.lean",
+  "AuditCore/Graph.lean",
+  "AuditCore/Json.lean",
+  "AuditCore/Lookup.lean",
+  "AuditCore/Model.lean",
+  "AuditCore/Prove.lean",
+  "AuditCore/Run.lean",
+  "AuditCore/Sha256.lean",
+  "AuditCore/Span.lean",
+  "AuditCore/Statement.lean",
+  "AuditTests/Checks.lean",
+  "AuditTests/Depth.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Publish",
+  "Dependabot Updates"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T21:03:55Z"
+  },
+  {
+   "name": "Publish",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T21:03:55Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T20:53:45Z"
+  },
+  {
+   "name": "Publish",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T13:28:03Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T13:28:03Z"
+  }
+ ]
+}

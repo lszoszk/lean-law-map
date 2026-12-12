@@ -1,0 +1,112 @@
+{
+ "repo": "ovodilen/RF-Election-Law-Lean",
+ "url": "https://github.com/ovodilen/RF-Election-Law-Lean",
+ "checked_at": "2026-12-12T07:55+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-10T08:57:40Z",
+ "pushed_at": "2026-12-11T19:12:50Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 7397,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T18:44:06Z",
+  "message": "Merge pull request #38 from ovodilen/codex/formalize-articles52-61-2026-12-11"
+ },
+ "commit_count": 531,
+ "root_files": [
+  ".github",
+  "README.md",
+  "RFElectionLaw.lean",
+  "RFElectionLaw",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.lean",
+  "lean-toolchain",
+  "results",
+  "sources",
+  "tests",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.19.0",
+ "lakefile_name": "lakefile.lean",
+ "lakefile_head": "import Lake\nopen Lake DSL\n\npackage «rf-election-law-lean» where\n  -- Keep the first iteration dependency-free.\n\nlean_lib RFElectionLaw where\n  roots := #[`RFElectionLaw]",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# RF Election Law Lean Формализация **действующего федерального и тверского избирательного законодательства** на Lean 4. ## Граница проекта В основной реестр включаются только действующие законы и ФКЗ, непосредственно регулирующие: - выборы и референдумы; - избирательные права и гарантии; - работу Г",
+ "tree_truncated": false,
+ "n_files": 361,
+ "n_lean_files": 63,
+ "lean_bytes": 1011213,
+ "ext_counts": {
+  ".json": 91,
+  ".lean": 63,
+  ".csv": 53,
+  ".jsonl": 53,
+  ".py": 53,
+  ".md": 37,
+  ".mht": 7,
+  ".yml": 2,
+  "(none)": 1,
+  ".pdf": 1
+ },
+ "sample_lean_paths": [
+  "RFElectionLaw.lean",
+  "RFElectionLaw/Article11.lean",
+  "RFElectionLaw/Article11Fallback.lean",
+  "RFElectionLaw/Article11Framework.lean",
+  "RFElectionLaw/Article11_1.lean",
+  "RFElectionLaw/Article12.lean",
+  "RFElectionLaw/Article13.lean",
+  "RFElectionLaw/Article14.lean",
+  "RFElectionLaw/Article15.lean",
+  "RFElectionLaw/Article16.lean",
+  "RFElectionLaw/Article17.lean",
+  "RFElectionLaw/Article18.lean",
+  "RFElectionLaw/Article19.lean",
+  "RFElectionLaw/Article20.lean",
+  "RFElectionLaw/Article21.lean"
+ ],
+ "workflows": [
+  "Archive submitted election-law sources",
+  "Capture official 67-FZ source",
+  "CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T19:12:56Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T19:12:52Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-11T19:12:35Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-11T19:12:32Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-11T19:11:38Z"
+  }
+ ]
+}

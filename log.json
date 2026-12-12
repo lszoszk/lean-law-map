@@ -14831,7 +14831,7 @@
      "url": "https://x.com/pCwOrM/status/2131591814989652060",
      "author": "@pCwOrM",
      "date": "2026-12-12",
-     "note": "Links for v0.3.3: repo, a ten-simulator web studio, architecture notes and a green CI run; the author self-rates it against this map.",
+     "note": "Links for v0.3.3: repo, a ten-simulator web studio, architecture notes and a green CI run; this release self-rated against the map's categories (the labels were removed in v0.4.0).",
      "metrics": {
       "replies": 0,
       "reposts": 0,
@@ -14850,11 +14850,17 @@
        "views": 26
       }
      ]
+    },
+    {
+     "url": "https://x.com/pCwOrM/status/2131711459079901243",
+     "author": "@pCwOrM",
+     "date": "2026-12-12",
+     "note": "Release v0.4.0: self-rating labels removed; parser audits of the Official Gazette 2022–2026 and of six UN and Council of Europe PDFs added; credits other Turkish and Lean law projects."
     }
    ],
    "corpus": {
-    "description": "Hand-written models of selected provisions from 15 statutory and treaty modules; 39 verbatim excerpts pinned by SHA-256 to mevzuat.gov.tr, resmigazete.gov.tr, OHCHR and the ECHR text",
-    "size": "62 Lean files; README: 396 theorems (321 original, 75 adapted from CC0 code), 25 negative controls, 365 golden vectors against Python",
+    "description": "Hand-written models of selected provisions from 15 statutory and treaty modules; 39 verbatim excerpts pinned by SHA-256 to mevzuat.gov.tr, resmigazete.gov.tr, OHCHR and the ECHR text. v0.4.0 adds parser audits: Official Gazette 2022–2026 (250 laws, 700 Constitutional Court norm-review decisions, annulment candidates marked for legal review) and six pinned UN and Council of Europe PDFs (ICCPR, OP-ICCPR, ECHR in English and Turkish, General Comments 29, 32 and 34)",
+    "size": "38 Lean files in TrLaw (v0.4.0); README: 416 theorems (341 original, 75 adapted from CC0 code), 25 negative controls, 371 golden vectors against Python",
     "official_source": "yes (39 pinned excerpts)"
    },
    "repo": {
@@ -14866,7 +14872,7 @@
     "stars": 2,
     "forks": 1,
     "watchers": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "contributors": 1,
     "stats_checked": "2026-12-12",
     "star_series": [
@@ -14885,13 +14891,13 @@
     "mathlib": "no",
     "build": "lake build; lake env lean TrLaw/Verify.lean",
     "builds": "GitHub Actions Lean 4 and Python CI: success",
-    "verdict": "CI green; small corpus",
+    "verdict": "CI green (v0.4.0, commit 3f50a2b). The treaty cross-reference audit attaches ICCPR references to the wrong articles (e.g., article 20, which has none, gets 15; article 4 lacks 11, 15, 16 and 18) and only checks that the target article exists, so '281/281 resolved' does not show that the references are right (issue #1 in the repository)",
     "ci": "green"
    },
    "approach": {
     "route": "B",
     "bommarito_level": "L3",
-    "summary": "v0.3.3 models selected Turkish provisions as executable rules (age brackets, notice periods, lease caps, inheritance shares, VAT rates, deadlines) with properties proved for all inputs, a four-valued verdict that keeps open texture apart from violation, and a norm hierarchy. A treaty-body module encodes a few rules from HRC General Comments 29, 32 and 34, OP-ICCPR admissibility and ECHR Arts. 35 and 46 as hand-written Boolean evaluators; no statute or treaty corpus is parsed."
+    "summary": "v0.4.0 models selected Turkish provisions as executable rules (age brackets, notice periods, lease caps, inheritance shares, VAT rates, deadlines) with properties proved for all inputs, a four-valued verdict that keeps open texture apart from violation, and a norm hierarchy. A treaty-body module encodes a few rules from HRC General Comments 29, 32 and 34, OP-ICCPR admissibility and ECHR Arts. 35 and 46 as hand-written Boolean evaluators. New parser audits count laws, decisions and articles in the Official Gazette and in six treaty PDFs; the extracted ICCPR cross-references are unreliable (see Replication). An algebra module (order properties, divisibility by 3 presented as a Z/9Z ideal) is not tied to any provision."
    },
    "geo": {
     "lat": 39.93,
@@ -14937,6 +14943,10 @@
     {
      "url": "https://github.com/lszoszk/lean-law-map/issues/7",
      "title": "Correction requested by the author (issue #7)"
+    },
+    {
+     "url": "https://github.com/pCwOrM/lean-tr-law/issues/1",
+     "title": "Treaty cross-reference audit: issue opened by the map's curator (12.12.2026)"
     }
    ]
   },

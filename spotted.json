@@ -1,5 +1,33 @@
 {
- "checked": "2026-12-11T00:20:03Z",
- "repos": [],
+ "checked": "2026-12-12T06:20:03Z",
+ "repos": [
+  {
+   "created": "2026-12-10",
+   "description": "Lean 4 formal verification of municipal laws in Marechal Cândido Rondon, PR, Brazil",
+   "language": "Lean",
+   "name": "caarlos0/mcr-law-lean",
+   "pushed": "2026-12-12",
+   "stars": 1,
+   "url": "https://github.com/caarlos0/mcr-law-lean"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "",
+   "language": "Lean",
+   "name": "zkokelj/lean-slovenian-law",
+   "pushed": "2026-12-11",
+   "stars": 0,
+   "url": "https://github.com/zkokelj/lean-slovenian-law"
+  },
+  {
+   "created": "2026-12-08",
+   "description": "",
+   "language": "Lean",
+   "name": "mejiasd3v/spanish-law-lean",
+   "pushed": "2026-12-11",
+   "stars": 0,
+   "url": "https://github.com/mejiasd3v/spanish-law-lean"
+  }
+ ],
  "window_days": 60
 }

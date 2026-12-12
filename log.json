@@ -1162,7 +1162,7 @@
     "lean": "leanprover/lean4:v4.23.0",
     "mathlib": "no (core only)",
     "build": "REPRODUCE.md, VERIFICATION.md; generated shards in Gen/",
-    "builds": "GitHub Actions 'lean' workflow: success (last two completed runs)",
+    "builds": "Workflow 'lean' (lean.yml), push to main + pull_request, run 2026-12-12: success (readme-status.yml failing is a different workflow) (CI judge, 12 Dec 2026)",
     "verdict": "reproducible; CI green; clearest small template of route A",
     "ci": "green"
    },
@@ -1940,7 +1940,7 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
     "build": "see README",
-    "builds": "CI 'Verify Lean 4 Formalization & Corpus Sync': success",
+    "builds": "Workflow 'Verify Lean 4 Formalization & Corpus Sync' (ci.yml), push/PR on main, run 2026-12-12: success; Lean is run through verify.py wrappers, not a bare lake step (CI judge, 12 Dec 2026)",
     "verdict": "reproducible, small",
     "ci": "green"
    },
@@ -2479,9 +2479,9 @@
     "lean": "leanprover/lean4:v4.19.0",
     "mathlib": "no",
     "build": "lake exe pph17 / pphbalance / kup3 ... ; scripts/check_corpus.py rejects sorry, admit, axiom, native_decide",
-    "builds": "CI 'Lean checks' is manual-only; its two runs (9 Dec) succeeded; scripts/check.sh is the offline suite",
+    "builds": "Workflow 'Lean checks' (lean.yml) is workflow_dispatch only; manual runs 2026-12-09 succeeded; does not count (CI judge, 12 Dec 2026)",
     "verdict": "reproducible, small",
-    "ci": "green"
+    "ci": "none"
    },
    "approach": {
     "route": "B",
@@ -6266,7 +6266,7 @@
    "title": "korea-constitution-lean: Constitution of the Republic of Korea in Lean 4",
    "short": "korea-constitution",
    "who": "kuil09 (GitHub)",
-   "jurisdiction": "South Korea",
+   "jurisdiction": "Republic of Korea",
    "legal_domain": "Constitution (preamble, 130 articles, 6 addenda); classification into provable, structural and open-predicate articles",
    "posts": [],
    "sources": [],
@@ -6610,7 +6610,7 @@
    "title": "lean-law-ext: what Lean can check in Korean labour rules",
    "short": "lean-law-ext",
    "who": "seungmiyoon (GitHub; README names Mia Yoon)",
-   "jurisdiction": "South Korea (labour standards; treaty hierarchy example)",
+   "jurisdiction": "Republic of Korea (labour standards; treaty hierarchy example)",
    "legal_domain": "Experiment with three-valued verdicts, case-law boundary assumptions, version by effective date, norm hierarchy",
    "posts": [],
    "sources": [],
@@ -7792,9 +7792,9 @@
    "id": "vietnam-lexproof",
    "kind": "project",
    "title": "LexProof: logical consistency check of a Vietnamese law",
-   "short": "Vietnam (LexProof)",
+   "short": "Viet Nam (LexProof)",
    "who": "muahahaha55 (GitHub); graduation-thesis project per description",
-   "jurisdiction": "Vietnam",
+   "jurisdiction": "Viet Nam",
    "legal_domain": "Law 44/2019/QH14 on the prevention of harm from alcohol (36 articles): norms with conditions, exceptions and open-textured parameters, checked for conflicts and drafting faults",
    "posts": [],
    "sources": [],
@@ -8491,7 +8491,7 @@
    "title": "lean-turkish-law: Turkish legislation, citation graph and deterministic calculators",
    "short": "lean-turkish-law",
    "who": "mfurkanakinci (GitHub)",
-   "jurisdiction": "Turkey",
+   "jurisdiction": "Türkiye",
    "legal_domain": "Constitution, laws, decree-laws, regulations; holidays, civil and administrative deadlines, labour, criminal, tax, inheritance rules; KVKK and Competition Authority decisions",
    "posts": [
     {
@@ -9452,7 +9452,7 @@
    "id": "russia-rflaw",
    "kind": "project",
    "title": "rflaw: Russian law, tax mechanism design and a 'Citizen Shield' tool in Lean",
-   "short": "rflaw (Russia)",
+   "short": "rflaw (Russian Federation)",
    "who": "MicaelZaretsky (GitHub)",
    "jurisdiction": "Russian Federation",
    "legal_domain": "Tax and social-benefit cliffs (NK RF, benefit decrees), temporal validity of acts, blanket references and amendment collisions, bills from the SOZD database",
@@ -9834,7 +9834,7 @@
     "lean": "leanprover/lean4:v4.36.0-rc2",
     "mathlib": "yes, v4.36.0-rc2",
     "build": "lake build",
-    "builds": "CI 'Lean Action CI': success on recent runs",
+    "builds": "Workflow 'Lean Action CI' (lean_action_ci.yml), push/PR, latest run 2026-12-07: success (CI judge, 12 Dec 2026)",
     "verdict": "small (4 files); CI green",
     "ci": "green"
    },
@@ -10361,7 +10361,7 @@
    "kind": "project",
    "title": "klaw-lean4: deterministic compiler and Lean verifier for Korean law",
    "who": "klaw-lean4 (GitHub organisation)",
-   "jurisdiction": "South Korea",
+   "jurisdiction": "Republic of Korea",
    "legal_domain": "Statutes, presidential decrees, ministerial orders, administrative rules and local ordinances",
    "posts": [],
    "sources": [],
@@ -10937,7 +10937,7 @@
    "kind": "project",
    "title": "lean-cz-law: Czech statutes in force (starter corpus)",
    "who": "thewulf7 (GitHub), for zurnalka.cz",
-   "jurisdiction": "Czech Republic",
+   "jurisdiction": "Czechia",
    "legal_domain": "18 core statutes (Constitution, Charter, Civil Code, Labour Code, procedure codes, tax); hierarchy checks against EU law and treaties",
    "posts": [],
    "sources": [],
@@ -11080,9 +11080,9 @@
   {
    "id": "taiwan",
    "kind": "project",
-   "title": "lean-tw-law: Taiwan (ROC) laws in force",
+   "title": "lean-tw-law: laws in force in Taiwan Province of China",
    "who": "yu2001-s (GitHub)",
-   "jurisdiction": "Taiwan",
+   "jurisdiction": "Taiwan Province of China",
    "legal_domain": "All laws and orders in force",
    "posts": [],
    "sources": [],
@@ -12882,9 +12882,9 @@
    "last_checked": "2026-12-10",
    "id": "russia-obligations",
    "title": "Obligations law in Lean, following a Russian doctrinal textbook",
-   "short": "Russia: obligations (Sarbash)",
+   "short": "Russian Federation: obligations (Sarbash)",
    "who": "Patsantre (GitHub)",
-   "jurisdiction": "Russia",
+   "jurisdiction": "Russian Federation",
    "legal_domain": "Law of obligations (doctrine): performance, assignment, set-off, penalties, guarantees, deposit",
    "corpus": {
     "description": "S. V. Sarbash, Elementary Dogmatics of Obligations (2016), with later Supreme Court Plenum clarifications noted",
@@ -13867,10 +13867,10 @@
   },
   {
    "id": "russia-zakonlean",
-   "title": "zakonlean: Russia's Constitution replayed through 157 edits and 20 laws",
-   "short": "Russia Constitution (zakonlean)",
+   "title": "zakonlean: the Constitution of the Russian Federation replayed through 157 edits and 20 laws",
+   "short": "Russian Federation Constitution (zakonlean)",
    "who": "aidxhxr (GitHub, X)",
-   "jurisdiction": "Russia",
+   "jurisdiction": "Russian Federation",
    "legal_domain": "Constitution of the Russian Federation and its amendment history",
    "posts": [
     {
@@ -14488,7 +14488,7 @@
    "title": "lean-venezuelan-law: the Official Gazette index and constitution in Lean 4",
    "short": "Venezuela (Gazette)",
    "who": "igBerroteran (GitHub)",
-   "jurisdiction": "Venezuela",
+   "jurisdiction": "Venezuela (Bolivarian Republic of)",
    "legal_domain": "Official Gazette index 1999 to 2026 and the Constitution",
    "posts": [],
    "corpus": {
@@ -14865,9 +14865,9 @@
   {
    "id": "turkey-pcworm",
    "title": "lean-tr-law (pCwOrM): Turkish statutes as executable rules, with a treaty-body module",
-   "short": "Turkey (pCwOrM)",
+   "short": "Türkiye (pCwOrM)",
    "who": "pCwOrM (GitHub)",
-   "jurisdiction": "Turkey",
+   "jurisdiction": "Türkiye",
    "legal_domain": "Constitution (with a 1982–2026 replay), data protection, criminal code, labour, obligations, inheritance, commercial, tax, copyright and consumer law, civil procedure deadlines; a module on UN Human Rights Committee output and the ECHR",
    "posts": [
     {
@@ -15644,7 +15644,7 @@
     "lean": "leanprover/lean4:v4.19.0",
     "mathlib": "no",
     "build": "see README",
-    "builds": "no CI runs",
+    "builds": "Workflow 'Finlexin kuukausipäivitys' (monthly cron + manual): only run is a manual one, 2026-12-10, success; no push/PR build, so not counted (CI judge, 12 Dec 2026)",
     "verdict": "no CI to observe; no licence",
     "ci": "none"
    },
@@ -17284,7 +17284,7 @@
     "lean": "not stated",
     "mathlib": "no",
     "build": "see README; CI also runs Z3 checks",
-    "builds": "GitHub Actions: Zero-Cost Blind Z3 Pack Verifier=success, Claim Lease (24h Soft Lock)=skipped, Zero-Trust 6-Gate CI Judge=success",
+    "builds": "Workflow 'NormVM Public CI' (ci.yml), push to main, run 2026-12-12: success incl. lean-kernel job (blind-verify.yml failing is manual-only and separate) (CI judge, 12 Dec 2026)",
     "verdict": "CI green",
     "ci": "green"
    },
@@ -17327,7 +17327,7 @@
    "kind": "project",
    "title": "LexKernel: Korean statutes as one normative IR with Lean, TLA+ and back-translation",
    "who": "world-autoformalization-project (GitHub organisation)",
-   "jurisdiction": "South Korea",
+   "jurisdiction": "Republic of Korea",
    "legal_domain": "Korean statutes in force: primary normative meaning",
    "posts": [],
    "sources": [],
@@ -17397,9 +17397,9 @@
   {
    "id": "taiwan-constitution-hsiao",
    "kind": "project",
-   "title": "Taiwan Constitution in Lean 4, with a statute-wide reference check",
+   "title": "Constitution in force in Taiwan Province of China, in Lean 4, with a statute-wide reference check",
    "who": "Ian Hsiao (@ian_hsiao_tw; GitHub madeyexz)",
-   "jurisdiction": "Taiwan",
+   "jurisdiction": "Taiwan Province of China",
    "legal_domain": "ROC Constitution 1947, Temporary Provisions (5 versions), Additional Articles (7 versions), holdings of 813 Grand Justices interpretations; all laws and regulations in force; National Health Insurance rule books; separate Taiwan Tax Lab",
    "posts": [
     {
@@ -17512,7 +17512,7 @@
     "basis": "README of 2026-12-12 (commit d6cf2d9)",
     "note": "README now says Lean proves each of the 868 faults confirmed by a second reading (by an AI model, not a lawyer) from the text: 600 structural, 244 mentions of repealed laws, 9 circular definitions, 15 missing words. 1,531 candidate theorems out of 1,546 candidates. References checked are given as about 254,000. No lawyer reviewed the results. Separate, not counted above: for the National Health Insurance rule books, 78 candidates, of which 40 structural ones were read again and 39 confirmed (37 other candidates not yet reviewed); the Tax Lab lists overlap and contain false positives."
    },
-   "short": "Taiwan (Constitution)",
+   "short": "Taiwan Province of China (Constitution)",
    "todo": "No LICENSE file."
   },
   {
@@ -17852,7 +17852,7 @@
    "title": "KrLaw: South Korean statutes audit and formalised logic checks",
    "short": "KrLaw (Korea)",
    "who": "Yejin HONG (GitHub CodeBBakGoSu)",
-   "jurisdiction": "South Korea",
+   "jurisdiction": "Republic of Korea",
    "legal_domain": "All 1,732 current Korean Acts: cross-references, outdated terms, wording, numbering and formalised logic faults",
    "posts": [],
    "sources": [
@@ -18038,10 +18038,10 @@
   {
    "id": "cyprus-north-kktc",
    "kind": "project",
-   "title": "lean-kktc-law: Northern Cyprus (TRNC) legislation in Lean 4 + L4 pilot",
-   "short": "Northern Cyprus (KKTC)",
+   "title": "lean-kktc-law: Turkish Cypriot legislation in Lean 4 + L4 pilot",
+   "short": "Cyprus, northern part (KKTC)",
    "who": "Rustu Yucel (GitHub RYucel)",
-   "jurisdiction": "Northern Cyprus (TRNC)",
+   "jurisdiction": "Cyprus (northern part)",
    "legal_domain": "Constitutions, statutes and bylaws (Anayasa, yasalar, tüzükler), plus an L4 executable leave pilot",
    "posts": [],
    "sources": [
@@ -18051,7 +18051,7 @@
     }
    ],
    "corpus": {
-    "description": "4,724 documents (4 constitutions, 1,164 statutes, 3,556 bylaws) and 53,373 articles compiled from official TRNC sources",
+    "description": "4,724 documents (4 constitutions, 1,164 statutes, 3,556 bylaws) and 53,373 articles compiled from sources published by the Turkish Cypriot authorities",
     "size": "4,724 documents; 53,373 articles; 6,408 references; 79 Lean files (7.2 MB)",
     "official_source": "yes (compiled via kktc-mevzuat-api release with SHA-256)"
    },
@@ -18105,7 +18105,7 @@
     "lat": 35.19,
     "lon": 33.36,
     "place": "Nicosia",
-    "iso3": "CYN"
+    "iso3": "CYP"
    },
    "techniques": [
     {
@@ -18651,7 +18651,7 @@
    "title": "kr-law-atlas: Korean Capital Markets Act 3-tier graph & dual-model Lean 4 rules",
    "short": "kr-law-atlas (Korea)",
    "who": "rnlwpql0928-ui (GitHub)",
-   "jurisdiction": "South Korea",
+   "jurisdiction": "Republic of Korea",
    "legal_domain": "Financial Investment Services and Capital Markets Act (Act, Enforcement Decree and Enforcement Rule)",
    "posts": [],
    "sources": [],
@@ -18990,13 +18990,13 @@
   },
   {
    "id": "hong-kong-reowszer",
-   "title": "Hong Kong Law in Lean (reowszer): bilingual e-legislation round trip, reference and status checks",
-   "short": "Hong Kong (reowszer)",
+   "title": "Hong Kong SAR law in Lean (reowszer): bilingual e-legislation round trip, reference and status checks",
+   "short": "Hong Kong SAR, China (reowszer)",
    "who": "reowszer (GitHub)",
-   "jurisdiction": "Hong Kong",
+   "jurisdiction": "China, Hong Kong Special Administrative Region",
    "legal_domain": "Hong Kong e-legislation, English and Traditional Chinese: round trip of all XML editions, reference lookups, paired-text comparison, fine scales, selected rule models",
    "corpus": {
-    "description": "Official Hong Kong e-Legislation current-version archives (lists of 7 December 2026), both languages",
+    "description": "Official Hong Kong SAR e-Legislation current-version archives (lists of 7 December 2026), both languages",
     "size": "3,174 chapter and instrument identifiers; 6,348 XML editions; 42 .lean files",
     "official_source": "yes (data.gov.hk / e-Legislation)"
    },
@@ -19077,7 +19077,7 @@
   },
   {
    "id": "china-local-reaganm99",
-   "title": "China-Local-Law-in-Lean: provincial local regulations of 31 regions, article by article (with Suzhou and Hong Kong sister repos)",
+   "title": "China-Local-Law-in-Lean: provincial local regulations of 31 regions, article by article (with Suzhou and Hong Kong SAR sister repos)",
    "short": "China (local regulations)",
    "who": "reaganm99 (GitHub)",
    "jurisdiction": "China (31 provincial-level regions; Suzhou city; Hong Kong)",
@@ -19165,7 +19165,7 @@
   {
    "id": "russia-akulov",
    "title": "lean-russia-law (OlegVAkulov): Russian law in force on the Lexifina template, with defect certificates",
-   "short": "Russia (OlegVAkulov)",
+   "short": "Russian Federation (OlegVAkulov)",
    "who": "OlegVAkulov (GitHub)",
    "jurisdiction": "Russian Federation",
    "legal_domain": "Constitution, 20 codes, three pilot federal laws and slices of federal laws from 1994 to 2026: references, repealed targets, numbering, wording defects",
@@ -19454,7 +19454,7 @@
    "id": "korea-ntfa-krlaw-verify",
    "title": "krlaw-verify: Korean Framework Act on National Taxes (with decree and rules) accounted article by article, with calendar and cross-article theorems",
    "who": "hediwg13 (GitHub)",
-   "jurisdiction": "South Korea",
+   "jurisdiction": "Republic of Korea",
    "legal_domain": "National Tax Framework Act, its Enforcement Decree and Enforcement Rules: time limits, additional taxes, refund claims, rewards",
    "sources": [
     {
@@ -19506,7 +19506,7 @@
     "place": "Seoul",
     "iso3": "KOR"
    },
-   "short": "South Korea (tax framework act)",
+   "short": "Republic of Korea (tax framework act)",
    "techniques": [
     {
      "id": "calc-properties",
@@ -20700,7 +20700,7 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
     "build": "Lean kernel in kernel/; heavy certification runs on GitHub Actions; pnpm and uv for the rest",
-    "builds": "kernel and heavy workflows passed; the pipeline workflow failed on the same commit",
+    "builds": "Workflow 'kernel' (kernel.yml), push to main (path filtered), run 2026-12-11: success (pipeline.yml failed on the same commit, separate workflow) (CI judge, 12 Dec 2026)",
     "verdict": "kernel CI green",
     "ci": "green"
    },
@@ -21352,7 +21352,7 @@
   {
    "id": "russia-election-law-ovodilen",
    "title": "RF Election Law Lean: federal and Tver election and referendum law, with provisional article-by-article models",
-   "short": "Russia (election law)",
+   "short": "Russian Federation (election law)",
    "who": "ovodilen (GitHub)",
    "jurisdiction": "Russian Federation (federal law; Tver Region)",
    "legal_domain": "Election and referendum law: Federal Law No. 67-FZ on basic guarantees of electoral rights (Articles 11 to 85 in provisional models), Federal Law No. 20-FZ on State Duma elections (all 104 numbered articles, structural models), registry of election laws, Tver electoral code",
@@ -21384,7 +21384,7 @@
     "lean": "leanprover/lean4:v4.19.0",
     "mathlib": "no",
     "build": "lake build; Python validators for inventory and coverage",
-    "builds": "CI workflow with lean-action; all of the latest 30 runs on main passed (checked 2026-12-12)",
+    "builds": "Workflow 'CI' (ci.yml, job Lean build), push/PR, run 2026-12-12: success (CI judge, 12 Dec 2026)",
     "verdict": "CI green on main (latest 30 runs)",
     "ci": "green"
    },
@@ -21577,9 +21577,9 @@
   {
    "id": "korea-lean-kr-law-yyw",
    "title": "lean-kr-law: citation checks on the Korean Constitution, Civil Act and Arbitration Act, and the effect of inserted articles on 'preceding three articles'",
-   "short": "South Korea (3 acts, citations)",
+   "short": "Republic of Korea (3 acts, citations)",
    "who": "yyw0220-rgb (GitHub)",
-   "jurisdiction": "South Korea",
+   "jurisdiction": "Republic of Korea",
    "legal_domain": "Constitution, Civil Act, Arbitration Act: cross-references, relative citations such as the preceding N articles, minors' voidability, form of arbitration agreement, parliamentary vote and amendment procedure",
    "corpus": {
     "description": "Official in-force versions from the national law portal; a separate public copy of Korean law re-analysed for comparison",
@@ -21751,7 +21751,7 @@
   {
    "id": "russia-constitution-festy23",
    "title": "Constitution of the Russian Federation in Lean 4, with explicit readings and collision checks",
-   "short": "Russia (Constitution)",
+   "short": "Russian Federation (Constitution)",
    "who": "festy23 (GitHub)",
    "jurisdiction": "Russian Federation",
    "legal_domain": "Constitution of the Russian Federation as published 6 October 2022: preamble, chapters 1-9, transition provisions; collision cases such as Article 76 parts 5-6",
@@ -22063,7 +22063,7 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no (not stated)",
     "build": "Python pipeline generates Lean per act; lake build",
-    "builds": "no GitHub Actions runs",
+    "builds": "No GitHub Actions workflow in the repository (CI judge, 12 Dec 2026)",
     "verdict": "README states no sorry, no custom axioms, no native_decide; 275 .lean files in the tree",
     "ci": "none"
    },
@@ -22151,7 +22151,7 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no (not stated)",
     "build": "lake build; tools/audit.sh for axioms",
-    "builds": "GitHub Actions CI on master: success (2026-12-11)",
+    "builds": "Workflow 'CI' (ci.yml, job lean), push to master + pull_request, run 2026-12-11: success (CI judge, 12 Dec 2026)",
     "verdict": "README: 25,539 declarations, none uses sorry or native_decide, only standard axioms; 198 .lean files",
     "ci": "green"
    },
@@ -22239,7 +22239,7 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no (stdlib only)",
     "build": "lake build; python3 -m scripts.run_mcr --verify-lean (task analyze)",
-    "builds": "GitHub Actions CI on main: success (2026-12-12)",
+    "builds": "Workflow 'CI' (ci.yml, job lean), push to main + pull_request, run 2026-12-12: success (CI judge, 12 Dec 2026)",
     "verdict": "Findings promoted to kernel_verified only after lake build on the generated modules; README states the kernel does not authenticate the PDF, OCR or SAPL metadata",
     "ci": "green"
    },

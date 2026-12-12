@@ -9,17 +9,17 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [Lexifina: US federal (and state) law in Lean 4](#lexifina-us-law) | United States (federal; state law being  | A | L1 proved; L2–L3 claimed through LLM rea | [repo](https://github.com/lexifina/lean-us-law) | CC0-1.0 | v4.35.0 | No CI on GitHub. Authors state the full build wants about 30 |
 | [Lexifina global-law: the world's law in git (with Lean proof](#lexifina-global-law) | Global (one repository per country, stat | A | L0 (source text and provenance) with som | [repo](https://github.com/lexifina/global-law) | CC0-1.0 for tools and structure; law text under each country repo's own terms | per sub-project (lean-proofs/) | GitHub Actions 'monitor' workflow failing in the last three  |
 | [Lexifina lean-tax-models: 202 tax systems in Lean 4](#lexifina-tax-models) | 202 countries and territories | B | L3 | [repo](https://github.com/lexifina/lean-tax-models) | CC0-1.0 | v4.35.0 per project | no CI runs on GitHub |
-| [Lean Canadian Law (federal Acts and regulations, EN/FR)](#canada-federal) | Canada (federal) | A | L1 | [repo](https://github.com/richardsondx/lean-canadian-law) | MIT | v4.23.0 | GitHub Actions 'lean' workflow: success (last two completed  |
+| [Lean Canadian Law (federal Acts and regulations, EN/FR)](#canada-federal) | Canada (federal) | A | L1 | [repo](https://github.com/richardsondx/lean-canadian-law) | MIT | v4.23.0 | Workflow 'lean' (lean.yml), push to main + pull_request, run |
 | [Lean Ontario Law](#ontario) | Canada – Ontario | A | L1 | [repo](https://github.com/richardsondx/lean-ontario-law) | MIT | v4.23.0 | CI 'lean': success |
 | [lean-qc-law: Quebec law in force (French text as basis)](#quebec) | Canada – Quebec | A | L1 proved (645 kernel-proved errors), L2 | [repo](https://github.com/andrewkoumoudjian/lean-qc-law) | none (no LICENSE file: not reusable without permission) | v4.35.0 | no CI |
 | [Reading Montréal's bylaws (lean-montreal-law)](#montreal) | Canada – Montréal (municipal) | A | L1 (Python) + L3 for selected rules | [repo](https://github.com/hristovassilev/lean-montreal-law) | MIT | v4.33.1 | CI 'Verify': success |
 | [Lean Macau Law (Chinese/Portuguese)](#macau) | Macau SAR | A | L1 + a few L3 case models | [repo](https://github.com/Witmanyin/lean-macau-law) | MIT | v4.12.0 | CI 'Lean 4 Kernel Verification': success |
-| [LEAN-CHINA-LAW (lean-cn-law)](#china-lean-cn-law) | People's Republic of China | A+B | L1 + L3 (boundary rules) | [repo](https://github.com/lean-cn-law/lean-cn-law) | Apache-2.0 | v4.36.0 | CI 'Verify Lean 4 Formalization & Corpus Sync': success |
+| [LEAN-CHINA-LAW (lean-cn-law)](#china-lean-cn-law) | People's Republic of China | A+B | L1 + L3 (boundary rules) | [repo](https://github.com/lean-cn-law/lean-cn-law) | Apache-2.0 | v4.36.0 | Workflow 'Verify Lean 4 Formalization & Corpus Sync' (ci.yml |
 | [China law Lean atlas (3D graph + condition compatibility)](#china-law-lean-atlas) | People's Republic of China | B | L3 | [repo](https://github.com/ai-yang/china-law-lean-atlas) | none | Lean 4.20.0 (per README; no le | no CI |
 | [Lean Brazilian Criminal Code (+ white-collar laws)](#brazil-criminal) | Brazil (federal) | A+B | L1 + L3 (penalties) | [repo](https://github.com/renoirvieir4/lean-brazilian-criminal-code) | MIT | v4.23.0 | only GitHub Pages CI |
 | [Lean Brazilian Civil Code](#brazil-civil) | Brazil (federal) | A | L1 + typed rules by reading | [repo](https://github.com/renoirvieir4/lean-brazilian-civil-code) | MIT | v4.23.0 | only GitHub Pages CI |
 | [Seferu: Brazilian law cites articles that do not exist](#brazil-seferu) | Brazil | A | L1 (probably) | none found |  | unknown | n/a |
-| [Hukum Indonesia Lean](#indonesia) | Indonesia | B | L3 | [repo](https://github.com/thoriqakbar0/hukum-id-lean) | MIT | v4.19.0 | CI 'Lean checks' is manual-only |
+| [Hukum Indonesia Lean](#indonesia) | Indonesia | B | L3 | [repo](https://github.com/thoriqakbar0/hukum-id-lean) | MIT | v4.19.0 | Workflow 'Lean checks' (lean.yml) is workflow_dispatch only |
 | [austrian-law-lean: Austrian law with supreme-court case law](#austria) | Austria | C | L3 (semantic rules and properties) | [repo](https://github.com/haraldschilly/austrian-law-lean) | Apache-2.0 | v4.37.0-rc1 | CI 'Lean build': success |
 | [jp-law-lean: reference checks over nearly all Japanese statu](#japan-jp-law-lean) | Japan | A | L1 | [repo](https://github.com/eightman999/jp-law-lean) | Apache-2.0 | v4.33.1 per README (no lean-to | no CI |
 | [law-jp-lean: Japanese statutes, reading faults and normative](#japan-law-jp-lean) | Japan | A | L1 | [repo](https://github.com/JUCK-Kurohasu/law-jp-lean) | MIT | v4.36.0 | CI 'build': success |
@@ -47,11 +47,11 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [law-dsl: executable drafting language, Delaware AI Companies](#law-dsl-delaware) | Delaware (US state), draft bill | B+C | L3 | [repo](https://github.com/Coeternal-LLC/law-dsl) |  | v4.36.0 | no CI |
 | [uk-tax-lean: UK tax and benefit system for one household, 20](#uk-tax-household) | United Kingdom (England, Scotland, Wales | B | L3 | [repo](https://github.com/devitltduk/uk-tax-lean) |  | v4.36.0 | CI 'CI': latest runs success |
 | [LeanDRO: auditable formalisation of Brazilian law](#brazil-leandro) | Brazil | C | L2 | [repo](https://github.com/franklinbaldo/leandro) | MIT | v4.34.0 | no CI |
-| [korea-constitution-lean: Constitution of the Republic of Kor](#korea-constitution) | South Korea | A+C | L2 | [repo](https://github.com/kuil09/korea-constitution-lean) |  | v4.36.0 | CI 'CI': latest runs success |
+| [korea-constitution-lean: Constitution of the Republic of Kor](#korea-constitution) | Republic of Korea | A+C | L2 | [repo](https://github.com/kuil09/korea-constitution-lean) |  | v4.36.0 | CI 'CI': latest runs success |
 | [lean-halifax-law: Halifax Regional Municipality by-laws and ](#halifax) | Halifax, Nova Scotia, Canada (municipal) | A+B | L2 | [repo](https://github.com/meetr1912/lean-halifax-law) | MIT | v4.33.1 | CI 'Verify': latest runs success |
 | [lean-london-ont-law: London (Ontario) penalty by-law citatio](#municipal-london-ont) | London, Ontario, Canada (municipal) | A | L1 | [repo](https://github.com/oldsnakenewtrik/lean-london-ont-law) | MIT | v4.33.1 | CI 'Verify': latest runs success |
 | [BNS-Lean-Check: Bharatiya Nyaya Sanhita 2023 in Lean 4](#india-bns) | India | A+B | L2 | [repo](https://github.com/pragyaangaur/BNS-Lean-Check) | MIT | v4.35.0 | no CI |
-| [lean-law-ext: what Lean can check in Korean labour rules](#korea-labour-ext) | South Korea (labour standards; treaty hi | C | L2 | [repo](https://github.com/seungmiyoon/lean-law-ext) |  | v4.33.1 | no CI |
+| [lean-law-ext: what Lean can check in Korean labour rules](#korea-labour-ext) | Republic of Korea (labour standards; tre | C | L2 | [repo](https://github.com/seungmiyoon/lean-law-ext) |  | v4.33.1 | no CI |
 | [charter: institutional specification and verification langua](#charter-institutions) | General (constitutions, governance proto | C | L3 | [repo](https://github.com/thecharter/charter) | MIT | v4.24.0 | CI 'Differential Target Verification': latest runs success |
 | [lean-german-law: German federal law, cross-references checke](#germany-federal) | Germany (federal) | A | L1 | [repo](https://github.com/0hEve/lean-german-law) | MIT | v4.23.0 | no CI |
 | [lean-mexican-law: Mexican federal and state laws as a Lean r](#mexico) | Mexico (federal and 125 state codes) | A+B | L1 (corpus); L3 in about 8 small rule mo | [repo](https://github.com/CoyStan/lean-mexican-law) | MIT (code), CC0-1.0 (data) | v4.36.0 | GitHub Actions: Lean 4 Formal Modules & Site CI = success (b |
@@ -64,7 +64,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [ley-chilena-lean: Chilean legislation, deadline calculators ](#chile) | Chile | B+C | L3 (selected articles) | [repo](https://github.com/elcomparemaquito/ley-chilena-lean) | MIT | v4.14.0 | Lean CI: success |
 | [china-criminal-law-formalization: archive of a PRC Criminal ](#china-criminal-formalization) | China (PRC) | V | none proved (Lean file is a candidate an | [repo](https://github.com/liyiliuxingyu/china-criminal-law-formalization) |  | n/a | no CI |
 | [legalean: conflict and preemption checks between statutes](#legalean-preemption) | United States (federal vs. state immigra | C | L2 (thin) | [repo](https://github.com/mehdievaltimes/legalean) | MIT | stable (floating) | CI: success (recent runs) |
-| [LexProof: logical consistency check of a Vietnamese law](#vietnam-lexproof) | Vietnam | C | L3 (one law, 77 norms) | [repo](https://github.com/muahahaha55/LexProof) |  | v4.35.0 | CI 'Lean Action CI': success (recent runs) |
+| [LexProof: logical consistency check of a Vietnamese law](#vietnam-lexproof) | Viet Nam | C | L3 (one law, 77 norms) | [repo](https://github.com/muahahaha55/LexProof) |  | v4.35.0 | CI 'Lean Action CI': success (recent runs) |
 | [cotisations-sociales-et-patronales: French payroll contribut](#france-cotisations) | France | B | L3 | [repo](https://github.com/s5gw2wc849-lang/cotisations-sociales-et-patronales) |  | v4.34.1 | no CI |
 | [uk-law-as-lean: UK social security legislation, structure pl](#uk-social-security) | United Kingdom (England and Wales, Great | A | L1 | [repo](https://github.com/alecgard/uk-law-as-lean) | none (no LICENSE file) | v4.36.0 | no Lean CI (only GitHub Pages deployment, success) |
 | [ar-law-proofs: Argentine national tax law, executable models](#argentina-tax) | Argentina (national) | B | L3 | [repo](https://github.com/augusto-rehfeldt/ar-law-proofs) | none (no LICENSE file) | v4.36.0 | no CI |
@@ -73,7 +73,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [CraneQ engine: US federal tax provisions as Lean definitions](#us-tax-craneq) | United States (federal) | B | L3 | [repo](https://github.com/craneq-io/engine) | none (no LICENSE file) | v4.35.0 | no CI |
 | [FormalizeLaw-KR: Korean tax and capital-markets statutes, fo](#korea-formalizelaw-kr) | Republic of Korea | A+B | L3 | [repo](https://github.com/hermesheekon-ctrl/FormalizeLaw-KR) | MIT | v4.36.0 | no CI |
 | [konflikt-lesarten: AI Act Art. 26(6) against GDPR Art. 17(1)](#eu-ai-act-gdpr) | European Union | C | L3 | [repo](https://github.com/MaCeeeee/konflikt-lesarten) | MIT | v4.12.0 | CI 'Lean-Beweis': success |
-| [lean-turkish-law: Turkish legislation, citation graph and de](#turkey-lean-turkish-law) | Turkey | A+B | L3 (seven bounded calculators) | [repo](https://github.com/mfurkanakinci/lean-turkish-law) | MIT | v4.36.0 | GitHub Actions: Lean 4 & Differential CI = success (axiom au |
+| [lean-turkish-law: Turkish legislation, citation graph and de](#turkey-lean-turkish-law) | Türkiye | A+B | L3 (seven bounded calculators) | [repo](https://github.com/mfurkanakinci/lean-turkish-law) | MIT | v4.36.0 | GitHub Actions: Lean 4 & Differential CI = success (axiom au |
 | [el-salvador-laws: El Salvador statutes, structure and fault ](#el-salvador) | El Salvador | A | L1 (a few small Hohfeldian and arithmeti | [repo](https://github.com/nicolasburtey/el-salvador-laws) | none (no LICENSE file) | v4.35.0 (per README; no lean-t | no Lean CI (only GitHub Pages deployment, success) |
 | [lean-ley-espanola: the Spanish Constitution as executable ru](#spain-constitution) | Spain | B+C | L3 | [repo](https://github.com/PabloPC05/lean-ley-espanola) | Apache-2.0 | v4.36.0 | CI: success |
 | [lean-indian-law: Indian Constitution, Acts and a theory of c](#india-lean-indian-law) | India (Union, 36 states and UTs, regulat | A+C | L1 (L3 for the amendment-route model) | [repo](https://github.com/saientropy/lean-indian-law) | Apache-2.0 (code); data CC BY 4.0 per README | v4.35.0 | no Lean CI (only GitHub Pages deployment, success) |
@@ -89,21 +89,21 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [Tollens: arguments from ethics, philosophy and law checked i](#tollens) | none (multi-topic; includes Italian cons | C | L3 for argument form (validity, counterm | [repo](https://github.com/marcodelpin/tollens) | MIT (code) + CC BY 4.0 (texts, LICENSE-CONTENT); GitHub shows NOASSERTION | v4.36.0 | CI 'Lean Action CI': success on recent runs |
 | [pllex: Lean layer on Lexifina's Polish law corpus, Kodeks pr](#poland-pllex) | Poland | C | L1 (rules and citations as Lean data); n | [repo](https://github.com/ok-co/pllex) | none (no LICENSE file) | v4.36.0 (per README; no lean-t | no CI |
 | [retirement-tax-proofs: US federal marginal-rate cliffs for r](#us-retirement-cliffs) | United States (federal) | B | L3 (executable tax engine with universal | [repo](https://github.com/peyton-thalman/retirement-tax-proofs) | Apache-2.0 | v4.36.0 | no CI |
-| [dhaal: Indian income tax rebate and cess cliff](#india-dhaal) | India | B | L3 (executable rules with general and sp | [repo](https://github.com/sayyadirfanali/dhaal) | MIT | v4.36.0-rc2 | CI 'Lean Action CI': success on recent runs |
+| [dhaal: Indian income tax rebate and cess cliff](#india-dhaal) | India | B | L3 (executable rules with general and sp | [repo](https://github.com/sayyadirfanali/dhaal) | MIT | v4.36.0-rc2 | Workflow 'Lean Action CI' (lean_action_ci.yml), push/PR, lat |
 | [formal-fundamental-law: Hungary's Fundamental Law as a Lean ](#hungary-fundamental-law) | Hungary | A+B | L3 (decision rules, thresholds and proce | [repo](https://github.com/tgergo1/formal-fundamental-law) | none (no LICENSE file) | v4.25.0 | no CI |
 | [DVNS Law: Italian state and regional law in Lean 4](#italy-dvns) | Italy | A | L1 | [repo](https://github.com/dg996/dvns-law) | MIT (code); CC BY 4.0 (data) | v4.36.0 | GitHub Actions Lean workflow on the default branch: success  |
 | [lean-dutch-law: every Dutch national regeling in force](#netherlands-dutch-law) | Netherlands | A | L1 | [repo](https://github.com/degrootruben/lean-dutch-law) | MIT | v4.36.0 | GitHub Actions Lean workflow: success |
 | [Malaysian federal law in Lean 4 (Constitution and six Acts)](#malaysia) | Malaysia | A | L1 | [repo](https://github.com/shinnc/malaysia-law-lean) | MIT | v4.31.0 | no CI |
-| [klaw-lean4: deterministic compiler and Lean verifier for Kor](#korea-klaw) | South Korea | A | L2 | [repo](https://github.com/klaw-lean4/klaw-lean4) | Apache-2.0 | v4.35.0 | GitHub Actions 'check' workflow on main: success (last six r |
+| [klaw-lean4: deterministic compiler and Lean verifier for Kor](#korea-klaw) | Republic of Korea | A | L2 | [repo](https://github.com/klaw-lean4/klaw-lean4) | Apache-2.0 | v4.35.0 | GitHub Actions 'check' workflow on main: success (last six r |
 | [SeldenLean: Horty's precedential constraint in Lean 4, with ](#selden-precedent) | General (case-law reasoning); empirical  | C | L3 (within the model) | [repo](https://github.com/vinicius-pi/SeldenLean) | Apache-2.0 | v4.35.0 | GitHub Actions on the default branch: SeldenLean proof and p |
 | [H-KM3 Calculus: Hohfeldian legal relations as a type system](#hkm3-hohfeld) | General | D | n/a (logic) | [repo](https://github.com/titusng0110/Hohfeld-McCarthy-Calculus) | MIT | not stated | GitHub Actions Lean Action CI: failure (last three runs) |
 | [Code of Canon Law (1983) and Eastern Code (1990) in Lean 4 a](#canon-law) | Catholic Church (canon law) | C | L3 | [repo](https://github.com/bcmccarty/canon-law-lean) | none stated (no LICENSE file) | v4.35.0 | GitHub Actions Lean 4 & Z3 workflow: latest run success, two |
 | [Brazilian Federal Constitution of 1988, ADCT and all amendme](#brazil-constitution) | Brazil | A | L2 | [repo](https://github.com/renoirvieir4/lean-brazilian-federal-constitution) | MIT | v4.23.0 | no Lean CI (only Pages deployment) |
 | [Lean Alberta Law](#alberta) | Alberta (Canada) | A | L1 | [repo](https://github.com/richardsondx/lean-alberta-law) | MIT | v4.23.0 | GitHub Actions lean workflow: success |
 | [Lean British Columbia Law](#british-columbia) | British Columbia (Canada) | A | L1 | [repo](https://github.com/richardsondx/lean-british-columbia-law) | MIT | v4.23.0 | GitHub Actions on the default branch: lean=success (2026-12- |
-| [lean-cz-law: Czech statutes in force (starter corpus)](#czech-cz-law) | Czech Republic | A | L1 | [repo](https://github.com/thewulf7/lean-cz-law) | none stated (no LICENSE file) | v4.35.0 | no Lean CI (Pages deployment failing) |
+| [lean-cz-law: Czech statutes in force (starter corpus)](#czech-cz-law) | Czechia | A | L1 | [repo](https://github.com/thewulf7/lean-cz-law) | none stated (no LICENSE file) | v4.35.0 | no Lean CI (Pages deployment failing) |
 | [lean-danish-law: Danish legislation with EU acts](#denmark) | Denmark | A | L1 + small L3 | [repo](https://github.com/UALNT/lean-danish-law) | none stated (no LICENSE file) | v4.36.0 | GitHub Actions CI: success (last three runs) |
-| [lean-tw-law: Taiwan (ROC) laws in force](#taiwan) | Taiwan | A | L1 | [repo](https://github.com/yu2001-s/lean-tw-law) | none stated (no LICENSE file) | v4.19.0 | GitHub Actions Verify Lean 4 Proofs: success |
+| [lean-tw-law: laws in force in Taiwan Province of China](#taiwan) | Taiwan Province of China | A | L1 | [repo](https://github.com/yu2001-s/lean-tw-law) | none stated (no LICENSE file) | v4.19.0 | GitHub Actions Verify Lean 4 Proofs: success |
 | [Codes-FR: French codified law with Datalog, Prolog and Lean](#france-codes-fr) | France | B | L3 | [repo](https://github.com/lulgabc/codes-fr) | MIT | not stated | GitHub Actions on the default branch: Codes-FR Verification  |
 | [nz-law-lean: New Zealand employment legislation](#new-zealand-employment) | New Zealand | A | L1 | [repo](https://github.com/djcopp/nz-law-lean) | none stated (no LICENSE file) | v4.35.0 | no CI runs |
 | [Dylan Bourgeois: French codes with CamemBERT, Z3 and Lean 4](#france-bourgeois) | France | B | L3 | [repo](https://github.com/dtsbourg/fr-law-formal) | MIT (code), Licence Ouverte 2.0 (data) | 4.36.0 (lean/lean-toolchain) | no CI runs on GitHub |
@@ -119,7 +119,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [lean-pl-konstytucja: the Polish Constitution of 1997 in Lean](#poland-konstytucja) | Poland | A+C | L1 | [repo](https://github.com/tajo48/lean-pl-konstytucja) | CC0-1.0 | v4.35.0 | no CI runs on GitHub |
 | [portugalean: Portuguese Constitution and eight codes in Lean](#portugal-portugalean) | Portugal | A | L1 | [repo](https://github.com/microchipgnu/portugalean) | MIT | v4.36.0 | GitHub Actions ci: success |
 | [lean-indian-constitution: structural audit of the Constituti](#india-advocu-constitution) | India (Union) | A | L1 | [repo](https://github.com/advocu/lean-indian-constitution) | MIT | v4.33.0 | no CI runs on GitHub |
-| [Obligations law in Lean, following a Russian doctrinal textb](#russia-obligations) | Russia | C | L3 | [repo](https://github.com/Patsantre/obligations-lean) |  | v4.8.0 | no CI runs on GitHub |
+| [Obligations law in Lean, following a Russian doctrinal textb](#russia-obligations) | Russian Federation | C | L3 | [repo](https://github.com/Patsantre/obligations-lean) |  | v4.8.0 | no CI runs on GitHub |
 | [lean-hungarian-law: structure of the Hungarian statute book ](#hungary-szilagyi) | Hungary | A | L1 | [repo](https://github.com/szilagyipal/lean-hungarian-law) | MIT | v4.23.0 | no CI runs on GitHub |
 | [Croatian bylaws checked against their laws, the Constitution](#croatia-bylaws) | Croatia | B+V | L3 | [repo](https://github.com/DorianSternVukotic/hr-tax-formal) |  | not pinned at the root (Lean m | no CI runs on GitHub |
 | [eu-law-lean (Zauner): EU law as definitions and kernel-check](#eu-law-pzauner) | European Union | B | L3 | [repo](https://github.com/pzauner/eu-law-lean) | MIT | v4.36.0 | GitHub Actions Lean build: success |
@@ -131,19 +131,19 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [iccpr-lean: ICCPR structure, five-text concordance and Artic](#iccpr-lean) | International (UN human rights treaty) | A | L1 | [repo](https://github.com/lszoszk/iccpr-lean) | Apache-2.0 | v4.23.0 | GitHub Actions Verify Lean 4 Proofs & Provenance: success |
 | [lean-on-law: AI-run citation audit of Ontario law with a Lea](#ontario-lean-on-law) | Ontario (Canada) | A | L1 | [repo](https://github.com/jaxson/lean-on-law) | MIT | v4.35.0 | no CI runs on GitHub |
 | [CoK2010inLean4: the Constitution of Kenya, 2010, as checkabl](#kenya-constitution) | Kenya | B+A | L1 (L3 for computed majorities and deadl | [repo](https://github.com/DarthDanAmesh/CoK2010inLean4) | none stated | v4.36.0 | no Lean CI (only Pages deployment) |
-| [zakonlean: Russia's Constitution replayed through 157 edits ](#russia-zakonlean) | Russia | A | L1 | [repo](https://github.com/aidxhxr/zakonlean) | Apache-2.0 | v4.36.0 | no CI runs on GitHub |
+| [zakonlean: the Constitution of the Russian Federation replay](#russia-zakonlean) | Russian Federation | A | L1 | [repo](https://github.com/aidxhxr/zakonlean) | Apache-2.0 | v4.36.0 | no CI runs on GitHub |
 | [atazanlean: Kazakhstan's 1995 Constitution in nine redaction](#kazakhstan-atazanlean) | Kazakhstan | A | L1 | [repo](https://github.com/aidxhxr/atazanlean) | none stated | v4.36.0 | no CI runs on GitHub |
 | [lean-ketubah: the Jewish marriage contract in Lean 4](#ketubah-matanya) | Jewish law (halakha), not tied to a stat | B | L3 | [repo](https://github.com/matanyall/lean-ketubah) | Apache-2.0 | v4.36.0 | GitHub Actions CI: success |
 | [uk-lean-formalation: every UK Act on legislation.gov.uk chec](#uk-modikalch) | United Kingdom | A | L1 | [repo](https://github.com/modikalch42-oss/uk-lean-formalation) | none stated | v4.36.0 (README; no lean-toolc | no CI runs on GitHub |
 | [frLEAN: the French Constitution of 1958 replayed through 25 ](#france-frlean) | France | A | L1 | [repo](https://github.com/paul-cch/frlean) | Apache-2.0 | v4.36.0 | GitHub Actions on the default branch: CI=success (2026-12-11 |
 | [leyes-pe: Peruvian legislation in Lean 4 with a live Congres](#peru-leyes-pe) | Peru | A | L1 | [repo](https://github.com/crafter-research/leyes-pe) | MIT | not pinned in lean-toolchain ( | GitHub Actions on the default branch: verify=success (2026-1 |
 | [rsa-lean: the Constitution of South Africa (and Botswana) on](#south-africa-rsa-lean) | South Africa; Botswana | A | L2 | [repo](https://github.com/Zaangazowanie/rsa-lean) | MIT | v4.36.0 | GitHub Actions build: success (3 runs) |
-| [lean-venezuelan-law: the Official Gazette index and constitu](#venezuela-lean) | Venezuela | A | L1 | [repo](https://github.com/igberroteran/lean-venezuelan-law) | MIT | v4.36.0 | GitHub Actions Lean 4 Kernel Check: success |
+| [lean-venezuelan-law: the Official Gazette index and constitu](#venezuela-lean) | Venezuela (Bolivarian Republic of) | A | L1 | [repo](https://github.com/igberroteran/lean-venezuelan-law) | MIT | v4.36.0 | GitHub Actions Lean 4 Kernel Check: success |
 | [nyc-apartment-law-lean: the worst legal apartment in New Yor](#nyc-apartment-law) | New York City and State, USA | B | L3 | [repo](https://github.com/jkuncheria/nyc-apartment-law-lean) | MIT | v4.37.0-rc2 | GitHub Actions Check the proof: success |
 | [lean_law: Cameroonian payroll rules proved for every salary](#cameroon-payroll) | Cameroon | B | L3 | [repo](https://github.com/slj1618/lean_law) | CC0-1.0 | v4.35.0 | no CI runs on GitHub |
 | [lean-cz-taxes: Czech personal income tax and self-employed c](#czech-taxes-darwin) | Czechia | B | L3 | [repo](https://github.com/darwin/lean-cz-taxes) | MIT | v4.36.0 | GitHub Actions model check: success (all 14 runs on main, la |
 | [Lean Pakistani Law: federal statutes, the 1973 Constitution ](#pakistan-lean) | Pakistan | A | L1 | [repo](https://github.com/BuildIndus/PakistanLawFormalized) | MIT | v4.23.0 | no CI runs on GitHub |
-| [lean-tr-law (pCwOrM): Turkish statutes as executable rules, ](#turkey-pcworm) | Turkey | B | L3 | [repo](https://github.com/pCwOrM/lean-tr-law) | Apache-2.0 (README: an enterprise runtime is under a separate BSL 1.1 licence) | v4.21.0 | GitHub Actions Lean 4 and Python CI: success |
+| [lean-tr-law (pCwOrM): Turkish statutes as executable rules, ](#turkey-pcworm) | Türkiye | B | L3 | [repo](https://github.com/pCwOrM/lean-tr-law) | Apache-2.0 (README: an enterprise runtime is under a separate BSL 1.1 licence) | v4.21.0 | GitHub Actions Lean 4 and Python CI: success |
 | [lean-colombian-law: Colombian statutes](#colombia-cgarciae) | Colombia | A | L1 + L3 (claimed) | [repo](https://github.com/cgarciae/lean-colombian-law) | MIT | v4.36.0 | GitHub Actions CI: success |
 | [lean-israeli-law: Israel's Open Law Book](#israel-open-law-book) | Israel | A | L1 | [repo](https://github.com/kaminskypavel/lean-israeli-law) | Apache-2.0 | v4.23.0 | GitHub Actions CI: success |
 | [lean-china-law: central PRC statutes (ctf714)](#china-ctf714) | China | A | L1 + L2 (claimed) | [repo](https://github.com/ctf714/lean-china-law) | MIT (code) / CC0-1.0 (data) | v4.36.0 | GitHub Actions CI: success |
@@ -151,7 +151,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [lean-saskatchewan-law](#saskatchewan-richardsondx) | Saskatchewan (Canada) | A | L1 | [repo](https://github.com/richardsondx/lean-saskatchewan-law) | MIT | v4.23.0 | GitHub Actions CI: success |
 | [lean-manitoba-law (C.C.S.M.)](#manitoba-richardsondx) | Manitoba (Canada) | A | L1 | [repo](https://github.com/richardsondx/lean-manitoba-law) | MIT | v4.23.0 | GitHub Actions CI: success |
 | [lean-icelandic-law: Lagasafn 158a](#iceland-legalcode) | Iceland | A | L1 | [repo](https://github.com/legalcode-md/lean-icelandic-law) | CC BY-NC 4.0 | v4.36.0 | GitHub Actions CI: success |
-| [finnishlawlean: Finlex consolidated legislation](#finland-docceri) | Finland | A | L1 | [repo](https://github.com/docceri/finnishlawlean) | None | v4.19.0 | no CI runs |
+| [finnishlawlean: Finlex consolidated legislation](#finland-docceri) | Finland | A | L1 | [repo](https://github.com/docceri/finnishlawlean) | None | v4.19.0 | Workflow 'Finlexin kuukausipäivitys' (monthly cron + manual) |
 | [LtLaw: nine Lithuanian codes](#lithuania-friebay) | Lithuania | A | L1 | [repo](https://github.com/Friebay/lt-law) | MIT | v4.36.0 | no CI runs |
 | [lean-danish-law (Ainders)](#denmark-ainders) | Denmark | A | L1 | [repo](https://github.com/joangorting/lean-danish-law) | MIT | v4.33.1 | GitHub Actions 'Verify Lean Core, Source Audit & Tamper Cont |
 | [lean-croatian-law: dated statute index](#croatia-sime443) | Croatia | A | L1 | [repo](https://github.com/sime443/lean-croatian-law) | None | v4.8.0 | GitHub Actions CI: success |
@@ -169,32 +169,32 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [Pramana: Indian Constitution and central Acts in Lean (Lexif](#india-pramana-satyam) | India | A | L2 (partial) | [repo](https://github.com/sk1122/pramana) | CC0-1.0 | v4.36.0 | no CI runs |
 | [direito-em-lean: Brazilian federal law checked in Lean, plus](#brazil-direito-em-lean) | Brazil | A | L3 (tax part) | [repo](https://github.com/gdavidss/direito-em-lean) | MIT | v4.35.0 | no CI runs |
 | [Lean San Francisco Law: audit of municipal code sources and ](#us-san-francisco) | United States (San Francisco) | B | L3 (small) | [repo](https://github.com/CyrusNuevoDia/lean-san-francisco-law) | none stated | v4.33.1 | no CI runs |
-| [NormVM: German federal statutes, Lean proofs and Rust evalua](#germany-normvm) | Germany | B | L3 (selected domains) | [repo](https://github.com/KhalilouKarl/normvm) | EUPL-1.2 (code), CC-BY-4.0 (data) | not stated | GitHub Actions: Zero-Cost Blind Z3 Pack Verifier=success, Cl |
-| [LexKernel: Korean statutes as one normative IR with Lean, TL](#korea-lexkernel) | South Korea | C | L3 (small) | [repo](https://github.com/world-autoformalization-project/korean-law) | none stated | not stated | GitHub Actions on the default branch: LexKernel Formal Verif |
-| [Taiwan Constitution in Lean 4, with a statute-wide reference](#taiwan-constitution-hsiao) | Taiwan | C | L2 | [repo](https://github.com/madeyexz/taiwan-law-lean) | none stated | v4.36.0 | no CI runs |
+| [NormVM: German federal statutes, Lean proofs and Rust evalua](#germany-normvm) | Germany | B | L3 (selected domains) | [repo](https://github.com/KhalilouKarl/normvm) | EUPL-1.2 (code), CC-BY-4.0 (data) | not stated | Workflow 'NormVM Public CI' (ci.yml), push to main, run 2026 |
+| [LexKernel: Korean statutes as one normative IR with Lean, TL](#korea-lexkernel) | Republic of Korea | C | L3 (small) | [repo](https://github.com/world-autoformalization-project/korean-law) | none stated | not stated | GitHub Actions on the default branch: LexKernel Formal Verif |
+| [Constitution in force in Taiwan Province of China, in Lean 4](#taiwan-constitution-hsiao) | Taiwan Province of China | C | L2 | [repo](https://github.com/madeyexz/taiwan-law-lean) | none stated | v4.36.0 | no CI runs |
 | [kz-law-lean: Kazakh legislation (Tax and Labour Codes) in Le](#kazakhstan-kz-law-lean) | Kazakhstan | A | L1 | [repo](https://github.com/IgorBlink/kz-law-lean) | none stated | v4.35.0 | no CI runs |
 | [lean-law-core: shared Lean definitions for formalising law](#lean-law-core) | General | C | L2 | [repo](https://github.com/CarterCole/lean-law-core) | MIT | v4.36.0 | GitHub Actions on the default branch: lake build=success (20 |
 | [lean-latam-law: 341 statutes from five Latin American countr](#latam-santiberis) | Latin America (Colombia, Uruguay, Argent | A+B | L1 corpus; L3 small modules | [repo](https://github.com/santiberis/lean-latam-law) | MIT | v4.36.0 | only GitHub Pages deployments and a daily Python linter work |
 | [Montecristi.lean: Ecuador's 2008 Constitution as executable ](#ecuador-montecristi) | Ecuador | B | L3 | [repo](https://github.com/dsanchezp18/leyes-ecuador-lean) | MIT | v4.36.0 | GitHub Actions: Build = success |
-| [KrLaw: South Korean statutes audit and formalised logic chec](#korea-krlaw) | South Korea | A+B | L1 corpus; L3 selected logic faults (41  | [repo](https://github.com/CodeBBakGoSu/krlaw) | MIT | v4.36.0 | GitHub Pages deployment only |
+| [KrLaw: South Korean statutes audit and formalised logic chec](#korea-krlaw) | Republic of Korea | A+B | L1 corpus; L3 selected logic faults (41  | [repo](https://github.com/CodeBBakGoSu/krlaw) | MIT | v4.36.0 | GitHub Pages deployment only |
 | [loi_francaise_lean: French LEGI law in force (119,861 texts)](#france-loi-francaise) | France | A | L1 | [repo](https://github.com/EytanRozenblum/loi_francaise_lean) | MIT (code; LEGI open data separate) | v4.36.0 | GitHub Actions Lean workflow: success |
-| [lean-kktc-law: Northern Cyprus (TRNC) legislation in Lean 4 ](#cyprus-north-kktc) | Northern Cyprus (TRNC) | A | L1 (Lean); L3 pilot in L4 | [repo](https://github.com/RYucel/lean-kktc-law) | MIT | v4.23.0 | GitHub Actions build workflow: success |
+| [lean-kktc-law: Turkish Cypriot legislation in Lean 4 + L4 pi](#cyprus-north-kktc) | Cyprus (northern part) | A | L1 (Lean); L3 pilot in L4 | [repo](https://github.com/RYucel/lean-kktc-law) | MIT | v4.23.0 | GitHub Actions build workflow: success |
 | [Lupo (ItalianLaw): Italian Constitution, Civil Code Book I a](#italy-lupo) | Italy | A | L1–L2 | [repo](https://github.com/VKappaKV/Lupo) | none (no LICENSE file; Normattiva texts CC BY 4.0) | v4.36.0 | no GitHub Actions workflow |
 | [hungarian-law: Hungarian Civil, Criminal and Civil Procedure](#hungary-aranyi) | Hungary | A | L1 | [repo](https://github.com/attila-aranyi/hungarian-law) | MIT (code; law texts excluded) | v4.36.0 | GitHub Actions Lean workflow: success |
 | [Lean-Madison-Law: Madison, Wisconsin General Ordinances audi](#us-madison-law) | United States – Madison, Wisconsin (muni | A+B | L1–L3 (four hand-written models) | [repo](https://github.com/kayarabettu-gif/Lean-Madison-Law) | MIT | v4.33.1 | GitHub Actions Verify workflow: failure |
 | [lean-law-cn: All 1,713 PRC national-level laws, version hist](#china-mammut-law) | People's Republic of China | A+B | L1–L3 | [repo](https://github.com/mammut001/lean-law-cn) | none (no LICENSE file) | v4.36.0 | GitHub Actions Lean workflow: success |
 | [lean-corpus-template: Reusable Lean 4 template for legal and](#template-lean-corpus) | General (examples: Canada Privacy Act, N | A | L1–L2 | [repo](https://github.com/pascalandy/lean-corpus-template) | MIT | v4.23.0 | GitHub Actions check workflow: success |
 | [Indian Laws in Lean: Constitution & RTE Act in Akoma Ntoso, ](#india-evidence-explorer) | India | B | L3 | [repo](https://github.com/prajwalsouza/indian-laws-in-lean) | none (no LICENSE file) | v4.19.0 | GitHub Pages deployment only |
-| [kr-law-atlas: Korean Capital Markets Act 3-tier graph & dual](#korea-kr-law-atlas) | South Korea | B | L3 | [repo](https://github.com/rnlwpql0928-ui/kr-law-atlas) | MIT (code) / CC0-1.0 (Lean files and data) | v4.35.0 | no GitHub Actions workflow |
+| [kr-law-atlas: Korean Capital Markets Act 3-tier graph & dual](#korea-kr-law-atlas) | Republic of Korea | B | L3 | [repo](https://github.com/rnlwpql0928-ui/kr-law-atlas) | MIT (code) / CC0-1.0 (Lean files and data) | v4.35.0 | no GitHub Actions workflow |
 | [lean-py-law: Paraguayan Civil Code Book V (intestate success](#paraguay-civil-code) | Paraguay | C | L3 | [repo](https://github.com/walter-bd/lean-py-law) | Apache-2.0 | v4.36.0 | no GitHub Actions workflow |
 | [ua-law: Ukrainian law in force, reference-checked, with hand](#ukraine-vladknysh) | Ukraine | A | L3 | [repo](https://github.com/vladknysh/ua-law) | MIT | v4.36.0 | no CI workflow |
 | [lean-israel-law: Israeli legislation citation checks and fou](#israel-matanpaul) | Israel | B | L3 | [repo](https://github.com/matanpaul/lean-israel-law) | MIT | v4.23.0 | CI: success on latest runs (earlier failure the same morning |
-| [Hong Kong Law in Lean (reowszer): bilingual e-legislation ro](#hong-kong-reowszer) | Hong Kong | A | L2 | [repo](https://github.com/reowszer/hong-kong-law-lean) | none stated | v4.36.0 | workflow exists, no runs seen |
+| [Hong Kong SAR law in Lean (reowszer): bilingual e-legislatio](#hong-kong-reowszer) | China, Hong Kong Special Administrative  | A | L2 | [repo](https://github.com/reowszer/hong-kong-law-lean) | none stated | v4.36.0 | workflow exists, no runs seen |
 | [China-Local-Law-in-Lean: provincial local regulations of 31 ](#china-local-reaganm99) | China (31 provincial-level regions; Suzh | C | L2 | [repo](https://github.com/reaganm99/China-Local-Law-in-Lean) | MIT | v4.24.0 | one workflow (import of first edition) succeeded |
 | [lean-russia-law (OlegVAkulov): Russian law in force on the L](#russia-akulov) | Russian Federation | A | L1 | [repo](https://github.com/OlegVAkulov/lean-russia-law) | CC0-1.0 | v4.35.0 | no CI |
 | [china-law-lean (Yezilong11): Chinese statutes as linter with](#china-yezilong) | China | B | L2 | [repo](https://github.com/Yezilong11/china-law-lean) | MIT | v4.35.0 | no CI runs |
 | [SwissLaw: Swiss federal law in Lean, deep on financial-marke](#switzerland-finma-jyrki) | Switzerland (federal) | B | L3 | [repo](https://github.com/jyrkialakuijala/swisslaw-lean) | Apache-2.0 | v4.36.0 | CI: success on latest runs (one failure earlier the same day |
-| [krlaw-verify: Korean Framework Act on National Taxes (with d](#korea-ntfa-krlaw-verify) | South Korea | B | L3 | [repo](https://github.com/hediwg13/krlaw-verify) | none stated | v4.36.0 | only a GitHub Pages workflow runs |
+| [krlaw-verify: Korean Framework Act on National Taxes (with d](#korea-ntfa-krlaw-verify) | Republic of Korea | B | L3 | [repo](https://github.com/hediwg13/krlaw-verify) | none stated | v4.36.0 | only a GitHub Pages workflow runs |
 | [lean-indian-constitution: Constitution of India (10 Sept 202](#india-syedazeez-constitution) | India (Union) | A | L3 | [repo](https://github.com/syedazeez337/lean-indian-constitution) | MIT | v4.36.0 | GitHub Actions 'Verify Lean 4 Proofs' succeeded |
 | [U.S. tax code in Lean: structure and 97,020 citation lookups](#us-irc-platonicsocrates) | United States (federal tax) | A | L3 | [repo](https://github.com/platonicsocrates/lean-us-tax-code) | none stated | v4.19.0 | no CI |
 | [br-tax-lean: formal audit of the Brazilian consumption tax r](#brazil-tax-reform-kalbornoz) | Brazil (federal) | B | L3 | [repo](https://github.com/kalbornoz-vibe/br-tax-lean) | MIT | v4.16.0 | no CI |
@@ -208,7 +208,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [Open World Audits: corpus audits of a whole country's legisl](#spain-open-world-audits) | Spain (launch country; framework for oth | A | L1 | [repo](https://github.com/lefttocodify/open-world-audits) | Apache-2.0 (code); CC BY 4.0 (data) | v4.36.0 | CI and Publish workflows passed |
 | [lean-pakistan-constitution: every Article as data, fault lis](#pakistan-bharara) | Pakistan | A | L3 | [repo](https://github.com/bharara/lean-pakistan-constitution) | Apache-2.0 (code); CC0 (derived data) | v4.36.0 | build workflow passed on both runs |
 | [StateMachineBD: the Constitution of Bangladesh as a two-trac](#bangladesh-statemachinebd) | Bangladesh | B | L3 | [repo](https://github.com/Faustus-Faber/StateMachineBD) | Apache-2.0 (LICENSE file; GitHub shows NOASSERTION) | v4.36.0 | no CI runs |
-| [Koi go napisa (Where does the law lead?): every cross-refere](#bulgaria-alethia) | Bulgaria | A | L1 | [repo](https://github.com/alethialabs-io/koigonapisa) | mixed: Apache-2.0 (kernel, pipeline), AGPL-3.0-only (web app), CC0-1.0 (data, docs) | v4.36.0 | kernel and heavy workflows passed |
+| [Koi go napisa (Where does the law lead?): every cross-refere](#bulgaria-alethia) | Bulgaria | A | L1 | [repo](https://github.com/alethialabs-io/koigonapisa) | mixed: Apache-2.0 (kernel, pipeline), AGPL-3.0-only (web app), CC0-1.0 (data, docs) | v4.36.0 | Workflow 'kernel' (kernel.yml), push to main (path filtered) |
 | [Danmarks Riges Grundlov in Lean 4: all 89 sections of the 19](#denmark-sbf-grundloven) | Denmark | C | L3 | [repo](https://github.com/sbf-developer/Danish-Constitution-Grundloven-LEAN) | none stated | v4.19.0 | no CI runs |
 | [Renvois casses dans le Code du travail: broken cross-referen](#france-dakotatexas-renvois) | France | A | L1 | [repo](https://github.com/DakotaTexas/code-du-travail-renvois) | MIT (code); Licence Ouverte 2.0 (data) | v4.36.0 | Lean workflow passed |
 | [lean-code-du-travail: 16,449 article references checked agai](#france-ragbase-code-du-travail) | France | A | L1 | [repo](https://github.com/ragbase/lean-code-du-travail) | MIT | v4.36.0 | no CI runs |
@@ -216,17 +216,17 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [LeanGST: the CGST Act, 2017 with dated amendment histories, ](#india-leangst) | India | A | L3 | [repo](https://github.com/allthingssecurity/leangst) | Apache-2.0 | v4.36.0 | no CI runs |
 | [Fiscalisto: Mexican tax and labour law formulas and a corpus](#mexico-fiscalisto) | Mexico (federal and the 32 states) | B | L3 | [repo](https://github.com/fiscalisto/leyes-mexico-lean) | MIT | v4.36.0 | CI green: Lean build plus a script rejecting sorry, native_d |
 | [The U.S. Constitution as queryable Lean 4 rules (Preamble, s](#usa-constitution-godeloop) | United States (federal constitution) | C | L3 | [repo](https://github.com/Godeloop/us-constitution-lean) |  | v4.36.0 | no CI runs |
-| [RF Election Law Lean: federal and Tver election and referend](#russia-election-law-ovodilen) | Russian Federation (federal law; Tver Re | C | L2 | [repo](https://github.com/ovodilen/RF-Election-Law-Lean) |  | v4.19.0 | CI workflow with lean-action |
+| [RF Election Law Lean: federal and Tver election and referend](#russia-election-law-ovodilen) | Russian Federation (federal law; Tver Re | C | L2 | [repo](https://github.com/ovodilen/RF-Election-Law-Lean) |  | v4.19.0 | Workflow 'CI' (ci.yml, job Lean build), push/PR, run 2026-12 |
 | [LawDiff: semantic diff of two versions of a calculable rule ](#lawdiff-hhr2449) | China (income tax cases) and France (dis | B | L3 | [repo](https://github.com/hhr2449/LawDiff) |  | v4.24.0 | no CI runs |
 | [PRCLaw: PRC Legislation Law hierarchy and Civil Code movable](#china-prclaw-ke) | People's Republic of China (with compara | C | L3 | [repo](https://github.com/vespertinewater/PRCLaw) | MIT | v4.36.0 | CI green (Lean Action, 2 runs) |
-| [lean-kr-law: citation checks on the Korean Constitution, Civ](#korea-lean-kr-law-yyw) | South Korea | A | L3 | [repo](https://github.com/yyw0220-rgb/lean-kr-law) | none stated (new code unlicensed; reused kernel CC0) | v4.35.0 | no CI runs |
+| [lean-kr-law: citation checks on the Korean Constitution, Civ](#korea-lean-kr-law-yyw) | Republic of Korea | A | L3 | [repo](https://github.com/yyw0220-rgb/lean-kr-law) | none stated (new code unlicensed; reused kernel CC0) | v4.35.0 | no CI runs |
 | [leanlaw: Croatian legislation to 10 December 2026, with cita](#croatia-srpnt-leanlaw) | Croatia | A | L2 | [repo](https://github.com/srpnt/leanlaw) |  | v4.36.0 (lean/lean-toolchain) | CI green: Check Lean project, 4 recent runs |
 | [Constitution of the Russian Federation in Lean 4, with expli](#russia-constitution-festy23) | Russian Federation | C | L3 | [repo](https://github.com/festy23/lean-russian-laws) |  | v4.19.0 | no CI runs |
 | [Swiss Law Audit: 666 reference, multilingual and date findin](#switzerland-swiss-law-audit-mancap) | Switzerland (federal law and all 26 cant | A | L2 | [repo](https://github.com/mancap314/swiss-law-audit) | MIT | Lean 4.36.0 per README; CI ins | CI green: Verify Lean 4 Proofs, plus a weekly quote-drift ch |
 | [lean-swiss-law (jessems): Swiss federal and cantonal law, th](#switzerland-jessems) | Switzerland (federal and cantonal) | A | L1 | [repo](https://github.com/jessems/lean-swiss-law) | MIT (LICENSE file; GitHub reports NOASSERTION) | v4.36.0 | GitHub Actions verify workflow: success |
-| [lean-slovenian-law: 62 Slovenian acts with every cross-refer](#slovenia-kokelj) | Slovenia | A | L1 (structure and references); small exe | [repo](https://github.com/zkokelj/lean-slovenian-law) | Apache-2.0 | v4.36.0 | no GitHub Actions runs |
-| [Ley Probada: Spanish law in Lean 4 (32 laws, references, fau](#spain-leyprobada) | Spain | A+B | L1 for the corpus; L3 for the IRPF calcu | [repo](https://github.com/mejiasd3v/spanish-law-lean) | Apache-2.0 | v4.36.0 | GitHub Actions CI on master: success (2026-12-11) |
-| [mcr-law-lean: municipal laws of Marechal Cândido Rondon (Par](#brazil-mcr-municipal) | Brazil – Marechal Cândido Rondon, Paraná | A | L1 with small decidable rule checks | [repo](https://github.com/caarlos0/mcr-law-lean) | MIT | v4.36.0 | GitHub Actions CI on main: success (2026-12-12) |
+| [lean-slovenian-law: 62 Slovenian acts with every cross-refer](#slovenia-kokelj) | Slovenia | A | L1 (structure and references); small exe | [repo](https://github.com/zkokelj/lean-slovenian-law) | Apache-2.0 | v4.36.0 | No GitHub Actions workflow in the repository (CI judge, 12 D |
+| [Ley Probada: Spanish law in Lean 4 (32 laws, references, fau](#spain-leyprobada) | Spain | A+B | L1 for the corpus; L3 for the IRPF calcu | [repo](https://github.com/mejiasd3v/spanish-law-lean) | Apache-2.0 | v4.36.0 | Workflow 'CI' (ci.yml, job lean), push to master + pull_requ |
+| [mcr-law-lean: municipal laws of Marechal Cândido Rondon (Par](#brazil-mcr-municipal) | Brazil – Marechal Cândido Rondon, Paraná | A | L1 with small decidable rule checks | [repo](https://github.com/caarlos0/mcr-law-lean) | MIT | v4.36.0 | Workflow 'CI' (ci.yml, job lean), push to main + pull_reques |
 
 ## A. Structural reference layer (the Lexifina template)
 
@@ -274,7 +274,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Jurisdiction / domain:** Canada (federal) – All consolidated federal Acts and regulations, Constitution Acts 1867/1982, Charter
 - **Corpus:** Justice Laws LIMS XML (consolidated Acts and regulations), English and French. Size: 11,748 instruments (English and French); 269,084 sections; 972,401 subdivisions; 186,888 references checked; 366,678 citations found in untagged text (figures corrected by the author on 8 Dec 2026). Official source: yes (consolidations).
 - **Repository:** https://github.com/richardsondx/lean-canadian-law – licence MIT, created 2026-12-08, last commit 2026-12-12, 573 commits, 276 stars
-- **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no (core only). Build: REPRODUCE.md, VERIFICATION.md; generated shards in Gen/. Status: GitHub Actions 'lean' workflow: success (last two completed runs). Verdict: reproducible; CI green; clearest small template of route A.
+- **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no (core only). Build: REPRODUCE.md, VERIFICATION.md; generated shards in Gen/. Status: Workflow 'lean' (lean.yml), push to main + pull_request, run 2026-12-12: success (readme-status.yml failing is a different workflow) (CI judge, 12 Dec 2026). Verdict: reproducible; CI green; clearest small template of route A.
 - **Corpus and faults (as reported):** 269,084 sections; 186,888 references checked; 5,763 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README of 2026-12-12 (commit 1233ae0), corrected figures of 8 Dec 2026. Proved = 132 dangling refs + 5,631 undefined-term refs (local scope). Duplicates and divergences are executable only.
 - **Techniques:** ref-resolve (Per-instrument theorems prove exact lists of unresolved references by decide); proved-vs-read (README labels checks done in code, not Lean, apart from proofs)
 - **Approach (A, L1):** Explicit copy of Lexifina's method ('Method credit'). Each instrument is a Lean structure of sections (label, subdivisions as 'kind:label' strings) and reference triples (site, target, precomputed position); the kernel checks each reference with one list lookup and one string comparison, proving resolution or failure. On top sit a rules layer (a 63-rule pilot on the Criminal Code and Income Tax Act; the Canada Workers Benefit, 42 rules, drafted by machine and fully re-read; the README roadmap now says 36 of 53 rules blocks are done, with non-refundable credits as 194 rules) and a bill (C-43, Part 1) checked before it passes. The README says the rules are not proof of the law's meaning and the full-Act decision is the author's.
@@ -696,7 +696,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### klaw-lean4: deterministic compiler and Lean verifier for Korean law
 
 - **Who:** klaw-lean4 (GitHub organisation)
-- **Jurisdiction / domain:** South Korea – Statutes, presidential decrees, ministerial orders, administrative rules and local ordinances
+- **Jurisdiction / domain:** Republic of Korea – Statutes, presidential decrees, ministerial orders, administrative rules and local ordinances
 - **Corpus:** law.go.kr official XML via the Open API (not redistributed); statutes and administrative rules (snapshot 2026-12-09, re-analysed 2026-12-10) and the whole local-ordinance corpus; cross-checked against 38,760 Constitutional Court decisions. Size: 29,512 statutes and administrative rules; 167,988 local ordinances. Official source: yes.
 - **Repository:** https://github.com/klaw-lean4/klaw-lean4 – licence Apache-2.0, created 2026-12-09, last commit 2026-12-12, 339 commits, 2 stars
 - **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no. Build: bash scripts/check.sh (full check in 140 seconds on 2026-12-11, 837 declarations audited); raw XML must be fetched from the official API. Status: GitHub Actions 'check' workflow on main: success (last six runs, latest 7f4639a). Verdict: reproducible; CI green; raw XML must be fetched from the official API.
@@ -749,7 +749,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### lean-cz-law: Czech statutes in force (starter corpus)
 
 - **Who:** thewulf7 (GitHub), for zurnalka.cz
-- **Jurisdiction / domain:** Czech Republic – 18 core statutes (Constitution, Charter, Civil Code, Labour Code, procedure codes, tax); hierarchy checks against EU law and treaties
+- **Jurisdiction / domain:** Czechia – 18 core statutes (Constitution, Charter, Civil Code, Labour Code, procedure codes, tax); hierarchy checks against EU law and treaties
 - **Corpus:** e-Sbírka open data of the Ministry of the Interior. Size: manifest of 46,136 acts; 18 core statutes formalised. Official source: yes.
 - **Repository:** https://github.com/thewulf7/lean-cz-law – licence none stated (no LICENSE file), created 2026-12-09, last commit 2026-12-09, 12 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no. Build: see README. Status: no Lean CI (Pages deployment failing); README: 143/143 lake jobs pass. Verdict: starter corpus only; no licence.
@@ -772,10 +772,10 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - First seen 2026-12-10, last checked 2026-12-10.
 
 <a id="taiwan"></a>
-### lean-tw-law: Taiwan (ROC) laws in force
+### lean-tw-law: laws in force in Taiwan Province of China
 
 - **Who:** yu2001-s (GitHub)
-- **Jurisdiction / domain:** Taiwan – All laws and orders in force
+- **Jurisdiction / domain:** Taiwan Province of China – All laws and orders in force
 - **Corpus:** Ministry of Justice law database open data (UpdateDate 27 Nov 2026). Size: 8,283 active laws and orders; 159,231 active articles. Official source: yes.
 - **Repository:** https://github.com/yu2001-s/lean-tw-law – licence none stated (no LICENSE file), created 2026-12-09, last commit 2026-12-09, 2 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.19.0; Mathlib: no. Build: see README. Status: GitHub Actions Verify Lean 4 Proofs: success. Verdict: CI green; no licence.
@@ -977,10 +977,10 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - First seen 2026-12-10, last checked 2026-12-12.
 
 <a id="russia-zakonlean"></a>
-### zakonlean: Russia's Constitution replayed through 157 edits and 20 laws
+### zakonlean: the Constitution of the Russian Federation replayed through 157 edits and 20 laws
 
 - **Who:** aidxhxr (GitHub, X)
-- **Jurisdiction / domain:** Russia – Constitution of the Russian Federation and its amendment history
+- **Jurisdiction / domain:** Russian Federation – Constitution of the Russian Federation and its amendment history
 - **Corpus:** Constitution of 1993 and every later change, with an article-by-day explorer. Size: 9,103 words in 1993, 13,093 today; 157 edits by 20 laws and decrees; 31 Lean files. Official source: official texts of the Constitution and amending acts, as stated in the README.
 - **Repository:** https://github.com/aidxhxr/zakonlean – licence Apache-2.0, created 2026-12-11, last commit 2026-12-11, 62 commits, 1 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build (README). Status: no CI runs on GitHub. Verdict: readme reports 115 theorems and 0 sorry; not built here.
@@ -1060,7 +1060,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### lean-venezuelan-law: the Official Gazette index and constitution in Lean 4
 
 - **Who:** igBerroteran (GitHub)
-- **Jurisdiction / domain:** Venezuela – Official Gazette index 1999 to 2026 and the Constitution
+- **Jurisdiction / domain:** Venezuela (Bolivarian Republic of) – Official Gazette index 1999 to 2026 and the Constitution
 - **Corpus:** Index of Official Gazettes and summary-level references between them. Size: 7,247 numbered Gazettes (1999 to 2026); 1,130 Gazette-to-Gazette references checked; 124 numbering gaps for 232 unpublished extraordinary issues. Official source: gacetaoficial.gob.ve and public archives.
 - **Repository:** https://github.com/igberroteran/lean-venezuelan-law – licence MIT, created 2026-12-11, last commit 2026-12-11, 1 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build. Status: GitHub Actions Lean 4 Kernel Check: success. Verdict: CI green; all numbers generated from results/counts.json.
@@ -1179,7 +1179,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Jurisdiction / domain:** Finland – Finnish-language Finlex consolidated legislation
 - **Corpus:** Finlex XML snapshot of 9 Dec 2026. Size: 65 Lean files (9 MB). Official source: yes.
 - **Repository:** https://github.com/docceri/finnishlawlean – licence None, created 2026-12-10, last commit 2026-12-10, 4 commits, 0 stars
-- **Replication:** Lean leanprover/lean4:v4.19.0; Mathlib: no. Build: see README. Status: no CI runs. Verdict: no CI to observe; no licence.
+- **Replication:** Lean leanprover/lean4:v4.19.0; Mathlib: no. Build: see README. Status: Workflow 'Finlexin kuukausipäivitys' (monthly cron + manual): only run is a manual one, 2026-12-10, success; no push/PR build, so not counted (CI judge, 12 Dec 2026). Verdict: no CI to observe; no licence.
 - **Techniques:** ref-resolve (reference audit of Finlex); source-fidelity (XML snapshot released with results)
 - **Approach (A, L1):** Cross-reference audit credited to the Dutch project of Ruben de Groot; catalogue and findings on Pages. Only the Pages deployment appears in CI; no Lean CI; no licence.
 - First seen 2026-12-11, last checked 2026-12-11.
@@ -1374,11 +1374,11 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - First seen 2026-12-12, last checked 2026-12-12.
 
 <a id="cyprus-north-kktc"></a>
-### lean-kktc-law: Northern Cyprus (TRNC) legislation in Lean 4 + L4 pilot
+### lean-kktc-law: Turkish Cypriot legislation in Lean 4 + L4 pilot
 
 - **Who:** Rustu Yucel (GitHub RYucel)
-- **Jurisdiction / domain:** Northern Cyprus (TRNC) – Constitutions, statutes and bylaws (Anayasa, yasalar, tüzükler), plus an L4 executable leave pilot
-- **Corpus:** 4,724 documents (4 constitutions, 1,164 statutes, 3,556 bylaws) and 53,373 articles compiled from official TRNC sources. Size: 4,724 documents; 53,373 articles; 6,408 references; 79 Lean files (7.2 MB). Official source: yes (compiled via kktc-mevzuat-api release with SHA-256).
+- **Jurisdiction / domain:** Cyprus (northern part) – Constitutions, statutes and bylaws (Anayasa, yasalar, tüzükler), plus an L4 executable leave pilot
+- **Corpus:** 4,724 documents (4 constitutions, 1,164 statutes, 3,556 bylaws) and 53,373 articles compiled from sources published by the Turkish Cypriot authorities. Size: 4,724 documents; 53,373 articles; 6,408 references; 79 Lean files (7.2 MB). Official source: yes (compiled via kktc-mevzuat-api release with SHA-256).
 - **Repository:** https://github.com/RYucel/lean-kktc-law – licence MIT, created 2026-12-10, last commit 2026-12-11, 72 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: tools/build.sh (GitHub Actions rebuilds hourly on input hash change; PRs test seeded-fault fixture). Status: GitHub Actions build workflow: success. Verdict: CI green.
 - **Corpus and faults (as reported):** 53,373 articles; 6,408 references checked; 185 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: results/faults.md of 2026-12-11. 185 structural findings (42 cross-missing, 2 cross-repealed, 12 internal-beyond, 67 internal-missing, 3 no-sections, 59 parent-missing); sample precision is low (0–44% upper bounds across categories) due to PDF/Word article splitting and regex extraction.
@@ -1440,11 +1440,11 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - First seen 2026-12-12, last checked 2026-12-12.
 
 <a id="hong-kong-reowszer"></a>
-### Hong Kong Law in Lean (reowszer): bilingual e-legislation round trip, reference and status checks
+### Hong Kong SAR law in Lean (reowszer): bilingual e-legislation round trip, reference and status checks
 
 - **Who:** reowszer (GitHub)
-- **Jurisdiction / domain:** Hong Kong – Hong Kong e-legislation, English and Traditional Chinese: round trip of all XML editions, reference lookups, paired-text comparison, fine scales, selected rule models
-- **Corpus:** Official Hong Kong e-Legislation current-version archives (lists of 7 December 2026), both languages. Size: 3,174 chapter and instrument identifiers; 6,348 XML editions; 42 .lean files. Official source: yes (data.gov.hk / e-Legislation).
+- **Jurisdiction / domain:** China, Hong Kong Special Administrative Region – Hong Kong e-legislation, English and Traditional Chinese: round trip of all XML editions, reference lookups, paired-text comparison, fine scales, selected rule models
+- **Corpus:** Official Hong Kong SAR e-Legislation current-version archives (lists of 7 December 2026), both languages. Size: 3,174 chapter and instrument identifiers; 6,348 XML editions; 42 .lean files. Official source: yes (data.gov.hk / e-Legislation).
 - **Repository:** https://github.com/reowszer/hong-kong-law-lean – licence none stated, created 2026-12-12, last commit 2026-12-12, 1 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: scripts/check.sh (Lean build, hierarchy check, 17 result groups); bootstrap script pins Lean; author reports about 5 minutes on a Mac. Status: workflow exists, no runs seen; not built. Verdict: single commit; large text modules generated locally, not stored.
 - **Corpus and faults (as reported):** 3,174 chapter and instrument identifiers; 22,639 references checked; n/a faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README of 2026-12-12. Reports 400 unsuccessful lookups (197 recovered by printed numbering) and 60 target-status reviews, but says the figures overlap and are not a count of legal defects.
@@ -1575,7 +1575,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Jurisdiction / domain:** Bulgaria – Eight acts (APK, GPK, DOPK, ZANN, ZDvP, ZOP, PPZOP, ZZLPSPOIN): references to repealed, non-existent, unconstitutional or not-yet-in-force provisions, with the gazette issue that broke each
 - **Corpus:** Acts rebuilt point in time from the official State Gazette and amending laws; Constitutional Court rulings; every fetch hashed. Size: 8 acts; 14 Lean files (0.1 MB) in kernel/. Official source: yes (State Gazette, parliament and Constitutional Court sites).
 - **Repository:** https://github.com/alethialabs-io/koigonapisa – licence mixed: Apache-2.0 (kernel, pipeline), AGPL-3.0-only (web app), CC0-1.0 (data, docs), created 2026-12-10, last commit 2026-12-11, 144 commits, 0 stars
-- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: Lean kernel in kernel/; heavy certification runs on GitHub Actions; pnpm and uv for the rest. Status: kernel and heavy workflows passed; the pipeline workflow failed on the same commit. Verdict: kernel CI green.
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: Lean kernel in kernel/; heavy certification runs on GitHub Actions; pnpm and uv for the rest. Status: Workflow 'kernel' (kernel.yml), push to main (path filtered), run 2026-12-11: success (pipeline.yml failed on the same commit, separate workflow) (CI judge, 12 Dec 2026). Verdict: kernel CI green.
 - **Corpus and faults (as reported):** 8 acts; 8,165 references checked; 22 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README of 2026-12-12 (data as of 2026-12-11). 22 findings checked by the Lean kernel; a person checks watcher pull requests against the gazette before merge, but the README gives no triage count.
 - **Techniques:** ref-resolve (8,165 references resolved on every day); in-force (repealed, voided and not-yet-in-force targets distinguished); versions (acts rebuilt point in time from amending laws); source-fidelity (official sources only, every fetch hashed); proved-vs-read (Lean proves the rule; pipeline's reading documented per finding)
 - **Approach (A, L1):** A declarative defect specification plus a checker proved sound for every corpus, reference and day. The pipeline extracts references and rebuilds acts; Lean certifies one theorem per finding. Output is a CC0 dataset, REST API, MCP server and fine checker.
@@ -1630,7 +1630,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### lean-kr-law: citation checks on the Korean Constitution, Civil Act and Arbitration Act, and the effect of inserted articles on 'preceding three articles'
 
 - **Who:** yyw0220-rgb (GitHub)
-- **Jurisdiction / domain:** South Korea – Constitution, Civil Act, Arbitration Act: cross-references, relative citations such as the preceding N articles, minors' voidability, form of arbitration agreement, parliamentary vote and amendment procedure
+- **Jurisdiction / domain:** Republic of Korea – Constitution, Civil Act, Arbitration Act: cross-references, relative citations such as the preceding N articles, minors' voidability, form of arbitration agreement, parliamentary vote and amendment procedure
 - **Corpus:** Official in-force versions from the national law portal; a separate public copy of Korean law re-analysed for comparison. Size: 1 Lean file (0.3 MB, generated single file); 1,373 article units; 1,146 recognised citations. Official source: yes (national law information centre).
 - **Repository:** https://github.com/yyw0220-rgb/lean-kr-law – licence none stated (new code unlicensed; reused kernel CC0), created 2026-12-10, last commit 2026-12-10, 1 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no. Build: lean KrLaw.lean; python reproduce.py rebuilds from the ZIP. Status: no CI runs; not built here. Verdict: not built; no CI; README reports axiom output per theorem.
@@ -1691,7 +1691,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Jurisdiction / domain:** Slovenia – 62 acts incl. the code of obligations (OZ), companies (ZGD-1), civil and criminal procedure, criminal code, employment (ZDR-1), tax, insolvency, banking, insurance, pensions, public administration; plus a contract checker
 - **Corpus:** Consolidated texts (NPB) from PIS, pinned with sha256 and version id; parsed to article, paragraph and point. Size: 62 acts, about 16,000 articles, 49,288 paragraphs, 27,560 references checked, 1,129 Lean theorems (README). Official source: no (PIS consolidated texts are informational; the README says only the Uradni list RS is authoritative).
 - **Repository:** https://github.com/zkokelj/lean-slovenian-law – licence Apache-2.0, created 2026-12-10, last commit 2026-12-11, 58 commits, 0 stars
-- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no (not stated). Build: Python pipeline generates Lean per act; lake build. Status: no GitHub Actions runs. Verdict: README states no sorry, no custom axioms, no native_decide; 275 .lean files in the tree.
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no (not stated). Build: Python pipeline generates Lean per act; lake build. Status: No GitHub Actions workflow in the repository (CI judge, 12 Dec 2026). Verdict: README states no sorry, no custom axioms, no native_decide; 275 .lean files in the tree.
 - **Corpus and faults (as reported):** 62 acts (about 16,000 articles); 27,560 references checked; n/a faults proved in Lean; n/a confirmed genuine; 16 found by reading. Basis: README of 2026-12-11. Lean proves which references point at repealed, annulled or missing text; most are intended transitional references. Of 69 suspicious references read twice, 16 are dangling where both readings agree. Findings are candidates to review; none checked by a lawyer.
 - **Techniques:** ref-resolve (27,560 internal, cross-act and relative references checked by the kernel); in-force (references to repealed or Constitutional-Court-annulled paragraphs proved); source-fidelity (pinned PIS bytes with sha256; contract quotes checked word for word); proved-vs-read (mechanical, proved and reading labels; two readings must agree); calc-properties (statutory floors and caps tested against contract values)
 - **Approach (A, L1 (structure and references); small executable rules for a contract checker):** Lexifina-style structure and reference layer for 62 acts, with three labels for every result: mechanical (Python), proved (Lean kernel) and reading. Lean proves which references point at repealed, annulled or missing provisions; 69 suspicious ones were read twice, and only verdicts where both readings agree count (16 dangling, 48 intended, 3 unclear, 2 split). 26 references to missing paragraphs await a second reading. A contract checker reads contract values with clause id and verbatim quote and lets Lean test them against statutory floors and caps; a missing field comes out 'not stated', never 'passed'.
@@ -1705,7 +1705,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Jurisdiction / domain:** Brazil – Marechal Cândido Rondon, Paraná (municipal) – Municipal law: leis ordinárias and complementares, Lei Orgânica, amendments; dates, amounts, quorum, repeal and publication checks
 - **Corpus:** Municipal SAPL catalogue and PDFs (text extraction, possibly OCR), LexML URNs, LC 95/1998 drafting rules. Size: README names the 153 Leis Complementares as the default run; 185 .lean files in the tree. Official source: yes (municipal chamber SAPL); texts may come from OCR.
 - **Repository:** https://github.com/caarlos0/mcr-law-lean – licence MIT, created 2026-12-10, last commit 2026-12-12, 145 commits, 1 stars
-- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no (stdlib only). Build: lake build; python3 -m scripts.run_mcr --verify-lean (task analyze). Status: GitHub Actions CI on main: success (2026-12-12). Verdict: Findings promoted to kernel_verified only after lake build on the generated modules; README states the kernel does not authenticate the PDF, OCR or SAPL metadata.
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no (stdlib only). Build: lake build; python3 -m scripts.run_mcr --verify-lean (task analyze). Status: Workflow 'CI' (ci.yml, job lean), push to main + pull_request, run 2026-12-12: success (CI judge, 12 Dec 2026). Verdict: Findings promoted to kernel_verified only after lake build on the generated modules; README states the kernel does not authenticate the PDF, OCR or SAPL metadata.
 - **Techniques:** source-fidelity (findings carry source spans and snapshot hashes); calc-properties (amounts, percentages and quorum thresholds checked by decide); in-force (duplicate repeal and future-reference checks from catalogue); proved-vs-read (kernel_verified versus structurally_checked and OCR-probable statuses)
 - **Approach (A, L1 with small decidable rule checks):** Adapts the DVNS and Lexifina approach to one municipality. Python extracts dates, amounts, percentages, quorum votes and catalogue metadata; Lean (decide +kernel) checks each finding, e.g. that a quoted '31 de novembro de 1989' decodes to a date that does not exist. Findings carry their source span, snapshot hash and an evidence status; the README draws a clear trust boundary (parsing runs outside Lean; OCR findings are only probable and must be checked against the official PDF). Designed to extend to Paraná and federal law via LexML.
 - **To do:** No X post found yet; README gives no headline counts of findings.
@@ -1720,7 +1720,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Jurisdiction / domain:** People's Republic of China – Labour Contract Law, Individual Income Tax Law, Civil Code (succession), related regulations and judicial interpretations
 - **Corpus:** National laws and regulations database text, SHA-256 fingerprinted. Size: 300 of 300 national laws (23,257 articles) checked for structure; 23,256 articles compiled to 48,546 rights, duties and penalty rules; deeper verification of 103 laws and regulations (4,842 articles). Official source: yes.
 - **Repository:** https://github.com/lean-cn-law/lean-cn-law – licence Apache-2.0, created 2026-12-08, last commit 2026-12-12, 1411 commits, 125 stars
-- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: CI 'Verify Lean 4 Formalization & Corpus Sync': success. Verdict: reproducible, small.
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: see README. Status: Workflow 'Verify Lean 4 Formalization & Corpus Sync' (ci.yml), push/PR on main, run 2026-12-12: success; Lean is run through verify.py wrappers, not a bare lake step (CI judge, 12 Dec 2026). Verdict: reproducible, small.
 - **Corpus and faults (as reported):** 23,257 articles (300 national laws); n/a references checked; 34 faults proved in Lean; 16 confirmed genuine; n/a found by reading. Basis: README of 2026-12-12 (commit ac9c009; repo now in the lean-cn-law organisation). Project's status table: 34 faults proved across the 300-law audit; 16 of 22 deep-audit findings reviewed and confirmed, 6 under review; 393 blind-screened candidates await legal-expert review (148 high priority); 799 false alarms and intentional gaps already filtered out. Figures are an auto-synced status table.
 - **Techniques:** ref-resolve (Kernel proves live internal cross-references across the corpus); numbering (Kernel proves contiguous article numbering; structural check of all 300 national laws); source-fidelity (Verbatim corpus locked by SHA-256 fingerprints); calc-properties (Typed threshold rules expose cliffs such as one yuan more salary); open-texture (Reserved zones for terms like serious circumstances left undecided)
 - **Approach (A+B, L1 + L3 (boundary rules)):** Four layers: tamper-evident corpus, normative skeleton (numbering and references proved), typed rules for thresholds and ordering (finds 'cliffs' such as one yuan more salary), and explicit reserved zones for open-texture terms ('serious circumstances', 'reasonable period') that the machine must not decide.
@@ -1872,7 +1872,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### lean-turkish-law: Turkish legislation, citation graph and deterministic calculators
 
 - **Who:** mfurkanakinci (GitHub)
-- **Jurisdiction / domain:** Turkey – Constitution, laws, decree-laws, regulations; holidays, civil and administrative deadlines, labour, criminal, tax, inheritance rules; KVKK and Competition Authority decisions
+- **Jurisdiction / domain:** Türkiye – Constitution, laws, decree-laws, regulations; holidays, civil and administrative deadlines, labour, criminal, tax, inheritance rules; KVKK and Competition Authority decisions
 - **Corpus:** mevzuat.gov.tr texts; 949 primary instruments and 9,451 secondary regulations. Size: 35,025 articles, 38,147 checked citations; 1,523 public theorems audited for axioms; 949 primary instruments and 9,451 secondary regulations. Official source: yes (mevzuat.gov.tr).
 - **Repository:** https://github.com/mfurkanakinci/lean-turkish-law – licence MIT, created 2026-12-09, last commit 2026-12-12, 18 commits, 1 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build in lean/ (117 jobs per README); REPRODUCE.md; golden vectors checked against a TypeScript implementation. Status: GitHub Actions: Lean 4 & Differential CI = success (axiom audit of 1,523 theorems, 51 negative controls, 323 golden vectors incl. 315 Lean–TypeScript parity). Verdict: CI green; README separates kernel-proved, linter-found and manually confirmed faults.
@@ -1967,7 +1967,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### KrLaw: South Korean statutes audit and formalised logic checks
 
 - **Who:** Yejin HONG (GitHub CodeBBakGoSu)
-- **Jurisdiction / domain:** South Korea – All 1,732 current Korean Acts: cross-references, outdated terms, wording, numbering and formalised logic faults
+- **Jurisdiction / domain:** Republic of Korea – All 1,732 current Korean Acts: cross-references, outdated terms, wording, numbering and formalised logic faults
 - **Corpus:** All 1,732 current statutes from Korea's National Law Information Center (10 Dec 2026 snapshot); 97 Acts also encoded into 43,602 typed rules. Size: 1,732 Acts; 238,716 references checked; 3,666 Lean files (37.3 MB). Official source: yes (law.go.kr).
 - **Repository:** https://github.com/CodeBBakGoSu/krlaw – licence MIT, created 2026-12-10, last commit 2026-12-11, 64 commits, 53 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build (uses decide +kernel over balanced BSTs). Status: GitHub Pages deployment only; no Lean build workflow in CI. Verdict: not built; core Lean with decide +kernel.
@@ -2012,7 +2012,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Jurisdiction / domain:** Spain – Constitution, 13 core codes and 16 tax statutes and reglamentos; IRPF calculator; payment mandate model; constitutional reform (Arts. 166–169 CE); amendment-instruction linter
 - **Corpus:** Consolidated texts from the BOE Open Data API, snapshot with per-law dates. Size: 32 laws, 9,931 provisions (9,290 in force), 29,778 subdivisions; 6,346 references; 936 rules in 3 laws; 25,539 declarations audited (README). Official source: no (BOE consolidated texts are informational; the README says only the gazette edition is official).
 - **Repository:** https://github.com/mejiasd3v/spanish-law-lean – licence Apache-2.0, created 2026-12-08, last commit 2026-12-11, 60 commits, 0 stars
-- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no (not stated). Build: lake build; tools/audit.sh for axioms. Status: GitHub Actions CI on master: success (2026-12-11). Verdict: README: 25,539 declarations, none uses sorry or native_decide, only standard axioms; 198 .lean files.
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no (not stated). Build: lake build; tools/audit.sh for axioms. Status: Workflow 'CI' (ci.yml, job lean), push to master + pull_request, run 2026-12-11: success (CI judge, 12 Dec 2026). Verdict: README: 25,539 declarations, none uses sorry or native_decide, only standard axioms; 198 .lean files.
 - **Corpus and faults (as reported):** 9,931 provisions in 32 laws; 6,346 references checked; 35 faults proved in Lean; n/a confirmed genuine; 218 found by reading. Basis: README of 2026-12-11. 253 faults in reference, numbering, wording, logic and outdated classes: 35 proved in the kernel, 218 recorded from reading. Separately, the amendment linter found 24 faults in 5 amending acts, 22 true by manual review.
 - **Techniques:** ref-resolve (6,346 cross-references proved to reach provisions in force); numbering (duplicate designations proved, e.g. two apartados numbered 1); in-force (references must reach provisions in force); calc-properties (IRPF calculator in euro cents with proved properties); deontic-types (Hohfeld-style norm records per subdivision); proved-vs-read (faults split into kernel-proved and recorded)
 - **Approach (A+B, L1 for the corpus; L3 for the IRPF calculator and rule models):** Lexifina-style structure and reference layer over 32 Spanish laws (each reference proved to reach an existing provision in force), a fault list (253 faults: 35 proved in the kernel, 218 recorded), Hohfeld-style norm records with verbatim quotes for 3 laws, an executable IRPF calculator in exact euro cents, a model of when IRPF or IVA payment is required, two readings of constitutional reform, and a linter that replays 5 amending acts (24 faults, 22 true by manual review). The README states what a proof shows and does not show.
@@ -2059,7 +2059,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Jurisdiction / domain:** Indonesia – Indexed legislation (national catalogue); executable historical tax rules (income tax PPh, filing periods KUP, VAT PPN); labour law next
 - **Corpus:** Official promulgated sources (enactment PDFs, JDIH), pinned and versioned; separate discovery indexes (Lexifina, LawCodex) kept apart from official totals. Size: 26 .lean files; six historical tax slices (PPh, KUP, PPN); 9,834 catalogued official URLs; 13 entries in provisions.json, none reviewed by a lawyer. Official source: yes, with notes on drift in editorial consolidations.
 - **Repository:** https://github.com/thoriqakbar0/hukum-id-lean – licence MIT, created 2026-12-09, last commit 2026-12-12, 29 commits, 10 stars
-- **Replication:** Lean leanprover/lean4:v4.19.0; Mathlib: no. Build: lake exe pph17 / pphbalance / kup3 ... ; scripts/check_corpus.py rejects sorry, admit, axiom, native_decide. Status: CI 'Lean checks' is manual-only; its two runs (9 Dec) succeeded; scripts/check.sh is the offline suite. Verdict: reproducible, small.
+- **Replication:** Lean leanprover/lean4:v4.19.0; Mathlib: no. Build: lake exe pph17 / pphbalance / kup3 ... ; scripts/check_corpus.py rejects sorry, admit, axiom, native_decide. Status: Workflow 'Lean checks' (lean.yml) is workflow_dispatch only; manual runs 2026-12-09 succeeded; does not count (CI judge, 12 Dec 2026). Verdict: reproducible, small.
 - **Techniques:** source-fidelity (official sources pinned with SHA-256 digests); versions (KUP Art. 43A wording selected by date; overlapping versions resolve to noMatch, one or ambiguous); three-valued (explicit Unknown/Abstention when facts, scope or readings missing); calc-properties (PPh Art. 17 schedule: monotonicity and rupiah conservation proved); procedure (KUP Art. 3 filing period with a bounded extension)
 - **Approach (B, L3):** Bounded, deterministic rules anchored to promulgated sources, tested on boundary cases, returning explicit Unknown when facts, scope or readings are missing. Covers income tax (PPh), filing periods (KUP) and VAT (PPN) slices, plus a catalogue of national legislation and a dated model of KUP Art. 43A with a Constitutional Court ruling. Cites Bommarito's levels; also holds .l4 files (L4 legal DSL).
 - Post: [@isninkhamiss, 2026-12-09](https://x.com/isninkhamiss/status/2130579237870649582) – 'Formalized subset of Indonesian legal code'; labour law next.
@@ -2231,7 +2231,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Jurisdiction / domain:** India – Income Tax Act 2025 (new regime), rebate with marginal relief, Finance Act 2026 cess
 - **Corpus:** Slab schedule, Section 156 rebate and marginal relief, 4 percent cess; validation against the e-filing calculator; Catala encoding of the same rules. Size: 4 .lean files (~21 KB). Official source: cited (Income Tax Act 2025, Finance Act 2026 as PDFs); text not included.
 - **Repository:** https://github.com/sayyadirfanali/dhaal – licence MIT, created 2026-11-08, last commit 2026-12-07, 14 commits, 0 stars
-- **Replication:** Lean leanprover/lean4:v4.36.0-rc2; Mathlib: yes, v4.36.0-rc2. Build: lake build. Status: CI 'Lean Action CI': success on recent runs. Verdict: small (4 files); CI green.
+- **Replication:** Lean leanprover/lean4:v4.36.0-rc2; Mathlib: yes, v4.36.0-rc2. Build: lake build. Status: Workflow 'Lean Action CI' (lean_action_ci.yml), push/PR, latest run 2026-12-07: success (CI judge, 12 Dec 2026). Verdict: small (4 files); CI green.
 - **Techniques:** calc-properties (cliff-free schedule theorems for all incomes, Lipschitz argument)
 - **Approach (B, L3 (executable rules with general and specific theorems on cliffs)):** Proves that marginal relief alone gives a cliff-free schedule (Lipschitz argument), and that any positive cess applied after marginal relief creates a cliff, with a witness near 12 lakh rupees; also proved for the Indian slabs. The same rules are in a Catala file, whose tests check specific incomes only.
 - **To do:** Existing entry india-pramaana covers another Indian project; no link found between them.
@@ -2348,7 +2348,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### lean-tr-law (pCwOrM): Turkish statutes as executable rules, with a treaty-body module
 
 - **Who:** pCwOrM (GitHub)
-- **Jurisdiction / domain:** Turkey – Constitution (with a 1982–2026 replay), data protection, criminal code, labour, obligations, inheritance, commercial, tax, copyright and consumer law, civil procedure deadlines; a module on UN Human Rights Committee output and the ECHR
+- **Jurisdiction / domain:** Türkiye – Constitution (with a 1982–2026 replay), data protection, criminal code, labour, obligations, inheritance, commercial, tax, copyright and consumer law, civil procedure deadlines; a module on UN Human Rights Committee output and the ECHR
 - **Corpus:** Hand-written models of selected provisions from 15 statutory and treaty modules; 39 verbatim excerpts pinned by SHA-256 to mevzuat.gov.tr, resmigazete.gov.tr, OHCHR and the ECHR text. v0.4.0 adds parser audits: Official Gazette 2022–2026 (250 laws, 700 Constitutional Court norm-review decisions, annulment candidates marked for legal review) and six pinned UN and Council of Europe PDFs (ICCPR, OP-ICCPR, ECHR in English and Turkish, General Comments 29, 32 and 34). Size: 38 Lean files in TrLaw (v0.4.1); README: 424 theorems (349 original, 75 adapted from CC0 code), 27 negative controls, 371 golden vectors against Python. Official source: yes (39 pinned excerpts).
 - **Repository:** https://github.com/pCwOrM/lean-tr-law – licence Apache-2.0 (README: an enterprise runtime is under a separate BSL 1.1 licence), created 2026-12-10, last commit 2026-12-12, 16 commits, 2 stars
 - **Replication:** Lean leanprover/lean4:v4.21.0; Mathlib: no. Build: lake build; lake env lean TrLaw/Verify.lean. Status: GitHub Actions Lean 4 and Python CI: success. Verdict: CI green (v0.4.1, commit 99a9d4b). After issue #1 the treaty cross-reference audit was rebuilt: each ICCPR, ECHR and General Comment reference now carries the quoted phrase and its position in the source text (e.g., article 4(2) names articles 6, 7, 8, 11, 15, 16 and 18), and reservations printed after the Covenant are no longer read as treaty text.
@@ -2407,7 +2407,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Jurisdiction / domain:** Germany – All German federal statutes (structure); tax, transfer, insolvency, corporate, regulatory and state-holiday rules modelled
 - **Corpus:** 6,153 federal statutes, 102,333 active norms. Size: 43 Lean files (1.4 MB). Official source: yes (gesetze-im-internet XML).
 - **Repository:** https://github.com/KhalilouKarl/normvm – licence EUPL-1.2 (code), CC-BY-4.0 (data), created 2026-12-10, last commit 2026-12-12, 269 commits, 0 stars
-- **Replication:** Lean not stated; Mathlib: no. Build: see README; CI also runs Z3 checks. Status: GitHub Actions: Zero-Cost Blind Z3 Pack Verifier=success, Claim Lease (24h Soft Lock)=skipped, Zero-Trust 6-Gate CI Judge=success. Verdict: CI green.
+- **Replication:** Lean not stated; Mathlib: no. Build: see README; CI also runs Z3 checks. Status: Workflow 'NormVM Public CI' (ci.yml), push to main, run 2026-12-12: success incl. lean-kernel job (blind-verify.yml failing is manual-only and separate) (CI judge, 12 Dec 2026). Verdict: CI green.
 - **Techniques:** ref-resolve (reference graph of 6,153 statutes audited); calc-properties (tax and transfer rules with Lean proofs); differential (Lean models paired with Rust/WebAssembly evaluators); open-texture (abstains on balancing norms, listed explicitly)
 - **Approach (B, L3 (selected domains)):** Whole-corpus XML diagnostics of the reference graph plus Lean proofs paired with integer Rust/WebAssembly evaluators for selected domains; explicitly abstains on judicial balancing norms (28.87%).
 - First seen 2026-12-12, last checked 2026-12-12.
@@ -2443,7 +2443,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### kr-law-atlas: Korean Capital Markets Act 3-tier graph & dual-model Lean 4 rules
 
 - **Who:** rnlwpql0928-ui (GitHub)
-- **Jurisdiction / domain:** South Korea – Financial Investment Services and Capital Markets Act (Act, Enforcement Decree and Enforcement Rule)
+- **Jurisdiction / domain:** Republic of Korea – Financial Investment Services and Capital Markets Act (Act, Enforcement Decree and Enforcement Rule)
 - **Corpus:** 3-tier statute graph (12,803 nodes, 12,435 edges, 0 unparsed) from law.go.kr; 524 provisions encoded as L3 conditions across Act, Decree and Rule. Size: 12,803 graph nodes; 524 L3 provisions; 129 Lean files (1.6 MB). Official source: yes (National Law Information Center law.go.kr).
 - **Repository:** https://github.com/rnlwpql0928-ui/kr-law-atlas – licence MIT (code) / CC0-1.0 (Lean files and data), created 2026-12-10, last commit 2026-12-10, 1 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no. Build: cd tools/lawgate && cargo test && cd slice/lean && lake build. Status: no GitHub Actions workflow. Verdict: not built; Rust gate checks SHA-256, numbers and examples.
@@ -2501,7 +2501,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### krlaw-verify: Korean Framework Act on National Taxes (with decree and rules) accounted article by article, with calendar and cross-article theorems
 
 - **Who:** hediwg13 (GitHub)
-- **Jurisdiction / domain:** South Korea – National Tax Framework Act, its Enforcement Decree and Enforcement Rules: time limits, additional taxes, refund claims, rewards
+- **Jurisdiction / domain:** Republic of Korea – National Tax Framework Act, its Enforcement Decree and Enforcement Rules: time limits, additional taxes, refund claims, rewards
 - **Corpus:** Three-tier bundle of the Act, Decree and Rules, pinned to a dated commit of an open Korean statute repository. Size: 357 articles (964 paragraphs, 909 items); 5 Lean files. Official source: indirect (community statute repository, not the official portal).
 - **Repository:** https://github.com/hediwg13/krlaw-verify – licence none stated, created 2026-12-10, last commit 2026-12-10, 14 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build in lean/; Python (uv) needed for inventory and tests. Status: only a GitHub Pages workflow runs; no Lean build in CI; not built here. Verdict: small and plausible to build; not built; no Lean CI.
@@ -2700,7 +2700,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### lean-law-ext: what Lean can check in Korean labour rules
 
 - **Who:** seungmiyoon (GitHub; README names Mia Yoon)
-- **Jurisdiction / domain:** South Korea (labour standards; treaty hierarchy example) – Experiment with three-valued verdicts, case-law boundary assumptions, version by effective date, norm hierarchy
+- **Jurisdiction / domain:** Republic of Korea (labour standards; treaty hierarchy example) – Experiment with three-valued verdicts, case-law boundary assumptions, version by effective date, norm hierarchy
 - **Corpus:** None; the README describes an existing site's Lean code and the example case-law boundaries are illustrations. Size: 1 .lean file (~26 KB). Official source: n/a.
 - **Repository:** https://github.com/seungmiyoon/lean-law-ext – licence None, created 2026-09-10, last commit 2026-09-10, 2 commits, 1 stars
 - **Replication:** Lean leanprover/lean4:v4.33.1; Mathlib: no. Build: lean LeanLawExt.lean (core only). Status: no CI. Verdict: tiny; one file; case law is placeholder, not real citations.
@@ -2740,7 +2740,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### LexProof: logical consistency check of a Vietnamese law
 
 - **Who:** muahahaha55 (GitHub); graduation-thesis project per description
-- **Jurisdiction / domain:** Vietnam – Law 44/2019/QH14 on the prevention of harm from alcohol (36 articles): norms with conditions, exceptions and open-textured parameters, checked for conflicts and drafting faults
+- **Jurisdiction / domain:** Viet Nam – Law 44/2019/QH14 on the prevention of harm from alcohol (36 articles): norms with conditions, exceptions and open-textured parameters, checked for conflicts and drafting faults
 - **Corpus:** AI translates provisions into norm data, a human reviews each line, the kernel checks, a Vietnamese report is produced. Size: 15 articles coded (77 norms), 21 out of scope, 36/36 with a status; 117 .lean files. Official source: one official law text.
 - **Repository:** https://github.com/muahahaha55/LexProof – licence None, created 2026-10-22, last commit 2026-12-12, 195 commits, 1 stars
 - **Replication:** Lean leanprover/lean4:v4.35.0; Mathlib: no. Build: lake build (about 5-6 min first time; axiom audit included); python pipeline/demo.py. Status: CI 'Lean Action CI': success (recent runs). Verdict: medium (117 .lean files); one reviewer; seeded-conflict test caught 23/23.
@@ -2857,7 +2857,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### Obligations law in Lean, following a Russian doctrinal textbook
 
 - **Who:** Patsantre (GitHub)
-- **Jurisdiction / domain:** Russia – Law of obligations (doctrine): performance, assignment, set-off, penalties, guarantees, deposit
+- **Jurisdiction / domain:** Russian Federation – Law of obligations (doctrine): performance, assignment, set-off, penalties, guarantees, deposit
 - **Corpus:** S. V. Sarbash, Elementary Dogmatics of Obligations (2016), with later Supreme Court Plenum clarifications noted. Size: 105 sections mapped to a Lean question each; 225 Lean files. Official source: no (textbook).
 - **Repository:** https://github.com/Patsantre/obligations-lean – licence None, created 2026-12-10, last commit 2026-12-10, 9 commits, 0 stars
 - **Replication:** Lean leanprover/lean4:v4.8.0; Mathlib: no. Build: lake build (regression examples included). Status: no CI runs on GitHub. Verdict: doctrine, not statute; old toolchain; no LICENSE file.
@@ -2899,7 +2899,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### LexKernel: Korean statutes as one normative IR with Lean, TLA+ and back-translation
 
 - **Who:** world-autoformalization-project (GitHub organisation)
-- **Jurisdiction / domain:** South Korea – Korean statutes in force: primary normative meaning
+- **Jurisdiction / domain:** Republic of Korea – Korean statutes in force: primary normative meaning
 - **Corpus:** Selected Korean statutes encoded as a normative intermediate representation. Size: 12 Lean files (0.5 MB). Official source: not stated in the excerpt read.
 - **Repository:** https://github.com/world-autoformalization-project/korean-law – licence none stated, created 2026-12-11, last commit 2026-12-12, 94 commits, 0 stars
 - **Replication:** Lean not stated; Mathlib: no. Build: see README; CI runs the verification. Status: GitHub Actions on the default branch: LexKernel Formal Verification CI=success (2026-12-12). Verdict: CI green.
@@ -2909,10 +2909,10 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - First seen 2026-12-12, last checked 2026-12-12.
 
 <a id="taiwan-constitution-hsiao"></a>
-### Taiwan Constitution in Lean 4, with a statute-wide reference check
+### Constitution in force in Taiwan Province of China, in Lean 4, with a statute-wide reference check
 
 - **Who:** Ian Hsiao (@ian_hsiao_tw; GitHub madeyexz)
-- **Jurisdiction / domain:** Taiwan – ROC Constitution 1947, Temporary Provisions (5 versions), Additional Articles (7 versions), holdings of 813 Grand Justices interpretations; all laws and regulations in force; National Health Insurance rule books; separate Taiwan Tax Lab
+- **Jurisdiction / domain:** Taiwan Province of China – ROC Constitution 1947, Temporary Provisions (5 versions), Additional Articles (7 versions), holdings of 813 Grand Justices interpretations; all laws and regulations in force; National Health Insurance rule books; separate Taiwan Tax Lab
 - **Corpus:** Constitution and its amending instruments; all 813 interpretations of the Grand Justices (1949-2021); 8,239 laws and regulations in force; health insurance rule books; the separate Tax Lab scans 1,237 central instruments. Size: 32 .lean files; 297 kernel-checked statements. Official source: yes (Laws & Regulations Database).
 - **Repository:** https://github.com/madeyexz/taiwan-law-lean – licence none stated, created 2026-12-11, last commit 2026-12-12, 11 commits, 37 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build; website shows which articles apply on a date. Status: no CI runs. Verdict: not built; no CI.
@@ -2948,7 +2948,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - First seen 2026-12-12, last checked 2026-12-12.
 
 <a id="china-local-reaganm99"></a>
-### China-Local-Law-in-Lean: provincial local regulations of 31 regions, article by article (with Suzhou and Hong Kong sister repos)
+### China-Local-Law-in-Lean: provincial local regulations of 31 regions, article by article (with Suzhou and Hong Kong SAR sister repos)
 
 - **Who:** reaganm99 (GitHub)
 - **Jurisdiction / domain:** China (31 provincial-level regions; Suzhou city; Hong Kong) – Local regulations (provinces, municipalities, autonomous regions, cities and prefectures); selected articles as typed rules with conditions, exceptions and numeric limits
@@ -3022,7 +3022,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Jurisdiction / domain:** Russian Federation (federal law; Tver Region) – Election and referendum law: Federal Law No. 67-FZ on basic guarantees of electoral rights (Articles 11 to 85 in provisional models), Federal Law No. 20-FZ on State Duma elections (all 104 numbered articles, structural models), registry of election laws, Tver electoral code
 - **Corpus:** Registry of in-force election laws from official portals; for 67-FZ a user-supplied HTTP export (hash recorded, bytes not archived); per-article rule records with verbatim quotes. Size: 196 .lean files; 751 commits; README lists 8 confirmed locators, 2 pending. Official source: partly (official portal named; the analysed 67-FZ text is a user-supplied export not yet archived).
 - **Repository:** https://github.com/ovodilen/RF-Election-Law-Lean – licence None, created 2026-12-10, last commit 2026-12-11, 751 commits, 0 stars
-- **Replication:** Lean leanprover/lean4:v4.19.0; Mathlib: no. Build: lake build; Python validators for inventory and coverage. Status: CI workflow with lean-action; all of the latest 30 runs on main passed (checked 2026-12-12). Verdict: CI green on main (latest 30 runs).
+- **Replication:** Lean leanprover/lean4:v4.19.0; Mathlib: no. Build: lake build; Python validators for inventory and coverage. Status: Workflow 'CI' (ci.yml, job Lean build), push/PR, run 2026-12-12: success (CI judge, 12 Dec 2026). Verdict: CI green on main (latest 30 runs).
 - **Techniques:** deontic-types (article 12 as typed constraints and delegations); open-texture (competence, ambiguity and conflict are input facts); procedure (article 11.1 day-count rules for election deadlines); source-fidelity (SHA-256 of source, verbatim quote per rule record)
 - **Approach (C, L2):** Articles become typed constraints, delegations and day-count rules, with legal facts passed in as inputs, not derived. Each rule record carries a quote, source hash and Lean declaration; models are labelled provisional and coverage stages kept apart. Now covers 67-FZ Articles 11 to 85 and all 104 articles of 20-FZ (State Duma elections) as structural, provisional models.
 - **To do:** README states the 67-FZ coverage stage is only locator_recorded: the official text is not archived and models are provisional. The 20-FZ text comes from a pinned upstream copy (edition of 2 May 2026), act-level stage text_archived, raw official response not archived. README text is in Russian.
@@ -3225,7 +3225,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 ### korea-constitution-lean: Constitution of the Republic of Korea in Lean 4
 
 - **Who:** kuil09 (GitHub)
-- **Jurisdiction / domain:** South Korea – Constitution (preamble, 130 articles, 6 addenda); classification into provable, structural and open-predicate articles
+- **Jurisdiction / domain:** Republic of Korea – Constitution (preamble, 130 articles, 6 addenda); classification into provable, structural and open-predicate articles
 - **Corpus:** Text from the National Law Information Center (law.go.kr), 1988 version. Size: 35 .lean files (~595 KB); 11 chapter units; articles classed A proof / B structure / C predicate. Official source: yes (law.go.kr).
 - **Repository:** https://github.com/kuil09/korea-constitution-lean – licence None, created 2026-12-08, last commit 2026-12-09, 34 commits, 2 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build; scripts/check.sh (forbidden tokens, axiom audit). Status: CI 'CI': latest runs success. Verdict: reproducible; no sorry or native_decide by script; no licence file.

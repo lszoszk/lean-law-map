@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 6b (12 December 2026). 181 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 7 (12 December 2026). 188 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -80,6 +80,11 @@ Austria's technical paper is now available in English. Critique on X stays on se
 - **silent renumbering & retraction logs**: China (mammut001/lean-law-cn, 1,713 national texts, CI green) replays 13 Criminal Law editions (1997–2024) to catch 248 still-resolving references that now point verbatim at a different article and an unmerged 2024 amendment; Korea (KrLaw, 54★) pairs 164 kernel proofs with double-blind reading, third-reader adjudication and a public `retracted.json`; Korea (kr-law-atlas) runs two independent LLM families per article to catch misreadings;
 - **explicit conflict & format alignment**: Paraguay (lean-py-law) proves an intestate-succession clash between the Civil Code and Law 1/92 and resolves it via a `Reading` parameter plus `unspecified` on gaps; India (prajwalsouza) aligns Akoma Ntoso, LegalRuleML and Lean 4 side by side; lean-corpus-template packages lean-canadian-law into an MIT reusable template (CI green).
 
+**What run 7 (12 Dec, morning) changed.** About 15 more law repositories appeared on 11–12 December; 7 were added. New jurisdictions are Ukraine (2,477 acts, 38,045 references, with hand-written theorems for individual drafting errors) and Hong Kong (every listed XML edition rebuilt in Lean and matched by hash, English and Chinese lookups paired). Two trends:
+- **second and third projects per country now differ in method, not only in author**: a Swiss project goes deep on financial-market rules (calculators tested against Lean-generated vectors, mutation tests, dated future versions) beside the whole-statute Swiss audits; an Israeli one proves properties of four 2026 calculators; two Chinese ones add typed rule records for local regulations and a state machine for administrative-penalty procedure;
+- **headline counts keep being restated**: Taiwan now says Lean proves all 868 faults confirmed by an AI second reading (no lawyer reviewed them), and Peru states 122 certified inconsistencies.
+On X, the L4 project (Legalese) announced an independent re-test of the substantive findings in its own DSL, to separate the method from "Lean plus LLMs"; its report is pending.
+
 ## Where they converge, where they diverge
 
 Converge:
@@ -120,4 +125,6 @@ Human-rights and international law are no longer absent, but coverage is thin an
 - the Bommarito/Katz/Hartung/Riehl drafts ("Formalizing Law", "Is Law a Verifiable Domain for AI?", "Verifiable Law");
 - any EU, ECHR, UN or human-rights corpus;
 - whether other projects adopt lean-law-core, the first shared Lean library for law;
-- Open World Laws (lefttocodify), another world map of law in Lean.
+- Open World Laws (lefttocodify), another world map of law in Lean;
+- the Legalese L4 re-test of the substantive findings (announced 12 Dec);
+- mancap314/swiss-law-audit, named in a Swiss README, not yet reviewed.

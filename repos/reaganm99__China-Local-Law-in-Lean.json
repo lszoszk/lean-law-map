@@ -1,0 +1,89 @@
+{
+ "repo": "reaganm99/China-Local-Law-in-Lean",
+ "url": "https://github.com/reaganm99/China-Local-Law-in-Lean",
+ "checked_at": "2026-12-12T07:32+00:00",
+ "description": "首个覆盖中国大陆 31 个省级地区（省、直辖市、自治区）的地方性法规 Lean 形式化开源项目。按省级地区、地级市和自治州编排，逐条对照法规原文与 Lean 代码。欢迎贡献！",
+ "homepage": "",
+ "licence": "MIT",
+ "created_at": "2026-12-12T06:21:23Z",
+ "pushed_at": "2026-12-12T07:17:55Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 11845,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-12T07:17:52Z",
+  "message": "新增 37 个市州的规则，展开原文与 Lean 代码，累计核验 611 个条号"
+ },
+ "commit_count": 9,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CONTRIBUTING.md",
+  "China-Local-Law-in-Lean.zip",
+  "LICENSE",
+  "LocalLaw.lean",
+  "LocalLaw",
+  "NewArticles.lean",
+  "README.md",
+  "SCOPE.md",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "scripts",
+  "本轮新增.md"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.24.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"local_law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"LocalLaw\"]\n\n[[lean_lib]]\nname = \"LocalLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# 首个覆盖中国大陆 31 个省级地区的地方性法规 Lean 形式化开源项目 据我们目前查到的公开资料，这是首个专门面向**中国大陆地方性法规（省、直辖市、自治区）**、覆盖全部 31 个省级地区的 Lean 形式化开源项目。 目录覆盖 22 个省、4 个直辖市、5 个自治区，另列 293 个地级市和 30 个自治州。每条先列原文，再附对应的 Lean 代码和测试。 [北京市](LocalLaw/北京市/本级/) · [上海市](LocalLaw/上海市/本级/) · [重庆市](LocalLaw/重庆市/本级/) · [天津市](LocalLaw/天津市/本级/) · [江苏省](Local",
+ "tree_truncated": false,
+ "n_files": 838,
+ "n_lean_files": 381,
+ "lean_bytes": 769973,
+ "ext_counts": {
+  ".md": 390,
+  ".lean": 381,
+  ".json": 56,
+  "(none)": 3,
+  ".csv": 2,
+  ".py": 2,
+  ".yml": 1,
+  ".zip": 1,
+  ".china-laws": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "LocalLaw.lean",
+  "LocalLaw/Calendar.lean",
+  "LocalLaw/上海市/本级/上海市老年人权益保障条例.lean",
+  "LocalLaw/云南省/临沧市/施行日期.lean",
+  "LocalLaw/云南省/丽江市/施行日期.lean",
+  "LocalLaw/云南省/保山市/施行日期.lean",
+  "LocalLaw/云南省/大理白族自治州/施行日期.lean",
+  "LocalLaw/云南省/德宏傣族景颇族自治州/施行日期.lean",
+  "LocalLaw/云南省/怒江傈僳族自治州/施行日期.lean",
+  "LocalLaw/云南省/文山壮族苗族自治州/施行日期.lean",
+  "LocalLaw/云南省/昆明市/施行日期.lean",
+  "LocalLaw/云南省/昭通市/施行日期.lean",
+  "LocalLaw/云南省/普洱市/施行日期.lean",
+  "LocalLaw/云南省/曲靖市/施行日期.lean",
+  "LocalLaw/云南省/本级/云南省人口与计划生育条例.lean"
+ ],
+ "workflows": [
+  "Import verified first edition"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Import verified first edition",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T06:38:45Z"
+  }
+ ]
+}

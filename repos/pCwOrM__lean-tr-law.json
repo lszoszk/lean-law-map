@@ -1,33 +1,38 @@
 {
  "repo": "pCwOrM/lean-tr-law",
  "url": "https://github.com/pCwOrM/lean-tr-law",
- "checked_at": "2026-12-11T05:37+00:00",
+ "checked_at": "2026-12-12T07:42+00:00",
  "description": "Machine-checked formal verification of Turkish legislation in Core Lean 4 (zero Mathlib, 0 sorry) with Gunes Dili deterministic parser, Kelsen hierarchy, AYM m.153/3 engine, and WERR architecture.",
  "homepage": "https://pcworm.github.io/lean-tr-law/",
  "licence": "NOASSERTION",
  "created_at": "2026-12-10T23:49:42Z",
- "pushed_at": "2026-12-11T00:31:52Z",
- "stars": 0,
- "forks": 0,
- "size_kb": 81,
+ "pushed_at": "2026-12-12T03:54:22Z",
+ "stars": 2,
+ "forks": 1,
+ "size_kb": 525,
  "archived": false,
  "is_fork_of": null,
  "default_branch": "main",
  "last_commit": {
-  "date": "2026-12-11T00:31:47Z",
-  "message": "docs: refine lean-tr-law slogan, de-number team roster, add docs/ecosystem.html corpus subpage"
+  "date": "2026-12-12T03:54:20Z",
+  "message": "security: expand secret/privacy CI scan and harden .gitignore"
  },
- "commit_count": 3,
+ "commit_count": 16,
  "root_files": [
   ".github",
   ".gitignore",
   "CITATION.cff",
   "LICENSE",
   "NOTICE",
+  "NegativeControls",
   "README.md",
   "README_TR.md",
+  "REPRODUCE.md",
+  "SECURITY.md",
   "TrLaw.lean",
   "TrLaw",
+  "WHAT_LEAN_PROVES.md",
+  "data",
   "docs",
   "lake-manifest.json",
   "lakefile.toml",
@@ -37,41 +42,43 @@
  ],
  "lean_toolchain": "leanprover/lean4:v4.21.0",
  "lakefile_name": "lakefile.toml",
- "lakefile_head": "name = \"lean-tr-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"TrLaw\"]\n\n[[lean_lib]]\nname = \"TrLaw\"",
+ "lakefile_head": "name = \"lean-tr-law\"\nversion = \"0.3.3\"\ndefaultTargets = [\"TrLaw\"]\n\n[[lean_lib]]\nname = \"TrLaw\"\n\n[[lean_exe]]\nname = \"trlaw_eval\"\nroot = \"TrLaw.Eval\"",
  "lake_deps": [],
  "uses_mathlib": false,
- "readme_head": "# lean-tr-law **Machine-Checked Formal Verification of Turkish Legislation in Core Lean 4** [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE) [![Lean 4.21.0](https://img.shields.io/badge/Lean-v4.21.0_(Zero_Mathlib)-purple.svg)](lean-toolchain) [![Theorems: 1",
+ "readme_head": "# lean-tr-law **Machine-Checked Formal Verification of Turkish Legislation in Core Lean 4 (Route A+B+C, Bommarito L3)** [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE) [![Lean 4.21.0](https://img.shields.io/badge/Lean-v4.21.0_(Zero_Mathlib)-purple.svg)](le",
  "tree_truncated": false,
- "n_files": 39,
- "n_lean_files": 22,
- "lean_bytes": 119470,
+ "n_files": 99,
+ "n_lean_files": 62,
+ "lean_bytes": 287658,
  "ext_counts": {
-  ".lean": 22,
+  ".lean": 62,
+  ".py": 8,
+  ".json": 7,
+  ".md": 6,
+  ".html": 5,
   "(none)": 4,
-  ".py": 4,
-  ".md": 2,
-  ".html": 2,
-  ".json": 2,
+  ".js": 3,
   ".yml": 1,
   ".cff": 1,
+  ".css": 1,
   ".toml": 1
  },
  "sample_lean_paths": [
-  "TrLaw.lean",
-  "TrLaw/Acts/Anayasa1982.lean",
-  "TrLaw/Acts/KVKK6698.lean",
-  "TrLaw/Acts/TCK5237.lean",
-  "TrLaw/Logic/AYM.lean",
-  "TrLaw/Logic/Amend.lean",
-  "TrLaw/Logic/Comply.lean",
-  "TrLaw/Logic/DeonticTR.lean",
-  "TrLaw/Logic/Grid.lean",
-  "TrLaw/Logic/Hierarchy.lean",
-  "TrLaw/Logic/Law.lean",
-  "TrLaw/Logic/Measure.lean",
-  "TrLaw/Logic/Norm.lean",
-  "TrLaw/Logic/Reading.lean",
-  "TrLaw/Logic/Refine.lean"
+  "NegativeControls/NC01_TckUnder12Liable.lean",
+  "NegativeControls/NC02_CbkOverridesKanun.lean",
+  "NegativeControls/NC03_KanunOverridesAy90.lean",
+  "NegativeControls/NC04_AymDeferral367Days.lean",
+  "NegativeControls/NC05_OpenTextureCollapsedToViolation.lean",
+  "NegativeControls/NC06_IsKanunuAge50Floor14Days.lean",
+  "NegativeControls/NC07_IsKanunu40MonthsNotice14Days.lean",
+  "NegativeControls/NC08_OvertimeReducesWage.lean",
+  "NegativeControls/NC09_TbkLeaseExceedsTufe.lean",
+  "NegativeControls/NC10_Vuk5YearsSatisfiesTtk10Years.lean",
+  "NegativeControls/NC11_Kdv20LessThan10.lean",
+  "NegativeControls/NC12_TkhkWithdrawalDeniedDay10.lean",
+  "NegativeControls/NC13_MirasShareSumNotOne.lean",
+  "NegativeControls/NC14_Tck7HarsherLawPicked.lean",
+  "NegativeControls/NC15_AnayasaM90ActiveIn2000.lean"
  ],
  "workflows": [
   "Lean 4 & Python CI",
@@ -82,31 +89,31 @@
    "name": "Lean 4 & Python CI",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-11T00:31:54Z"
+   "date": "2026-12-12T03:54:24Z"
   },
   {
    "name": "pages build and deployment",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-11T00:31:54Z"
+   "date": "2026-12-12T03:54:24Z"
   },
   {
    "name": "Lean 4 & Python CI",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-11T00:00:49Z"
+   "date": "2026-12-12T03:50:50Z"
   },
   {
    "name": "pages build and deployment",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-11T00:00:48Z"
+   "date": "2026-12-12T03:50:49Z"
   },
   {
    "name": "Lean 4 & Python CI",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-10T23:50:23Z"
+   "date": "2026-12-12T03:40:42Z"
   }
  ]
 }

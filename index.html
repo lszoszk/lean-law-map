@@ -2464,6 +2464,9 @@ async function loadLive() {
     }
     renderMap(); renderInfo(); renderTable();
   }
+  /* spotted.json is refreshed only every 6 hours, so drop repositories that the log already holds (added or cited) */
+  const known = new Set((JSON.stringify(E).toLowerCase().match(/github\.com\/[\w.-]+\/[\w.-]+/g) || []).map(u => u.slice(11)));
+  if (sp && Array.isArray(sp.repos)) sp.repos = sp.repos.filter(r => !known.has(String(r.name || '').toLowerCase()));
   if (sp && Array.isArray(sp.repos) && sp.repos.length) {
     const host = $('spotted'); host.hidden = false;
     host.innerHTML = `<details><summary>Spotted on GitHub, not yet reviewed (${sp.repos.length})</summary>` +

@@ -1,32 +1,284 @@
 {
- "checked": "2026-12-12T06:20:03Z",
+ "checked": "2026-12-12T13:38:00Z",
  "repos": [
   {
-   "created": "2026-12-10",
-   "description": "Lean 4 formal verification of municipal laws in Marechal Cândido Rondon, PR, Brazil",
+   "created": "2026-12-12",
+   "description": "한국법을 Lean으로 번역, 구조내 모순을 밝히고, 법이용을 편리하게 도와줌",
    "language": "Lean",
-   "name": "caarlos0/mcr-law-lean",
+   "name": "KDS5601/Korean_Law_Lean",
    "pushed": "2026-12-12",
    "stars": 1,
-   "url": "https://github.com/caarlos0/mcr-law-lean"
+   "url": "https://github.com/KDS5601/Korean_Law_Lean"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "Toda la legislación consolidada del BOE (estatal y autonómica) en Lean 4: cada remisión comprobada por el kernel. Spanish law cross-references checked in Lean.",
+   "language": "Lean",
+   "name": "IvanPayan/lean-spanish-law",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/IvanPayan/lean-spanish-law"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "Formal verification and multi-reading defeasible legal reasoning for the European Convention on Human Rights (ECHR), Protocols, and ECtHR Rules of Court in Lean 4",
+   "language": "Lean",
+   "name": "mfurkanakinci/lean-echr",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/mfurkanakinci/lean-echr"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "Lean 4 formal proofs of structural loopholes in the Japanese Constitution and related statutes, plus legal verification of the drama Political Pan (zero sorry, zero extra axioms)",
+   "language": "Lean",
+   "name": "Itaru372/jp-constitution-loophole-lean",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/Itaru372/jp-constitution-loophole-lean"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "Formal verification of the Canadian Tax Code (ITA, ETA, ITR, CCB, Pensions, RRSP, TFSA, T1 & Tax Court jurisprudence) in Lean 4 + Mathlib4",
+   "language": "Lean",
+   "name": "evengrey/canadian-tax-lean",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/evengrey/canadian-tax-lean"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "Income-tax Act 2025 against the 1961 Act in Lean 4: s198(3) drops the Rs 1.25 lakh LTCG threshold for low-income residents (work in progress)",
+   "language": "Lean",
+   "name": "allthingssecurity/leanita",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/allthingssecurity/leanita"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "",
+   "language": "Python",
+   "name": "Kingsley1116/macau-law-lean",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/Kingsley1116/macau-law-lean"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "",
+   "language": "HTML",
+   "name": "phisite/thai-law-lean",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/phisite/thai-law-lean"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "Formal structural verification of Slovenian legislation (PISRS) in Lean 4",
+   "language": "Python",
+   "name": "kkris0/lean-slovenian-law",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/kkris0/lean-slovenian-law"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "",
+   "language": null,
+   "name": "YeonwooSung/lean-law",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/YeonwooSung/lean-law"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "",
+   "language": null,
+   "name": "J0Ss3/lean-honduran-law",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/J0Ss3/lean-honduran-law"
+  },
+  {
+   "created": "2026-12-11",
+   "description": "La Constitución de México (1917-2026) como un programa de Lean 4: qué tanto del texto está gastado y las contradicciones que el kernel demuestra.",
+   "language": "Lean",
+   "name": "AlejoReyna/LEANstitucion_Mexicana",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/AlejoReyna/LEANstitucion_Mexicana"
+  },
+  {
+   "created": "2026-12-11",
+   "description": "Court decisions in Lean 4: courts, citations between cases, and statute citations, kernel-checked. Texas first.",
+   "language": "Lean",
+   "name": "CarterCole/lean-caselaw",
+   "pushed": "2026-12-11",
+   "stars": 0,
+   "url": "https://github.com/CarterCole/lean-caselaw"
+  },
+  {
+   "created": "2026-12-11",
+   "description": "The Constitution of Nepal as Lean 4 code: amendments replayed as exact edits (built from Kuberwastaken/leanvidhan, Apache 2.0)",
+   "language": "Lean",
+   "name": "scuba3198/nepaleansambidhan",
+   "pushed": "2026-12-12",
+   "stars": 1,
+   "url": "https://github.com/scuba3198/nepaleansambidhan"
+  },
+  {
+   "created": "2026-12-11",
+   "description": "",
+   "language": null,
+   "name": "linas-p/lean-lithuanian-law",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/linas-p/lean-lithuanian-law"
+  },
+  {
+   "created": "2026-12-11",
+   "description": "A public, evolving webapp for LEAN-verifying legal regulations",
+   "language": "Python",
+   "name": "planetnepal/laws-lean",
+   "pushed": "2026-12-11",
+   "stars": 0,
+   "url": "https://github.com/planetnepal/laws-lean"
+  },
+  {
+   "created": "2026-12-11",
+   "description": "Universal AI Agent Skill for contributing to LEAN-CHINA-LAW (lean-cn-law) — Lean 4 formalization of PRC statutory law",
+   "language": null,
+   "name": "yw090453-web/LEAN-CHINA-LAW",
+   "pushed": "2026-12-11",
+   "stars": 0,
+   "url": "https://github.com/yw090453-web/LEAN-CHINA-LAW"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "Native macOS menu bar control plane for contributing spare AI compute (Claude, Gemini/AGY, Codex) to Lean Canadian Law",
+   "language": "Swift",
+   "name": "IntoTheDerk/lean-law-bar",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/IntoTheDerk/lean-law-bar"
   },
   {
    "created": "2026-12-10",
    "description": "",
-   "language": "Lean",
-   "name": "zkokelj/lean-slovenian-law",
+   "language": "Python",
+   "name": "yanadsl/tw-law-lean",
    "pushed": "2026-12-11",
-   "stars": 0,
-   "url": "https://github.com/zkokelj/lean-slovenian-law"
+   "stars": 1,
+   "url": "https://github.com/yanadsl/tw-law-lean"
   },
   {
-   "created": "2026-12-08",
+   "created": "2026-12-10",
+   "description": "中国法律形式化社区官网 · Lean CN Law community website",
+   "language": null,
+   "name": "lean-cn-law/lean-cn-law.github.io",
+   "pushed": "2026-12-10",
+   "stars": 1,
+   "url": "https://github.com/lean-cn-law/lean-cn-law.github.io"
+  },
+  {
+   "created": "2026-12-10",
    "description": "",
-   "language": "Lean",
-   "name": "mejiasd3v/spanish-law-lean",
+   "language": null,
+   "name": "EdibleMass/lean-Vancouver-law",
    "pushed": "2026-12-11",
    "stars": 0,
-   "url": "https://github.com/mejiasd3v/spanish-law-lean"
+   "url": "https://github.com/EdibleMass/lean-Vancouver-law"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "",
+   "language": null,
+   "name": "freialx/german-law-in-lean",
+   "pushed": "2026-12-10",
+   "stars": 0,
+   "url": "https://github.com/freialx/german-law-in-lean"
+  },
+  {
+   "created": "2026-12-09",
+   "description": "",
+   "language": "Python",
+   "name": "Sy-D/lean-german-law",
+   "pushed": "2026-12-11",
+   "stars": 0,
+   "url": "https://github.com/Sy-D/lean-german-law"
+  },
+  {
+   "created": "2026-12-09",
+   "description": "Canadian constitutional law in Lean 4, complete and bilingual: every document named in the schedule to the Constitution Act, 1982 is present and traced, cross-references proved. Criminal Code Part I l",
+   "language": "HTML",
+   "name": "derekblair/canadian-law-lean",
+   "pushed": "2026-12-11",
+   "stars": 0,
+   "url": "https://github.com/derekblair/canadian-law-lean"
+  },
+  {
+   "created": "2026-12-09",
+   "description": "Lawlean turns the Korean statute corpus (legalize-kr: statutes, administrative rules, local ordinances, precedents, and the full amendment history) into a reference graph, rule-based analyses, LLM-pro",
+   "language": "Python",
+   "name": "Isaac-Kwon/lawlean",
+   "pushed": "2026-12-12",
+   "stars": 14,
+   "url": "https://github.com/Isaac-Kwon/lawlean"
+  },
+  {
+   "created": "2026-12-09",
+   "description": "Projects that formalise law so a machine can check it, and draft shared standards for them",
+   "language": "Python",
+   "name": "lexifina/awesome-formal-law",
+   "pushed": "2026-12-11",
+   "stars": 6,
+   "url": "https://github.com/lexifina/awesome-formal-law"
+  },
+  {
+   "created": "2026-12-07",
+   "description": "",
+   "language": "JavaScript",
+   "name": "lean-is-law/lean-is-law-site",
+   "pushed": "2026-12-11",
+   "stars": 0,
+   "url": "https://github.com/lean-is-law/lean-is-law-site"
+  },
+  {
+   "created": "2026-12-04",
+   "description": "Japanese law",
+   "language": "Lean",
+   "name": "andrewbaxter/hourei",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/andrewbaxter/hourei"
+  },
+  {
+   "created": "2026-11-16",
+   "description": "A linter for Japanese statutes (e-Gov law XML): quotations, references, numbers, tables of contents, brackets and defined terms that do not agree with the text. Rules for reading provisions are writte",
+   "language": "Rust",
+   "name": "conao3/rust-ritsulint",
+   "pushed": "2026-12-11",
+   "stars": 1,
+   "url": "https://github.com/conao3/rust-ritsulint"
+  },
+  {
+   "created": "2026-11-10",
+   "description": "",
+   "language": "Lean",
+   "name": "praxisfoundry001/Constitutional_Maintenance_Program_Stage_A",
+   "pushed": "2026-11-10",
+   "stars": 0,
+   "url": "https://github.com/praxisfoundry001/Constitutional_Maintenance_Program_Stage_A"
+  },
+  {
+   "created": "2026-10-15",
+   "description": "Layered Event Modelling in Lean 4 — typed layers, typed edges, Δt only on causal edges, deontic state-partition test (P4), machine-checked.",
+   "language": "Lean",
+   "name": "Barnes70/lem-lean",
+   "pushed": "2026-12-12",
+   "stars": 1,
+   "url": "https://github.com/Barnes70/lem-lean"
   }
  ],
  "window_days": 60

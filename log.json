@@ -11672,8 +11672,8 @@
     "india-leangst"
    ],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-10",
-   "todo": "Different from india-lean-indian-law and from the queued syedazeez337/lean-indian-constitution. Findings.lean (16 edition errors) and the mutation test were not opened; the 2,328 out-of-date places are not split by proved or read in the README.",
+   "last_checked": "2026-12-12",
+   "todo": "Different from india-lean-indian-law and from the queued syedazeez337/lean-indian-constitution. Findings.lean (16 edition errors) and the mutation test were not opened.",
    "geo": {
     "lat": 28.61,
     "lon": 77.21,
@@ -11683,9 +11683,10 @@
    "audit": {
     "units": 507,
     "unit": "provisions",
-    "faults_proved": 16,
-    "basis": "README",
-    "note": "The official 2026 edition differs from the replayed text in 23 articles; 16 are proved in Findings.lean with both quotations checked against the PDF page. Separately the README reports 2,328 places where Indian law is out of date or broken, without saying how many are proved."
+    "faults_proved": 1198,
+    "basis": "README and data/faults.json (10 Dec 2026)",
+    "note": "The README reports 2,321 places where Indian law is out of date or broken (2,328 in its chart). Its fault list grades 142 faults by how each is known: 35 'proved' (a Lean theorem states the fault) cover 1,198 places, of which 1,166 are sections of central Acts that still cite the repealed IPC, CrPC 1973 and Evidence Act (kernel-checked lists of quotations; the project notes that s. 8 of the General Clauses Act, 1897 carries such references over to the new codes); 53 'mechanical' faults cover 709 places, and 36 are read, 14 official and 4 proved only of a model. 16 of the 23 articles where the official 2026 edition differs from the replayed text are among the proved faults (Findings.lean).",
+    "faults_read": 36
    },
    "techniques": [
     {

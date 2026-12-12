@@ -457,10 +457,6 @@
     {
      "url": "https://github.com/lexifina/lean-romania-law",
      "title": "lean-romania-law (6 Dec 2026)"
-    },
-    {
-     "title": "Lexifina Brazil repository",
-     "url": "https://github.com/lexifina/lean-brazil-law"
     }
    ],
    "corpus": {
@@ -2664,10 +2660,6 @@
     {
      "url": "https://aixiv.online/abs/2612.02726",
      "title": "Österreichisches Recht in Lean 4 (aixiv) – not yet read"
-    },
-    {
-     "url": "https://aixiv.online/abs/2612.02726",
-     "title": "Technical paper in English (Dec 2026)."
     }
    ],
    "corpus": {
@@ -3132,9 +3124,9 @@
     "lean": "leanprover/lean4:v4.35.0",
     "mathlib": "no",
     "build": "see README",
-    "builds": "CI 'Lean & Audit verification': last two completed runs FAILED",
-    "verdict": "currently broken in CI",
-    "ci": "failing"
+    "builds": "GitHub Actions on the default branch: Lean & Audit verification=success (2026-12-10)",
+    "verdict": "CI green",
+    "ci": "green"
    },
    "approach": {
     "route": "C",
@@ -3313,7 +3305,7 @@
    },
    "repo": {
     "url": "https://github.com/michalasobczak/nomystria-polskie-prawo-lean",
-    "licence": "none stated",
+    "licence": "MIT",
     "created": "2026-12-08",
     "last_commit": "2026-12-12",
     "stars": 8,
@@ -7174,9 +7166,9 @@
     "lean": "leanprover/lean4:v4.35.0",
     "mathlib": "no",
     "build": "lake build for kernel and fixtures; corpus build needs the fetch, parse and gen_lean tools in README",
-    "builds": "no CI",
-    "verdict": "small in the repository (27 .lean files); the full corpus must be regenerated locally",
-    "ci": "none"
+    "builds": "GitHub Actions on the default branch: CI=success (2026-12-12)",
+    "verdict": "CI green; small in the repository (27 .lean files); the full corpus must be regenerated locally",
+    "ci": "green"
    },
    "approach": {
     "route": "A",
@@ -7185,7 +7177,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-12",
    "todo": "Licence: code CC0, but Lovdata data under NLOD 2.0 and not covered by LICENSE.",
    "geo": {
     "lat": 59.91,
@@ -10441,9 +10433,9 @@
     "lean": "leanprover/lean4:v4.35.0",
     "mathlib": "no",
     "build": "see README",
-    "builds": "no CI runs; axiom guarantee scoped to 157 compared theorems ({propext, Quot.sound})",
-    "verdict": "library; replicable in principle",
-    "ci": "none"
+    "builds": "GitHub Actions on the default branch: SeldenLean proof and publication gates=success (2026-12-10), SeldenLean paranoid comparator qualification=success (2026-12-10)",
+    "verdict": "CI green; library; axiom guarantee scoped to 157 compared theorems",
+    "ci": "green"
    },
    "approach": {
     "route": "C",
@@ -10452,7 +10444,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "geo": null,
    "short": "Precedent (Horty)",
    "techniques": [
@@ -10491,7 +10483,7 @@
     "official_source": "n/a"
    },
    "repo": {
-    "url": "https://github.com/titusng0110/H-KM3-Calculus",
+    "url": "https://github.com/titusng0110/Hohfeld-McCarthy-Calculus",
     "licence": "MIT",
     "created": "2026-11-28",
     "last_commit": "2026-12-10",
@@ -10868,9 +10860,9 @@
     "lean": "leanprover/lean4:v4.23.0",
     "mathlib": "no",
     "build": "see README",
-    "builds": "no CI runs yet",
-    "verdict": "reproducible in principle",
-    "ci": "none"
+    "builds": "GitHub Actions on the default branch: lean=success (2026-12-10)",
+    "verdict": "CI green",
+    "ci": "green"
    },
    "approach": {
     "route": "A",
@@ -10879,7 +10871,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "geo": {
     "lat": 48.43,
     "lon": -123.37,
@@ -11152,9 +11144,9 @@
     "lean": "not stated",
     "mathlib": "no",
     "build": "see README",
-    "builds": "GitHub Actions verification: latest run failed, two earlier succeeded",
-    "verdict": "mixed; most work outside Lean",
-    "ci": "failing"
+    "builds": "GitHub Actions on the default branch: Codes-FR Verification CI=success (2026-12-10)",
+    "verdict": "CI green; much of the work is outside Lean",
+    "ci": "green"
    },
    "approach": {
     "route": "B",
@@ -11163,7 +11155,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-12",
    "geo": {
     "lat": 48.86,
     "lon": 2.35,
@@ -12615,7 +12607,7 @@
    },
    "repo": {
     "url": "https://github.com/microchipgnu/portugalean",
-    "licence": null,
+    "licence": "MIT",
     "created": "2026-12-10",
     "last_commit": "2026-12-11",
     "commits": 12,
@@ -12649,7 +12641,7 @@
     "mathlib": "no",
     "build": "make test; make check (about 15 s); make all fetches from DRE",
     "builds": "GitHub Actions ci: success",
-    "verdict": "small and reproducible (stdlib Python, pinned toolchain); no LICENSE file",
+    "verdict": "small and reproducible (stdlib Python, pinned toolchain)",
     "ci": "green"
    },
    "approach": {
@@ -14199,9 +14191,9 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
     "build": "lake build",
-    "builds": "no CI runs on GitHub",
-    "verdict": "README claims byte-for-byte match with the current official text; not built here",
-    "ci": "none"
+    "builds": "GitHub Actions on the default branch: CI=success (2026-12-11)",
+    "verdict": "CI green; README claims byte-for-byte match with the current official text",
+    "ci": "green"
    },
    "approach": {
     "route": "A",
@@ -14230,7 +14222,7 @@
    ],
    "kind": "project",
    "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "derived_projects": [],
    "sources": []
   },
@@ -14299,9 +14291,9 @@
     "lean": "not pinned in lean-toolchain (badge says 4.36)",
     "mathlib": "no",
     "build": "lake build (README)",
-    "builds": "no CI runs on GitHub",
-    "verdict": "decide +kernel and omega, no native_decide, no sorry, per README; preregistration file in repo",
-    "ci": "none"
+    "builds": "GitHub Actions on the default branch: verify=success (2026-12-12)",
+    "verdict": "CI green; decide +kernel and omega, no native_decide, no sorry, per README; preregistration file in repo",
+    "ci": "green"
    },
    "approach": {
     "route": "A",
@@ -14861,7 +14853,7 @@
    ],
    "corpus": {
     "description": "Hand-written models of selected provisions from 15 statutory and treaty modules; 39 verbatim excerpts pinned by SHA-256 to mevzuat.gov.tr, resmigazete.gov.tr, OHCHR and the ECHR text. v0.4.0 adds parser audits: Official Gazette 2022–2026 (250 laws, 700 Constitutional Court norm-review decisions, annulment candidates marked for legal review) and six pinned UN and Council of Europe PDFs (ICCPR, OP-ICCPR, ECHR in English and Turkish, General Comments 29, 32 and 34)",
-    "size": "38 Lean files in TrLaw (v0.4.0); README: 416 theorems (341 original, 75 adapted from CC0 code), 25 negative controls, 371 golden vectors against Python",
+    "size": "38 Lean files in TrLaw (v0.4.1); README: 424 theorems (349 original, 75 adapted from CC0 code), 27 negative controls, 371 golden vectors against Python",
     "official_source": "yes (39 pinned excerpts)"
    },
    "repo": {
@@ -14873,7 +14865,7 @@
     "stars": 2,
     "forks": 1,
     "watchers": 0,
-    "open_issues": 1,
+    "open_issues": 0,
     "contributors": 1,
     "stats_checked": "2026-12-12",
     "star_series": [
@@ -14892,13 +14884,13 @@
     "mathlib": "no",
     "build": "lake build; lake env lean TrLaw/Verify.lean",
     "builds": "GitHub Actions Lean 4 and Python CI: success",
-    "verdict": "CI green (v0.4.0, commit 3f50a2b). The treaty cross-reference audit attaches ICCPR references to the wrong articles (e.g., article 20, which has none, gets 15; article 4 lacks 11, 15, 16 and 18) and only checks that the target article exists, so '281/281 resolved' does not show that the references are right (issue #1 in the repository)",
+    "verdict": "CI green (v0.4.1, commit 99a9d4b). After issue #1 the treaty cross-reference audit was rebuilt: each ICCPR, ECHR and General Comment reference now carries the quoted phrase and its position in the source text (e.g., article 4(2) names articles 6, 7, 8, 11, 15, 16 and 18), and reservations printed after the Covenant are no longer read as treaty text",
     "ci": "green"
    },
    "approach": {
     "route": "B",
     "bommarito_level": "L3",
-    "summary": "v0.4.0 models selected Turkish provisions as executable rules (age brackets, notice periods, lease caps, inheritance shares, VAT rates, deadlines) with properties proved for all inputs, a four-valued verdict that keeps open texture apart from violation, and a norm hierarchy. A treaty-body module encodes a few rules from HRC General Comments 29, 32 and 34, OP-ICCPR admissibility and ECHR Arts. 35 and 46 as hand-written Boolean evaluators. New parser audits count laws, decisions and articles in the Official Gazette and in six treaty PDFs; the extracted ICCPR cross-references are unreliable (see Replication). An algebra module (order properties, divisibility by 3 presented as a Z/9Z ideal) is not tied to any provision."
+    "summary": "v0.4.1 models selected Turkish provisions as executable rules (age brackets, notice periods, lease caps, inheritance shares, VAT rates, deadlines) with properties proved for all inputs, a four-valued verdict that keeps open texture apart from violation, and a norm hierarchy. A treaty-body module encodes a few rules from HRC General Comments 29, 32 and 34, OP-ICCPR admissibility and ECHR Arts. 35 and 46 as hand-written Boolean evaluators. New parser audits count laws, decisions and articles in the Official Gazette and in six treaty PDFs; treaty cross-references are tied to quoted phrases in the source (see Replication). An algebra module (order properties, divisibility by 3 presented as a Z/9Z ideal) is not tied to any provision."
    },
    "geo": {
     "lat": 39.93,
@@ -14947,7 +14939,7 @@
     },
     {
      "url": "https://github.com/pCwOrM/lean-tr-law/issues/1",
-     "title": "Treaty cross-reference audit: issue opened by the map's curator (12.12.2026)"
+     "title": "Treaty cross-reference audit: issue opened by the map's curator (12.12.2026), fixed in v0.4.1"
     }
    ]
   },
@@ -15219,7 +15211,7 @@
    },
    "repo": {
     "url": "https://github.com/ctf714/lean-china-law",
-    "licence": "NOASSERTION",
+    "licence": "MIT (code) / CC0-1.0 (data)",
     "created": "2026-12-11",
     "last_commit": "2026-12-11",
     "commits": 6,
@@ -15360,7 +15352,7 @@
    },
    "repo": {
     "url": "https://github.com/richardsondx/lean-saskatchewan-law",
-    "licence": "NOASSERTION",
+    "licence": "MIT",
     "created": "2026-12-10",
     "last_commit": "2026-12-12",
     "commits": 12,
@@ -15426,7 +15418,7 @@
    },
    "repo": {
     "url": "https://github.com/richardsondx/lean-manitoba-law",
-    "licence": "NOASSERTION",
+    "licence": "MIT",
     "created": "2026-12-10",
     "last_commit": "2026-12-11",
     "commits": 3,
@@ -15492,7 +15484,7 @@
    },
    "repo": {
     "url": "https://github.com/legalcode-md/lean-icelandic-law",
-    "licence": "NOASSERTION",
+    "licence": "CC BY-NC 4.0",
     "created": "2026-12-10",
     "last_commit": "2026-12-10",
     "commits": 1,
@@ -15624,7 +15616,7 @@
    },
    "repo": {
     "url": "https://github.com/Friebay/lt-law",
-    "licence": "NOASSERTION",
+    "licence": "MIT",
     "created": "2026-12-10",
     "last_commit": "2026-12-11",
     "commits": 35,
@@ -15693,7 +15685,7 @@
    },
    "repo": {
     "url": "https://github.com/joangorting/lean-danish-law",
-    "licence": "NOASSERTION",
+    "licence": "MIT",
     "created": "2026-12-10",
     "last_commit": "2026-12-11",
     "commits": 6,
@@ -15846,9 +15838,9 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
     "build": "see README",
-    "builds": "GitHub Actions CI: success",
-    "verdict": "CI green",
-    "ci": "green"
+    "builds": "GitHub Actions: only pages build and deployment; no Lean build",
+    "verdict": "no Lean build in CI (the only workflow publishes the website)",
+    "ci": "none"
    },
    "approach": {
     "route": "A",
@@ -15857,7 +15849,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-12",
    "geo": {
     "lat": 27.72,
     "lon": 85.32,
@@ -16695,9 +16687,9 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
     "build": "bash tools/audit.sh",
-    "builds": "GitHub Actions: build=success, build=success, build=success",
-    "verdict": "not built; no CI",
-    "ci": "failing"
+    "builds": "GitHub Actions on the default branch: build=success (2026-12-11)",
+    "verdict": "CI green",
+    "ci": "green"
    },
    "approach": {
     "route": "A",
@@ -17258,9 +17250,9 @@
     "lean": "not stated",
     "mathlib": "no",
     "build": "see README; CI runs the verification",
-    "builds": "GitHub Actions: LexKernel Formal Verification CI=success, LexKernel Formal Verification CI=success, LexKernel Formal Verification CI=success",
-    "verdict": "not built; no CI",
-    "ci": "failing"
+    "builds": "GitHub Actions on the default branch: LexKernel Formal Verification CI=success (2026-12-12)",
+    "verdict": "CI green",
+    "ci": "green"
    },
    "approach": {
     "route": "C",
@@ -17517,9 +17509,9 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
     "build": "lake build (Lean 4.23 to 4.36, core only)",
-    "builds": "no CI runs",
-    "verdict": "not built; no CI",
-    "ci": "none"
+    "builds": "GitHub Actions on the default branch: lake build=success (2026-12-12)",
+    "verdict": "CI green",
+    "ci": "green"
    },
    "approach": {
     "route": "C",

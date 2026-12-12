@@ -6,6 +6,7 @@ authors:
   - family-names: Szoszkiewicz
     given-names: Łukasz
     affiliation: "Adam Mickiewicz University, Poznań"
+    orcid: "https://orcid.org/0000-0001-6671-2893"
 url: "https://lszoszk.github.io/lean-law-map/"
 repository-code: "https://github.com/lszoszk/lean-law-map"
 license: CC-BY-4.0

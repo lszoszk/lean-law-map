@@ -254,6 +254,8 @@ abbr.gl { text-decoration: underline dotted; cursor: help; }
 .info-body { padding: 15px 16px 18px; display: flex; flex-direction: column; gap: 13px; }
 .info h2 { margin: 0; font: 700 20px/1.22 var(--f-serif); color: var(--ink); text-wrap: balance; }
 .who { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+.ownpill { display: inline-block; margin-left: 6px; padding: 1px 7px; border: 1px solid var(--muted, #888); border-radius: 999px; font-size: 11px; color: var(--muted, #666); vertical-align: 2px; }
+.ownnote { margin: 6px 0 0; padding: 6px 9px; border-left: 3px solid var(--muted, #888); font-size: 13px; color: var(--muted, #555); }
 .badges { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
 .bdg { display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 600;
   border: 1px solid var(--line); background: var(--bg); color: var(--ink-2); white-space: nowrap; }
@@ -987,6 +989,8 @@ const D = {"updated":"2026-12-12","run":7,"map":{"w":1000,"h":435},"counts":{"en
 const E = D.entries;
 const TECH = D.techniques || [], TECHBY = Object.fromEntries(TECH.map(t => [t.id, t]));
 const FIRST0 = E.map(e => e.first).filter(Boolean).sort()[0];
+const OWN = new Set(['iccpr-lean']);
+const OWN_TXT = "Curator's own project: classified by the curator of this map, not independently reviewed, and therefore not ranked.";
 const isNew = e => !!e.first && e.first > FIRST0 && (Date.parse(String(D.updated).slice(0, 10)) - Date.parse(e.first)) <= 7 * 864e5;
 const fixUrl = e => 'https://github.com/lszoszk/lean-law-map/issues/new?' + new URLSearchParams({
   title: `Correction: ${e.short || e.id}`,
@@ -1048,13 +1052,14 @@ function starPeak(r) {
 }
 function scoreEntry(e) {
   const buzz = e.posts.length ? scoreOf(e.x, SCORE.buzz) : 0, uptake = scoreOf(e.repo, SCORE.uptake);
-  e.sc = { buzz, uptake, attention: e.ref ? null : Math.round(SCORE.mix.uptake * uptake + SCORE.mix.buzz * buzz), ...peakOf(e.xh), ...starPeak(e.repo) };
+  e.sc = { buzz, uptake, attention: e.ref || e.own ? null : Math.round(SCORE.mix.uptake * uptake + SCORE.mix.buzz * buzz), ...peakOf(e.xh), ...starPeak(e.repo) };
 }
 for (const e of E) {
   const a = e.audit || {};
   e.au = (a.units != null || a.refs_checked != null || a.faults_proved != null || a.confirmed != null || a.faults_read != null) ? a : null;
   e.rate = e.au && e.route.includes('A') && a.refs_checked && a.faults_proved != null ? Math.round(10000 * a.faults_proved / a.refs_checked) / 10 : null;
   e.ref = e.route === 'E';
+  e.own = OWN.has(e.id);
   scoreEntry(e);
   e.cdate = dateOf(e);
   e.derived = e.derived || [];
@@ -1277,7 +1282,7 @@ function layout() {
     if (ms.length === 1 || open.has(iso) || z >= 6) { for (const e of ms) nodes.push({ e, v: val(e, k) || 0, ax: e.xy[0], ay: e.xy[1], x: e.xy[0], y: e.xy[1] }); continue; }
     const xyc = new Map(); for (const e of ms) { const c = e.xy.join(','); xyc.set(c, (xyc.get(c) || 0) + 1); }
     const [ax, ay] = [...xyc].sort((a, b) => b[1] - a[1])[0][0].split(',').map(Number);
-    const scored = ms.filter(e => !e.ref);
+    const scored = ms.filter(e => !e.ref && !e.own);
     nodes.push({ agg: true, iso, ms, e: { id: 'iso:' + iso, short: D.countries[iso] || iso, cdate: ms.map(e => e.cdate).filter(Boolean).sort()[0] },
       v: scored.length ? countryVal(scored, k) : 0, ax, ay, x: ax, y: ay });
   }
@@ -1381,7 +1386,7 @@ function renderMap(pulseIds) {
     return `<g class="mk${vis ? '' : ' dim'}${hdim ? ' hdim' : ''}" data-id="${n.e.id}" tabindex="${n.e.id === (state.sel || order[0].e.id) ? 0 : -1}" role="button" ` +
       `aria-label="${esc(n.e.short)}, ${esc(n.e.jur)}, ${m.label} ${full(n.v)}" style="transform:translate(${n.x.toFixed(1)}px,${n.y.toFixed(1)}px)">` +
       `<circle r="${Math.max(n.r, 10 / Math.pow(z, 0.4)).toFixed(1)}" fill="transparent"/>` +
-      (n.e.ref ? `<circle r="${Math.max(n.r - 1.3, 3.5).toFixed(1)}" style="fill:var(--surface);stroke:var(--r${rs[0]});stroke-width:${(2.6 / Math.pow(z, 0.35)).toFixed(2)}"/>`
+      (n.e.ref || n.e.own ? `<circle r="${Math.max(n.r - 1.3, 3.5).toFixed(1)}" style="fill:var(--surface);stroke:var(--r${rs[0]});stroke-width:${(2.6 / Math.pow(z, 0.35)).toFixed(2)}"/>`
         : `<circle r="${r}" style="fill:var(--r${rs[0]})"/>`) +
       (rs[1] ? `<path d="M0,-${r}A${r},${r} 0 0 1 0,${r}Z" style="fill:var(--r${rs[1]})"/>` : '') +
       `<circle class="ring" r="${r}" style="stroke-width:${sw}"/>${n.e.rep.ci === 'green' ? `<circle class="ciring" r="${(n.r + 1.4 / Math.pow(z, 0.35)).toFixed(1)}" style="stroke-width:${(2.5 / Math.pow(z, 0.35)).toFixed(2)}"/>` : ''}<circle class="edge" r="${Math.max(1, n.r - 0.8).toFixed(1)}"/>` +
@@ -1632,7 +1637,7 @@ function renderInfo() {
       `<span class="acts">` + (r ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">Repository ↗</a>` : '') +
       `<a href="${esc(fixUrl(e))}" target="_blank" rel="noopener" title="Opens a prefilled GitHub issue">Suggest correction ↗</a></span></div>` +
     `<div class="info-body">` +
-    `<div><h2>${esc(e.title)}</h2><p class="who">${esc(e.who)}${e.jur ? ' · ' + esc(e.jur) : ''}</p>` +
+    `<div><h2>${esc(e.title)}</h2><p class="who">${esc(e.who)}${e.jur ? ' · ' + esc(e.jur) : ''}</p>${e.own ? `<p class="ownnote">${esc(OWN_TXT)}</p>` : ''}` +
       `<div class="badges">` +
         `<span class="bdg"><span class="dot" style="${dotStyle(e)}"></span>Route ${esc(e.route)}</span>` +
         (shortLv && !/^n\/a$/i.test(shortLv) ? `<span class="bdg" title="${esc(e.level || '')}">${esc(shortLv)}</span>` : '') +
@@ -1645,7 +1650,7 @@ function renderInfo() {
       `</div></div>` : '') +
     linHtml +
     `<div><div class="score-row">` +
-      `<div class="scard"><small>Attention</small><b>${e.ref ? 'ref.' : e.sc.attention}</b><div class="sbar"><span style="width:${e.ref ? 0 : e.sc.attention}%"></span></div></div>` +
+      `<div class="scard"><small>Attention</small><b>${e.own ? 'own' : e.ref ? 'ref.' : e.sc.attention}</b><div class="sbar"><span style="width:${e.ref || e.own ? 0 : e.sc.attention}%"></span></div></div>` +
       `<div class="scard"><small>Uptake</small><b>${e.sc.uptake}</b><div class="sbar"><span style="width:${e.sc.uptake}%"></span></div></div>` +
       `<div class="scard"><small>Buzz (X)</small><b>${e.sc.buzz}</b><div class="sbar"><span style="width:${e.sc.buzz}%"></span></div></div>` +
       `<div class="scard" title="Largest rise of the Buzz score in one day${e.sc.peakDay ? ', ending ' + e.sc.peakDay : ''}. A lower bound: threads read only once show an average."><small>Peak (X)</small><b>${e.sc.peak ? '+' + e.sc.peak + '/day' : '–'}</b><div class="sbar"><span style="width:${Math.min(100, e.sc.peak)}%"></span></div>${e.sc.starPeak ? `<small style="text-transform:none;letter-spacing:0;margin-top:4px" title="Most new GitHub stars in 24 h, ending ${esc(e.sc.starPeakDay)} (estimate from readings)">★ +${full(e.sc.starPeak)} on ${esc(e.sc.starPeakDay.slice(5))}</small>` : ''}</div>` +
@@ -1838,11 +1843,11 @@ function renderTable() {
   const body = rows.map(x => {
     if (tab === 'projects') {
       const e = x, ci = CI[e.rep.ci] || CI.na;
-      return `<tr data-id="${e.id}" class="${e.id === state.sel ? 'sel' : ''}"><td class="t"><b>${esc(e.title)}</b>${isNew(e) ? '<span class="newpill">New</span>' : ''}<span class="sub">${esc(e.who)}` +
+      return `<tr data-id="${e.id}" class="${e.id === state.sel ? 'sel' : ''}"><td class="t"><b>${esc(e.title)}</b>${isNew(e) ? '<span class="newpill">New</span>' : ''}${e.own ? `<span class="ownpill" title="${esc(OWN_TXT)}">Curator's project</span>` : ''}<span class="sub">${esc(e.who)}` +
         (e.repo ? ` · <a href="${esc(e.repo.url)}" target="_blank" rel="noopener">repo ↗</a>` : '') + `</span></td>` +
         `<td class="jur" title="${esc(e.jur)}">${flagImg(e)}<span>${esc(e.jur)}</span></td><td title="${esc(routeText(e))}">${routeCell(e)}</td>` +
         `<td><span class="bpill b-${esc(e.rep.ci)}" title="${esc(ci.law)}">${e.rep.ci === 'green' ? '✓ ' : e.rep.ci === 'failing' ? '✕ ' : ''}${ci.t}</span></td>` +
-        `<td class="n">${e.ref ? '<span title="Reference point, not ranked">ref.</span>' : '<b>' + e.sc.attention + '</b>'}</td>` +
+        `<td class="n">${e.own ? `<span title="${esc(OWN_TXT)}">own</span>` : e.ref ? '<span title="Reference point, not ranked">ref.</span>' : '<b>' + e.sc.attention + '</b>'}</td>` +
         (state.scores ? `<td class="n">${e.sc.uptake}</td><td class="n">${e.sc.buzz}</td><td class="n" title="${e.sc.peakDay ? 'ending ' + esc(e.sc.peakDay) : ''}">${e.sc.peak ? '+' + e.sc.peak : '–'}</td><td class="n" title="${e.sc.starPeakDay ? 'on ' + esc(e.sc.starPeakDay) : ''}">${e.sc.starPeak ? '+' + full(e.sc.starPeak) : '–'}</td>` : '') +
         `<td class="d">${esc(e.first || '')}</td></tr>`;
     }

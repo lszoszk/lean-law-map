@@ -1,23 +1,32 @@
 {
- "checked": "2026-12-12T17:20:03Z",
+ "checked": "2026-12-12T23:20:04Z",
  "repos": [
   {
    "created": "2026-12-12",
-   "description": "Albie Sachs: South African anti-apartheid activist, exiled jurist and first-generation Constitutional Court justice; reconciliation through the 1996 Bill of Rights, 2005 same-sex-marriage opinion, 201",
+   "description": "Romanian Fiscal Code in Lean 4. Check a tax calculation, trace the law and replay its proof.",
    "language": "Lean",
-   "name": "haibo18/doubao-nobel-albie-sachs-reconciliation-rule-of-law-peace-skill",
+   "name": "coerent-ro/coerent",
    "pushed": "2026-12-12",
    "stars": 0,
-   "url": "https://github.com/haibo18/doubao-nobel-albie-sachs-reconciliation-rule-of-law-peace-skill"
+   "url": "https://github.com/coerent-ro/coerent"
   },
   {
    "created": "2026-12-12",
-   "description": "Lean 4 formal proofs of structural loopholes in the Japanese Constitution and related statutes, plus legal verification of the drama Political Pan (zero sorry, zero extra axioms)",
+   "description": "A Lean 4 audit of selected arguments across all 48 laws in Robert Greene’s The 48 Laws of Power.",
    "language": "Lean",
-   "name": "Itaru372/jp-constitution-loophole-lean",
+   "name": "promptitative/laws-of-lean",
    "pushed": "2026-12-12",
    "stars": 0,
-   "url": "https://github.com/Itaru372/jp-constitution-loophole-lean"
+   "url": "https://github.com/promptitative/laws-of-lean"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "Empirical ENOE exposure analysis for machine-checked 2026 Mexican statutory thresholds from CoyStan/lean-mexican-law",
+   "language": "Python",
+   "name": "stinkyyyyy/lean-mexican-law-enoe",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/stinkyyyyy/lean-mexican-law-enoe"
   },
   {
    "created": "2026-12-12",
@@ -31,29 +40,20 @@
   {
    "created": "2026-12-12",
    "description": "",
-   "language": "Python",
-   "name": "YeonwooSung/lean-law",
-   "pushed": "2026-12-12",
-   "stars": 0,
-   "url": "https://github.com/YeonwooSung/lean-law"
-  },
-  {
-   "created": "2026-12-12",
-   "description": "Formal structural verification of Slovenian legislation (PISRS) in Lean 4",
-   "language": "Python",
-   "name": "kkris0/lean-slovenian-law",
-   "pushed": "2026-12-12",
-   "stars": 0,
-   "url": "https://github.com/kkris0/lean-slovenian-law"
-  },
-  {
-   "created": "2026-12-12",
-   "description": "",
    "language": null,
    "name": "J0Ss3/lean-honduran-law",
    "pushed": "2026-12-12",
    "stars": 0,
    "url": "https://github.com/J0Ss3/lean-honduran-law"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "Real-world Lean projects in law, finance, science, AI and software. Search by subject and explore scope notes, examples and sources.",
+   "language": "HTML",
+   "name": "ukituki/awesome-proofs",
+   "pushed": "2026-12-12",
+   "stars": 1,
+   "url": "https://github.com/ukituki/awesome-proofs"
   },
   {
    "created": "2026-12-11",
@@ -63,114 +63,6 @@
    "pushed": "2026-12-12",
    "stars": 0,
    "url": "https://github.com/linas-p/lean-lithuanian-law"
-  },
-  {
-   "created": "2026-12-11",
-   "description": "A public, evolving webapp for LEAN-verifying legal regulations",
-   "language": "Python",
-   "name": "planetnepal/laws-lean",
-   "pushed": "2026-12-11",
-   "stars": 0,
-   "url": "https://github.com/planetnepal/laws-lean"
-  },
-  {
-   "created": "2026-12-11",
-   "description": "Universal AI Agent Skill for contributing to LEAN-CHINA-LAW (lean-cn-law) — Lean 4 formalization of PRC statutory law",
-   "language": null,
-   "name": "yw090453-web/LEAN-CHINA-LAW",
-   "pushed": "2026-12-11",
-   "stars": 0,
-   "url": "https://github.com/yw090453-web/LEAN-CHINA-LAW"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "Native macOS menu bar control plane for contributing spare AI compute (Claude, Gemini/AGY, Codex) to Lean Canadian Law",
-   "language": "Swift",
-   "name": "IntoTheDerk/lean-law-bar",
-   "pushed": "2026-12-12",
-   "stars": 0,
-   "url": "https://github.com/IntoTheDerk/lean-law-bar"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "",
-   "language": "Python",
-   "name": "yanadsl/tw-law-lean",
-   "pushed": "2026-12-11",
-   "stars": 1,
-   "url": "https://github.com/yanadsl/tw-law-lean"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "中国法律形式化社区官网 · Lean CN Law community website",
-   "language": null,
-   "name": "lean-cn-law/lean-cn-law.github.io",
-   "pushed": "2026-12-10",
-   "stars": 1,
-   "url": "https://github.com/lean-cn-law/lean-cn-law.github.io"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "",
-   "language": null,
-   "name": "EdibleMass/lean-Vancouver-law",
-   "pushed": "2026-12-11",
-   "stars": 0,
-   "url": "https://github.com/EdibleMass/lean-Vancouver-law"
-  },
-  {
-   "created": "2026-12-10",
-   "description": "",
-   "language": null,
-   "name": "freialx/german-law-in-lean",
-   "pushed": "2026-12-10",
-   "stars": 0,
-   "url": "https://github.com/freialx/german-law-in-lean"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "Chilean Law in Lean 4 · Derecho chileno formalizado con Lean y Catala. Pruebas, plazos y evidencia incompleta. Taller de finiquitos en español y experimentos reproducibles.",
-   "language": "Lean",
-   "name": "elcomparemaquito/chilean-law-in-lean",
-   "pushed": "2026-12-12",
-   "stars": 0,
-   "url": "https://github.com/elcomparemaquito/chilean-law-in-lean"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "Projects that formalise law so a machine can check it, and draft shared standards for them",
-   "language": "Python",
-   "name": "lexifina/awesome-formal-law",
-   "pushed": "2026-12-11",
-   "stars": 7,
-   "url": "https://github.com/lexifina/awesome-formal-law"
-  },
-  {
-   "created": "2026-12-07",
-   "description": "",
-   "language": "JavaScript",
-   "name": "lean-is-law/lean-is-law-site",
-   "pushed": "2026-12-11",
-   "stars": 0,
-   "url": "https://github.com/lean-is-law/lean-is-law-site"
-  },
-  {
-   "created": "2026-11-10",
-   "description": "",
-   "language": "Lean",
-   "name": "praxisfoundry001/Constitutional_Maintenance_Program_Stage_A",
-   "pushed": "2026-11-10",
-   "stars": 0,
-   "url": "https://github.com/praxisfoundry001/Constitutional_Maintenance_Program_Stage_A"
-  },
-  {
-   "created": "2026-10-15",
-   "description": "Layered Event Modelling in Lean 4 — typed layers, typed edges, Δt only on causal edges, deontic state-partition test (P4), machine-checked.",
-   "language": "Lean",
-   "name": "Barnes70/lem-lean",
-   "pushed": "2026-12-12",
-   "stars": 1,
-   "url": "https://github.com/Barnes70/lem-lean"
   }
  ],
  "window_days": 60

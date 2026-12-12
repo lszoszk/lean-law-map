@@ -16,7 +16,8 @@
   "techniques": "list of {id, evidence}: techniques from the top-level 'techniques' vocabulary that the project implements (README or code), with a short note on where",
   "audit.fault_types": "split of the reported faults by kind, only where the README gives the number: dead_refs (references to missing, repealed or not-in-force provisions), numeric (thresholds, dates, amounts: gaps, overlaps, impossible dates), conflicts (contradictions, incl. between language versions), textual (typos, numbering, drafting and amendment-instruction defects), other. Each {n | parts:[{n, kind, of?}], of: proved | read | confirmed (which audit figure it is part of), quote}. Parts are never summed.",
   "audit.sample": "the project's own re-reading of a sample of its findings: {checked, correct, of (which findings), by: hand | AI | null (not stated), quote}. Only when both numbers are stated; checks of the extraction step alone are left out (Bourgeois, 'Checked, not compiled', 10 Dec 2026).",
-  "audit.standing": "{case, quote}: the project shows a real person or body falling into the fault (Bourgeois: 'can anyone stand in it?'); null for faults that matter only in principle"
+  "audit.standing": "{case, quote}: the project shows a real person or body falling into the fault (Bourgeois: 'can anyone stand in it?'); null for faults that matter only in principle",
+  "replication.build_evidence": "second path to the Checked bar for builds outside CI: {kind: author_log | reproduced, url, commit (the build covers this commit; no Lean file changed after it), checked, note}; set only on positive evidence (rules in the curator's CI rules), removed when Lean files change after the commit"
  },
  "techniques": [
   {

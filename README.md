@@ -72,6 +72,10 @@ The entries come from public X posts and public GitHub repositories, found by ke
 
 Missing projects, newer figures and corrections are welcome: open an [issue](https://github.com/lszoszk/lean-law-map/issues/new). The panel of each project on the site has a link that opens an issue already filled in for that entry.
 
+## Credits
+
+The categories of this map owe much to the work of others. The levels L0–L4 come from Michael Bommarito's essay [*What it would mean to compile the law*](https://michaelbommarito.com/blog/compiling-the-law/). The split of faults by type, the sample checks and the mark for a fault in which a real person or body stands follow Dylan Bourgeois's [*Checked, not compiled: putting French law through a proof assistant*](https://dtsbourg.me/en/articles/checked-not-compiled) (10 December 2026), which asks of every gap whether anyone can stand in it. Rahul Matthan's [*A Lean for Law*](https://rahulmatthan.com/ex-machina/2026/506.-a-lean-for-law/) is the main point of reference for the remarks on legal judgment (level L4), while the log-scaled counters behind the scores follow Rob Pike's OpenSSF [criticality score](https://github.com/ossf/criticality_score). Last but not least, route A, as well as the map itself, start from the design which Lexifina described in [*Logical errors in US law*](https://lexifina.com/blog/logical-errors-in-us-law).
+
 ## How to cite
 
 The map changes twice a day, so please give the date of the version you used (the date of the last update is at the top of the site):

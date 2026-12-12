@@ -1,0 +1,123 @@
+{
+ "repo": "jessems/lean-swiss-law",
+ "url": "https://github.com/jessems/lean-swiss-law",
+ "checked_at": "2026-12-12T08:10+00:00",
+ "description": "Swiss federal law (DE/FR/IT) as Lean 4 data: kernel-checked lists of structural differences between the three official language versions. Not an official version of the law.",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-11T00:41:15Z",
+ "pushed_at": "2026-12-12T05:01:32Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 69212,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-12T05:01:31Z",
+  "message": "Merge pull request #1 from jessems/cantonal-dates-refs"
+ },
+ "commit_count": 67,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CANTONS.md",
+  "CORRECTIONS.md",
+  "ChLaw.lean",
+  "ChLaw",
+  "LICENSE",
+  "MORNING.md",
+  "README.md",
+  "REPRODUCE.md",
+  "SEED_ISSUES.md",
+  "SNAPSHOT",
+  "SNAPSHOT_CANTONS",
+  "council",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "site",
+  "tests",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-swiss-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"ChLaw\", \"ChLawCantons\", \"ChLawConsistency\", \"ChLawFedConsistency\", \"ChLawDates\", \"ChLawRefs\"]\n\n[[lean_lib]]\nname = \"ChLaw\"\n\n[[lean_lib]]\nname = \"ChLawCantons\"\nroots = [\"ChLaw.Cantons.All\"]\n\n[[lean_lib]]\nname = \"ChLawConsistency\"\nroots = [\"ChLaw.Consistency.All\"]\n\n[[lean_lib]]\nname = \"ChLawFedConsistency\"\nroots = [\"ChLaw.FedConsistency.All\"]\n\n[[lean_lib]]\nname = \"ChLawDates\"\nroots = [\"ChLaw.Dates.All\"]\n\n[[lean_lib]]\nname = \"ChLawRefs\"\nroots = [\"ChLaw.Refs.All\"]",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<!-- Generated from tools/README.template.md by tools/render_readme.py. Edit the template. --> # lean-swiss-law [![verify](https://github.com/jessems/lean-swiss-law/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/jessems/lean-swiss-law/actions/workflows/verify.yml) Swiss fede",
+ "tree_truncated": false,
+ "n_files": 11339,
+ "n_lean_files": 8832,
+ "lean_bytes": 440230540,
+ "ext_counts": {
+  ".lean": 8832,
+  ".json": 2313,
+  ".py": 72,
+  ".csv": 41,
+  ".md": 27,
+  ".gz": 21,
+  ".sh": 10,
+  ".js": 8,
+  "(none)": 6,
+  ".yml": 2,
+  ".html": 2,
+  ".txt": 1
+ },
+ "sample_lean_paths": [
+  "ChLaw.lean",
+  "ChLaw/Basic.lean",
+  "ChLaw/C/A_eli_cc_11_529_488_529.lean",
+  "ChLaw/C/A_eli_cc_1872_3_842_832_842_fga.lean",
+  "ChLaw/C/A_eli_cc_1894_2_278_126_278_fga.lean",
+  "ChLaw/C/A_eli_cc_1907_5_611_1_1_fga.lean",
+  "ChLaw/C/A_eli_cc_1948_1111_1100_1074.lean",
+  "ChLaw/C/A_eli_cc_1948_485_473_421.lean",
+  "ChLaw/C/A_eli_cc_1948_873_853_825.lean",
+  "ChLaw/C/A_eli_cc_1949_1298_1398_1122.lean",
+  "ChLaw/C/A_eli_cc_1949_1302_1402_1126.lean",
+  "ChLaw/C/A_eli_cc_1949_1666_1770_1701.lean",
+  "ChLaw/C/A_eli_cc_1949_543_546_548.lean",
+  "ChLaw/C/A_eli_cc_1950_1474_1519_1485.lean",
+  "ChLaw/C/A_eli_cc_1950_471_491_479.lean"
+ ],
+ "workflows": [
+  "Deploy static dashboard to GitHub Pages",
+  "verify"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Deploy static dashboard to GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T05:01:34Z"
+  },
+  {
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T05:01:34Z"
+  },
+  {
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T04:08:57Z"
+  },
+  {
+   "name": "verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T04:08:34Z"
+  },
+  {
+   "name": "Deploy static dashboard to GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T11:44:38Z"
+  }
+ ]
+}

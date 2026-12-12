@@ -7229,32 +7229,7 @@
    "who": "swissspidy (GitHub)",
    "jurisdiction": "Switzerland (federal)",
    "legal_domain": "2,128 active federal enactments in DE/FR/IT: references, trilingual structure parity, delegation (ingress) checks, scheduled-consolidation linter",
-   "posts": [
-    {
-     "url": "https://x.com/jessems/status/2131615810141470773",
-     "author": "@jessems",
-     "date": "2026-12-12",
-     "note": "Swiss site update: 1,761 federal acts in three languages plus 16,882 cantonal act versions in 23 cantons; 1,804 provisions missing from one language version.",
-     "metrics": {
-      "replies": 0,
-      "reposts": 0,
-      "likes": 0,
-      "bookmarks": 0,
-      "views": 7,
-      "checked": "2026-12-12"
-     },
-     "history": [
-      {
-       "t": "2026-12-12T08:42+01:00",
-       "replies": 0,
-       "reposts": 0,
-       "likes": 0,
-       "bookmarks": 0,
-       "views": 7
-      }
-     ]
-    }
-   ],
+   "posts": [],
    "sources": [
     {
      "url": "https://swissspidy.github.io/lean-ch-law/",
@@ -7263,10 +7238,6 @@
     {
      "title": "Further Swiss repositories, not reviewed (three-language comparison)",
      "url": "https://github.com/apapez/swiss-law-lean"
-    },
-    {
-     "title": "Further Swiss repository, not reviewed",
-     "url": "https://github.com/jessems/lean-swiss-law"
     }
    ],
    "corpus": {
@@ -14826,11 +14797,11 @@
   },
   {
    "id": "turkey-pcworm",
-   "title": "lean-tr-law (pCwOrM): Turkish legislation in core Lean with a deontic core",
+   "title": "lean-tr-law (pCwOrM): Turkish statutes as executable rules, with a treaty-body module",
    "short": "Turkey (pCwOrM)",
    "who": "pCwOrM (GitHub)",
    "jurisdiction": "Turkey",
-   "legal_domain": "Statutes, constitutional hierarchy and Constitutional Court rules",
+   "legal_domain": "Constitution (with a 1982–2026 replay), data protection, criminal code, labour, obligations, inheritance, commercial, tax, copyright and consumer law, civil procedure deadlines; a module on UN Human Rights Committee output and the ECHR",
    "posts": [
     {
      "url": "https://x.com/pCwOrM/status/2131591728792576017",
@@ -14882,13 +14853,13 @@
     }
    ],
    "corpus": {
-    "description": "Typed model of statutes plus a structural reference graph; logic core adapted from the Lexifina US repository",
-    "size": "22 Lean files; 116 theorems, 75 adapted from CC0 code",
-    "official_source": "not stated in the README sections read"
+    "description": "Hand-written models of selected provisions from 15 statutory and treaty modules; 39 verbatim excerpts pinned by SHA-256 to mevzuat.gov.tr, resmigazete.gov.tr, OHCHR and the ECHR text",
+    "size": "62 Lean files; README: 396 theorems (321 original, 75 adapted from CC0 code), 25 negative controls, 365 golden vectors against Python",
+    "official_source": "yes (39 pinned excerpts)"
    },
    "repo": {
     "url": "https://github.com/pCwOrM/lean-tr-law",
-    "licence": "Apache-2.0",
+    "licence": "Apache-2.0 (README: an enterprise runtime is under a separate BSL 1.1 licence)",
     "created": "2026-12-10",
     "last_commit": "2026-12-12",
     "commits": 16,
@@ -14918,9 +14889,9 @@
     "ci": "green"
    },
    "approach": {
-    "route": "A",
-    "bommarito_level": "L1",
-    "summary": "Core modules adapted from the US template (deontic consistency, reference graph), plus a hierarchy-of-norms module and a Constitutional Court engine. 75 of 116 theorems come from CC0 code, so the original share is small. Since v0.3.3 a treaty-body module encodes a few rules from HRC General Comments 29, 32 and 34, OP-ICCPR admissibility, follow-up grades for concluding observations and ECHR Arts. 35 and 46 as hand-written Boolean evaluators; no treaty corpus is parsed."
+    "route": "B",
+    "bommarito_level": "L3",
+    "summary": "v0.3.3 models selected Turkish provisions as executable rules (age brackets, notice periods, lease caps, inheritance shares, VAT rates, deadlines) with properties proved for all inputs, a four-valued verdict that keeps open texture apart from violation, and a norm hierarchy. A treaty-body module encodes a few rules from HRC General Comments 29, 32 and 34, OP-ICCPR admissibility and ECHR Arts. 35 and 46 as hand-written Boolean evaluators; no statute or treaty corpus is parsed."
    },
    "geo": {
     "lat": 39.93,
@@ -14930,19 +14901,44 @@
    },
    "techniques": [
     {
-     "id": "deontic-types",
-     "evidence": "Deontic consistency modules adapted from the US repository"
+     "id": "calc-properties",
+     "evidence": "age brackets gap-free, inheritance shares sum to one, lease cap"
     },
     {
-     "id": "ref-resolve",
-     "evidence": "Structural reference graph"
+     "id": "differential",
+     "evidence": "compiled Lean evaluator matches Python on 365 golden vectors"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "just cause, good faith, proportionality returned as open texture"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "four-valued verdict: satisfied, violation, undetermined, conflict"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "39 official excerpts pinned by SHA-256 and found verbatim in Lean"
+    },
+    {
+     "id": "versions",
+     "evidence": "point-in-time replay of the 1982 Constitution through 2026"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "override operators and deontic consistency adapted from the US core"
     }
    ],
    "kind": "project",
    "first_seen": "2026-12-11",
    "last_checked": "2026-12-12",
    "derived_projects": [],
-   "sources": []
+   "sources": [
+    {
+     "url": "https://github.com/lszoszk/lean-law-map/issues/7",
+     "title": "Correction requested by the author (issue #7)"
+    }
+   ]
   },
   {
    "id": "colombia-cgarciae",
@@ -16824,7 +16820,12 @@
      ]
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "url": "https://github.com/lszoszk/lean-law-map/issues/5",
+     "title": "Correction requested by the maintainer (issue #5)"
+    }
+   ],
    "corpus": {
     "description": "31 codes, 4,984 chapters, 123,382 sections, 125,760 tagged cross-references (fetched 10 Dec 2026); case law from CourtListener bulk data (635,896 cases) in CarterCole/lean-caselaw",
     "size": "642 Lean files (38.1 MB)",
@@ -16853,14 +16854,14 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
     "build": "lake build; counts recomputed by #guard in TxLaw/Check.lean",
-    "builds": "no CI runs",
-    "verdict": "not built; no CI",
-    "ci": "none"
+    "builds": "GitHub Actions lake build: success",
+    "verdict": "CI green; rules blocks written and reviewed by AI agents, no lawyer review",
+    "ci": "green"
    },
    "approach": {
     "route": "A",
-    "bommarito_level": "L1",
-    "summary": "Lexifina template for a US state, with two additions: lean-law-core, a shared core merged from the US, Canadian and Texas projects (structure, reference certificates, deontic force, amounts, dates, case-law open questions), and lean-caselaw, which checks court hierarchy and case-to-case and case-to-statute citations."
+    "bommarito_level": "L3",
+    "summary": "Lexifina template for a US state, with two additions: lean-law-core, a shared core merged from the US, Canadian and Texas projects, and lean-caselaw (court hierarchy, case and statute citations). Since 12 Dec, 161 rules blocks in 30 codes and the Houston ordinances state operative rules over typed facts, with open case-law questions as stubs."
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
@@ -16883,6 +16884,18 @@
     {
      "id": "deontic-types",
      "evidence": "shared core defines must, must not, may, need not"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "theft grading: every set of facts gets a grade, proved"
+    },
+    {
+     "id": "procedure",
+     "evidence": "deadlines, votes and waiting periods among the 161 rules blocks"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "judgment standards as Bool inputs; open case-law questions as stubs"
     }
    ],
    "audit": {
@@ -16893,7 +16906,8 @@
     "basis": "README of 2026-12-11",
     "note": "19 references name no section or chapter of the cited code; each is read against the text in the README."
    },
-   "short": "Texas"
+   "short": "Texas",
+   "todo": "Open case-law questions are stubs that use sorry (outside the rest of the build); rules blocks not reviewed by a lawyer."
   },
   {
    "id": "india-pramana-satyam",
@@ -21746,6 +21760,119 @@
    "derived_projects": [],
    "first_seen": "2026-12-12",
    "last_checked": "2026-12-12"
+  },
+  {
+   "id": "switzerland-jessems",
+   "kind": "project",
+   "title": "lean-swiss-law (jessems): Swiss federal and cantonal law, three language versions compared",
+   "short": "Switzerland (jessems)",
+   "who": "jessems (GitHub)",
+   "jurisdiction": "Switzerland (federal and cantonal)",
+   "legal_domain": "Federal acts in force (SR 1–9, treaties excluded) in German, French and Italian; cantonal acts in four multilingual cantons; numbering of cantonal act versions in 23 cantons",
+   "posts": [
+    {
+     "url": "https://x.com/jessems/status/2131615810141470773",
+     "author": "@jessems",
+     "date": "2026-12-12",
+     "note": "Swiss site update: 1,761 federal acts in three languages plus 16,882 cantonal act versions in 23 cantons; 1,804 provisions missing from one language version.",
+     "metrics": {
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "views": 7,
+      "checked": "2026-12-12"
+     },
+     "history": [
+      {
+       "t": "2026-12-12T08:42+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 7
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://jessems.github.io/lean-swiss-law/",
+     "title": "Dashboard"
+    },
+    {
+     "url": "https://github.com/lszoszk/lean-law-map/pull/6",
+     "title": "Entry proposed by the author (PR #6), rewritten for the map"
+    }
+   ],
+   "corpus": {
+    "description": "Fedlex XML snapshot of 2026-12-10: 1,761 of 1,785 federal acts in force checked; cantonal layer from third-party renderings, spot-checked against official cantonal portals",
+    "size": "8,832 Lean files; 7,003 theorems on language versions and footnote links, 5,283 on federal numbering",
+    "official_source": "yes for the federal layer (Fedlex); cantonal layer from third-party renderings"
+   },
+   "repo": {
+    "url": "https://github.com/jessems/lean-swiss-law",
+    "licence": "MIT (LICENSE file; GitHub reports NOASSERTION)",
+    "created": "2026-12-11",
+    "last_commit": "2026-12-12",
+    "commits": 67,
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "contributors": 1,
+    "stats_checked": "2026-12-12"
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no",
+    "build": "lake build per layer (federal, cantonal, numbering, dates, cantonal references); guard scripts reject sorry and native_decide; mutation tests",
+    "builds": "GitHub Actions verify workflow: success",
+    "verdict": "CI green; the kernel checks the lists against generated data, not the parser",
+    "ci": "green"
+   },
+   "approach": {
+    "route": "A",
+    "bommarito_level": "L1",
+    "summary": "Proves, per act, the exact list of structural elements present in one language version and absent from another, and the status of footnote links, with the list functions specified for all inputs. Numbering gaps and duplicates are checked per language. Precision is judged by three language models voting blind, not by lawyers; text heuristics are kept apart."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "geo": {
+    "lat": 46.95,
+    "lon": 7.45,
+    "place": "Bern",
+    "iso3": "CHE"
+   },
+   "techniques": [
+    {
+     "id": "multilingual",
+     "evidence": "exact lists of elements missing between German, French and Italian versions"
+    },
+    {
+     "id": "ref-resolve",
+     "evidence": "footnote links to other federal acts checked against the Fedlex index"
+    },
+    {
+     "id": "in-force",
+     "evidence": "links to acts no longer in force; repealed stubs against live text"
+    },
+    {
+     "id": "numbering",
+     "evidence": "gaps, order breaks and duplicate labels proved per language version"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "heuristic Tier B findings kept out of proved counts; precision table per class"
+    }
+   ],
+   "audit": {
+    "units": 1761,
+    "unit": "federal acts in force (three language versions)",
+    "basis": "README of 2026-12-12 (Fedlex snapshot 2026-12-10)",
+    "note": "Two proved classes of differences between language versions in the body of the acts: 1,804 elements present in one version and absent from another, and 34 repealed stubs that have text in another version. Precision was judged by three language models on samples (98.3 percent and 100 percent), not by lawyers. Footnote links: 0 to targets missing from the index, 1,349 to acts no longer in force. A difference is a fact about the published texts, not a judgement on the legislator."
+   }
   }
  ]
 }

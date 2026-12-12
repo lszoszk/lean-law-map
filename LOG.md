@@ -1,6 +1,6 @@
 # Lean & law watch – log
 
-Updated 2026-12-12. 217 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
+Updated 2026-12-12. 218 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
 
 Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typed quantities and definitions, L3 executable rules and solver checks, L4 judgment and legal weight.
 
@@ -143,7 +143,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [lean_law: Cameroonian payroll rules proved for every salary](#cameroon-payroll) | Cameroon | B | L3 | [repo](https://github.com/slj1618/lean_law) | CC0-1.0 | v4.35.0 | no CI runs on GitHub |
 | [lean-cz-taxes: Czech personal income tax and self-employed c](#czech-taxes-darwin) | Czechia | B | L3 | [repo](https://github.com/darwin/lean-cz-taxes) | MIT | v4.36.0 | GitHub Actions model check: success |
 | [Lean Pakistani Law: federal statutes, the 1973 Constitution ](#pakistan-lean) | Pakistan | A | L1 | [repo](https://github.com/BuildIndus/PakistanLawFormalized) | MIT | v4.23.0 | no CI runs on GitHub |
-| [lean-tr-law (pCwOrM): Turkish legislation in core Lean with ](#turkey-pcworm) | Turkey | A | L1 | [repo](https://github.com/pCwOrM/lean-tr-law) | Apache-2.0 | v4.21.0 | GitHub Actions Lean 4 and Python CI: success |
+| [lean-tr-law (pCwOrM): Turkish statutes as executable rules, ](#turkey-pcworm) | Turkey | B | L3 | [repo](https://github.com/pCwOrM/lean-tr-law) | Apache-2.0 (README: an enterprise runtime is under a separate BSL 1.1 licence) | v4.21.0 | GitHub Actions Lean 4 and Python CI: success |
 | [lean-colombian-law: Colombian statutes](#colombia-cgarciae) | Colombia | A | L1 + L3 (claimed) | [repo](https://github.com/cgarciae/lean-colombian-law) | MIT | v4.36.0 | GitHub Actions CI: success |
 | [lean-israeli-law: Israel's Open Law Book](#israel-open-law-book) | Israel | A | L1 | [repo](https://github.com/kaminskypavel/lean-israeli-law) | Apache-2.0 | v4.23.0 | GitHub Actions CI: success |
 | [lean-china-law: central PRC statutes (ctf714)](#china-ctf714) | China | A | L1 + L2 (claimed) | [repo](https://github.com/ctf714/lean-china-law) | NOASSERTION | v4.36.0 | GitHub Actions CI: success |
@@ -165,7 +165,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [lean-italian-law: Constitution, codes, all state and regiona](#italy-lorenzo) | Italy | A | L1 | [repo](https://github.com/ls-lorenzo97/lean-italian-law) | MIT | v4.36.0 | no CI runs |
 | [ph-law-lean: the Revised Penal Code of the Philippines as a ](#philippines-rpc) | Philippines | B | L3 | [repo](https://github.com/lxsmnsyc/ph-law-lean) | MIT | v4.36.0 | no CI runs |
 | [Suri Batas: Philippine law checked against itself in Lean](#philippines-suri-batas) | Philippines | A | L1 | [repo](https://github.com/marrielserinas/lean-saligang-batas) | none stated | v4.36.0 | GitHub Actions: build=success, build=success, build=success |
-| [texas-law-lean: Texas Constitution and codes, with lean-law-](#texas-cole) | United States (Texas) | A | L1 | [repo](https://github.com/neopunisher/texas-law-lean) | MIT | v4.36.0 | no CI runs |
+| [texas-law-lean: Texas Constitution and codes, with lean-law-](#texas-cole) | United States (Texas) | A | L3 | [repo](https://github.com/neopunisher/texas-law-lean) | MIT | v4.36.0 | GitHub Actions lake build: success |
 | [Pramana: Indian Constitution and central Acts in Lean (Lexif](#india-pramana-satyam) | India | A | L2 (partial) | [repo](https://github.com/sk1122/pramana) | CC0-1.0 | v4.36.0 | no CI runs |
 | [direito-em-lean: Brazilian federal law checked in Lean, plus](#brazil-direito-em-lean) | Brazil | A | L3 (tax part) | [repo](https://github.com/gdavidss/direito-em-lean) | MIT | v4.35.0 | no CI runs |
 | [Lean San Francisco Law: audit of municipal code sources and ](#us-san-francisco) | United States (San Francisco) | B | L3 (small) | [repo](https://github.com/CyrusNuevoDia/lean-san-francisco-law) | none stated | v4.33.1 | no CI runs |
@@ -223,6 +223,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [leanlaw: Croatian legislation to 10 December 2026, with cita](#croatia-srpnt-leanlaw) | Croatia | A | L2 | [repo](https://github.com/srpnt/leanlaw) |  | v4.36.0 (lean/lean-toolchain) | CI green: Check Lean project, 4 recent runs |
 | [Constitution of the Russian Federation in Lean 4, with expli](#russia-constitution-festy23) | Russian Federation | C | L3 | [repo](https://github.com/festy23/lean-russian-laws) |  | v4.19.0 | no CI runs |
 | [Swiss Law Audit: 666 reference, multilingual and date findin](#switzerland-swiss-law-audit-mancap) | Switzerland (federal law and all 26 cant | A | L2 | [repo](https://github.com/mancap314/swiss-law-audit) | MIT | Lean 4.36.0 per README; CI ins | CI green: Verify Lean 4 Proofs, plus a weekly quote-drift ch |
+| [lean-swiss-law (jessems): Swiss federal and cantonal law, th](#switzerland-jessems) | Switzerland (federal and cantonal) | A | L1 | [repo](https://github.com/jessems/lean-swiss-law) | MIT (LICENSE file; GitHub reports NOASSERTION) | v4.36.0 | GitHub Actions verify workflow: success |
 
 ## A. Structural reference layer (the Lexifina template)
 
@@ -544,8 +545,6 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Approach (A, L1):** Lexifina-style reference and fault layer extended to three official languages, with certificates that Lean checks and a clear line between kernel-proved and merely extracted findings (structural parity of the three language versions is proved; 146 text and meaning divergences between them are extracted and reported, not proved). Precision is measured on held-out samples. Showcase findings include number differences between language versions.
 - Source: [Interactive Explorer](https://swissspidy.github.io/lean-ch-law/)
 - Source: [Further Swiss repositories, not reviewed (three-language comparison)](https://github.com/apapez/swiss-law-lean)
-- Source: [Further Swiss repository, not reviewed](https://github.com/jessems/lean-swiss-law)
-- Post: [@jessems, 2026-12-12](https://x.com/jessems/status/2131615810141470773) – Swiss site update: 1,761 federal acts in three languages plus 16,882 cantonal act versions in 23 cantons; 1,804 provisions missing from one language version.
 - First seen 2026-12-09, last checked 2026-12-12.
 
 <a id="uk-social-security"></a>
@@ -1081,20 +1080,6 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Approach (A, L1):** Fault lists, numbering gaps and cross-statute references proved. The second layer anchors 86 excerpts across 33 articles and proves reachability of outcomes under four interpretive regimes and three court postures, which is a framework (route C) built on top of a structural layer.
 - First seen 2026-12-11, last checked 2026-12-11.
 
-<a id="turkey-pcworm"></a>
-### lean-tr-law (pCwOrM): Turkish legislation in core Lean with a deontic core
-
-- **Who:** pCwOrM (GitHub)
-- **Jurisdiction / domain:** Turkey – Statutes, constitutional hierarchy and Constitutional Court rules
-- **Corpus:** Typed model of statutes plus a structural reference graph; logic core adapted from the Lexifina US repository. Size: 22 Lean files; 116 theorems, 75 adapted from CC0 code. Official source: not stated in the README sections read.
-- **Repository:** https://github.com/pCwOrM/lean-tr-law – licence Apache-2.0, created 2026-12-10, last commit 2026-12-12, 16 commits, 2 stars
-- **Replication:** Lean leanprover/lean4:v4.21.0; Mathlib: no. Build: lake build; lake env lean TrLaw/Verify.lean. Status: GitHub Actions Lean 4 and Python CI: success. Verdict: CI green; small corpus.
-- **Techniques:** deontic-types (Deontic consistency modules adapted from the US repository); ref-resolve (Structural reference graph)
-- **Approach (A, L1):** Core modules adapted from the US template (deontic consistency, reference graph), plus a hierarchy-of-norms module and a Constitutional Court engine. 75 of 116 theorems come from CC0 code, so the original share is small. Since v0.3.3 a treaty-body module encodes a few rules from HRC General Comments 29, 32 and 34, OP-ICCPR admissibility, follow-up grades for concluding observations and ECHR Arts. 35 and 46 as hand-written Boolean evaluators; no treaty corpus is parsed.
-- Post: [@pCwOrM, 2026-12-12](https://x.com/pCwOrM/status/2131591728792576017) – Release v0.3.3: Turkish statutory, constitutional and international human-rights law in core Lean 4 without Mathlib, no sorry.
-- Post: [@pCwOrM, 2026-12-12](https://x.com/pCwOrM/status/2131591814989652060) – Links for v0.3.3: repo, a ten-simulator web studio, architecture notes and a green CI run; the author self-rates it against this map.
-- First seen 2026-12-11, last checked 2026-12-12.
-
 <a id="colombia-cgarciae"></a>
 ### lean-colombian-law: Colombian statutes
 
@@ -1320,10 +1305,12 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Jurisdiction / domain:** United States (Texas) – Texas Constitution and 30 codes; Harris County and Houston ordinances; Texas case law (separate repo)
 - **Corpus:** 31 codes, 4,984 chapters, 123,382 sections, 125,760 tagged cross-references (fetched 10 Dec 2026); case law from CourtListener bulk data (635,896 cases) in CarterCole/lean-caselaw. Size: 642 Lean files (38.1 MB). Official source: yes (Texas Legislature files).
 - **Repository:** https://github.com/neopunisher/texas-law-lean – licence MIT, created 2026-12-11, last commit 2026-12-12, 16 commits, 0 stars
-- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build; counts recomputed by #guard in TxLaw/Check.lean. Status: no CI runs. Verdict: not built; no CI.
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build; counts recomputed by #guard in TxLaw/Check.lean. Status: GitHub Actions lake build: success. Verdict: CI green; rules blocks written and reviewed by AI agents, no lawyer review.
 - **Corpus and faults (as reported):** 123,382 sections and articles; 125,739 references checked; 19 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README of 2026-12-11. 19 references name no section or chapter of the cited code; each is read against the text in the README.
-- **Techniques:** ref-resolve (125,739 references checked; 19 name nothing); numbering (chapter and section counts recomputed by #guard); deontic-types (shared core defines must, must not, may, need not)
-- **Approach (A, L1):** Lexifina template for a US state, with two additions: lean-law-core, a shared core merged from the US, Canadian and Texas projects (structure, reference certificates, deontic force, amounts, dates, case-law open questions), and lean-caselaw, which checks court hierarchy and case-to-case and case-to-statute citations.
+- **Techniques:** ref-resolve (125,739 references checked; 19 name nothing); numbering (chapter and section counts recomputed by #guard); deontic-types (shared core defines must, must not, may, need not); calc-properties (theft grading: every set of facts gets a grade, proved); procedure (deadlines, votes and waiting periods among the 161 rules blocks); open-texture (judgment standards as Bool inputs; open case-law questions as stubs)
+- **Approach (A, L3):** Lexifina template for a US state, with two additions: lean-law-core, a shared core merged from the US, Canadian and Texas projects, and lean-caselaw (court hierarchy, case and statute citations). Since 12 Dec, 161 rules blocks in 30 codes and the Houston ordinances state operative rules over typed facts, with open case-law questions as stubs.
+- **To do:** Open case-law questions are stubs that use sorry (outside the rest of the build); rules blocks not reviewed by a lawyer.
+- Source: [Correction requested by the maintainer (issue #5)](https://github.com/lszoszk/lean-law-map/issues/5)
 - Post: [@CarterCole, 2026-12-11](https://x.com/CarterCole/status/2131405378122342435) – Announces texas-law-lean.
 - Post: [@CarterCole, 2026-12-11](https://x.com/CarterCole/status/2131447644996382729) – Says the project goes beyond structure to definitions and checks.
 - Post: [@CarterCole, 2026-12-11](https://x.com/CarterCole/status/2131482502762266841) – Asks people formalising law in Lean to use his shared core, lean-law-core; accepting pull requests.
@@ -1675,6 +1662,22 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Techniques:** ref-resolve (references to repealed or non-existent acts and articles); in-force (target repeal dates compared with audit date); multilingual (DE/FR/IT reference and number divergences); numbering (duplicate article numbering checked, zero found); proved-vs-read (stratified 160-item precision audit)
 - **Approach (A, L2):** Python extracts facts from official XML; each finding becomes a small Lean theorem proved by decide over dates, repeal status or reference lists. Lean does not check the extraction; the README adds a 160-item precision audit.
 - **To do:** Inspired by the Italian DVNS project (italy-dvns); Lean checks stated facts, not the extraction.
+- First seen 2026-12-12, last checked 2026-12-12.
+
+<a id="switzerland-jessems"></a>
+### lean-swiss-law (jessems): Swiss federal and cantonal law, three language versions compared
+
+- **Who:** jessems (GitHub)
+- **Jurisdiction / domain:** Switzerland (federal and cantonal) – Federal acts in force (SR 1–9, treaties excluded) in German, French and Italian; cantonal acts in four multilingual cantons; numbering of cantonal act versions in 23 cantons
+- **Corpus:** Fedlex XML snapshot of 2026-12-10: 1,761 of 1,785 federal acts in force checked; cantonal layer from third-party renderings, spot-checked against official cantonal portals. Size: 8,832 Lean files; 7,003 theorems on language versions and footnote links, 5,283 on federal numbering. Official source: yes for the federal layer (Fedlex); cantonal layer from third-party renderings.
+- **Repository:** https://github.com/jessems/lean-swiss-law – licence MIT (LICENSE file; GitHub reports NOASSERTION), created 2026-12-11, last commit 2026-12-12, 67 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build per layer (federal, cantonal, numbering, dates, cantonal references); guard scripts reject sorry and native_decide; mutation tests. Status: GitHub Actions verify workflow: success. Verdict: CI green; the kernel checks the lists against generated data, not the parser.
+- **Corpus and faults (as reported):** 1,761 federal acts in force (three language versions); n/a references checked; n/a faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README of 2026-12-12 (Fedlex snapshot 2026-12-10). Two proved classes of differences between language versions in the body of the acts: 1,804 elements present in one version and absent from another, and 34 repealed stubs that have text in another version. Precision was judged by three language models on samples (98.3 percent and 100 percent), not by lawyers. Footnote links: 0 to targets missing from the index, 1,349 to acts no longer in force. A difference is a fact about the published texts, not a judgement on the legislator.
+- **Techniques:** multilingual (exact lists of elements missing between German, French and Italian versions); ref-resolve (footnote links to other federal acts checked against the Fedlex index); in-force (links to acts no longer in force; repealed stubs against live text); numbering (gaps, order breaks and duplicate labels proved per language version); proved-vs-read (heuristic Tier B findings kept out of proved counts; precision table per class)
+- **Approach (A, L1):** Proves, per act, the exact list of structural elements present in one language version and absent from another, and the status of footnote links, with the list functions specified for all inputs. Numbering gaps and duplicates are checked per language. Precision is judged by three language models voting blind, not by lawyers; text heuristics are kept apart.
+- Source: [Dashboard](https://jessems.github.io/lean-swiss-law/)
+- Source: [Entry proposed by the author (PR #6), rewritten for the map](https://github.com/lszoszk/lean-law-map/pull/6)
+- Post: [@jessems, 2026-12-12](https://x.com/jessems/status/2131615810141470773) – Swiss site update: 1,761 federal acts in three languages plus 16,882 cantonal act versions in 23 cantons; 1,804 provisions missing from one language version.
 - First seen 2026-12-12, last checked 2026-12-12.
 
 ## A+B. Reference layer plus some executable rules
@@ -2291,6 +2294,21 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Techniques:** calc-properties (Proofs on selected thresholds and rules); differential (Scenarios checked against rows of the official forms); source-fidelity (Each amount carries a verbatim citation checked against e-Sbírka)
 - **Approach (B, L3):** Tax and premium calculations with proofs for selected rules and thresholds; a script checks each quoted amount against the e-Sbírka text and reference scenarios against rows of the official forms. Sister to the Czech cross-reference project and cites Catala and the Canadian work.
 - Source: [Archived earlier repository (development moved to darwin/lean-cz-taxes).](https://github.com/darwin/lean-czech-law)
+- First seen 2026-12-11, last checked 2026-12-12.
+
+<a id="turkey-pcworm"></a>
+### lean-tr-law (pCwOrM): Turkish statutes as executable rules, with a treaty-body module
+
+- **Who:** pCwOrM (GitHub)
+- **Jurisdiction / domain:** Turkey – Constitution (with a 1982–2026 replay), data protection, criminal code, labour, obligations, inheritance, commercial, tax, copyright and consumer law, civil procedure deadlines; a module on UN Human Rights Committee output and the ECHR
+- **Corpus:** Hand-written models of selected provisions from 15 statutory and treaty modules; 39 verbatim excerpts pinned by SHA-256 to mevzuat.gov.tr, resmigazete.gov.tr, OHCHR and the ECHR text. Size: 62 Lean files; README: 396 theorems (321 original, 75 adapted from CC0 code), 25 negative controls, 365 golden vectors against Python. Official source: yes (39 pinned excerpts).
+- **Repository:** https://github.com/pCwOrM/lean-tr-law – licence Apache-2.0 (README: an enterprise runtime is under a separate BSL 1.1 licence), created 2026-12-10, last commit 2026-12-12, 16 commits, 2 stars
+- **Replication:** Lean leanprover/lean4:v4.21.0; Mathlib: no. Build: lake build; lake env lean TrLaw/Verify.lean. Status: GitHub Actions Lean 4 and Python CI: success. Verdict: CI green; small corpus.
+- **Techniques:** calc-properties (age brackets gap-free, inheritance shares sum to one, lease cap); differential (compiled Lean evaluator matches Python on 365 golden vectors); open-texture (just cause, good faith, proportionality returned as open texture); three-valued (four-valued verdict: satisfied, violation, undetermined, conflict); source-fidelity (39 official excerpts pinned by SHA-256 and found verbatim in Lean); versions (point-in-time replay of the 1982 Constitution through 2026); deontic-types (override operators and deontic consistency adapted from the US core)
+- **Approach (B, L3):** v0.3.3 models selected Turkish provisions as executable rules (age brackets, notice periods, lease caps, inheritance shares, VAT rates, deadlines) with properties proved for all inputs, a four-valued verdict that keeps open texture apart from violation, and a norm hierarchy. A treaty-body module encodes a few rules from HRC General Comments 29, 32 and 34, OP-ICCPR admissibility and ECHR Arts. 35 and 46 as hand-written Boolean evaluators; no statute or treaty corpus is parsed.
+- Source: [Correction requested by the author (issue #7)](https://github.com/lszoszk/lean-law-map/issues/7)
+- Post: [@pCwOrM, 2026-12-12](https://x.com/pCwOrM/status/2131591728792576017) – Release v0.3.3: Turkish statutory, constitutional and international human-rights law in core Lean 4 without Mathlib, no sorry.
+- Post: [@pCwOrM, 2026-12-12](https://x.com/pCwOrM/status/2131591814989652060) – Links for v0.3.3: repo, a ten-simulator web studio, architecture notes and a green CI run; the author self-rates it against this map.
 - First seen 2026-12-11, last checked 2026-12-12.
 
 <a id="germany-kreh"></a>

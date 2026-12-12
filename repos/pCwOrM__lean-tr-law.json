@@ -1,7 +1,7 @@
 {
  "repo": "pCwOrM/lean-tr-law",
  "url": "https://github.com/pCwOrM/lean-tr-law",
- "checked_at": "2026-12-12T07:42+00:00",
+ "checked_at": "2026-12-12T08:10+00:00",
  "description": "Machine-checked formal verification of Turkish legislation in Core Lean 4 (zero Mathlib, 0 sorry) with Gunes Dili deterministic parser, Kelsen hierarchy, AYM m.153/3 engine, and WERR architecture.",
  "homepage": "https://pcworm.github.io/lean-tr-law/",
  "licence": "NOASSERTION",

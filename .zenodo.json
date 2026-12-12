@@ -1,0 +1,28 @@
+{
+  "title": "Lean Law Map: a world atlas of law in Lean 4",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "description": "A curated, regularly updated register of projects that formalise law, legal rules or legal reasoning in the Lean 4 theorem prover: jurisdiction and corpus, published code, replication (Lean toolchain, Mathlib, CI status), approach (route, Bommarito level, techniques), audit figures as reported by each project, and attention on GitHub and X. Data in log.json (one entry per project), repository inspection snapshots in repos/, and a self-contained browsable site (index.html). Figures are copied from each project's README and not re-run.",
+  "creators": [
+    {
+      "name": "Szoszkiewicz, Łukasz",
+      "affiliation": "Adam Mickiewicz University, Poznań",
+      "orcid": "0000-0001-6671-2893"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "legal informatics",
+    "rules as code",
+    "computational law"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://lszoszk.github.io/lean-law-map/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

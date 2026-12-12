@@ -1,4 +1,12 @@
-# lean-law-map
+<p align="center">
+  <a href="https://lszoszk.github.io/lean-law-map/"><img src="og.png" alt="Lean Law Map: a world map of projects that formalise law in Lean 4" width="760"></a>
+</p>
+
+# Lean Law Map
+
+[![Site](https://img.shields.io/badge/site-lszoszk.github.io%2Flean--law--map-274fc7)](https://lszoszk.github.io/lean-law-map/)
+[![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey)](https://creativecommons.org/licenses/by/4.0/)
+<!-- after the first Zenodo release: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
 
 A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://lean-lang.org): which jurisdiction and corpus, what code is published, whether it can be replicated, which approach it takes, and how much attention it gets on X and GitHub. A few established approaches outside Lean, such as [Catala](https://catala-lang.org), are kept as reference points; they are not a survey of that wider field.
 
@@ -14,9 +22,33 @@ A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://
 | [index.html](index.html) | The site itself, one self-contained page (no external UI libraries or fonts; uses cookie-free GoatCounter and opt-in Google Analytics), generated from `log.json` and `SYNTHESIS.md`. |
 | [LOG.md](LOG.md) | One section per project, grouped by route. Generated from `log.json`. |
 | [log.json](log.json) | The data: one entry per project, with the schema at the top. |
+| `stats.json`, `spotted.json` | GitHub counters and CI status of each repository, and repositories found by search but not yet read. A separate job refreshes both every six hours. |
+| [CITATION.cff](CITATION.cff) | Citation data (GitHub shows it under *Cite this repository*). |
 | `repos/` | One JSON per inspected repository: licence, last commit, Lean toolchain, dependencies, file counts, CI results, and a short excerpt of the README. |
 
+## Use the data
+
+All entries are in `log.json` (one object per project, with the schema at the top of the file), so they can be read directly from GitHub, for instance in Python:
+
+```python
+import json, urllib.request
+
+url = "https://raw.githubusercontent.com/lszoszk/lean-law-map/main/log.json"
+log = json.load(urllib.request.urlopen(url))
+green = [e["id"] for e in log["entries"] if e["replication"].get("ci") == "green"]
+print(len(log["entries"]), "entries,", len(green), "with a green Lean build in CI")
+```
+
+or with `jq` (here the titles of all projects on route A):
+
+```bash
+jq -r '.entries[] | select(.approach.route == "A") | .title' log.json
+```
+
 ## How to read an entry
+
+<details>
+<summary>Routes, levels, replication, scores, techniques and faults</summary>
 
 - **Route** is the approach. A: a structural reference layer (sections and cross-references as Lean data, the kernel checks that references resolve). B: executable rule models with proofs about outcomes. C: legal-reasoning frameworks (deontic, defeasible, open texture). D: logic metatheory. E: reference points outside Lean, such as Catala (drawn as outlines on the map and not ranked by Attention). A non-Lean project is added only when a source in scope compares it directly with work in Lean. V: commentary, no code.
 - **Level** is the highest rung actually proved in Lean on Bommarito's ladder: L0 source text, L1 outline and cross-references, L2 typed quantities, dates and definitions, L3 executable rules, L4 judgment and legal weight.
@@ -28,12 +60,34 @@ A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://
 - **Faults tab** (audits of 123 entries): corpus size, cross-references checked, faults the project says Lean proves, faults it confirmed as genuine, and faults found only by reading, copied from each project's README and not re-run. The rate per 1,000 references is given only for route A. It mostly reflects how each project parses and counts (Hungary's 326 and Ontario's 134 are largely extraction artefacts, by the projects' own account), not the quality of the law. Grouping by country shows the range of rates, never a total, because several projects cover the same law.
 - **Licence** is read from the repository's LICENSE file.
 
+</details>
+
+## How the map is made
+
+The scan runs twice a day (at 08:00 and 20:00 CET). An AI agent (Claude, by Anthropic) works under fixed instructions: it searches X and GitHub with the same queries at each run, reads each new repository (README, LICENSE, Lean toolchain and CI results) and drafts the entry, its audit figures and its technique tags, while the counters come from the GitHub API and from the public pages of the posts. Nothing is built locally, and the figures of each project are copied from its README. On 10 December 2026 a second, independent AI review re-read the 85 entries then on the map against their sources; each of its claims was checked at the source, and 22 entries were corrected (commit 452323e). One entry, `iccpr-lean`, is my own project; the map labels it as such and does not rank it.
+
 ## Sources and limits
 
 The entries come from public X posts and public GitHub repositories, found by keyword and language search on both, and cross-checked against the [Legalese list of legal formalisations](https://github.com/legalese/legal-formalization-resources). The map is still a sample and not a census: most new projects appear on GitHub without any post. X content is stored as post URLs, authors, dates, counters and short notes in my own words. Country shapes on the map are from Natural Earth (public domain).
 
-Corrections are welcome: open an issue.
+Missing projects, newer figures and corrections are welcome: open an [issue](https://github.com/lszoszk/lean-law-map/issues/new). The panel of each project on the site has a link that opens an issue already filled in for that entry.
+
+## How to cite
+
+The map changes twice a day, so please give the date of the version you used (the date of the last update is at the top of the site):
+
+> Szoszkiewicz, Ł. (2026). *Lean Law Map: a world atlas of law in Lean 4* (updated 12 December 2026) [Data set]. https://lszoszk.github.io/lean-law-map/
+
+```bibtex
+@misc{szoszkiewicz2026leanlawmap,
+  author       = {Szoszkiewicz, {\L}ukasz},
+  title        = {Lean Law Map: a world atlas of law in {Lean} 4},
+  year         = {2026},
+  howpublished = {\url{https://lszoszk.github.io/lean-law-map/}},
+  note         = {Data set, CC BY 4.0, updated 12 December 2026}
+}
+```
 
 ## Licence
 
-The data and texts of this map (`log.json`, `LOG.md`, `SYNTHESIS.md`, `stats.json`, `spotted.json`, the inspection snapshots in `repos/` and the texts on the site) are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please cite as given on the site's About page. The short README excerpts quoted in `repos/` remain under the licences of the projects they come from, and country shapes are from Natural Earth (public domain).
+The data and texts of this map (`log.json`, `LOG.md`, `SYNTHESIS.md`, `stats.json`, `spotted.json`, the inspection snapshots in `repos/` and the texts on the site) are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please cite as given under *How to cite* above. The short README excerpts quoted in `repos/` remain under the licences of the projects they come from, and country shapes are from Natural Earth (public domain).

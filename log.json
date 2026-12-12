@@ -337,7 +337,7 @@
    "approach": {
     "route": "A",
     "bommarito_level": "L1 proved; L2–L3 claimed through LLM readings, not proofs",
-    "summary": "Sections, subdivisions and cross-references are generated as Lean values; per-list theorems prove that every reference names a provision that exists and is in force, and failures are proved (26,199 in the December release). Each section is also turned into typed 'Norm' records (duty, permission, definition, penalty) whose actor, action, conditions and amounts are plain strings, so Lean does not check their meaning. The 2,365 headline 'logic errors' come from an LLM reading confirmed by a second reading (Bommarito: 1,514 of 1,516 rows in results/logical.csv tagged 'reading', none 'proved'). A separate 'Godel' module hand-models the semantics of constitutional amendment (Article V) under three readings and searches for loopholes. Some findings were withdrawn after parsing bugs."
+    "summary": "Sections, subdivisions and cross-references are generated as Lean values; per-list theorems prove that every reference names a provision that exists and is in force, and failures are proved (26,188 in the README of 12 December). Each section is also turned into typed 'Norm' records (duty, permission, definition, penalty) whose actor, action, conditions and amounts are plain strings, so Lean does not check their meaning. The 2,365 headline 'logic errors' come from an LLM reading confirmed by a second reading (Bommarito: 1,514 of 1,516 rows in results/logical.csv tagged 'reading', none 'proved'). A separate 'Godel' module hand-models the semantics of constitutional amendment (Article V) under three readings and searches for loopholes. Some findings were withdrawn after parsing bugs."
    },
    "derived_projects": [
     "canada-federal",
@@ -367,10 +367,10 @@
    "audit": {
     "units": 3235128,
     "unit": "provisions",
-    "faults_proved": 26199,
-    "faults_read": 31512,
-    "basis": "README results table (Dec 2026 release)",
-    "note": "Refs total not stated. 7,577 mechanical faults excluded. Read count includes wording faults; 1,516 are logic (the launch posts cited 2,365, from a reading)."
+    "faults_proved": 26188,
+    "faults_read": 31507,
+    "basis": "README results table of 2026-12-12",
+    "note": "Refs total not stated. 7,538 mechanical faults excluded. Read count includes wording faults; 1,516 are logic (the launch posts cited 2,365, from a reading)."
    },
    "techniques": [
     {

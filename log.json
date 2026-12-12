@@ -3872,13 +3872,27 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-12",
    "geo": {
     "lat": 38.9,
     "lon": -77.04,
     "place": "United States",
     "iso3": "USA"
-   }
+   },
+   "techniques": [
+    {
+     "id": "calc-properties",
+     "evidence": "corp351 CLI evaluator with theorems on § 351 formation rules"
+    },
+    {
+     "id": "differential",
+     "evidence": "Python regression and mutation suites run against the CLI"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "inventory check aligns model with clause-by-clause statutory plan"
+    }
+   ]
   },
   {
    "id": "india-pramaana",
@@ -22015,6 +22029,253 @@
     "basis": "README of 2026-12-12 (Fedlex snapshot 2026-12-10)",
     "note": "Two proved classes of differences between language versions in the body of the acts: 1,804 elements present in one version and absent from another, and 34 repealed stubs that have text in another version. Precision was judged by three language models on samples (98.3 percent and 100 percent), not by lawyers. Footnote links: 0 to targets missing from the index, 1,349 to acts no longer in force. A difference is a fact about the published texts, not a judgement on the legislator."
    }
+  },
+  {
+   "id": "slovenia-kokelj",
+   "kind": "project",
+   "title": "lean-slovenian-law: 62 Slovenian acts with every cross-reference checked in Lean",
+   "short": "Slovenia (Kokelj)",
+   "who": "Žiga Kokelj (GitHub)",
+   "jurisdiction": "Slovenia",
+   "legal_domain": "62 acts incl. the code of obligations (OZ), companies (ZGD-1), civil and criminal procedure, criminal code, employment (ZDR-1), tax, insolvency, banking, insurance, pensions, public administration; plus a contract checker",
+   "posts": [],
+   "sources": [],
+   "corpus": {
+    "description": "Consolidated texts (NPB) from PIS, pinned with sha256 and version id; parsed to article, paragraph and point",
+    "size": "62 acts, about 16,000 articles, 49,288 paragraphs, 27,560 references checked, 1,129 Lean theorems (README)",
+    "official_source": "no (PIS consolidated texts are informational; the README says only the Uradni list RS is authoritative)"
+   },
+   "repo": {
+    "url": "https://github.com/zkokelj/lean-slovenian-law",
+    "licence": "Apache-2.0",
+    "created": "2026-12-10",
+    "last_commit": "2026-12-11",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 58,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (not stated)",
+    "build": "Python pipeline generates Lean per act; lake build",
+    "builds": "no GitHub Actions runs",
+    "verdict": "README states no sorry, no custom axioms, no native_decide; 275 .lean files in the tree",
+    "ci": "none"
+   },
+   "approach": {
+    "route": "A",
+    "bommarito_level": "L1 (structure and references); small executable rules for a contract checker",
+    "summary": "Lexifina-style structure and reference layer for 62 acts, with three labels for every result: mechanical (Python), proved (Lean kernel) and reading. Lean proves which references point at repealed, annulled or missing provisions; 69 suspicious ones were read twice, and only verdicts where both readings agree count (16 dangling, 48 intended, 3 unclear, 2 split). 26 references to missing paragraphs await a second reading. A contract checker reads contract values with clause id and verbatim quote and lets Lean test them against statutory floors and caps; a missing field comes out 'not stated', never 'passed'."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "No X post found yet. Check CI and whether the second readings of the 26 paragraph references land.",
+   "geo": {
+    "lat": 46.05,
+    "lon": 14.51,
+    "place": "Ljubljana",
+    "iso3": "SVN"
+   },
+   "audit": {
+    "units": 62,
+    "unit": "acts (about 16,000 articles)",
+    "refs_checked": 27560,
+    "faults_read": 16,
+    "basis": "README of 2026-12-11",
+    "note": "Lean proves which references point at repealed, annulled or missing text; most are intended transitional references. Of 69 suspicious references read twice, 16 are dangling where both readings agree. Findings are candidates to review; none checked by a lawyer."
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "27,560 internal, cross-act and relative references checked by the kernel"
+    },
+    {
+     "id": "in-force",
+     "evidence": "references to repealed or Constitutional-Court-annulled paragraphs proved"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "pinned PIS bytes with sha256; contract quotes checked word for word"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "mechanical, proved and reading labels; two readings must agree"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "statutory floors and caps tested against contract values"
+    }
+   ]
+  },
+  {
+   "id": "spain-leyprobada",
+   "kind": "project",
+   "title": "Ley Probada: Spanish law in Lean 4 (32 laws, references, faults, rules, IRPF calculator)",
+   "short": "Ley Probada (Spain)",
+   "who": "Jose Mejias (GitHub)",
+   "jurisdiction": "Spain",
+   "legal_domain": "Constitution, 13 core codes and 16 tax statutes and reglamentos; IRPF calculator; payment mandate model; constitutional reform (Arts. 166–169 CE); amendment-instruction linter",
+   "posts": [],
+   "sources": [
+    {
+     "url": "https://leyprobada.mejiasdev.com",
+     "title": "Ley Probada – project site"
+    }
+   ],
+   "corpus": {
+    "description": "Consolidated texts from the BOE Open Data API, snapshot with per-law dates",
+    "size": "32 laws, 9,931 provisions (9,290 in force), 29,778 subdivisions; 6,346 references; 936 rules in 3 laws; 25,539 declarations audited (README)",
+    "official_source": "no (BOE consolidated texts are informational; the README says only the gazette edition is official)"
+   },
+   "repo": {
+    "url": "https://github.com/mejiasd3v/spanish-law-lean",
+    "licence": "Apache-2.0",
+    "created": "2026-12-08",
+    "last_commit": "2026-12-11",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 60,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (not stated)",
+    "build": "lake build; tools/audit.sh for axioms",
+    "builds": "GitHub Actions CI on master: success (2026-12-11)",
+    "verdict": "README: 25,539 declarations, none uses sorry or native_decide, only standard axioms; 198 .lean files",
+    "ci": "green"
+   },
+   "approach": {
+    "route": "A+B",
+    "bommarito_level": "L1 for the corpus; L3 for the IRPF calculator and rule models",
+    "summary": "Lexifina-style structure and reference layer over 32 Spanish laws (each reference proved to reach an existing provision in force), a fault list (253 faults: 35 proved in the kernel, 218 recorded), Hohfeld-style norm records with verbatim quotes for 3 laws, an executable IRPF calculator in exact euro cents, a model of when IRPF or IVA payment is required, two readings of constitutional reform, and a linter that replays 5 amending acts (24 faults, 22 true by manual review). The README states what a proof shows and does not show."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "No X post found yet.",
+   "geo": {
+    "lat": 40.42,
+    "lon": -3.7,
+    "place": "Madrid",
+    "iso3": "ESP"
+   },
+   "audit": {
+    "units": 9931,
+    "unit": "provisions in 32 laws",
+    "refs_checked": 6346,
+    "faults_proved": 35,
+    "faults_read": 218,
+    "basis": "README of 2026-12-11",
+    "note": "253 faults in reference, numbering, wording, logic and outdated classes: 35 proved in the kernel, 218 recorded from reading. Separately, the amendment linter found 24 faults in 5 amending acts, 22 true by manual review."
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "6,346 cross-references proved to reach provisions in force"
+    },
+    {
+     "id": "numbering",
+     "evidence": "duplicate designations proved, e.g. two apartados numbered 1"
+    },
+    {
+     "id": "in-force",
+     "evidence": "references must reach provisions in force"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "IRPF calculator in euro cents with proved properties"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Hohfeld-style norm records per subdivision"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "faults split into kernel-proved and recorded"
+    }
+   ]
+  },
+  {
+   "id": "brazil-mcr-municipal",
+   "kind": "project",
+   "title": "mcr-law-lean: municipal laws of Marechal Cândido Rondon (Paraná) checked in Lean",
+   "short": "Marechal Cândido Rondon (Brazil)",
+   "who": "Carlos Alexandro Becker (@caarlos0)",
+   "jurisdiction": "Brazil – Marechal Cândido Rondon, Paraná (municipal)",
+   "legal_domain": "Municipal law: leis ordinárias and complementares, Lei Orgânica, amendments; dates, amounts, quorum, repeal and publication checks",
+   "posts": [],
+   "sources": [],
+   "corpus": {
+    "description": "Municipal SAPL catalogue and PDFs (text extraction, possibly OCR), LexML URNs, LC 95/1998 drafting rules",
+    "size": "README names the 153 Leis Complementares as the default run; 185 .lean files in the tree",
+    "official_source": "yes (municipal chamber SAPL); texts may come from OCR"
+   },
+   "repo": {
+    "url": "https://github.com/caarlos0/mcr-law-lean",
+    "licence": "MIT",
+    "created": "2026-12-10",
+    "last_commit": "2026-12-12",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 145,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (stdlib only)",
+    "build": "lake build; python3 -m scripts.run_mcr --verify-lean (task analyze)",
+    "builds": "GitHub Actions CI on main: success (2026-12-12)",
+    "verdict": "Findings promoted to kernel_verified only after lake build on the generated modules; README states the kernel does not authenticate the PDF, OCR or SAPL metadata",
+    "ci": "green"
+   },
+   "approach": {
+    "route": "A",
+    "bommarito_level": "L1 with small decidable rule checks",
+    "summary": "Adapts the DVNS and Lexifina approach to one municipality. Python extracts dates, amounts, percentages, quorum votes and catalogue metadata; Lean (decide +kernel) checks each finding, e.g. that a quoted '31 de novembro de 1989' decodes to a date that does not exist. Findings carry their source span, snapshot hash and an evidence status; the README draws a clear trust boundary (parsing runs outside Lean; OCR findings are only probable and must be checked against the official PDF). Designed to extend to Paraná and federal law via LexML."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "No X post found yet; README gives no headline counts of findings.",
+   "geo": {
+    "lat": -24.56,
+    "lon": -54.06,
+    "place": "Marechal Cândido Rondon",
+    "iso3": "BRA"
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "findings carry source spans and snapshot hashes"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "amounts, percentages and quorum thresholds checked by decide"
+    },
+    {
+     "id": "in-force",
+     "evidence": "duplicate repeal and future-reference checks from catalogue"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "kernel_verified versus structurally_checked and OCR-probable statuses"
+    }
+   ]
   }
  ]
 }

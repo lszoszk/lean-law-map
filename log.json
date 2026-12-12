@@ -353,7 +353,8 @@
     "poland-sobczak",
     "unfccc-decisions",
     "italy-lupo",
-    "korea-kr-law-atlas"
+    "korea-kr-law-atlas",
+    "thailand-phisite"
    ],
    "first_seen": "2026-12-09",
    "last_checked": "2026-12-12",
@@ -1704,7 +1705,7 @@
    "kind": "project",
    "title": "Lean Macau Law (Chinese/Portuguese)",
    "who": "Weiwen Yin (@weiwenyin)",
-   "jurisdiction": "Macau SAR",
+   "jurisdiction": "China, Macao Special Administrative Region",
    "legal_domain": "Post-1976 local enactments, 16 codes, Basic Law; bilingual comparison",
    "posts": [
     {
@@ -1833,7 +1834,7 @@
     "lat": 22.2,
     "lon": 113.54,
     "place": "Macau",
-    "iso3": "CHN"
+    "iso3": "MAC"
    },
    "audit": {
     "units": 130462,
@@ -1874,6 +1875,10 @@
     {
      "url": "https://www.yykspace.com/lean-cn-law/",
      "title": "Online portal and phase-1 report"
+    },
+    {
+     "url": "https://lean-cn-law.github.io/",
+     "title": "Lean CN Law community website"
     }
    ],
    "corpus": {
@@ -11726,7 +11731,8 @@
     "summary": "Replays the 1949 text through every amendment and proves, for all 507 provisions, that the result equals the current Government edition word for word; text is handled as numbers so splicing is kernel arithmetic. A small bill language lets anyone write an amendment and see what it leaves dangling and which of 39 tests of the Constitution fail. Proved cases include the 132nd Amendment Bill's fifty per cent seat increase, which no allocation can meet in 19 States, and the days on which Article 359 allowed courts to be closed to claims under Article 21. The rules (who must, may or must not) were read by a language model; Lean checks quotations, not meaning."
    },
    "derived_projects": [
-    "india-leangst"
+    "india-leangst",
+    "nepal-nepaleansambidhan"
    ],
    "first_seen": "2026-12-10",
    "last_checked": "2026-12-12",
@@ -13431,7 +13437,9 @@
    "kind": "project",
    "posts": [],
    "sources": [],
-   "derived_projects": [],
+   "derived_projects": [
+    "mexico-leanstitucion"
+   ],
    "first_seen": "2026-12-10",
    "last_checked": "2026-12-10",
    "id": "chile-chilean",
@@ -16932,6 +16940,10 @@
     {
      "url": "https://github.com/lszoszk/lean-law-map/issues/5",
      "title": "Correction requested by the maintainer (issue #5)"
+    },
+    {
+     "url": "https://github.com/CarterCole/lean-caselaw",
+     "title": "lean-caselaw: court decisions and citations in Lean (same author)"
     }
    ],
    "corpus": {
@@ -21187,7 +21199,9 @@
    "kind": "project",
    "posts": [],
    "sources": [],
-   "derived_projects": [],
+   "derived_projects": [
+    "india-leanita"
+   ],
    "first_seen": "2026-12-12",
    "last_checked": "2026-12-12"
   },
@@ -22274,6 +22288,1096 @@
     {
      "id": "proved-vs-read",
      "evidence": "kernel_verified versus structurally_checked and OCR-probable statuses"
+    }
+   ]
+  },
+  {
+   "id": "korea-kds5601",
+   "kind": "project",
+   "title": "Korean_Law_Lean: 87 Korean statutes with per-article Lean definitions and a contradiction checker",
+   "short": "Korea (KDS5601)",
+   "who": "KimDaeseong (GitHub KDS5601)",
+   "jurisdiction": "Republic of Korea",
+   "legal_domain": "87 laws: Constitution, Civil, Criminal and Commercial Codes, civil and criminal procedure, Framework Act on Administration, administrative procedure and litigation, tax, labour, social security, education, finance, plus 10 further laws chosen alphabetically",
+   "posts": [],
+   "sources": [],
+   "corpus": {
+    "description": "Texts of laws in force from the National Law Information Center (law.go.kr) split into article, paragraph, item and sub-item, with preamble and addenda; 50 laws taken from the legalize-kr archive at a pinned commit because law.go.kr could not be reached",
+    "size": "87 laws, 10,213 articles (480 marked deleted), 1,815 addenda; 1,709 of the 9,733 non-deleted articles have an own Lean definition (README of 12 Dec 2026)",
+    "official_source": "yes for the laws fetched from law.go.kr; 50 laws come from an archive and were not compared with the latest official versions (README)"
+   },
+   "repo": {
+    "url": "https://github.com/KDS5601/Korean_Law_Lean",
+    "licence": "Apache-2.0",
+    "created": "2026-12-12",
+    "last_commit": "2026-12-12",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 8,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (lakefile has no Mathlib dependency)",
+    "build": "lake build; lake test; lake exe law (checks, article lookup, search); python scripts/build_site.py makes an offline reading page",
+    "builds": "No GitHub Actions workflow in the repository (CI judge, 12 Dec 2026)",
+    "verdict": "README states no sorry, axiom or native_decide count; lakefile sets warningAsError; 185 .lean files in the tree; nothing was built locally",
+    "ci": "none"
+   },
+   "approach": {
+    "route": "A",
+    "bommarito_level": "L2 (typed definitions of articles); L3 only for the numeric-range and definition contradiction checks",
+    "summary": "Statute text is stored per article, paragraph and item as Lean data. Articles are then translated by hand into Lean definitions (for example the age of majority as 19 <= age), and a sentence splitter separates condition, exception proviso and effect. A checker looks for candidate contradictions between articles (duty or permission against prohibition, or numeric ranges with no common value) and inside one article; a proved lemma says two ranges conflict exactly when they share no value. The README says the checker judges neither legal effect nor priority, that zero candidates proves nothing about consistency, and that same wording may apply in different contexts."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "No CI. Check whether lists of contradiction candidates are committed or only shown in the generated page, and whether the 50 archive-sourced laws are compared with law.go.kr. No X post found yet. Other Korean entries: korea-klaw, korea-formalizelaw-kr, korea-constitution, korea-labour-ext.",
+   "geo": {
+    "lat": 37.57,
+    "lon": 126.98,
+    "place": "Seoul",
+    "iso3": "KOR"
+   },
+   "techniques": [
+    {
+     "id": "conflicts",
+     "evidence": "candidate contradictions between and inside articles; Range.conflict_iff proved"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "duty or permission against prohibition clauses matched by act wording"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "proviso translated as condition and not exception implies effect"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "import script pins version numbers, dates and archive commit; --check re-compares text"
+    }
+   ]
+  },
+  {
+   "id": "spain-ivanpayan",
+   "kind": "project",
+   "title": "lean-spanish-law: every in-force consolidated BOE norm, state and regional, with references checked in Lean",
+   "short": "Spain (IvanPayan)",
+   "who": "Ivan Payan (GitHub IvanPayan)",
+   "jurisdiction": "Spain",
+   "legal_domain": "All in-force consolidated norms in the BOE (6,865 state, 3,180 regional) at 11 Dec 2026; checks of links to other norms, article references between norms and internal references; amendment history of broken references",
+   "posts": [],
+   "sources": [
+    {
+     "url": "https://ivanpayan.github.io/lean-spanish-law/",
+     "title": "lean-spanish-law: explorer of all faults (GitHub Pages)"
+    }
+   ],
+   "corpus": {
+    "description": "Consolidated XML (all versions of each provision) and HTML from the BOE open-data API, with SHA-256 for every downloaded text; snapshot of 11 Dec 2026",
+    "size": "10,045 norms (6,865 state, 3,180 regional); 14,634 theorems; 124,406 BOE links, 58,212 article-level references to other norms and 123,244 internal references checked (README)",
+    "official_source": "no (BOE consolidated texts are informational; regional norms are official only in each region's gazette, per README)"
+   },
+   "repo": {
+    "url": "https://github.com/IvanPayan/lean-spanish-law",
+    "licence": "MIT",
+    "created": "2026-12-12",
+    "last_commit": "2026-12-12",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 5,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (lakefile has no Mathlib dependency)",
+    "build": "lake build in lean/; tools/auditoria.sh; mutation tests; SHA256SUMS check (README: about 100 s on 10 cores)",
+    "builds": "Workflow 'lean' (lean.yml), push and pull_request; latest completed run 12 Dec 2026 13:52 UTC: failure at the step checking SHA256SUMS, after the Lean build step; a newer run was in progress at 14:07 UTC; an earlier run (10:51 UTC) succeeded (CI judge, 12 Dec 2026)",
+    "verdict": "README: 14,634 theorems by decide +kernel, no sorry, no native_decide, no own axioms; checker proved equal to a linear-search specification; 10 altered theorems or data rejected by Lean; 96 .lean files in the tree",
+    "ci": "failing"
+   },
+   "approach": {
+    "route": "A",
+    "bommarito_level": "L1 (structure and references, with an equivalence proof for the checker)",
+    "summary": "Lexifina-style structure and reference layer over the whole consolidated BOE, state and regional. Lean states, norm by norm, the exact list of references that point to something that does not exist, is empty or has lapsed, and the fast checker is proved equivalent to a naive search. Because the BOE keeps every version, each broken reference is traced to the amendment that broke it, and published reforms not yet in force are compared with today's text. Precision is hand-sampled per family; implicit internal references are candidates only (0 of 10 real in a sample). The README says the code and reviews were done by an AI assistant with human supervision, not a jurist, and that Lean does not interpret the law."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "CI failing on the SHA256SUMS step; a newer run was in progress. Re-check. Compare with spain-leyprobada (32 laws), spain-constitution and spain-et, which the README names as related. No X post found yet.",
+   "geo": {
+    "lat": 40.42,
+    "lon": -3.7,
+    "place": "Madrid",
+    "iso3": "ESP"
+   },
+   "audit": {
+    "units": 10045,
+    "unit": "in-force norms (6,865 state, 3,180 regional)",
+    "basis": "README of 2026-12-12",
+    "note": "Three layers: 124,406 BOE links (2,692 do not resolve), 58,212 article-level references to other norms (1,265 do not resolve), 123,244 internal references (4,001 do not resolve; 36,970 explicit, 86,274 implicit). 1,166 broken references are traced to a later reform. Hand-checked samples: explicit references 8 of 10 real, implicit 0 of 10. Faults are candidates to review; some are deliberate transitional references."
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "124,406 BOE links and 58,212 article references checked by the kernel"
+    },
+    {
+     "id": "in-force",
+     "evidence": "references to empty, repealed, annulled or lapsed blocks listed as faults"
+    },
+    {
+     "id": "versions",
+     "evidence": "BOE version history identifies the reform that broke each reference"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "kernel-proved lists apart from hand-sampled precision per family"
+    }
+   ]
+  },
+  {
+   "id": "echr-mfurkanakinci",
+   "kind": "framework",
+   "title": "lean-echr: the European Convention on Human Rights and Rules of Court with defeasible multi-reading reasoning in Lean",
+   "short": "ECHR (lean-echr)",
+   "who": "mfurkanakinci (GitHub; LICENSE names Muhammed Furkan Akinci)",
+   "jurisdiction": "Council of Europe (European Convention on Human Rights)",
+   "legal_domain": "Convention, Protocols Nos. 1, 4, 6, 7, 12, 13 and 16, and the Rules of Court (edition in force 15 Sept 2025); reasoning modules on jurisdiction, admissibility, derogation and abuse, remedies, Arts. 2-4, 5, 6-7, 8-11 and 12-14",
+   "posts": [],
+   "sources": [
+    {
+     "url": "https://echr.mfurkan.dev/",
+     "title": "lean-echr: interactive explorer (Turkish and English)"
+    },
+    {
+     "url": "https://github.com/mfurkanakinci/lean-turkish-law",
+     "title": "lean-turkish-law: companion Turkish legislation formalisation (same author)"
+    }
+   ],
+   "corpus": {
+    "description": "Council of Europe texts: authentic English Convention, official Turkish translation and Rules of Court in English, with SHA-256 provenance. Empirical HUDOC datasets are kept apart from the proofs",
+    "size": "57 catalogued Convention and Protocol articles; 13 modules; 725 public theorems; 24 HUDOC-verified scenarios and a 30-case independent pilot; empirical map of 23,562 judgments 1960-2021 (README)",
+    "official_source": "yes (Council of Europe texts, per README)"
+   },
+   "repo": {
+    "url": "https://github.com/mfurkanakinci/lean-echr",
+    "licence": "MIT",
+    "created": "2026-12-12",
+    "last_commit": "2026-12-12",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 4,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (README: zero Mathlib)",
+    "build": "cd lean && lake build && lake exe echr; Python and Node check scripts with --check",
+    "builds": "Workflow 'Lean 4 ECHR CI' (ci.yml), push to main and pull_request, run 12 Dec 2026 13:42 UTC: success; it runs lake build, the axiom audit and negative controls (CI judge, 12 Dec 2026)",
+    "verdict": "README: 725 public theorems with standard axioms only; no sorry, admit, native_decide, custom axiom or unsafe, checked in CI; 25 of 25 negative controls rejected by the kernel; 40 .lean files in the tree",
+    "ci": "green"
+   },
+   "approach": {
+    "route": "C",
+    "bommarito_level": "L3 (executable defeasible rules, deadline arithmetic); interpretive divergence kept as explicit readings, not judged",
+    "summary": "A Lean library for the Convention, its Protocols and the Rules of Court. A four-valued verdict (compliant, violation, undetermined, unresolved collision) keeps missing facts apart from evaluative open texture and carries a reason trace. A defeasible engine (grounded extension of an argument graph, with a proved fixpoint theorem) runs nine reasoning modules, each under 16 interpretive readings that encode documented Strasbourg doctrinal axes. Core invariants, for example the non-derogable rights of Art. 15 para. 2, are proved across all 16 readings, and real divergence is shown. Lean outputs are compared with a TypeScript port and with HUDOC-verified cases; case frequency is not treated as validity."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "Check whether the 16-reading atlas and the HUDOC scenarios are tested by anyone beyond the author's own scripts. Same author as turkey-lean-turkish-law (companion). No X post found yet.",
+   "geo": null,
+   "techniques": [
+    {
+     "id": "defeasibility",
+     "evidence": "Dung grounded-extension engine with proved fixpoint theorem"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "16 interpretive readings; openTexture kept apart from missingFact"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "four-valued verdict: sat, viol, undet, conf"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Hohfeldian positions in Echr.Core.Defeasible"
+    },
+    {
+     "id": "differential",
+     "evidence": "Lean golden vectors compared with a TypeScript port, 85 assertions"
+    }
+   ]
+  },
+  {
+   "id": "canada-evengrey-tax",
+   "kind": "project",
+   "title": "canadian-tax-lean: Income Tax Act sections, a drafting-fault audit and Tax Court recreations in Lean with Mathlib",
+   "short": "Canada tax (evengrey)",
+   "who": "evengrey (GitHub)",
+   "jurisdiction": "Canada (federal)",
+   "legal_domain": "Income Tax Act (767 sections), Income Tax Regulations and Excise Tax Act (GST/HST); residency, employment, capital gains, RRSP, TFSA, pensions, family benefits, GAAR, CRA T1 return lines, five Tax Court of Canada recreations",
+   "posts": [],
+   "sources": [],
+   "corpus": {
+    "description": "Consolidated federal tax statutes and Tax Court of Canada cases extracted from a local database of Canadian law that is not in the repository",
+    "size": "767 ITA sections coded; 11,232 sections of ITA, ITR and ETA scanned; 124 tax statutes and 8,149 Tax Court cases extracted (README)",
+    "official_source": "not stated in the README (extracted from a local database)"
+   },
+   "repo": {
+    "url": "https://github.com/evengrey/canadian-tax-lean",
+    "licence": "Apache-2.0",
+    "created": "2026-12-12",
+    "last_commit": "2026-12-12",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 1,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "yes (rev v4.36.0)",
+    "build": "lake build; lake exe canadian-tax; Python scripts need a local database that is not in the repository",
+    "builds": "Workflow 'Lean Action CI' (lean_action_ci.yml), push and pull_request, run 12 Dec 2026 08:17 UTC: success; uses leanprover/lean-action and runs lake exe canadian-tax. A separate 'Create Release' workflow failed (CI judge, 12 Dec 2026)",
+    "verdict": "README: zero sorry, zero warnings; 26 .lean files in the tree; the CI run passed",
+    "ci": "green"
+   },
+   "approach": {
+    "route": "A+B",
+    "bommarito_level": "L3 (tax computation, T1 line evaluation, GST telescoping); L1 for the section registry",
+    "summary": "A typed registry of 767 ITA sections with cross-reference closure, exact integer-cent currency with rounding and proration proofs, executable models of tax computation, registered plans, pensions, family benefits, GST/HST and the GAAR, a CRA T1 line specification, and recreations of five Tax Court cases. A Python audit of 11,232 sections lists drafting defects (unclosed parentheses, references to repealed provisions), recorded in Lean. Proved items include a double-taxation result for discounted sales to a non-arm's-length child (s. 69(1)), a divergence between T1 line 15000 and the statutory order for loss carryforwards, and that no single-valued evaluator satisfies colliding 'notwithstanding' provisions. The README calls the defects real but does not separate parsing artefacts from errors in the law."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "Source database is not in the repository, so the audit cannot be rerun from it. Check whether the unclosed-parenthesis defects are artefacts of extraction. Other Canadian entries: canada-federal, canada-federal-lean-law. No X post found yet.",
+   "geo": {
+    "lat": 45.42,
+    "lon": -75.7,
+    "place": "Ottawa",
+    "iso3": "CAN"
+   },
+   "audit": {
+    "units": 11232,
+    "unit": "sections of ITA, ITR and ETA scanned",
+    "faults_proved": 67,
+    "basis": "README of 2026-12-12",
+    "note": "README: 67 drafting defects (30 unclosed parentheses, 33 references to repealed provisions, 3 stray closing parentheses, 1 duplicate subsection number), found by a Python script and kept as a 'machine-verified catalog' in Lean. The README does not say how many are extraction artefacts. Tarjan analysis: 443 of 717 active ITA sections in one circular component; 61 sections declare 'notwithstanding any other provision'."
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "binary-search cross-reference closure over 767 coded sections"
+    },
+    {
+     "id": "in-force",
+     "evidence": "33 active references to [Repealed] provisions listed"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "61 'notwithstanding' sections; collision impossibility theorem"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "integer-cent currency, rounding and proration proofs; s. 69(1) double taxation"
+    }
+   ]
+  },
+  {
+   "id": "thailand-phisite",
+   "kind": "project",
+   "title": "thai-law-lean: Thai Civil and Commercial Code and Penal Code as data, with parser agreement, reference faults and pilot rules",
+   "short": "Thailand (phisite)",
+   "who": "Phisit Siprasatthong (GitHub phisite)",
+   "jurisdiction": "Thailand",
+   "legal_domain": "Civil and Commercial Code (1,849 sections) and Penal Code (448 sections); rule pilots for capacity (ss. 15-21), juristic acts (ss. 149-151), prescription (ss. 193/9-193/30) and penalty bounds",
+   "posts": [],
+   "sources": [],
+   "corpus": {
+    "description": "Official v3 corpora captured from Krisdika web pages on 12 Dec 2026; 2021 CSV snapshots kept only as diff baselines; a non-official mirror used to recover paragraph breaks. Thai is the only authoritative text",
+    "size": "Civil and Commercial Code 1,849 sections, Penal Code 448 sections; parser agreement proved for 228 Book I sections; 299 penalty-bound records (README)",
+    "official_source": "yes for the v3 corpora (Krisdika); full comparison with the Gazette PDFs is listed as future work (README)"
+   },
+   "repo": {
+    "url": "https://github.com/phisite/thai-law-lean",
+    "licence": "CC0-1.0",
+    "created": "2026-12-12",
+    "last_commit": "2026-12-12",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 17,
+    "contributors": 0,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (README: core only, no Mathlib)",
+    "build": "build.sh or build.ps1: extract, lint, generate, Python tests, audit, lake build",
+    "builds": "Workflow 'CI' (ci.yml), push and pull_request, run 12 Dec 2026 11:06 UTC: success; uses leanprover/lean-action and runs scripts/audit.py (CI judge, 12 Dec 2026)",
+    "verdict": "scripts/audit.py fails on sorry, axiom, native_decide, implemented_by or extern in ThaiLaw/ (script read, not run); README states no count; 13 .lean files in the tree",
+    "ci": "green"
+   },
+   "approach": {
+    "route": "A+B",
+    "bommarito_level": "L1 for corpus and reference faults; L3 for the capacity, juristic-act and prescription pilot rules",
+    "summary": "Modelled on lexifina/lean-us-law and taiwan-law-lean. Statute text is kept as data, a Lean parser is proved to agree with the Python extractor section by section for Book I, and a linter checks references and headers in both codes, with findings stated as kernel-decided theorems and reading-tier candidates kept apart. A pilot of hand-written rules is anchored to exact quotes: age of majority, who may act on their own, void or voidable acts, and prescription periods with interruption and suspension. Open-textured predicates such as public order and good faith stay inputs. The README says theorems concern the encoding of a frozen snapshot, not the correctness of any reading."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "Early (Phase 2 pilot); README figures changed during the day (193 then 228 agreement theorems), so re-read the numbers. Contributor count is 0 in the API (commits not linked to an account). Check later for Penal Code rules. No X post found yet.",
+   "geo": {
+    "lat": 13.75,
+    "lon": 100.5,
+    "place": "Bangkok",
+    "iso3": "THA"
+   },
+   "audit": {
+    "units": 1849,
+    "unit": "sections of the Civil and Commercial Code (corpus v3); Penal Code 448 sections",
+    "faults_read": 47,
+    "basis": "README of 2026-12-12",
+    "note": "README: mechanical findings proved by decide on the 2021 snapshots (a header number differing from its row id, duplicate ids, header typos, one malformed header); no dangling or cancelled intra-code references among 457 Civil and Commercial Code and 411 Penal Code body references. 47 reading-tier item-sequence candidates, mostly artefacts of flattened paragraphs. Later check of paragraph references on corpus v2: 142 paragraph and 2,312 section references, 0 mechanical findings."
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "rules carry exact quotes; Lean parser agrees with extractor for 228 sections"
+    },
+    {
+     "id": "ref-resolve",
+     "evidence": "section references in both codes checked for dangling or cancelled targets"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "mechanical findings kernel-decided; reading-tier candidates kept separate"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "public order and good faith left as input facts"
+    },
+    {
+     "id": "procedure",
+     "evidence": "prescription periods, interruption, suspension and holiday rollover"
+    }
+   ]
+  },
+  {
+   "id": "macau-kingsley1116",
+   "kind": "project",
+   "title": "macau-law-lean: Macao Gazette catalogue, Basic Law rules and bilingual reference checks in Lean",
+   "short": "Macao (Kingsley1116)",
+   "who": "Kingsley (GitHub Kingsley1116)",
+   "jurisdiction": "China, Macao Special Administrative Region",
+   "legal_domain": "Basic Law (145 articles, 220 explicit rules); catalogue of laws, decree-laws, administrative regulations, dispatches and notices before and after 1999; models of nomination thresholds, quorum and majorities, terms, residency, deadlines, minimum wage and instalments",
+   "posts": [],
+   "sources": [],
+   "corpus": {
+    "description": "Chinese and Portuguese texts from the Legal Affairs Bureau gazette catalogue and Basic Law pages, with a snapshot round-trip proved in Lean; full local text is rebuilt by scripts, not stored in the repository",
+    "size": "Basic Law 145 articles and 220 explicit rules; catalogue size is not stated in the README",
+    "official_source": "yes (Legal Affairs Bureau gazette); the project is independent and not certified by the government (README)"
+   },
+   "repo": {
+    "url": "https://github.com/Kingsley1116/macau-law-lean",
+    "licence": "none (no LICENSE file)",
+    "created": "2026-12-12",
+    "last_commit": "2026-12-12",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 47,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (lakefile has no Mathlib dependency)",
+    "build": "scripts/bootstrap-lean.sh, then scripts/check.sh (lake build, leanchecker replay, Python and Node tests)",
+    "builds": "Workflow 'Check Macau Law' (check.yml), push and pull_request, latest run 12 Dec 2026 13:42 UTC: failure at 'scripts/check.sh --offline', before the Lean steps (CI judge, 12 Dec 2026)",
+    "verdict": "check.sh fails on sorry, admit, axiom or native_decide in MacauLaw/*.lean (script read, not run); README states no count; 18 .lean files in the tree",
+    "ci": "failing"
+   },
+   "approach": {
+    "route": "A+B",
+    "bommarito_level": "L1 for catalogue and references; L3 for the voting, nomination and deadline models",
+    "summary": "Independent implementation, after the method of Hong Kong Law in Lean, of a processor for Macao's Chinese and Portuguese gazette texts. Lean proves that stored bytes round-trip, checks the index and parent-child structure and looks up each explicit article reference and Basic Law link, while Python compares references across the two languages and lists candidates. Typed models cover nomination thresholds (50 of 300 against 66 of 400), quorum and majority arithmetic and instalment sums. The README says counts have different units, that a hint is not a legal error, and that each record's current validity must be checked separately."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "CI failing at the offline step; no LICENSE file; the catalogue and local text are not in the repository. Macao is already on the map as macau (Witmanyin/lean-macau-law): compare corpora. README names reowszer/hong-kong-law-lean as its method source. No X post found yet.",
+   "geo": {
+    "lat": 22.2,
+    "lon": 113.54,
+    "place": "Macau",
+    "iso3": "MAC"
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "stored bytes proved to round-trip; length and SHA-256 compared"
+    },
+    {
+     "id": "ref-resolve",
+     "evidence": "explicit article and Basic Law links looked up by Lean"
+    },
+    {
+     "id": "multilingual",
+     "evidence": "Chinese and Portuguese reference targets compared by Python"
+    },
+    {
+     "id": "procedure",
+     "evidence": "quorum, majorities, nomination thresholds and terms modelled"
+    }
+   ]
+  },
+  {
+   "id": "india-leanita",
+   "kind": "project",
+   "title": "LeanITA: the Income-tax Act 2025 against the 1961 Act, with a threshold fault proved in Lean",
+   "short": "India (Income-tax Act)",
+   "who": "allthingssecurity (GitHub)",
+   "jurisdiction": "India",
+   "legal_domain": "Income-tax Act, 2025 and Income-tax Act, 1961: five pairs of sections for a resident individual under the default new regime (slabs, rebate, standard deduction, short- and long-term gains on listed equity)",
+   "posts": [],
+   "sources": [],
+   "corpus": {
+    "description": "Ten section texts read from the Income Tax Department's side-by-side utility on 11 Dec 2026, each pinned with sha256; not the Gazette PDF",
+    "size": "10 section texts in five pairs; 11 .lean files (README, API)",
+    "official_source": "no (department web utility, not the Gazette; README)"
+   },
+   "repo": {
+    "url": "https://github.com/allthingssecurity/leanita",
+    "licence": "Apache-2.0",
+    "created": "2026-12-12",
+    "last_commit": "2026-12-12",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 2,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (README: no Mathlib)",
+    "build": "python3 tools/gen_texts.py; lake build; lake env lean Audit.lean; tools/break.sh",
+    "builds": "No GitHub Actions workflow in the repository (CI judge, 12 Dec 2026)",
+    "verdict": "README: axioms at most propext, Classical.choice and Quot.sound; worked examples use none; no sorry, no native_decide; 11 .lean files in the tree",
+    "ci": "none"
+   },
+   "approach": {
+    "route": "B",
+    "bommarito_level": "L3",
+    "summary": "Work in progress, first chapter. The tax under each Act is a function of income, and every rate and threshold must be tied to the section's words by a quotation that the kernel checks byte for byte. Theorems cover every income and gain. Reading section 198(3) of the 2025 Act as written, the Rs 1,25,000 threshold on long-term listed-equity gains is lost for residents whose other income is below Rs 4,00,000 (up to Rs 15,625 a year, and a one-rupee cliff); the purposive reading restoring the 1961 result is also proved, and agreement on slabs, rebate and short-term gains is proved. Nine wrong claims are shown rejected. The README lists what is left out: surcharge, cess, the old regime, losses and how a court would read the text."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "Work in progress by its own account; re-check for more section pairs. No CI. Same author as india-leangst; the README says its kernel comes from LeanGST, which comes from leanvidhan. No X post found yet.",
+   "geo": {
+    "lat": 28.61,
+    "lon": 77.21,
+    "place": "New Delhi",
+    "iso3": "IND"
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "each text carries sha256; every quoted rate checked byte for byte"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "tax difference and one-rupee cliff proved for every income and gain"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "literal and purposive readings of s. 198 both modelled"
+    }
+   ]
+  },
+  {
+   "id": "mexico-leanstitucion",
+   "kind": "project",
+   "title": "LEANstitución Mexicana: the Constitution of Mexico 1917–2026 as a Lean 4 program",
+   "short": "Mexico (LEANstitución)",
+   "who": "Alexis Alberto Reyna Sánchez (GitHub)",
+   "jurisdiction": "Mexico",
+   "legal_domain": "Constitution of the United Mexican States (CPEUM): 136 articles, 602 transitory articles of 159 reform decrees, dated reform histories since 1917; one proved contradiction (arts. 94 and 97); reform-drafting language",
+   "posts": [],
+   "sources": [],
+   "corpus": {
+    "description": "Official compiled CPEUM text of the Cámara de Diputados (last reform DOF 07-10-2026) and the chronological compilation of the Supreme Court (SCJN), 161 PDFs; source hashes in data/MANIFEST.json; the cut-off text enters the kernel as code points, the histories as byte edits",
+    "size": "136 articles, 1,661 provisions, 130,225 words; 159 reform decrees with 602 transitory articles; 155 histories, 1,036 dated versions, 881 reforms, 16,383 edits; 377 theorems (README)",
+    "official_source": "yes (Cámara de Diputados compiled edition and SCJN compilation; the README says the project itself is not an official edition)"
+   },
+   "repo": {
+    "url": "https://github.com/AlejoReyna/LEANstitucion_Mexicana",
+    "licence": "Apache-2.0",
+    "created": "2026-12-11",
+    "last_commit": "2026-12-12",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 13,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (README: core Lean 4 only)",
+    "build": "lake build; lake exe reporte; scripts/audit.sh (fails the build on sorry, native_decide or non-standard axioms)",
+    "builds": "Workflow 'CI' (ci.yml, jobs lean and datos), push + pull_request + weekly schedule, run 2026-12-12 03:16 UTC: success (CI judge, 12 Dec 2026)",
+    "verdict": "README: no sorry, no native_decide, no custom axioms; of 377 theorems 208 use no axiom and 169 only propext; 189 .lean files",
+    "ci": "green"
+   },
+   "approach": {
+    "route": "A",
+    "bommarito_level": "L2 (typed dates, counts and edit histories); one proved inconsistency between arts. 94 and 97",
+    "summary": "Reads the Constitution as a program. Every reform is stored as an edit list over the previous version and the kernel replays all 155 histories from 1917, checking length and fingerprint after each reform and the final text byte for byte against the SCJN compilation; 4,405 sabotaged histories are rejected except 367 equivalent ones. It measures how much text is 'spent' (30.8 % of words, band 29.3–35.2 %; 73.9 % of transitory words), proves that art. 94 (presidency of the Court renewed every two years) and art. 97 (every four years) cannot both hold, and shows a dangling reference to the Asamblea Legislativa del Distrito Federal. A small language lets a reform be written, checked against the text and re-tested. The README states what is a judgment: 394 transitory classifications by rule, 208 by AI-assisted reading, none checked by a lawyer."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "208 transitory readings (57 doubtful) are AI-assisted and not lawyer-checked; the art. 99 SCJN duplicated-sentence case is open; the weekly CI checks the Cámara text for new reforms. No X post found yet.",
+   "geo": {
+    "lat": 19.43,
+    "lon": -99.13,
+    "place": "Mexico City",
+    "iso3": "MEX"
+   },
+   "techniques": [
+    {
+     "id": "versions",
+     "evidence": "881 reforms replayed from 1917 with checks after each reform"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "source PDFs hash-pinned; final text equals SCJN version byte for byte"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "theorem that art. 94 and art. 97 cannot both hold"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "394 rule-based and 208 read classifications kept apart, with confidence band"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "208 transitory articles classified by AI-assisted reading, reasons recorded"
+    }
+   ]
+  },
+  {
+   "id": "nepal-nepaleansambidhan",
+   "kind": "project",
+   "title": "Nepaleansambidhan: the Constitution of Nepal with two amendments replayed as exact edits",
+   "short": "Nepal (Nepaleansambidhan)",
+   "who": "Mumukshu D.C (GitHub)",
+   "jurisdiction": "Nepal",
+   "legal_domain": "Constitution of Nepal (35 Parts, 308 Articles, 9 Schedules), 2072 text and two amendments; bill-writing language; 20 open findings on printing differences",
+   "posts": [],
+   "sources": [
+    {
+     "url": "https://scuba3198.github.io/nepaleansambidhan/",
+     "title": "Nepaleansambidhan – project site"
+    }
+   ],
+   "corpus": {
+    "description": "2072 base text, two amendments, the Law Commission 2081 text and the Ministry of Law consolidated copy (Nepali PDFs); each page read twice, from glyph ids and with Tesseract (nep); sources listed with sha256 in data/MANIFEST.json but not stored in the repository",
+    "size": "35 Parts, 308 Articles, 9 Schedules; 20 open findings (README)",
+    "official_source": "no (Ministry of Law copies and Wayback copies of Gazette page scans; the README says no Gazette was checked by a human and the text is not official)"
+   },
+   "repo": {
+    "url": "https://github.com/scuba3198/nepaleansambidhan",
+    "licence": "Apache-2.0",
+    "created": "2026-12-11",
+    "last_commit": "2026-12-12",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 3,
+    "commits": 29,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (no dependency in lakefile.toml)",
+    "build": "lake build (the workflow limits it to two minutes); tools/audit.sh; python tools/build_site.py for the site",
+    "builds": "Workflow 'site' (site.yml), push to main, calls 'build' (build.yml: lake build, audit, bill and kernel-rejection tests); run 2026-12-12 10:25 UTC: success (CI judge, 12 Dec 2026)",
+    "verdict": "README: Lean proves recorded 2072 text plus recorded edits gives recorded 2081 text, not that the recorded texts match the print; 54 .lean files; audit script run in CI, no axiom counts stated",
+    "ci": "green"
+   },
+   "approach": {
+    "route": "A",
+    "bommarito_level": "L1 (structure, amendment history as checked edits, typed bills)",
+    "summary": "Built from Leanvidhan. The Constitution is Lean data; the 2072 text, the two amendments and the printing differences between copies are byte edits that Lean, Python and JavaScript each replay to the recorded 2081 text. A bill language lets a bill be written against the 2081 text: a wrong quotation does not compile and a bill touching an open finding is warned. A static site offers reading, search, article history and a bill check in the browser. The README lists 20 places where the Law Commission 2081 text differs from the Ministry copy in a way that could affect meaning; none is verified by a person and none is called an error unless Lean proves it."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "20 open findings are unverified by any person; the date of the second amendment (2077-03-04 recorded, 2077-03-18 in the Ministry copy) is unexplained. Check for human verification against the Gazette. No X post found yet.",
+   "geo": {
+    "lat": 27.72,
+    "lon": 85.32,
+    "place": "Kathmandu",
+    "iso3": "NPL"
+   },
+   "techniques": [
+    {
+     "id": "versions",
+     "evidence": "two amendments and print differences replayed as exact edits"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "every source with address and sha256; no hand edits to force a match"
+    },
+    {
+     "id": "differential",
+     "evidence": "browser engine, Python and Lean replays must agree"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "page readings settled by an AI agent comparing glyph and OCR reads"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "open findings kept apart from anything Lean proves"
+    }
+   ]
+  },
+  {
+   "id": "germany-sy-d-arithmetic",
+   "kind": "project",
+   "title": "lean-german-law (Sy-D): German statutory arithmetic in Lean (ErbStG, EStG § 32a, GKG § 34, EnWG § 95) and a linter for federal law",
+   "short": "Germany (Sy-D)",
+   "who": "Simon Doba (GitHub)",
+   "jurisdiction": "Germany",
+   "legal_domain": "Inheritance and gift tax (ErbStG), income tax tariff (EStG § 32a, 2026), court fees (GKG § 34 and Anlage 2), fine caps in energy law (EnWG § 95) and weapons law (AWaffV § 34); cross-reference linting of federal statutes",
+   "posts": [],
+   "sources": [],
+   "corpus": {
+    "description": "Consolidated federal XML from gesetze-im-internet.de, kept as snapshots in the repository and pinned with SHA-256 (ErbStG, EStG, GKG; live audit snapshot of 10 Dec 2026)",
+    "size": "ErbStG §§ 10, 13c, 15–17, 19; EStG § 32a; GKG § 34 with all 42 rows of Anlage 2; EnWG § 95 before and after the November 2026 renumbering; AWaffV § 34 Nr. 11 (README)",
+    "official_source": "no (consolidated text from gesetze-im-internet.de; the README does not say it is the authentic text)"
+   },
+   "repo": {
+    "url": "https://github.com/Sy-D/lean-german-law",
+    "licence": "none (no LICENSE file in the repository)",
+    "created": "2026-12-09",
+    "last_commit": "2026-12-10",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 2,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (lake manifest lists no packages)",
+    "build": "cd lean && lake build (library GermanLaw and executable germanlaw_eval); scripts/z3_audit_and_benchmark.py for the Z3 audit and differential checks",
+    "builds": "No GitHub Actions workflow in the repository (CI judge, 12 Dec 2026)",
+    "verdict": "README states zero sorry, zero custom axiom, zero native_decide; an AxiomCheck file prints axioms; 11 .lean files in the tree",
+    "ci": "none"
+   },
+   "approach": {
+    "route": "B",
+    "bommarito_level": "L3 (executable tariff, fee and fine-cap rules with proofs over every input or every cent; not a model of the legal meaning)",
+    "summary": "The README limits Lean to the 'mechanical fringe' where the legislator writes a function, and says a proof checker cannot settle interpretation. Lean proves that the GKG § 34 fee formula agrees with all 42 rows of Anlage 2 at every cent from 0.01 to 500,000.00 (50,000,000 values), that the ErbStG § 19 tariff is non-decreasing with a 75% marginal bound, a cliff at the § 13c exemption limit, and monotonicity of the EStG § 32a tariff in all 5 zones. The compiled Lean binary is compared with lexifina/lean-tax-models (1,200 of 1,200 cases) and with Decimal arithmetic (500 of 500). A model of the EnWG § 95 renumbering shows a fine cap lost between the March 2026 and November 2026 versions. A separate Python linter scans federal XML for dead fines and missing paragraphs, and reports record candidate defects after review by two LLM judges."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "No X post found yet. No LICENSE file and no CI. The flags.csv that scripts/full_scan_658_flags.py reads is not in the repository; check where it comes from (possibly the fault lists of germany-federal). Same country as germany-federal, germany-julibd and germany-kreh, but different work (tariff arithmetic), so a separate entry.",
+   "geo": {
+    "lat": 52.52,
+    "lon": 13.4,
+    "place": "Berlin",
+    "iso3": "DEU"
+   },
+   "techniques": [
+    {
+     "id": "calc-properties",
+     "evidence": "fee formula equals Anlage 2 at every cent; tariff monotone, 75% marginal bound"
+    },
+    {
+     "id": "differential",
+     "evidence": "Lean binary against lexifina/lean-tax-models (1,200) and Decimal (500)"
+    },
+    {
+     "id": "versions",
+     "evidence": "EnWG § 95 modelled across the March and November 2026 renumbering"
+    },
+    {
+     "id": "in-force",
+     "evidence": "fine citing repealed AWaffV § 12 Abs. 2 S. 2 shown with a witness"
+    }
+   ]
+  },
+  {
+   "id": "canada-constitution-blair",
+   "kind": "project",
+   "title": "canadian-law-lean: the Canadian constitutional documents in English and French with every cross-reference checked, and Criminal Code Part I",
+   "short": "Canada Constitution (Blair)",
+   "who": "Derek Blair (GitHub)",
+   "jurisdiction": "Canada",
+   "legal_domain": "Constitution Acts 1867 and 1982 with the Charter, Canada Act 1982, the 30 documents named in the schedule to the Constitution Act, 1982 (s. 52(2)), and the Criminal Code (R.S.C. 1985, c. C-46) Part I, ss. 1–45",
+   "posts": [],
+   "sources": [
+    {
+     "url": "https://github.com/derekblair/canadian-law-lean/blob/main/paper/preprint.pdf",
+     "title": "Preprint: methods and trust boundary (in the repository)"
+    }
+   ],
+   "corpus": {
+    "description": "Justice Laws consolidations (XML, full-text HTML, index pages) pinned with SHA-256, English and French; documents not in Justice Laws are DERIVED consolidations with pinned sources, amendment chains and status qualifications",
+    "size": "2,633 provision and structural nodes in 32 document identities; 1,715 checked reference edges; Criminal Code Part I: 708 English and 681 French nodes, 831 use sites over 151 defined terms (README)",
+    "official_source": "no (Justice Laws office consolidations; derived texts are labelled DERIVED and are not presented as Justice Laws consolidations, per the README)"
+   },
+   "repo": {
+    "url": "https://github.com/derekblair/canadian-law-lean",
+    "licence": "none (no LICENSE file in the repository)",
+    "created": "2026-12-09",
+    "last_commit": "2026-12-11",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 42,
+    "contributors": 1,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.35.0",
+    "mathlib": "no (bundled core and Std only, no external packages)",
+    "build": "lake build; lake env lean CanadianLaw/Audit.lean; python3 tools/verify.py for the full offline release check",
+    "builds": "No GitHub Actions workflow in the repository (CI judge, 12 Dec 2026)",
+    "verdict": "README: standard axioms only, fully machine-checked with no gaps; 68 .lean files in the tree",
+    "ci": "none"
+   },
+   "approach": {
+    "route": "A",
+    "bommarito_level": "L1 (structure, status and cross-references, bilingual pairing); a bounded semantic slice at L2 (division-of-powers classes, amendment thresholds, Senate and Commons arithmetic)",
+    "summary": "A structure and reference layer for the Canadian constitutional documents. The headline theorem proves that the schedule rows are exactly 1–30 and that none is pending; the kernel checks provision identity, language, status, target resolution and English–French structural pairing. Criminal Code Part I is built the same way, with a definition graph whose use sites the kernel resolves from the definitions' stated scopes. The README says the legal meaning of the provisions is not formalised, that no theorem says what the law requires, and that source extraction, reference identification and legal classification are external steps. One finding it proves: the allocations listed in s. 37 sum to 309 while the sentence states 308."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "No X post found yet. No LICENSE file and no CI. Check whether the later Criminal Code tranches land and whether the M3-F findings are reviewed. Complements canada-federal (federal Acts and regulations); this repo covers the constitutional documents.",
+   "geo": {
+    "lat": 45.42,
+    "lon": -75.7,
+    "place": "Ottawa",
+    "iso3": "CAN"
+   },
+   "audit": {
+    "units": 2633,
+    "unit": "provision and structural nodes in 32 document identities",
+    "refs_checked": 1715,
+    "basis": "README read 2026-12-12",
+    "note": "1,715 is the number of checked target edges in the joined reference layer. Findings are listed in FAULTS.md (Criminal Code Part I: M3-F001 to M3-F034); the project says they are not a count of invalid laws."
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "1,715 checked target edges; every internal link carries source and target identity"
+    },
+    {
+     "id": "in-force",
+     "evidence": "status carried per node; repealed and spent text retained and labelled"
+    },
+    {
+     "id": "multilingual",
+     "evidence": "English and French nodes paired; bilingual pairing theorems"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "pinned Justice Laws files with SHA-256; DERIVED texts labelled with sources"
+    },
+    {
+     "id": "versions",
+     "evidence": "derived consolidations built from amendment chains, e.g. Manitoba Act, 1870"
+    }
+   ]
+  },
+  {
+   "id": "korea-lawlean-kwon",
+   "kind": "project",
+   "title": "Lawlean: Korean statutes as a reference graph, rule-based analyses, LLM intermediate representations and Lean 4 code",
+   "short": "Korea (Lawlean)",
+   "who": "Minjae Isaac Kwon (GitHub Isaac-Kwon)",
+   "jurisdiction": "Republic of Korea",
+   "legal_domain": "Korean statutes, administrative rules, local ordinances, precedents and the amendment history (legalize-kr corpus); reference and defined-term graph, 33 defect classes, conflict resolution between norms; Lean examples include the Personal Information Protection Act Art. 15",
+   "posts": [],
+   "sources": [
+    {
+     "url": "https://isaack.dev/lawlean/",
+     "title": "Lawlean – project site (English and Korean)"
+    }
+   ],
+   "corpus": {
+    "description": "The legalize-kr repository (statutes, administrative rules, local ordinances, precedents, full amendment history), cloned by the pipeline",
+    "size": "5,786 statute files as of 2026-12-09 (INSTRUCTIONS.md); about 30 GB of disk for a full run (README)",
+    "official_source": "no (a third-party repository of Korean legal texts; the README does not call it authentic)"
+   },
+   "repo": {
+    "url": "https://github.com/Isaac-Kwon/lawlean",
+    "licence": "none (no LICENSE file in the repository)",
+    "created": "2026-12-09",
+    "last_commit": "2026-12-12",
+    "stars": 14,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 143,
+    "contributors": 2,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (lakefile lists no dependencies)",
+    "build": "cd lean && lake build; Python pipeline stages 01–07 and 17, local LLM server (Ollama or vLLM) for the LLM stages, days to weeks per full run",
+    "builds": "Only workflow is docs.yml (website to GitHub Pages); no Lean CI. README says the Lean files build with lake build, all 18 jobs, checked 2026-12-09, and that there is no CI yet (CI judge, 12 Dec 2026)",
+    "verdict": "README states the build result of 2026-12-09; 20 .lean files in the tree; no statement on sorry or axioms",
+    "ci": "none"
+   },
+   "approach": {
+    "route": "A+C",
+    "bommarito_level": "L1 for the reference and defined-term graph (Python); Lean layer at L2 for typed dates, periods and norm vocabulary, with worked examples; L3 not shown",
+    "summary": "A pipeline in stages: rule-based enumeration, reference and defined-term graph and consistency analyses (broken references, delegation gaps, unsanctioned duties, open-textured phrases), then an LLM that classifies articles and writes an intermediate representation and Lean drafts, then Lean compilation and conflict checks, then human review. The Lean library has core types and a layer for law-specific problems: validity in time, conflict resolution (superior, special, later law), mutatis mutandis, deeming versus presumption, defeasible exceptions, delegation limits, deadline computation and Constitutional Court decisions. A defect checker covers 33 classes in Python and, for some, Lean, and the two results are compared. Method notes are in INSTRUCTIONS.md; prompts are in Korean."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "No X post found yet. No LICENSE file and no Lean CI. The README has no result counts and the Lean layer is mostly vocabulary and examples so far; check how many statutes get a compiled encoding. The Zenodo dataset DOI is commented out until published. GitHub lists the account 'claude' with most commits. Other Korean entries on the map: korea-krlaw, korea-lexkernel, korea-klaw.",
+   "geo": {
+    "lat": 37.57,
+    "lon": 126.98,
+    "place": "Seoul",
+    "iso3": "KOR"
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "reference graph and broken_refs analysis; unit-level cycle detection"
+    },
+    {
+     "id": "in-force",
+     "evidence": "temporal drift script; Lean validity periods and in-force-at-date"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "Lean type for provisos and provisos to provisos"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "superior, explicit, special and later-law resolution of norm conflicts"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "LLM writes IR and Lean drafts from rule-built input packets"
+    }
+   ]
+  },
+  {
+   "id": "japan-hourei-baxter",
+   "kind": "project",
+   "title": "hourei: the Japanese Banking Act in Lean article by article, with amendments as change sets and an interpreter that runs the rules",
+   "short": "Japan (hourei)",
+   "who": "Andrew Baxter (GitHub)",
+   "jurisdiction": "Japan",
+   "legal_domain": "Banking Act (銀行法), its enforcement Cabinet Order (銀行法施行令) and enforcement Ordinance (銀行法施行規則), with placeholders for terms from the Civil Code, Companies Act, Certified Public Accountants Act and Nationality Act",
+   "posts": [],
+   "sources": [
+    {
+     "url": "https://hourei.isandrew.com/",
+     "title": "法令 in Lean – explorer site"
+    }
+   ],
+   "corpus": {
+    "description": "e-Gov law XML snapshots pinned by law ID and revision ID (snapshots/ directory); each Lean module cites provisions by e-Gov article numbers",
+    "size": "Banking Act: 269 .lean modules; Cabinet Order: 75; Ordinance: 442; about 790 test modules; 1,604 .lean files in all (file counts from the tree; the repository has no README)",
+    "official_source": "no (e-Gov consolidated text; the repository does not claim it is the authentic text)"
+   },
+   "repo": {
+    "url": "https://github.com/andrewbaxter/hourei",
+    "licence": "0BSD",
+    "created": "2026-12-04",
+    "last_commit": "2026-12-12",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 56,
+    "contributors": 2,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.35.0",
+    "mathlib": "no (lake manifest lists no packages)",
+    "build": "nix-build -A checks (Lean library, encodings, decide cases, theorems, linters, axiom checks, export; interpreter against every Lean test vector; clippy)",
+    "builds": "Workflow 'ci' (ci.yml) runs on push to main and pull_request, but builds Lean through nix-build, not a direct lake step; latest run 2026-12-12 concluded failure with no jobs listed, the run of 2026-12-06 succeeded (CI judge, 12 Dec 2026)",
+    "verdict": "No README. The workflow comments and Horei/Check.lean describe linters for citations and IR, and a check that every cited constant uses only the three standard axioms; 1,604 .lean files in the tree",
+    "ci": "none"
+   },
+   "approach": {
+    "route": "B",
+    "bommarito_level": "L3 (executable article-level rules checked by test vectors; open terms marked, not decided)",
+    "summary": "Each article of the Banking Act and its two subordinate instruments is encoded as typed facts and cited definitions whose attributes name the e-Gov article, paragraph and item. Linters require a citation on every declaration and a form the interpreter can run, and a check requires standard axioms only. Terms the statute leaves to judgement carry status 'open'. A shared vocabulary covers duties with deadlines (including open-textured ones such as 遅滞なく and 速やかに) and sanctions. Amendments are change sets that produce dated views of the law, with bills as undated change sets. A Rust interpreter runs the compiled IR for web forms and an MCP server, and is tested against Lean on test vectors. Encoding is delegated to agents under a written guide (agents/GUIDE.md)."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "No X post found yet. No README, so the project's own claims and counts are unknown; re-check when one appears. The latest CI run (12 Dec) failed without running jobs; re-check the CI judge after a fix. Check whether the placeholders for the Civil Code and Companies Act get encoded.",
+   "geo": {
+    "lat": 35.68,
+    "lon": 139.69,
+    "place": "Tokyo",
+    "iso3": "JPN"
+   },
+   "techniques": [
+    {
+     "id": "source-fidelity",
+     "evidence": "e-Gov XML pinned by revision ID; every declaration cites an article"
+    },
+    {
+     "id": "versions",
+     "evidence": "amendments as dated change sets that produce views of the law"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "duties with deadlines and sanctions encoded in a shared vocabulary"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "judgement terms marked status open; open-textured deadlines named"
+    },
+    {
+     "id": "differential",
+     "evidence": "Rust interpreter checked against Lean on test vectors"
+    }
+   ]
+  },
+  {
+   "id": "japan-ritsulint-conao3",
+   "kind": "project",
+   "title": "ritsulint: a linter for Japanese statutes, with its reading rules written in Lean 4 and compiled to Rust",
+   "short": "Japan (ritsulint)",
+   "who": "Naoya Yamashita (GitHub conao3)",
+   "jurisdiction": "Japan",
+   "legal_domain": "Japanese statutes in e-Gov XML: read-as clauses (読み替え), references by position, numbering, tables of contents, brackets and defined terms",
+   "posts": [],
+   "sources": [
+    {
+     "url": "https://ritsulint.conao3.com/",
+     "title": "ritsulint – warnings for the laws in force on a date"
+    }
+   ],
+   "corpus": {
+    "description": "e-Gov law XML (bulk download of laws in force on a date, and per-revision API files); the README says this is consolidated text, not the Official Gazette",
+    "size": "4,854 provisions read under two or more read-as clauses of one paragraph, as of 2026-11-17 (README); the number of laws is not stated",
+    "official_source": "no (e-Gov consolidated text; the README says whether a warning is an error of the law is settled by the amending law in the Official Gazette)"
+   },
+   "repo": {
+    "url": "https://github.com/conao3/rust-ritsulint",
+    "licence": "Apache-2.0",
+    "created": "2026-11-16",
+    "last_commit": "2026-12-11",
+    "stars": 1,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "commits": 43,
+    "contributors": 2,
+    "stats_checked": "2026-12-12",
+    "star_series": []
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.35.0",
+    "mathlib": "no (lake manifest lists no packages)",
+    "build": "nix develop --command make check (cargo clippy and test, cd lean && lake build --wfail); make audit for the leanassay audit; make check-generated regenerates Rust from Lean",
+    "builds": "Workflow 'CI' (ci.yml), push to master + pull_request, run 2026-12-11: success; the workflow calls make check, whose test target runs lake build --wfail (CI judge, 12 Dec 2026)",
+    "verdict": "README: theorems proved for every input, a mutation audit (54 of 54 broken versions told apart) and 36 kernel-checked certificates; 9 .lean files in the tree (7 in lean/, 2 in audit/)",
+    "ci": "green"
+   },
+   "approach": {
+    "route": "B",
+    "bommarito_level": "L3 for the reading semantics (kernel-checked functions and certificates); the statutes themselves are not formalised",
+    "summary": "A linter whose rules for reading a provision (kanji numerals, splitting a paragraph into read-as clauses, resolving the words before 中 to provisions) are written in Lean 4 and compiled to Rust by leanfran, while Rust reads the XML and decides most of the 13 rules. A theorem shows that replacing clause by clause equals reading all clauses at once whenever the clauses are independent, and two further theorems show cases where they differ. Of 4,854 provisions read under two or more clauses, 4,602 are independent, 219 read differently in the two orders and 12 get a read-as-overlap warning. Each high-confidence read-as-quote warning whose quoted words are absent gets a kernel-checked certificate (36 for 35 warnings). The README lists what is trusted and not proved, and says a warning is not a finding of error in the law."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-12",
+   "last_checked": "2026-12-12",
+   "todo": "No X post found yet. Same author has conao3/lean-ritsuryo (Japanese period and age computations in Lean with proofs) and the tools leanfran and leanassay; lean-ritsuryo is not on the map and should be triaged next.",
+   "geo": {
+    "lat": 35.68,
+    "lon": 139.69,
+    "place": "Tokyo",
+    "iso3": "JPN"
+   },
+   "audit": {
+    "units": 4854,
+    "unit": "provisions read under two or more read-as clauses (as of 2026-11-17)",
+    "faults_proved": 35,
+    "basis": "README read 2026-12-12",
+    "note": "35 high-confidence read-as-quote warnings have kernel-checked certificates (36 certificates); the README says these describe the consolidated e-Gov text and a warning is not a finding of error in the law. Of the 4,854 provisions, 4,602 read the same in both orders and 219 differ."
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "positional references to missing paragraphs or items reported"
+    },
+    {
+     "id": "numbering",
+     "evidence": "duplicate paragraph or item numbers and item gaps reported"
+    },
+    {
+     "id": "versions",
+     "evidence": "history command traces each warning to the revision that introduced it"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "read-as-overlap: two clauses whose quoted words run into each other"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "README lists what is proved, what is trusted and what is heuristic"
     }
    ]
   }

@@ -13,7 +13,10 @@
   "replication.ci": "green (a Lean build passes in GitHub Actions) | failing | none (repo without Lean CI) | no_repo | na (commentary, non-Lean comparator)",
   "short": "optional short label for the map; default is the title up to its first bracket",
   "audit": "figures as the project reports them (README), not re-run: units + unit, refs_checked (cross-references examined), faults_proved (faults the project says Lean proves; may include extraction artefacts), confirmed (faults the project says are genuine after triage or official check), faults_read (faults found by LLM or human reading only), basis, note mostly_artefacts: true only when the project itself says most of its proved faults are extraction or parsing artefacts, not errors in the law.",
-  "techniques": "list of {id, evidence}: techniques from the top-level 'techniques' vocabulary that the project implements (README or code), with a short note on where"
+  "techniques": "list of {id, evidence}: techniques from the top-level 'techniques' vocabulary that the project implements (README or code), with a short note on where",
+  "audit.fault_types": "split of the reported faults by kind, only where the README gives the number: dead_refs (references to missing, repealed or not-in-force provisions), numeric (thresholds, dates, amounts: gaps, overlaps, impossible dates), conflicts (contradictions, incl. between language versions), textual (typos, numbering, drafting and amendment-instruction defects), other. Each {n | parts:[{n, kind, of?}], of: proved | read | confirmed (which audit figure it is part of), quote}. Parts are never summed.",
+  "audit.sample": "the project's own re-reading of a sample of its findings: {checked, correct, of (which findings), by: hand | AI | null (not stated), quote}. Only when both numbers are stated; checks of the extraction step alone are left out (Bourgeois, 'Checked, not compiled', 10 Dec 2026).",
+  "audit.standing": "{case, quote}: the project shows a real person or body falling into the fault (Bourgeois: 'can anyone stand in it?'); null for faults that matter only in principle"
  },
  "techniques": [
   {
@@ -374,7 +377,39 @@
     "faults_proved": 26188,
     "faults_read": 31507,
     "basis": "README results table of 2026-12-12",
-    "note": "Refs total not stated. 7,538 mechanical faults excluded. Read count includes wording faults; 1,516 are logic (the launch posts cited 2,365, from a reading)."
+    "note": "Refs total not stated. 7,538 mechanical faults excluded. Read count includes wording faults; 1,516 are logic (the launch posts cited 2,365, from a reading).",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "reference faults 33,989 (results/by-family table)",
+      "n": 33989
+     },
+     "textual": {
+      "quote": "numbering faults 263; wording faults 21,772",
+      "parts": [
+       {
+        "n": 263,
+        "kind": "numbering"
+       },
+       {
+        "n": 21772,
+        "kind": "wording (slips: wrong/missing/repeated word, punctuation, figure disagreeing with its words)"
+       }
+      ]
+     },
+     "other": {
+      "quote": "logic faults 1,516; outdated faults 7,693",
+      "parts": [
+       {
+        "n": 1516,
+        "kind": "logic"
+       },
+       {
+        "n": 7693,
+        "kind": "outdated"
+       }
+      ]
+     }
+    }
    },
    "techniques": [
     {
@@ -1195,7 +1230,19 @@
     "refs_checked": 186888,
     "faults_proved": 5763,
     "basis": "README of 2026-12-12 (commit 1233ae0), corrected figures of 8 Dec 2026",
-    "note": "Proved = 132 dangling refs + 5,631 undefined-term refs (local scope). Duplicates and divergences are executable only."
+    "note": "Proved = 132 dangling refs + 5,631 undefined-term refs (local scope). Duplicates and divergences are executable only.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "These, with the 101 internal faults above, are the proved dangling references: 132.",
+      "n": 132,
+      "of": "proved"
+     },
+     "other": {
+      "quote": "Definition references to a term not defined in the same instrument: 5,631 (local scope, kernel-proved).",
+      "n": 5631,
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -1555,7 +1602,28 @@
     "faults_proved": 645,
     "faults_read": 519,
     "basis": "README and REPORT headline figures",
-    "note": "Found by reading = 460 L1 (two blind readings) + 59 L2; a further 1,706 L1 come from the official record, in neither field."
+    "note": "Found by reading = 460 L1 (two blind readings) + 59 L2; a further 1,706 L1 come from the official record, in neither field.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Reference faults counted, each proved in Lean | 181 ... | 444 ...",
+      "parts": [
+       {
+        "n": 181,
+        "kind": "statutes, reference faults each proved in Lean"
+       },
+       {
+        "n": 444,
+        "kind": "regulations, reference faults each proved in Lean"
+       }
+      ],
+      "of": "proved"
+     },
+     "numeric": {
+      "quote": "59 L2 boundary & comparator faults confirmed by two blind readings over 77,601 typed quantities",
+      "n": 59,
+      "of": "read"
+     }
+    }
    },
    "techniques": [
     {
@@ -1845,7 +1913,14 @@
     "refs_checked": 73556,
     "faults_proved": 210,
     "basis": "README and results/counts.json",
-    "note": "Proved = 210 bilingual cross-reference mismatch locations; counts.json also lists 1,707 dangling internal refs."
+    "note": "Proved = 210 bilingual cross-reference mismatch locations; counts.json also lists 1,707 dangling internal refs.",
+    "fault_types": {
+     "conflicts": {
+      "quote": "At 210 locations across 152 instruments, the two language records point to different sets of articles from the same encoded location.",
+      "n": 210,
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -2285,7 +2360,21 @@
     "faults_proved": 8,
     "faults_read": 36,
     "basis": "README, counts generated from official page",
-    "note": "44 faults in the Code: 8 with kernel-proved evidence, 36 by quote-checked two-reader review; 330 citations read."
+    "note": "44 faults in the Code: 8 with kernel-proved evidence, 36 by quote-checked two-reader review; 330 citations read.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "8 citations that lead nowhere they should. Four cite provisions no longer in force",
+      "n": 8
+     },
+     "textual": {
+      "quote": "22 wording slips whose meaning is still clear",
+      "n": 22
+     },
+     "other": {
+      "quote": "10 outdated provisions: art. 1.790 printed in force though the Supreme Federal Court held it unconstitutional",
+      "n": 10
+     }
+    }
    },
    "techniques": [
     {
@@ -2898,7 +2987,14 @@
     "confirmed": 231,
     "basis": "README, run of 2026-12-10",
     "note": "63,524 dangling references are extraction candidates; 231 confirmed real by two AI readings. Proof uses native_decide.",
-    "mostly_artefacts": true
+    "mostly_artefacts": true,
+    "fault_types": {
+     "dead_refs": {
+      "quote": "うち参照切れ (dangling) 63,524",
+      "n": 63524,
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -2972,7 +3068,24 @@
     "refs_checked": 152159,
     "faults_proved": 17,
     "basis": "README of 2026-12-12 (commit f59f54f), snapshot 2026-12-09 plus 8 laws of 2026-12-10",
-    "note": "Units = 12,728 main + 14,057 supplementary articles. Proved = 12 deemed-reading mismatches + 3 hand-modelled norm contradictions + 2 missing refs (the README's fourth 'contradiction' is the same pair of missing refs in the Code of Criminal Procedure, counted once). The README also records one claim from a source document that did not reproduce; 21,475 raw parser flags (including false positives) are not counted as faults."
+    "note": "Units = 12,728 main + 14,057 supplementary articles. Proved = 12 deemed-reading mismatches + 3 hand-modelled norm contradictions + 2 missing refs (the README's fourth 'contradiction' is the same pair of missing refs in the Code of Criminal Procedure, counted once). The README also records one claim from a source document that did not reproduce; 21,475 raw parser flags (including false positives) are not counted as faults.",
+    "fault_types": {
+     "textual": {
+      "quote": "読み替え（引用句）の不一致 | 12 | 引用句が引用先に存在しないことを native_decide で証明",
+      "n": 12,
+      "of": "proved"
+     },
+     "conflicts": {
+      "quote": "規範矛盾の手モデル | 4 | 根拠条文の文字列を証明し、競合する帰結を decide で証明",
+      "n": 4,
+      "of": "proved"
+     },
+     "dead_refs": {
+      "quote": "参照先の不存在（厳密確認） | 2 | 刑訴法 96条7項・98条の4第2項 → 98条の17・98条の18",
+      "n": 2,
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -3093,7 +3206,40 @@
     "basis": "README of 2026-12-12 (commit 6ccc542, pushed 2026-12-10); docs/FULL.md, docs/LEAN4.md",
     "note": "4,239 confirmed inconsistencies in 1,665 laws (3,414 errors in current text, 825 left in spent provisions); 3,197 after removing suspected e-Gov update lags; sampled precision 97.9% on 246 checks. By how they were found: 609 proved by Lean (target absent or deleted), 216 found by mechanical checks, 3,414 found by reading; the README says all judgments are by LLMs, not legal opinions. 557,667 references were proved to exist.",
     "refs_checked": 557667,
-    "faults_proved": 609
+    "faults_proved": 609,
+    "fault_types": {
+     "dead_refs": {
+      "quote": "reference (存在しない参照・ずれた参照・法令名と番号の食い違い・削除された条への参照) | 1,363",
+      "n": 1363,
+      "of": "read"
+     },
+     "textual": {
+      "quote": "wording (誤字・脱字・衍字・語の取り違え・句読点) | 1,846",
+      "n": 1846,
+      "of": "read"
+     },
+     "other": {
+      "quote": "logic (定義の範囲外での使用・適用されない規定・場合の漏れ・矛盾) | 167 ; outdated 37",
+      "parts": [
+       {
+        "n": 167,
+        "kind": "logic"
+       },
+       {
+        "n": 37,
+        "kind": "outdated"
+       }
+      ],
+      "of": "read"
+     }
+    },
+    "sample": {
+     "checked": 246,
+     "correct": 236,
+     "of": "confirmed inconsistencies (4,239), stratified by origin; 5 incorrect, 5 unsure",
+     "by": "AI",
+     "quote": "抜き取り検査 246 件での精度は 97.9% (保留を誤りに数えて 95.8%)"
+    }
    },
    "techniques": [
     {
@@ -3387,7 +3533,21 @@
     "faults_proved": 585,
     "confirmed": 515,
     "basis": "README of 2026-12-12 (commit 6927d50); dead-reference check S007 of 2026-12-10",
-    "note": "585 dead-reference targets flagged by Lean; one LLM judged 522 accurate and a second confirmed 515 in 204 statutes. The README says these are not 515 proven legislative defects; Lean checks structural consistency only. Separately, the AI analysis of acts (not Lean, not reviewed by a lawyer) had reached 257 of 1,176 acts with 755 problems; a second model confirmed 334 of 348 problems it assessed, in 105 reports. These AI figures grow every hour."
+    "note": "585 dead-reference targets flagged by Lean; one LLM judged 522 accurate and a second confirmed 515 in 204 statutes. The README says these are not 515 proven legislative defects; Lean checks structural consistency only. Separately, the AI analysis of acts (not Lean, not reviewed by a lawyer) had reached 257 of 1,176 acts with 755 problems; a second model confirmed 334 of 348 problems it assessed, in 105 reports. These AI figures grow every hour.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "585 w 232 ustawach (wskazania z kategorii pewne przed przeglądem AI)",
+      "n": 585,
+      "of": "proved"
+     }
+    },
+    "sample": {
+     "checked": 585,
+     "correct": 515,
+     "of": "all 585 Lean-flagged dead-reference targets, re-checked by GPT (AI, not human, full review not a sample)",
+     "by": "AI",
+     "quote": "88,03% to precyzja adresów oryginalnego wyniku: 515/585."
+    }
    },
    "techniques": [
     {
@@ -3645,7 +3805,19 @@
     "refs_checked": 9421,
     "faults_proved": 21,
     "basis": "README (data to 9 December 2026)",
-    "note": "References checked = 9,410 resolving + 11 faulty. Proved = 11 dead references + 10 EN/CY contradictions."
+    "note": "References checked = 9,410 resolving + 11 faulty. Proved = 11 dead references + 10 EN/CY contradictions.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "9,410 cross-reference targets that resolve, and 11 reference faults",
+      "n": 11,
+      "of": "proved"
+     },
+     "conflicts": {
+      "quote": "10 contradictions between the English and Welsh texts, proved from the enacted text of both",
+      "n": 10,
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -3741,7 +3913,49 @@
     "faults_read": 415,
     "basis": "README, corpus fetched 2026-12-08",
     "note": "References checked = 215,653 proved + 103,010 reference faults; Found by reading = 191 + 224 confirmed readings; 102,330 proved faults screened as likely not slips.",
-    "mostly_artefacts": true
+    "mostly_artefacts": true,
+    "fault_types": {
+     "dead_refs": {
+      "quote": "unit-missing 43,567; law-repealed 23,395; subdivision-missing 19,337; provision-repealed 16,711",
+      "parts": [
+       {
+        "n": 43567,
+        "kind": "unit-missing"
+       },
+       {
+        "n": 23395,
+        "kind": "law-repealed"
+       },
+       {
+        "n": 19337,
+        "kind": "subdivision-missing"
+       },
+       {
+        "n": 16711,
+        "kind": "provision-repealed"
+       }
+      ],
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "identifier-twice-in-annex 543; designation-twice 168; publisher-identifier-collision 73",
+      "parts": [
+       {
+        "n": 543,
+        "kind": "identifier-twice-in-annex"
+       },
+       {
+        "n": 168,
+        "kind": "designation-twice"
+       },
+       {
+        "n": 73,
+        "kind": "publisher-identifier-collision"
+       }
+      ],
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -6414,7 +6628,14 @@
     "units": 334,
     "unit": "catalogue entries",
     "basis": "README, snapshot of 2026-12-08",
-    "note": "No corpus-wide counts; kernel-proved findings are individual (12 number collisions, doubled s. 79A)."
+    "note": "No corpus-wide counts; kernel-proved findings are individual (12 number collisions, doubled s. 79A).",
+    "fault_types": {
+     "textual": {
+      "quote": "The HRM Charter prints section 79A twice. The main body has 453 section starts and 452 distinct numbers",
+      "n": 1,
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -6499,7 +6720,19 @@
     "faults_proved": 28,
     "faults_read": 43,
     "basis": "README",
-    "note": "Found by reading = 34 wrong-paragraph citations + 9 wording mismatches, read by hand; 4 weaker cases excluded."
+    "note": "Found by reading = 34 wrong-paragraph citations + 9 wording mismatches, read by hand; 4 weaker cases excluded.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "1,022 resolve to a printed section and paragraph. 28 do not.",
+      "n": 28,
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "In nine rows the citation is right but the wording says something the rule doesn't.",
+      "n": 9,
+      "of": "read"
+     }
+    }
    },
    "techniques": [
     {
@@ -6587,7 +6820,19 @@
     "faults_proved": 6,
     "faults_read": 3,
     "basis": "README results and findings",
-    "note": "9 drafting defects: findings 1-6 from machine checks, 7-9 from reading; 260 cross-reference theorems, reference total not stated."
+    "note": "9 drafting defects: findings 1-6 from machine checks, 7-9 from reading; 260 cross-reference theorems, reference total not stated.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Cross-references to the wrong provision (findings 1 and 2)",
+      "n": 2,
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "Grammatical and verbal slips (findings 7 to 9)",
+      "n": 3,
+      "of": "read"
+     }
+    }
    },
    "techniques": [
     {
@@ -6871,7 +7116,46 @@
     "refs_checked": 452289,
     "faults_proved": 4431,
     "basis": "README of 2026-12-12 (commit 0bdc8a4); data fetched 2026-12-09",
-    "note": "Proved on the parsed law: 495 missing section, 1,407 missing paragraph or item, 2,521 repealed target, 8 duplicate designations. A fresh independent sample judged 68% (13 of 19) and 63% (12 of 19) of the first two lists to be real loose ends (95% intervals 46-85% and 41-81%); the repealed list was not resampled. Hand-read verdicts cover samples only."
+    "note": "Proved on the parsed law: 495 missing section, 1,407 missing paragraph or item, 2,521 repealed target, 8 duplicate designations. A fresh independent sample judged 68% (13 of 19) and 63% (12 of 19) of the first two lists to be real loose ends (95% intervals 46-85% and 41-81%); the repealed list was not resampled. Hand-read verdicts cover samples only.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "target § / Artikel / Anlage missing 495; target Absatz / Nummer / Buchstabe missing 1,407; target repealed ('weggefallen') 2,521",
+      "parts": [
+       {
+        "n": 495,
+        "kind": "section_missing"
+       },
+       {
+        "n": 1407,
+        "kind": "paragraph_or_item_missing"
+       },
+       {
+        "n": 2521,
+        "kind": "repealed_target"
+       }
+      ],
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "same designation twice in one law | 8",
+      "n": 8,
+      "of": "proved"
+     }
+    },
+    "sample": {
+     "checked": 19,
+     "correct": 13,
+     "of": "fresh sample of the 'target section missing' list judged real loose ends by an independent reader (95% interval 46-85%)",
+     "by": null,
+     "quote": "target § / Artikel / Anlage missing | 495 | 601 | 13 of 19 (68 %, 46–85 %)",
+     "also": [
+      {
+       "checked": 19,
+       "correct": 12,
+       "of": "target Absatz/Nummer/Buchstabe missing list (63%, 41-81%)"
+      }
+     ]
+    }
    },
    "techniques": [
     {
@@ -7043,7 +7327,14 @@
     "refs_checked": 67591,
     "confirmed": 255,
     "basis": "README of 2026-12-12 (commit 729275f)",
-    "note": "67,591 kernel-verified citations (52,017 within a law, 15,574 across laws); 255 confirmed live citation defects in 114 families. The earlier proved/confirmed split (1,159 / 127) is no longer stated."
+    "note": "67,591 kernel-verified citations (52,017 within a law, 15,574 across laws); 255 confirmed live citation defects in 114 families. The earlier proved/confirmed split (1,159 / 127) is no longer stated.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "255 across 114 families (253 verified citations + 2 CFF Art. 82 orphan sanctions; 0 unverified new rows)",
+      "n": 255,
+      "of": "confirmed"
+     }
+    }
    },
    "techniques": [
     {
@@ -7152,7 +7443,21 @@
     "refs_checked": 85921,
     "faults_proved": 922,
     "basis": "README of 2026-12-12 (commit 35a4cef; pilot release 8 December 2026)",
-    "note": "Lean proves 922 references to repealed or expired law in acts in force (303 in provisions that still read as live law), next to 85,040 references proved to point at law in force. These are reference anomalies, not proven legal contradictions. Unproved candidates are kept separate and not counted; no language model used. No lawyer has reviewed the results."
+    "note": "Lean proves 922 references to repealed or expired law in acts in force (303 in provisions that still read as live law), next to 85,040 references proved to point at law in force. These are reference anomalies, not proven legal contradictions. Unproved candidates are kept separate and not counted; no language model used. No lawyer has reviewed the results.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "922 references to law that is no longer in force, each proved from the structure",
+      "n": 922,
+      "of": "proved"
+     }
+    },
+    "sample": {
+     "checked": 50,
+     "correct": 50,
+     "of": "random sample of live proved faults: whether the fixed rules read the reference right",
+     "by": null,
+     "quote": "In a fresh random sample of 50 live faults, they read it right in all 50."
+    }
    },
    "techniques": [
     {
@@ -7238,7 +7543,21 @@
     "faults_read": 194,
     "basis": "README of 2026-12-12 (commit 900c79c) and REPORT.md",
     "note": "References checked = 181,775 that resolve + 6,241 that miss (the README gives the two figures, not a total). Proved = 5,200 of the 13,066 issues; the other 7,866 are only recorded. Found by reading = 194 of the 520 medium issues, confirmed by a free model's two readings, unreviewed by people. 36 issues sent to Lovdata on 8 Dec 2026 were confirmed by Lovdata as real reference errors; Lovdata said references to repealed provisions and old hjemmel need no fix, so those are rated low. The README says no person has checked these figures; Claude agents found about a third of medium issues real in a sample (17 of 52).",
-    "confirmed": 36
+    "confirmed": 36,
+    "fault_types": {
+     "dead_refs": {
+      "quote": "of the 520 medium issues now, 194 are confirmed, 55 split, 266 rejected and 5 not read yet",
+      "n": 194,
+      "of": "read"
+     }
+    },
+    "sample": {
+     "checked": 52,
+     "correct": 17,
+     "of": "medium-kind issues (cited section, ledd or item missing), random sample read by Claude agents",
+     "by": "AI",
+     "quote": "Medium kind (a cited §, ledd or item missing): 17 of 52 real, about a third (95% range 22–46%)."
+    }
    },
    "techniques": [
     {
@@ -7335,7 +7654,42 @@
     "faults_proved": 507,
     "confirmed": 383,
     "basis": "README, Fedlex snapshot 2026-12-11 (commit 5804585)",
-    "note": "52,035 resolved citations proved sound; 507 kernel-checked structural findings out of 945; 383 confirmed (56 substantive), reviewed by an AI assistant, not a lawyer; some kernel-checked findings were parser false positives."
+    "note": "52,035 resolved citations proved sound; 507 kernel-checked structural findings out of 945; 383 confirmed (56 substantive), reviewed by an AI assistant, not a lawyer; some kernel-checked findings were parser false positives.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "507 are kernel-checked structural findings (110 danglingRef, 194 refToInactive, 88 labelMarkupDefect, …)",
+      "parts": [
+       {
+        "n": 110,
+        "kind": "danglingRef"
+       },
+       {
+        "n": 194,
+        "kind": "refToInactive"
+       }
+      ],
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "88 labelMarkupDefect",
+      "n": 88,
+      "of": "proved"
+     }
+    },
+    "sample": {
+     "checked": 50,
+     "correct": 47,
+     "of": "blind re-check of confirmed findings with a single review (round 1); round 2 all 50 held up",
+     "by": "AI",
+     "quote": "round 1: 47 of 50 held up ... round 2: all 50 held up",
+     "also": [
+      {
+       "checked": 50,
+       "correct": 50,
+       "of": "round 2"
+      }
+     ]
+    }
    },
    "techniques": [
     {
@@ -8087,7 +8441,23 @@
    "audit": {
     "faults_proved": 26,
     "basis": "README and ArLegal/FINDINGS.md",
-    "note": "Certified dead refs: 7 in six tax statutes, 19 in corpus clone. 61 ambiguous cases not certified."
+    "note": "Certified dead refs: 7 in six tax statutes, 19 in corpus clone. 61 ambiguous cases not certified.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Six tax statutes 7 found, 7 certified; Corpus clone 22 found, 19 certified, 3 rejected by hand",
+      "parts": [
+       {
+        "n": 7,
+        "kind": "six tax statutes (InfoLEG), certified"
+       },
+       {
+        "n": 19,
+        "kind": "corpus clone lexifina/argentina-law, same-act references, certified"
+       }
+      ],
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -8592,7 +8962,21 @@
     "confirmed": 72,
     "faults_read": 4,
     "basis": "README verified snapshot of 2026-12-12 (commit 4792edf)",
-    "note": "8 kernel-proved faults; 72 confirmed by hand against the official text; 4 found by reading only. The 2,584 linter anomalies are not claimed as proved."
+    "note": "8 kernel-proved faults; 72 confirmed by hand against the official text; 4 found by reading only. The 2,584 linter anomalies are not claimed as proved.",
+    "fault_types": {
+     "numeric": {
+      "quote": "32 verified structural/logical fault records (incl. 7 impossible dates)",
+      "n": 7,
+      "of": "confirmed"
+     }
+    },
+    "sample": {
+     "checked": 10,
+     "correct": 8,
+     "of": "blind sample of secondary-legislation citations flagged stale/risk: genuine",
+     "by": null,
+     "quote": "flagged genuine stale/risk 8/10 = 80%"
+    }
    },
    "techniques": [
     {
@@ -8861,7 +9245,24 @@
     "faults_proved": 19951,
     "faults_read": 643,
     "basis": "README results table",
-    "note": "Total 21,766 faults; 1,172 mechanical, neither proved nor read."
+    "note": "Total 21,766 faults; 1,172 mechanical, neither proved nor read.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "reference refToInactive 11,684 total | 10,593 proved | 1,091 mechanical | 0 reading",
+      "n": 10593,
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "numbering duplicateDesignation 1,671 total, 1,671 proved",
+      "n": 1671,
+      "of": "proved"
+     },
+     "conflicts": {
+      "quote": "logic contradiction 80 total, 0 proved, 0 mechanical, 80 reading",
+      "n": 80,
+      "of": "read"
+     }
+    }
    },
    "techniques": [
     {
@@ -9194,7 +9595,14 @@
     "unit": "articles",
     "faults_proved": 1,
     "basis": "README (research pilot)",
-    "note": "125 ET articles compile; 438 apartados extracted. One proved conflict (art. 52 a)) from sampled anomaly search."
+    "note": "125 ET articles compile; 438 apartados extracted. One proved conflict (art. 52 a)) from sampled anomaly search.",
+    "fault_types": {
+     "conflicts": {
+      "quote": "It found 1 conflict, 0 dilemmas, 0 dead rules and 5 remedy (contrary-to-duty) rules.",
+      "n": 1,
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -9280,7 +9688,21 @@
     "units": 7439,
     "unit": "articles",
     "basis": "README headline claims",
-    "note": "240 dangling and 60 circular references reported, not stated as Lean-proved; 304 theorems concern calculators."
+    "note": "240 dangling and 60 circular references reported, not stated as Lean-proved; 304 theorems concern calculators.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "240 Git-traced dangling references to repealed articles",
+      "n": 240
+     },
+     "other": {
+      "quote": "60 mutual A ↔ B circular references",
+      "n": 60
+     },
+     "textual": {
+      "quote": "4 Turkish dotted İ (U+0130) typos in live CGI law",
+      "n": 4
+     }
+    }
    },
    "techniques": [
     {
@@ -9364,7 +9786,24 @@
     "faults_proved": 501,
     "faults_read": 12,
     "basis": "README results table",
-    "note": "Total 530; 17 mechanical. 28 tax-Act loopholes counted separately."
+    "note": "Total 530; 17 mechanical. 28 tax-Act loopholes counted separately.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "reference,refToInactive,proved,229 (results/summary.csv)",
+      "n": 229,
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "numbering,duplicateDesignation,proved,72 (results/summary.csv); README: numbering faults 72",
+      "n": 72,
+      "of": "proved"
+     },
+     "other": {
+      "quote": "outdated,expired,reading,10 (results/summary.csv)",
+      "n": 10,
+      "of": "read"
+     }
+    }
    },
    "techniques": [
     {
@@ -10057,7 +10496,14 @@
     "faults_proved": 4681,
     "confirmed": 1588,
     "basis": "README of 2026-12-12 (commit 0c65246) and contributi/v2/REPORT.md",
-    "note": "4,681 Lean theorems: 1,647 from v1 (1,588 certain, confirmed on the official text, and 59 probable) and 3,034 from v2, which found a fault in 3,002 state subsections, none already among the 1,647. The v2 report says every counted fault was confirmed on Normattiva. The project calls both counts a lower bound and separately estimates about 17,400 faulty commi from a sample, with a wide interval (9,000 to 32,900). In v2 language models read 29,813 subsections; a repealed reference counts only when two different models agree."
+    "note": "4,681 Lean theorems: 1,647 from v1 (1,588 certain, confirmed on the official text, and 59 probable) and 3,034 from v2, which found a fault in 3,002 state subsections, none already among the 1,647. The v2 report says every counted fault was confirmed on Normattiva. The project calls both counts a lower bound and separately estimates about 17,400 faulty commi from a sample, with a wide interval (9,000 to 32,900). In v2 language models read 29,813 subsections; a repealed reference counts only when two different models agree.",
+    "sample": {
+     "checked": 22,
+     "correct": 16,
+     "of": "class 'term already expired at publication' (hand-read sample)",
+     "by": null,
+     "quote": "La classe più debole è \"termine scaduto alla pubblicazione\" (precisione 16 su 22 sul campione letto)."
+    }
    },
    "techniques": [
     {
@@ -10248,7 +10694,14 @@
     "refs_checked": 581242,
     "faults_proved": 1079,
     "basis": "README (generated from results/counts.json), 9 Dec 2026",
-    "note": "Lean checked 217,351 references within a regeling and 363,891 to another one; 1,079 point at nothing (31 internal, 1,048 external)."
+    "note": "Lean checked 217,351 references within a regeling and 363,891 to another one; 1,079 point at nothing (31 internal, 1,048 external).",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "1,079 dangling references in the law text ... 31 point within the same regeling and 1,048 to another one.",
+      "n": 1079,
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -10351,7 +10804,21 @@
     "faults_proved": 25,
     "confirmed": 9,
     "basis": "README and docs/VERIFICATION.md of 2026-12-12 (commit 0109f8b)",
-    "note": "26 records flagged; review classed 9 as apparent drafting faults (8 distinct printed citations), 16 as historical references, 1 as an editorial note. Lean verifies table lookups for 25 of the findings; the editorial note rests on PDF evidence. Review was AI-assisted; no lawyer has reviewed it."
+    "note": "26 records flagged; review classed 9 as apparent drafting faults (8 distinct printed citations), 16 as historical references, 1 as an editorial note. Lean verifies table lookups for 25 of the findings; the editorial note rests on PDF evidence. Review was AI-assisted; no lawyer has reviewed it.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "The review classified 9 as apparent drafting faults, 16 as historical references, and 1 as an editorial note.",
+      "n": 9,
+      "of": "confirmed"
+     }
+    },
+    "sample": {
+     "checked": 26,
+     "correct": 9,
+     "of": "flagged records (AI-assisted review of PDF context)",
+     "by": "AI",
+     "quote": "An AI-assisted review checked the PDF context for all 26 records."
+    }
    },
    "techniques": [
     {
@@ -10866,7 +11333,23 @@
     "unit": "Acts and regulations",
     "faults_proved": 4523,
     "basis": "README, Dec 2026",
-    "note": "2,150 internal references point nowhere and 2,373 external references do not resolve, proved exact for the extracted data; extraction is pattern-based, so some are artefacts."
+    "note": "2,150 internal references point nowhere and 2,373 external references do not resolve, proved exact for the extracted data; extraction is pattern-based, so some are artefacts.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Internal references pointing nowhere: 2,150 ... External references not resolving: 2,373",
+      "parts": [
+       {
+        "n": 2150,
+        "kind": "internal"
+       },
+       {
+        "n": 2373,
+        "kind": "external"
+       }
+      ],
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -11150,7 +11633,27 @@
     "unit": "active laws and orders",
     "faults_proved": 3001,
     "basis": "README, Dec 2026",
-    "note": "65,000 references proved to resolve; 3,001 fault certificates (dangling targets, references to deleted or repealed provisions, outdated agencies, articles held unconstitutional and others)."
+    "note": "65,000 references proved to resolve; 3,001 fault certificates (dangling targets, references to deleted or repealed provisions, outdated agencies, articles held unconstitutional and others).",
+    "fault_types": {
+     "other": {
+      "quote": "41 Unamended Unconstitutional Articles Still On The Books ... across 14 active laws",
+      "n": 41,
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "12 unbalanced parentheses/brackets; 20 repeated-word typos",
+      "parts": [
+       {
+        "n": 12,
+        "kind": "unbalanced parentheses/brackets"
+       },
+       {
+        "n": 20,
+        "kind": "repeated-word typos"
+       }
+      ]
+     }
+    }
    },
    "techniques": [
     {
@@ -11381,7 +11884,7 @@
    "sources": [
     {
      "title": "Checked, not compiled: putting French law through a proof assistant (blog)",
-     "url": "https://dtsbourg.me"
+     "url": "https://dtsbourg.me/en/articles/checked-not-compiled"
     }
    ],
    "corpus": {
@@ -11470,7 +11973,29 @@
     "faults_proved": 22,
     "unit": "curated single-article findings",
     "basis": "README of 2026-12-11 (commit 457b01c)",
-    "note": "22 curated findings stated as Lean (omega) proofs; the README says the proofs certify the extracted bounds, not the reading, which was checked by hand against each article. Separately: 1,902 references to repealed articles from 1,560 articles in force (49 of 50 sampled at random were right) and at least 61 find-and-replace clauses quoting words their target does not contain (all read by hand); the README says the other classes in patch_history.json still contain false alarms. Decrees against statute limits: not yet tested. The total number of references or clauses examined is not stated for the 22 findings."
+    "note": "22 curated findings stated as Lean (omega) proofs; the README says the proofs certify the extracted bounds, not the reading, which was checked by hand against each article. Separately: 1,902 references to repealed articles from 1,560 articles in force (49 of 50 sampled at random were right) and at least 61 find-and-replace clauses quoting words their target does not contain (all read by hand); the README says the other classes in patch_history.json still contain false alarms. Decrees against statute limits: not yet tested. The total number of references or clauses examined is not stated for the 22 findings.",
+    "fault_types": {
+     "numeric": {
+      "n": 22,
+      "of": "proved",
+      "quote": "22 curated findings stated as Lean (omega) proofs (README); the blog sorts all 22 by how much room the gap leaves"
+     },
+     "dead_refs": {
+      "n": 1902,
+      "quote": "1,902 references, from 1,560 articles in force (found by script, outside Lean)"
+     }
+    },
+    "sample": {
+     "checked": 50,
+     "correct": 49,
+     "of": "references to repealed articles, sampled at random",
+     "by": "hand",
+     "quote": "1,902 references, from 1,560 articles in force | 49 of 50 sampled at random were right"
+    },
+    "standing": {
+     "case": "after a May 2026 decree, exactly one of 230 communautés d'agglomération (Grand Villeneuvois, 49,595 inhabitants) falls in the 49,001–49,999 gap of a pay table",
+     "quote": "blog post Checked, not compiled (10 Dec 2026)"
+    }
    }
   },
   {
@@ -11757,7 +12282,14 @@
     "faults_proved": 35,
     "basis": "README (commit 9759355, 10 Dec 2026) and data/faults.json (142 faults)",
     "note": "The README reports 2,321 places where Indian law is out of date or broken (2,328 in its chart). Its fault list grades 142 faults by how each is known: 35 proved (a Lean theorem states the fault, incl. kernel-checked lists of sections of central Acts that still cite the repealed IPC, CrPC 1973 and Evidence Act; the project notes that s. 8 of the General Clauses Act, 1897 carries such references over to the new codes), 53 mechanical, 36 read, 14 official and 4 proved only of a model. 16 of the 23 articles where the official 2026 edition differs from the replayed text are proved in Findings.lean.",
-    "faults_read": 36
+    "faults_read": 36,
+    "fault_types": {
+     "textual": {
+      "quote": "Sixteen are proved in Findings.lean, with both quotations checked against the page of the official PDF.",
+      "n": 16,
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -12402,7 +12934,21 @@
     "faults_proved": 8,
     "confirmed": 8,
     "basis": "README and results/counts.json (10 Dec 2026)",
-    "note": "8 references proved to point at nothing (2 missing sections, 6 missing subdivisions); the README calls them confirmed errors. 45,074 citations are not checked."
+    "note": "8 references proved to point at nothing (2 missing sections, 6 missing subdivisions); the README calls them confirmed errors. 45,074 citations are not checked.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "16,206 treaties from 3,224 volumes. 8 confirmed errors.",
+      "n": 8,
+      "of": "proved"
+     }
+    },
+    "sample": {
+     "checked": 8,
+     "correct": 8,
+     "of": "the 8 kernel-proved dangling references, read against scanned pages (whole set, not a sample)",
+     "by": "hand",
+     "quote": "Lean found 8 that point at nothing. I read all 8 against the scanned pages and the other language versions printed beside them. All 8 are real."
+    }
    },
    "geo": null,
    "techniques": [
@@ -12611,7 +13157,40 @@
     "faults_proved": 8,
     "basis": "README (commit 8025f5e, 10 Dec 2026; checked 2026-12-12)",
     "note": "No reference or numbering faults: all 122 references resolve and numbering has no gaps or repeats. Eight transitional deadlines that have long expired are proved (Lean checks the quoted words and that the period has passed); the README notes that such provisions are normal drafting practice and counts them following lean-us-law. Six further faults (two institutions that no longer exist, four gaps) are read, not proved.",
-    "faults_read": 6
+    "faults_read": 6,
+    "fault_types": {
+     "dead_refs": {
+      "quote": "0 wad: wszystkie 122 odesłania poprawne",
+      "n": 0,
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "0 wad: brak powtórzeń i luk w 243 artykułach",
+      "n": 0,
+      "of": "proved"
+     },
+     "other": {
+      "quote": "8 terminów, które dawno upłynęły; 2 nieistniejące instytucje; 4 luki: brak zastępcy Prezydenta po Marszałku Senatu",
+      "parts": [
+       {
+        "n": 8,
+        "kind": "expired transitional deadlines (outdated)",
+        "of": "proved"
+       },
+       {
+        "n": 2,
+        "kind": "non-existent institutions (outdated)",
+        "of": "read"
+       },
+       {
+        "n": 4,
+        "kind": "logic gaps (no deputy, no addressee, no rule on taking office, no deadline)",
+        "of": "read"
+       }
+      ],
+      "of": "read"
+     }
+    }
    },
    "geo": {
     "lat": 52.23,
@@ -12736,7 +13315,14 @@
     "faults_proved": 23,
     "faults_read": 10,
     "basis": "README, snapshot 2026-12-10",
-    "note": "33 candidates: 23 verified structural defects and 10 left for legal review; the cross-check was by an AI agent, not a lawyer. A larger unreviewed run over 6,068 instruments is reported apart."
+    "note": "33 candidates: 23 verified structural defects and 10 left for legal review; the cross-check was by an AI agent, not a lawyer. A larger unreviewed run over 6,068 instruments is reported apart.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Verified structural defects | 23 ... reports the ones that point at a provision that does not exist or is repealed.",
+      "n": 23,
+      "of": "proved"
+     }
+    }
    },
    "geo": {
     "lat": 38.72,
@@ -12839,7 +13425,28 @@
     "unit": "articles",
     "faults_proved": 16,
     "basis": "README (10 Dec 2026)",
-    "note": "16 reference-graph faults stated as Lean theorems over the encoded data; of 50 catalogued findings only one is graded as proved in Lean, 13 withdrawn."
+    "note": "16 reference-graph faults stated as Lean theorems over the encoded data; of 50 catalogued findings only one is graded as proved in Lean, 13 withdrawn.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "16 reference-graph faults stated as Lean theorems ... (13 inactiveRef, 2 levelSlip, 1 missingSubdivision)",
+      "parts": [
+       {
+        "n": 13,
+        "kind": "inactiveRef"
+       },
+       {
+        "n": 1,
+        "kind": "missingSubdivision"
+       }
+      ],
+      "of": "proved"
+     },
+     "other": {
+      "quote": "2 levelSlip",
+      "n": 2,
+      "of": "proved"
+     }
+    }
    },
    "geo": {
     "lat": 28.61,
@@ -13261,7 +13868,14 @@
     "unit": "acts",
     "faults_proved": 18452,
     "basis": "README, release v1 (10 Dec 2026)",
-    "note": "18,452 references to repealed acts proved; 11,444 of them are covered by a redirect clause, 7,008 are not. Also 76 delegated or implementing acts whose parent act was repealed."
+    "note": "18,452 references to repealed acts proved; 11,444 of them are covered by a redirect clause, 7,008 are not. Also 76 delegated or implementing acts whose parent act was repealed.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "finds 18,452 references to repealed EU acts in acts that are in force, proving each one in Lean 4's kernel",
+      "n": 18452,
+      "of": "proved"
+     }
+    }
    },
    "geo": null,
    "techniques": [
@@ -13331,7 +13945,23 @@
     "refs_checked": 618292,
     "faults_proved": 3831,
     "basis": "README results table (commit 7e4ed5b, 2026-12-10)",
-    "note": "39 dead links plus 3,792 citations of a missing article, in three languages, among 618,292 references checked (174,008 article citations and 444,284 links); 2,983 of the citations are in international law and mostly not errors; 294 domestic in-range cases are the list worth reading. README: precision of the citation finder not measured on a judged sample. One case checked by hand (a lower-case l for 1)."
+    "note": "39 dead links plus 3,792 citations of a missing article, in three languages, among 618,292 references checked (174,008 article citations and 444,284 links); 2,983 of the citations are in international law and mostly not errors; 294 domestic in-range cases are the list worth reading. README: precision of the citation finder not measured on a judged sample. One case checked by hand (a lower-case l for 1).",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Dead links 39; Citations of an article that is not there 3,792",
+      "parts": [
+       {
+        "n": 39,
+        "kind": "dead_links"
+       },
+       {
+        "n": 3792,
+        "kind": "citations_of_missing_article"
+       }
+      ],
+      "of": "proved"
+     }
+    }
    },
    "geo": {
     "lat": 46.95,
@@ -13422,7 +14052,24 @@
     "unit": "instruments",
     "faults_proved": 8812,
     "basis": "README (10 Dec 2026)",
-    "note": "8,812 proved, of which 6,280 broken XML links and 1,547 duplicated words; 779 dangling section citations and 205 mutual citation cycles."
+    "note": "8,812 proved, of which 6,280 broken XML links and 1,547 duplicated words; 779 dangling section citations and 205 mutual citation cycles.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Dangling Section Citations | 779 (table of Lean 4 kernel-proved Tier-1 faults)",
+      "n": 779,
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "Adjacent Duplicate Words | 1,547 (same table)",
+      "n": 1547,
+      "of": "proved"
+     },
+     "other": {
+      "quote": "Broken XML <InternalLink> Targets | 6,280 (same table)",
+      "n": 6280,
+      "of": "proved"
+     }
+    }
    },
    "geo": {
     "lat": 51.51,
@@ -13507,7 +14154,32 @@
     "faults_proved": 2,
     "faults_read": 13,
     "basis": "README (10 Dec 2026)",
-    "note": "15 contradictions: 2 marked Lean (the kernel proves both quotes are in the 2026 text), 13 found by reading."
+    "note": "15 contradictions: 2 marked Lean (the kernel proves both quotes are in the 2026 text), 13 found by reading.",
+    "fault_types": {
+     "conflicts": {
+      "quote": "15 places where two rules in force cannot both be followed as written. Lean means the kernel proved both quotes are in the 2026 text.",
+      "parts": [
+       {
+        "n": 2,
+        "kind": null,
+        "of": "proved"
+       },
+       {
+        "n": 13,
+        "kind": null,
+        "of": "read"
+       }
+      ]
+     },
+     "dead_refs": {
+      "quote": "8 broken references",
+      "n": 8
+     },
+     "textual": {
+      "quote": "3 typos in the official text",
+      "n": 3
+     }
+    }
    },
    "geo": {
     "lat": -33.45,
@@ -13749,7 +14421,21 @@
     "confirmed": 386,
     "faults_read": 386,
     "basis": "README, version 2, Numbers table (commit 3d1ff31, 2026-12-09)",
-    "note": "1,390 citations flagged by script; 412 passed two AI readers; 386 held after a third AI check against the raw text (5 refuted, 21 undecided). Lean re-checks lookups; no person has reviewed the findings."
+    "note": "1,390 citations flagged by script; 412 passed two AI readers; 386 held after a third AI check against the raw text (5 refuted, 21 undecided). Lean re-checks lookups; no person has reviewed the findings.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "kept 386 as a live citation of a provision that is repealed, missing or cited at the wrong level",
+      "n": 386,
+      "of": "confirmed"
+     }
+    },
+    "sample": {
+     "checked": 412,
+     "correct": 386,
+     "of": "citations that passed two AI readers, then a third AI check against raw e-Laws text",
+     "by": "AI",
+     "quote": "45 AI verifiers were told to refute each of the 412 from that text. 386 held, 5 were refuted, 21 undecided."
+    }
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
@@ -14209,7 +14895,39 @@
     "unit": "Acts",
     "refs_checked": 412488,
     "basis": "README (11 Dec 2026)",
-    "note": "Totals are in out/summary.md and hand-checked errors in FINDINGS.md; neither read in full here."
+    "note": "Totals are in out/summary.md and hand-checked errors in FINDINGS.md; neither read in full here.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Cites a provision that does not exist 529; Cites a subsection/paragraph the provision lacks 161",
+      "parts": [
+       {
+        "n": 529,
+        "kind": "provision_missing"
+       },
+       {
+        "n": 161,
+        "kind": "subsection_missing"
+       }
+      ]
+     },
+     "textual": {
+      "quote": "Two provisions with the same number 304; Calls a provision by the wrong level 168; Unbalanced brackets in a section 448",
+      "parts": [
+       {
+        "n": 304,
+        "kind": "duplicate_number"
+       },
+       {
+        "n": 168,
+        "kind": "wrong_level"
+       },
+       {
+        "n": 448,
+        "kind": "unbalanced_brackets"
+       }
+      ]
+     }
+    }
    },
    "geo": {
     "lat": 51.51,
@@ -14387,7 +15105,14 @@
     "unit": "norms (11,029 articles)",
     "faults_proved": 122,
     "basis": "README of 2026-12-12 (commit 0876909), figures of 2026-12-10",
-    "note": "README table: 122 inconsistencies certified with evidence in Lean; 2,817 cross-references proved live (total examined not stated, so not entered as references checked); 14 logical/legal findings read in depth and checked as literal quotes. Total articles given as 11,029 (earlier note said 10,980)."
+    "note": "README table: 122 inconsistencies certified with evidence in Lean; 2,817 cross-references proved live (total examined not stated, so not entered as references checked); 14 logical/legal findings read in depth and checked as literal quotes. Total articles given as 11,029 (earlier note said 10,980).",
+    "sample": {
+     "checked": 14,
+     "correct": 14,
+     "of": "logical/legal findings read in depth (literal quotes checked against SPIJ)",
+     "by": "AI",
+     "quote": "Hallazgos lógicos/jurídicos verificados (3 familias de modelos) | 14 (100% citas literales en SPIJ)"
+    }
    },
    "geo": {
     "lat": -12.05,
@@ -14549,7 +15274,30 @@
     "unit": "Gazettes",
     "refs_checked": 1130,
     "basis": "README (11 Dec 2026)",
-    "note": "975 references resolved; 16 acts cite unpublished extraordinary Gazettes; 124 verified numbering gaps."
+    "note": "975 references resolved; 16 acts cite unpublished extraordinary Gazettes; 124 verified numbering gaps.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "16 official acts citing unpublished Extraordinary Gazettes; 91 citations to post-1999 Gazettes missing from the index",
+      "parts": [
+       {
+        "n": 16,
+        "kind": "acts citing unpublished Extraordinary Gazettes"
+       },
+       {
+        "n": 91,
+        "kind": "citations to post-1999 Gazettes missing from index"
+       },
+       {
+        "n": 2,
+        "kind": "citations to a Gazette dated later than the citing one"
+       }
+      ]
+     },
+     "textual": {
+      "quote": "232 unpublished Extraordinary Gazette numbers since 2012 across 124 verified consecutive numbering gaps",
+      "n": 124
+     }
+    }
    },
    "geo": {
     "lat": 10.48,
@@ -15262,7 +16010,34 @@
     "refs_checked": 264846,
     "faults_proved": 1346,
     "basis": "README of 2026-12-11",
-    "note": "1,346 references point to something the book does not hold (450 internal, 617 to other laws, 279 to sections of other laws); 4,252 borrowed definitions not found in the cited law are counted separately. The source is Wikisource, not the official Reshumot text. A person compared only four faults with other published copies: one is an error in the law, two are Wikisource typos, one is open."
+    "note": "1,346 references point to something the book does not hold (450 internal, 617 to other laws, 279 to sections of other laws); 4,252 borrowed definitions not found in the cited law are counted separately. The source is Wikisource, not the official Reshumot text. A person compared only four faults with other published copies: one is an error in the law, two are Wikisource typos, one is open.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "450 internal, 617 to other laws, 279 to sections of other laws (faults)",
+      "parts": [
+       {
+        "n": 450,
+        "kind": "internal"
+       },
+       {
+        "n": 617,
+        "kind": "other_law"
+       },
+       {
+        "n": 279,
+        "kind": "section_of_other_law"
+       }
+      ],
+      "of": "proved"
+     }
+    },
+    "sample": {
+     "checked": 4,
+     "correct": 1,
+     "of": "faults compared with other published copies (not random): 1 error in the law, 2 Wikisource typos, 1 open",
+     "by": "hand",
+     "quote": "a person has checked only four faults"
+    }
    }
   },
   {
@@ -15766,7 +16541,21 @@
     "faults_proved": 12,
     "basis": "README of 2026-12-12 (commit 085c731)",
     "note": "12 broken references (to repealed articles or parts), each hand-checked against the official e-TAR text and proved in Lean; the README says the theorem proves a statement about the text as read, and that the reading was checked. The Lean part covers the 9 codes and 4 more acts; the pipeline over all in-force laws is Python. Temporal candidates still await hand adjudication.",
-    "confirmed": 12
+    "confirmed": 12,
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Result: 12 verified broken references (references to repealed articles/parts), each hand-verified against the official text and proved in Lean.",
+      "n": 12,
+      "of": "proved"
+     }
+    },
+    "sample": {
+     "checked": 12,
+     "correct": 12,
+     "of": "all 12 broken references (whole set, not a sample)",
+     "by": "hand",
+     "quote": "each hand-verified against the official text and proved in Lean"
+    }
    }
   },
   {
@@ -15846,7 +16635,14 @@
     "units": 10142,
     "unit": "in-force instruments (154,055 paragraphs)",
     "basis": "README of 2026-12-12 (commit da4d744, committed 2026-12-11)",
-    "note": "Raw structural mismatches of 4,369 internal and 2,860 cross-instrument references are reported; the README says they are not in themselves legal errors (staged entry into force, transitional clauses, later amending orders). v2 adds 68 kernel-proved structural enabling-clause (hjemmel) mismatches, which the README says are not ultra vires faults. Not triaged by a lawyer; a 20-case spot-check of the enabling-clause parser found no errors."
+    "note": "Raw structural mismatches of 4,369 internal and 2,860 cross-instrument references are reported; the README says they are not in themselves legal errors (staged entry into force, transitional clauses, later amending orders). v2 adds 68 kernel-proved structural enabling-clause (hjemmel) mismatches, which the README says are not ultra vires faults. Not triaged by a lawyer; a 20-case spot-check of the enabling-clause parser found no errors.",
+    "sample": {
+     "checked": 15,
+     "correct": 15,
+     "of": "random sample of the 459 unresolved BEKH preamble citation rows: structurally confirmed",
+     "by": null,
+     "quote": "15/15 structurally confirmed in random sample, 95% CI 78.2-100%"
+    }
    }
   },
   {
@@ -16057,7 +16853,14 @@
    "audit": {
     "basis": "README of 2026-12-12 (commit 4c44343, committed 2026-12-11)",
     "note": "69 published errors, each read by hand with a link to the official text and a Lean theorem: 14 impossible dates, 34 repeated words, 1 double article number, 9 references to repealed articles, 6 to repealed paragraphs, 1 to a repealed EU act, 4 regional references to state rules already repealed. The first count of 3,316 was withdrawn on 11 Dec 2026 after an independent review. Readers on the new samples were language models, spot-checked; Wilson lower bounds for the reference classes are 0.10, 0.07 and 0.07 (publication threshold 0.90). The README says Lean does not decide whether a reference is an error; that is by reading.",
-    "faults_read": 69
+    "faults_read": 69,
+    "sample": {
+     "checked": 40,
+     "correct": 8,
+     "of": "post-filter 'reference to repealed article' class (Lean-read sample, 23 false, 9 doubtful)",
+     "by": null,
+     "quote": "Rinvio ad articolo abrogato | 1.359 | 40 | 8 | 23 | 9"
+    }
    }
   },
   {
@@ -16371,7 +17174,49 @@
     "faults_read": 316,
     "unit": "statutes in force",
     "basis": "README of 2026-12-11",
-    "note": "Confirmed by an LLM check against the text and history, not by a lawyer: 52 dangling references, 101 internal defects (61 minor), 30 stale EU references, 22 regulations without basis, 20 missing regulations, plus 91 metadata errors. Only selected findings are in Lean."
+    "note": "Confirmed by an LLM check against the text and history, not by a lawyer: 52 dangling references, 101 internal defects (61 minor), 30 stale EU references, 22 regulations without basis, 20 missing regulations, plus 91 metadata errors. Only selected findings are in Lean.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "D3 52 refer to repealed or never-existing provision; D8 30 rely on an EU act no longer in force",
+      "parts": [
+       {
+        "n": 52,
+        "kind": "D3"
+       },
+       {
+        "n": 30,
+        "kind": "D8"
+       }
+      ],
+      "of": "read"
+     },
+     "other": {
+      "quote": "D6 101 (61 minor); D1 22; D5 20; metadata M1 50 + D4 41",
+      "parts": [
+       {
+        "n": 101,
+        "kind": "D6_internal_defects"
+       },
+       {
+        "n": 22,
+        "kind": "D1_lost_basis"
+       },
+       {
+        "n": 20,
+        "kind": "D5_missing_regulation"
+       },
+       {
+        "n": 50,
+        "kind": "M1_metadata"
+       },
+       {
+        "n": 41,
+        "kind": "D4_metadata"
+       }
+      ],
+      "of": "read"
+     }
+    }
    },
    "short": "Poland (Kardaś)"
   },
@@ -16607,7 +17452,11 @@
     "faults_read": 24,
     "unit": "findings (523 theorems)",
     "basis": "README of 2026-12-12 (commit 9a4f639; repository commit 11 Dec 2026)",
-    "note": "24 findings (drafting mistakes, gaps, easily missed powers), each labelled by how sure the authors are: 11 'in the text', 8 'follows from our model' (Lean proves it of the rules as written down), 5 'our interpretation'. Lean cannot check that the model reads the text correctly."
+    "note": "24 findings (drafting mistakes, gaps, easily missed powers), each labelled by how sure the authors are: 11 'in the text', 8 'follows from our model' (Lean proves it of the rules as written down), 5 'our interpretation'. Lean cannot check that the model reads the text correctly.",
+    "standing": {
+     "case": "in 2023 a President neither signed nor returned a Bill, which the Constitution does not provide for, and a dispute followed",
+     "quote": "If the President neither signs nor returns a Bill, nothing says whether it becomes law. This happened in 2023 and caused a dispute."
+    }
    },
    "short": "Pakistan (Constitution)"
   },
@@ -16686,7 +17535,14 @@
     "refs_checked": 893682,
     "faults_proved": 36855,
     "basis": "README of 2026-12-11",
-    "note": "36,855 references to repealed or absent text; a further 664 impossible dates, past deadlines or doubled words; 30,461 cases reported apart and not counted, 11,503 of them covered by a redirect clause."
+    "note": "36,855 references to repealed or absent text; a further 664 impossible dates, past deadlines or doubled words; 30,461 cases reported apart and not counted, 11,503 of them covered by a redirect clause.",
+    "sample": {
+     "checked": 40,
+     "correct": 38,
+     "of": "state-law references citing an act repealed in full (random sample read by Claude)",
+     "by": "AI",
+     "quote": "cites an act repealed in full | 38 of 40 | 39 of 40"
+    }
    },
    "short": "Italy (lean-italian-law)"
   },
@@ -16773,7 +17629,29 @@
     "faults_proved": 47,
     "faults_read": 38,
     "basis": "README of 2026-12-11",
-    "note": "85 findings: fossils, contradictions, model findings, history, dangling references and typos (30 of 33 typos are by reading)."
+    "note": "85 findings: fossils, contradictions, model findings, history, dangling references and typos (30 of 33 typos are by reading).",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "reference | 8 | 3 | 11",
+      "n": 8,
+      "of": "proved"
+     },
+     "conflicts": {
+      "quote": "contradiction | 2 | 3 | 5",
+      "n": 2,
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "typo | 3 | 30 | 33",
+      "n": 30,
+      "of": "read"
+     },
+     "other": {
+      "quote": "fossil | 11 | 0 | 11",
+      "n": 11,
+      "of": "proved"
+     }
+    }
    },
    "short": "Philippines (Penal Code)"
   },
@@ -17042,7 +17920,21 @@
     "refs_checked": 125739,
     "faults_proved": 19,
     "basis": "README of 2026-12-12 (commit e4f2769)",
-    "note": "State codes: 19 references name no section or chapter of the cited code; each is read against the text in the README. Houston: 186 Code section citations, 2 Charter citations and 19 state-code citations name nothing (proved by the kernel). Harris County: 9 links into the state codes name no section or chapter (proved), and 41 internal links name an anchor the code does not have. Blocks and norm readings are machine-written and not reviewed by a lawyer."
+    "note": "State codes: 19 references name no section or chapter of the cited code; each is read against the text in the README. Houston: 186 Code section citations, 2 Charter citations and 19 state-code citations name nothing (proved by the kernel). Harris County: 9 links into the state codes name no section or chapter (proved), and 41 internal links name an anchor the code does not have. Blocks and norm readings are machine-written and not reviewed by a lawyer.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "So the text has five stale citations and one mis-tagged one.",
+      "n": 5,
+      "of": "proved"
+     }
+    },
+    "sample": {
+     "checked": 19,
+     "correct": 5,
+     "of": "the 19 state-code references naming no section or chapter, each read against the text",
+     "by": null,
+     "quote": "The 19, read against the text:"
+    }
    },
    "short": "Texas",
    "todo": "Open case-law questions are stubs that use sorry (994 theorems depend on sorryAx, all of them CaseLaw settled stubs); rules blocks, norms and the 33 case formalizations are written by AI agents and not reviewed by a lawyer or any person."
@@ -17191,7 +18083,21 @@
     "faults_proved": 103,
     "unit": "references in force (87 provisions, 41 laws)",
     "basis": "README of 2026-12-09",
-    "note": "103 references in force to revoked, vetoed, renumbered or never-enacted provisions."
+    "note": "103 references in force to revoked, vetoed, renumbered or never-enacted provisions.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "103 such references in force, in 87 provisions of 41 laws",
+      "n": 103,
+      "of": "proved"
+     }
+    },
+    "sample": {
+     "checked": 317,
+     "correct": 96,
+     "of": "flags on laws whose Planalto page could be fetched, reviewed by four AI reviewers; 96 reviewed real and confirmed on Planalto (+8 tax-core checked by hand)",
+     "by": "AI",
+     "quote": "Flags on laws whose Planalto page we could fetch, reviewed 317; Reviewed real, then confirmed on Planalto 96"
+    }
    },
    "short": "Brazil (direito-em-lean)"
   },
@@ -17268,7 +18174,14 @@
     "faults_read": 2,
     "unit": "source disagreements",
     "basis": "AUDIT.md of 2026-12-09",
-    "note": "Two confirmed disagreements between sources and 14 unresolved heading and anchor mismatches."
+    "note": "Two confirmed disagreements between sources and 14 unresolved heading and anchor mismatches.",
+    "fault_types": {
+     "other": {
+      "quote": "two confirmed disagreements between sources, 14 unresolved heading and anchor mismatches",
+      "n": 2,
+      "of": "read"
+     }
+    }
    },
    "short": "San Francisco",
    "todo": "No LICENSE file."
@@ -17536,7 +18449,33 @@
     "confirmed": 868,
     "unit": "laws and regulations (8,239)",
     "basis": "README of 2026-12-12 (commit d6cf2d9)",
-    "note": "README now says Lean proves each of the 868 faults confirmed by a second reading (by an AI model, not a lawyer) from the text: 600 structural, 244 mentions of repealed laws, 9 circular definitions, 15 missing words. 1,531 candidate theorems out of 1,546 candidates. References checked are given as about 254,000. No lawyer reviewed the results. Separate, not counted above: for the National Health Insurance rule books, 78 candidates, of which 40 structural ones were read again and 39 confirmed (37 other candidates not yet reviewed); the Tax Lab lists overlap and contain false positives."
+    "note": "README now says Lean proves each of the 868 faults confirmed by a second reading (by an AI model, not a lawyer) from the text: 600 structural, 244 mentions of repealed laws, 9 circular definitions, 15 missing words. 1,531 candidate theorems out of 1,546 candidates. References checked are given as about 254,000. No lawyer reviewed the results. Separate, not counted above: for the National Health Insurance rule books, 78 candidates, of which 40 structural ones were read again and 39 confirmed (37 other candidates not yet reviewed); the Tax Lab lists overlap and contain false positives.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "600 structural; 244 mentions of repealed laws",
+      "parts": [
+       {
+        "n": 600,
+        "kind": "structural"
+       },
+       {
+        "n": 244,
+        "kind": "repealed_law_mentions"
+       }
+      ],
+      "of": "confirmed"
+     },
+     "textual": {
+      "quote": "missing words (15)",
+      "n": 15,
+      "of": "confirmed"
+     },
+     "other": {
+      "quote": "circular definitions (9)",
+      "n": 9,
+      "of": "confirmed"
+     }
+    }
    },
    "short": "Taiwan Province of China (Constitution)",
    "todo": "No LICENSE file."
@@ -17927,7 +18866,61 @@
     "confirmed": 845,
     "faults_read": 1153,
     "basis": "README of 2026-12-11 (snapshot 2026-12-10)",
-    "note": "Separates proved (164: 123 reference/deletion + 41 formalised logic), mechanical (148) and reading (1,153) across 1,465 published findings (845 confirmed, 608 probable, 12 candidates); 123 earlier items retracted with reasons in results/retracted.json."
+    "note": "Separates proved (164: 123 reference/deletion + 41 formalised logic), mechanical (148) and reading (1,153) across 1,465 published findings (845 confirmed, 608 probable, 12 candidates); 123 earlier items retracted with reasons in results/retracted.json.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "proved (증명) 164: 123 deletion-reference, logic 41; confirmed reference 492",
+      "parts": [
+       {
+        "n": 123,
+        "kind": null,
+        "of": "proved"
+       },
+       {
+        "n": 492,
+        "kind": null,
+        "of": "confirmed"
+       }
+      ]
+     },
+     "textual": {
+      "quote": "wording 확실 222; numbering 확실 17",
+      "parts": [
+       {
+        "n": 222,
+        "kind": "wording",
+        "of": "confirmed"
+       },
+       {
+        "n": 17,
+        "kind": "numbering",
+        "of": "confirmed"
+       }
+      ],
+      "of": "confirmed"
+     },
+     "other": {
+      "quote": "logic 41건 Lean 형식화로 증명; logic 확실 45; outdated 확실 69",
+      "parts": [
+       {
+        "n": 41,
+        "kind": "logic (rule cannot operate)",
+        "of": "proved"
+       },
+       {
+        "n": 45,
+        "kind": "logic",
+        "of": "confirmed"
+       },
+       {
+        "n": 69,
+        "kind": "outdated",
+        "of": "confirmed"
+       }
+      ],
+      "of": "confirmed"
+     }
+    }
    },
    "approach": {
     "route": "A+B",
@@ -18117,7 +19110,45 @@
     "faults_read": null,
     "mostly_artefacts": true,
     "basis": "results/faults.md of 2026-12-11",
-    "note": "185 structural findings (42 cross-missing, 2 cross-repealed, 12 internal-beyond, 67 internal-missing, 3 no-sections, 59 parent-missing); sample precision is low (0–44% upper bounds across categories) due to PDF/Word article splitting and regex extraction."
+    "note": "185 structural findings (42 cross-missing, 2 cross-repealed, 12 internal-beyond, 67 internal-missing, 3 no-sections, 59 parent-missing); sample precision is low (0–44% upper bounds across categories) due to PDF/Word article splitting and regex extraction.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "cross_missing 42, cross_repealed 2, internal_beyond 12, internal_missing 67",
+      "parts": [
+       {
+        "n": 42,
+        "kind": "cross_missing"
+       },
+       {
+        "n": 2,
+        "kind": "cross_repealed"
+       },
+       {
+        "n": 12,
+        "kind": "internal_beyond"
+       },
+       {
+        "n": 67,
+        "kind": "internal_missing"
+       }
+      ],
+      "of": "proved"
+     },
+     "other": {
+      "quote": "internal_no_sections 3, parent_missing 59",
+      "parts": [
+       {
+        "n": 3,
+        "kind": "no_sections"
+       },
+       {
+        "n": 59,
+        "kind": "parent_missing"
+       }
+      ],
+      "of": "proved"
+     }
+    }
    },
    "approach": {
     "route": "A",
@@ -18206,7 +19237,14 @@
     "confirmed": 92,
     "faults_read": 1,
     "basis": "README of 2026-12-09 (Normattiva vigenza 2026-12-09)",
-    "note": "92 findings split into 10 kernelProved (broken citations in TUIR and Decreto IVA to repealed articles), 1 doubleReadConfirmed and 81 mechanicalConfirmed (including obsolete lire amounts and 2026→2027 Testi Unici transition exposure)."
+    "note": "92 findings split into 10 kernelProved (broken citations in TUIR and Decreto IVA to repealed articles), 1 doubleReadConfirmed and 81 mechanicalConfirmed (including obsolete lire amounts and 2026→2027 Testi Unici transition exposure).",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "kernelProved (10), doubleReadConfirmed (1), and mechanicalConfirmed (81)",
+      "n": 10,
+      "of": "proved"
+     }
+    }
    },
    "approach": {
     "route": "A",
@@ -18299,7 +19337,23 @@
     "confirmed": null,
     "faults_read": null,
     "basis": "README of 2026-12-10",
-    "note": "0 dangling references across the 3 as-enacted codes (1,856 refs checked with decide +kernel), expected before later amendments. A separate scan of 2,842 Btk. citations across 274 Magyar Közlöny issues since 2012 found 3 non-existent Btk. citations (1 Act, 2 court decisions)."
+    "note": "0 dangling references across the 3 as-enacted codes (1,856 refs checked with decide +kernel), expected before later amendments. A separate scan of 2,842 Btk. citations across 274 Magyar Közlöny issues since 2012 found 3 non-existent Btk. citations (1 Act, 2 court decisions).",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "turned up three citations of Btk. provisions that do not exist: one in an act of Parliament and two in published court decisions",
+      "parts": [
+       {
+        "n": 0,
+        "kind": "3 as-enacted codes, 1,856 refs, Lean decide",
+        "of": "proved"
+       },
+       {
+        "n": 3,
+        "kind": "non-existent Btk. citations in Magyar Kozlony since 2012 (1 Act, 2 court decisions), separate scan"
+       }
+      ]
+     }
+    }
    },
    "approach": {
     "route": "A",
@@ -18478,7 +19532,23 @@
     "confirmed": null,
     "faults_read": null,
     "basis": "README of 2026-12-10 (flk.npc.gov.cn snapshot 2026-12-10)",
-    "note": "1 internal unresolved (drafting error in Yangtze foreign-vessel rules) + 154 cross-law unresolved (152 from later renumbering). Comparing against point-in-time versions also proves 248 still-resolving citations now point verbatim at a different article, and shows the database's 'current' Criminal Law omits Amendment XII (2024)."
+    "note": "1 internal unresolved (drafting error in Yangtze foreign-vessel rules) + 154 cross-law unresolved (152 from later renumbering). Comparing against point-in-time versions also proves 248 still-resolving citations now point verbatim at a different article, and shows the database's 'current' Criminal Law omits Amendment XII (2024).",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "4,347 recognised, 4,193 resolve and 154 do not (152 because the cited law was later revised and renumbered); 1 internal unresolved",
+      "parts": [
+       {
+        "n": 1,
+        "kind": "internal"
+       },
+       {
+        "n": 154,
+        "kind": "cross_law"
+       }
+      ],
+      "of": "proved"
+     }
+    }
    },
    "approach": {
     "route": "A+B",
@@ -18912,7 +19982,34 @@
     "unit": "acts in force",
     "refs_checked": 38045,
     "basis": "README of 2026-12-12",
-    "note": "Broken references reported as 28 in the codes, 155 in other laws and 13 in Cabinet resolutions, each stated as a theorem; the code findings were checked by hand and by an independent audit, the rest by sampled audits."
+    "note": "Broken references reported as 28 in the codes, 155 in other laws and 13 in Cabinet resolutions, each stated as a theorem; the code findings were checked by hand and by an independent audit, the rest by sampled audits.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Broken references: 28 in the codes, 155 in other laws, 13 in Cabinet resolutions, each stated as a Lean theorem",
+      "parts": [
+       {
+        "n": 28,
+        "kind": "codes"
+       },
+       {
+        "n": 155,
+        "kind": "other laws"
+       },
+       {
+        "n": 13,
+        "kind": "Cabinet resolutions"
+       }
+      ],
+      "of": "proved"
+     }
+    },
+    "sample": {
+     "checked": 20,
+     "correct": 16,
+     "of": "random 20 of 131 'past-end' text hits (B3): real; same doc: E4 dated tasks 20/20, relative deadlines 19/20, unclosed-paren 20/20, doubled-word 6/13",
+     "by": "hand",
+     "quote": "B3 past-end | 131 | 20 | 16 (80%)"
+    }
    },
    "todo": "Rule layer is hand-written for selected topics only.",
    "posts": [],
@@ -19264,7 +20361,13 @@
     "units": 86,
     "unit": "acts (1 + 20 + 3 + 62)",
     "basis": "README of 2026-12-11",
-    "note": "README reports 3,164 defects (2,797 dangling references, 171 of them flagged for triage in one act's lists), 26,665 proved references and 1,785 triage candidates; it does not separate kernel-proved from mechanical defects in its headline."
+    "note": "README reports 3,164 defects (2,797 dangling references, 171 of them flagged for triage in one act's lists), 26,665 proved references and 1,785 triage candidates; it does not separate kernel-proved from mechanical defects in its headline.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "danglingRef — 2 797, из них 171 — висячие ссылки в перечнях статей 311-ФЗ, помечены screen_note для триажа",
+      "n": 2797
+     }
+    }
    },
    "todo": "Rule-reading layer not yet built. Check the proved/mechanical split of the 3,164 defects.",
    "posts": [],
@@ -19556,7 +20659,14 @@
     "unit": "articles (Act, Decree, Rules)",
     "basis": "README of 2026-12-10",
     "faults_read": 2,
-    "note": "README reports two surviving reference defects found by the structure and reference audit (a citation of a deleted provision and an outdated statute title); it does not say Lean proves them. Only 4 articles are formalised in full and 13 in part."
+    "note": "README reports two surviving reference defects found by the structure and reference audit (a citation of a deleted provision and an outdated statute title); it does not say Lean proves them. Only 4 articles are formalised in full and 13 in part.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "묶음 내 확인된 실존 참조 결함 (2건 · 구조·참조 감사 검출)",
+      "n": 2,
+      "of": "read"
+     }
+    }
    },
    "todo": "No LICENSE file; the 234 articles marked structure-and-delegation audit and the 106 out of scope have no Lean model.",
    "kind": "project",
@@ -19650,7 +20760,24 @@
     "refs_checked": 444,
     "faults_proved": 50,
     "basis": "README of 2026-12-12",
-    "note": "README says every one of 50 faults carries a certificate checked by the kernel, 47 in the enacted text and 3 compilation artefacts of the official PDF; the source file says the structural and textual half is checked. 21 findings on four amendment bills are listed separately. No count of faults confirmed by outside review is given."
+    "note": "README says every one of 50 faults carries a certificate checked by the kernel, 47 in the enacted text and 3 compilation artefacts of the official PDF; the source file says the structural and textual half is checked. 21 findings on four amendment bills are listed separately. No count of faults confirmed by outside review is given.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "16 Reference Faults (14 kernel-proved inactive targets + 2 spent targets)",
+      "n": 16,
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "4 Wording / Numbering / Compilation Slips",
+      "n": 4,
+      "of": "proved"
+     },
+     "other": {
+      "quote": "24 Outdated / Judicially Invalidated / Unnotified Provisions",
+      "n": 24,
+      "of": "proved"
+     }
+    }
    },
    "todo": "Same-named projects exist (advocu, saientropy, Kuberwastaken); these are separate repositories.",
    "kind": "project",
@@ -19816,7 +20943,36 @@
     "unit": "provision nodes",
     "faults_read": 101,
     "basis": "README of 2026-12-09",
-    "note": "README reports 101 formal drafting defects (duplicate IDs, misattributed provisions, a broken cross-reference, unbalanced parentheses) found by rules and LLM triage, not by Lean. About 240,000 scenarios were simulated; 205 theorems hold for the model, and the README says the check of the cited articles against the law was not redone."
+    "note": "README reports 101 formal drafting defects (duplicate IDs, misattributed provisions, a broken cross-reference, unbalanced parentheses) found by rules and LLM triage, not by Lean. About 240,000 scenarios were simulated; 205 theorems hold for the model, and the README says the check of the cited articles against the law was not redone.",
+    "fault_types": {
+     "textual": {
+      "quote": "Foram 101 defeitos de redação e de registro (CTN 40, LC 214 40, Decreto 12.955 21)",
+      "parts": [
+       {
+        "n": 40,
+        "kind": "duplicate ID, same target ID"
+       },
+       {
+        "n": 40,
+        "kind": "duplicate ID from lost -A/-B suffix"
+       },
+       {
+        "n": 16,
+        "kind": "provision attributed to wrong article"
+       },
+       {
+        "n": 4,
+        "kind": "unbalanced parenthesis / truncated note"
+       }
+      ],
+      "of": "read"
+     },
+     "dead_refs": {
+      "quote": "Remissão quebrada (LCP214:art.517)",
+      "n": 1,
+      "of": "read"
+     }
+    }
    },
    "todo": "README notes reference rates are illustrative and several premises lie outside the corpus.",
    "kind": "project",
@@ -20075,7 +21231,18 @@
     "faults_proved": 406,
     "confirmed": 406,
     "basis": "README of 2026-12-12",
-    "note": "README reports 406 references to law no longer in force in 254 regulations (256 in provisions still applied), plus 48 misprinted SFS numbers. Each published finding is proved and matched to the printed text. No lawyer has reviewed the results. A municipal audit of 289 of 290 municipalities is separate and not yet in the proofs."
+    "note": "README reports 406 references to law no longer in force in 254 regulations (256 in provisions still applied), plus 48 misprinted SFS numbers. Each published finding is proved and matched to the printed text. No lawyer has reviewed the results. A municipal audit of 289 of 290 municipalities is separate and not yet in the proofs.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "406 references to law that is no longer in force, in 254 regulations. 256 of them are in provisions that still apply",
+      "n": 406,
+      "of": "confirmed"
+     },
+     "textual": {
+      "quote": "The check also found 48 misprinted SFS numbers",
+      "n": 48
+     }
+    }
    },
    "todo": "Municipal findings not yet imported; seven county boards have no list online.",
    "kind": "project",
@@ -20404,7 +21571,19 @@
     "refs_checked": 390096,
     "faults_proved": 1286,
     "basis": "README of 2026-12-12 (snapshot 2026-12-09)",
-    "note": "1,286 operative cross-reference faults (Tier 1; blind sample of 48 rows read 94-97% true). Separately 12,654 proved rows in all tiers, partly parser noise; 1,004 mechanical register findings and 893 definition hazards are not counted as faults."
+    "note": "1,286 operative cross-reference faults (Tier 1; blind sample of 48 rows read 94-97% true). Separately 12,654 proved rows in all tiers, partly parser noise; 1,004 mechanical register findings and 893 definition hazards are not counted as faults.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "1,286 Operative ... Tier 1 Subtotal (proved, operative)",
+      "n": 1286,
+      "of": "proved"
+     },
+     "other": {
+      "quote": "phantom_imported_definition 19/19 (100% hand-audited)",
+      "n": 19,
+      "of": "proved"
+     }
+    }
    },
    "todo": "No LICENSE file. Nearly all generated Lean is outside the repository, so the headline figures cannot be rebuilt from it alone.",
    "kind": "project",
@@ -20676,7 +21855,14 @@
     "refs_checked": 62,
     "faults_proved": 25,
     "basis": "README of 2026-12-12",
-    "note": "62 landing cross-references with none dangling; 25 verbatim print defects (22 in the body, 3 in footnotes); drifts split into 10 judicial overrides, 13 print typos and 1 stayed appeal. Not checked by a lawyer."
+    "note": "62 landing cross-references with none dangling; 25 verbatim print defects (22 in the body, 3 in footnotes); drifts split into 10 judicial overrides, 13 print typos and 1 stayed appeal. Not checked by a lawyer.",
+    "fault_types": {
+     "textual": {
+      "quote": "25 Verbatim PDF Bugs (22 Body + 3 Footnotes)",
+      "n": 25,
+      "of": "proved"
+     }
+    }
    },
    "todo": "Strong self-reported claims (five-engine parity, mutation kill rate, GPU simulation) not checked here; the non-Lean engines are outside scope. The quote anchors use a date of 2026-12-16.",
    "kind": "project",
@@ -20770,7 +21956,14 @@
     "refs_checked": 8165,
     "faults_proved": 22,
     "basis": "README of 2026-12-12 (data as of 2026-12-11)",
-    "note": "22 findings checked by the Lean kernel; a person checks watcher pull requests against the gazette before merge, but the README gives no triage count."
+    "note": "22 findings checked by the Lean kernel; a person checks watcher pull requests against the gazette before merge, but the README gives no triage count.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "8 acts (АПК, ГПК, ДОПК, ЗАНН, ЗДвП, ЗОП, ППЗОП, ЗЗЛПСПОИН), 8,165 references, 22 kernel-checked findings",
+      "n": 22,
+      "of": "proved"
+     }
+    }
    },
    "derived_projects": [],
    "todo": "The given repo name (murtvichlenove) now redirects to koigonapisa. The pipeline workflow was failing on the last run. Its LLM citation benchmark (36% against 100% with the tool, 174 citations) is self-reported.",
@@ -20933,7 +22126,14 @@
     "unit": "articles of the Labour Code in force",
     "faults_proved": 283,
     "basis": "README of 2026-12-12",
-    "note": "283 broken references in 228 articles (80 in the legislative part), each stated as a theorem. No lawyer has reviewed them; doubtful cases are listed separately and not counted."
+    "note": "283 broken references in 228 articles (80 in the legislative part), each stated as a theorem. No lawyer has reviewed them; doubtful cases are listed separately and not counted.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "283 renvois du Code du travail en vigueur pointent vers un article qui n'existe plus",
+      "n": 283,
+      "of": "proved"
+     }
+    }
    },
    "todo": "Counts differ from the other French labour code entry (different method, date and rules); no cross-check between them.",
    "kind": "project",
@@ -21027,7 +22227,21 @@
     "refs_checked": 16449,
     "faults_proved": 447,
     "basis": "README of 2026-12-12 (data of 2026-12-10)",
-    "note": "Lean checks 447 lookups with no live target. Rules class 282 of them as broken; AI models read the rows, no lawyer has. 65 outdated names and 4 decree gaps are listed as candidates only."
+    "note": "Lean checks 447 lookups with no live target. Rules class 282 of them as broken; AI models read the rows, no lawyer has. 65 outdated names and 4 decree gaps are listed as candidates only.",
+    "fault_types": {
+     "textual": {
+      "quote": "Typography: a hyphen or a space is missing or extra (typography_fault) | 5",
+      "n": 5,
+      "of": "proved"
+     }
+    },
+    "sample": {
+     "checked": 20,
+     "correct": 19,
+     "of": "sampled fault-list rows counted as broken (seeded 40-row sample read blind twice by AI models)",
+     "by": "AI",
+     "quote": "Of the 40 rows of the fault list, 20 count as broken: both readings call 19 of them broken."
+    }
    },
    "todo": "No lawyer review. No CI. Contributors count read as 0 from the API.",
    "kind": "project",
@@ -21121,7 +22335,14 @@
     "refs_checked": 3652,
     "faults_proved": 2,
     "basis": "README of 2026-12-12",
-    "note": "All internal references resolve except two in the Civil Code (section 870 to 55, section 904 to 704), proved; both targets repealed. Content modelled covers 5 of 382 sections of BVergG 2018."
+    "note": "All internal references resolve except two in the Civil Code (section 870 to 55, section 904 to 704), proved; both targets repealed. Content modelled covers 5 of 382 sections of BVergG 2018.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "alle lösen sich auf bis auf zwei im ABGB (§ 870 → § 55, § 904 → § 704), bewiesen",
+      "n": 2,
+      "of": "proved"
+     }
+    }
    },
    "todo": "Content coverage is narrow (sections 12-16). Axioms used: propext, Quot.sound and Classical.choice. No LICENSE file.",
    "kind": "project",
@@ -21766,7 +22987,52 @@
     "units": 798,
     "unit": "original statute editions in the internal citation scan",
     "basis": "README of 2026-12-12",
-    "note": "Counts: 56,840 internal citations (1,442 name a paragraph the index does not number, 0 a missing article) and 379 cross-statute (28 unresolved). Date and wording findings are judged by an AI assistant, not a lawyer; README says legal review is open."
+    "note": "Counts: 56,840 internal citations (1,442 name a paragraph the index does not number, 0 a missing article) and 379 cross-statute (28 unresolved). Date and wording findings are judged by an AI assistant, not a lawyer; README says legal review is open.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "1,442 name a paragraph the index does not number, 0 a missing article; 379 cross-statute, 28 do not resolve",
+      "parts": [
+       {
+        "n": 1442,
+        "kind": "internal_paragraph_absent"
+       },
+       {
+        "n": 28,
+        "kind": "cross_statute_unresolved"
+       }
+      ],
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "Repeated words in statutes | 43 candidates; slips: 29/43 (4 uncertain)",
+      "n": 29,
+      "of": "read"
+     },
+     "numeric": {
+      "quote": "Impossible calendar dates | 38 in 97,587 official-part texts (statutes: 0); real in the published text: 37/38",
+      "n": 37,
+      "of": "read"
+     }
+    },
+    "sample": {
+     "checked": 43,
+     "correct": 29,
+     "of": "repeated-word candidates, every candidate judged (AI assistant)",
+     "by": "AI",
+     "quote": "Repeated words in statutes | 43 candidates; slips: 29/43 (4 uncertain)",
+     "also": [
+      {
+       "checked": 38,
+       "correct": 37,
+       "of": "impossible calendar dates"
+      },
+      {
+       "checked": 11,
+       "correct": 3,
+       "of": "duty deadlines already past at publication (3 uncertain)"
+      }
+     ]
+    }
    },
    "todo": "README calls the repo private and lists release steps open (double reading, legal review, 12 status conflicts); builds on sime443/lean-croatian-law (croatia-sime443), history kept.",
    "kind": "project",
@@ -21935,7 +23201,88 @@
     "unit": "articles",
     "faults_proved": 666,
     "basis": "README of 2026-12-12",
-    "note": "666 findings (237 federal, 429 cantonal; 506 certain, 160 probable), each with a decide theorem over extracted facts. README reports 144 of 160 audited items confirmed (90.0 percent) and a 400-clause Wilson extrapolation of 55 to 2,155 broken-reference articles. Ref count examined is not stated."
+    "note": "666 findings (237 federal, 429 cantonal; 506 certain, 160 probable), each with a decide theorem over extracted facts. README reports 144 of 160 audited items confirmed (90.0 percent) and a 400-clause Wilson extrapolation of 55 to 2,155 broken-reference articles. Ref count examined is not stated.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Reference to repealed act 315; repealed article/para 116; non-existent article 59",
+      "parts": [
+       {
+        "n": 315,
+        "kind": "reference to repealed act"
+       },
+       {
+        "n": 116,
+        "kind": "reference to repealed article/para"
+       },
+       {
+        "n": 59,
+        "kind": "reference to non-existent article"
+       }
+      ],
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "Repeated word typo 86; Calendar-impossible date 2",
+      "parts": [
+       {
+        "n": 86,
+        "kind": "repeated word typo"
+       }
+      ],
+      "of": "proved"
+     },
+     "conflicts": {
+      "quote": "Multilingual numeric contradiction 20; Trilingual modal flip 5; ref divergence 55",
+      "parts": [
+       {
+        "n": 20,
+        "kind": "multilingual numeric contradiction DE/FR/IT"
+       },
+       {
+        "n": 55,
+        "kind": "multilingual reference divergence"
+       },
+       {
+        "n": 5,
+        "kind": "trilingual modal flip"
+       }
+      ],
+      "of": "proved"
+     },
+     "other": {
+      "quote": "Orphaned ordinance 4; Scheduled to break in 2027 4",
+      "parts": [
+       {
+        "n": 4,
+        "kind": "orphaned ordinance (repealed basis)",
+        "of": "proved"
+       },
+       {
+        "n": 4,
+        "kind": "scheduled to break in 2027",
+        "of": "proved"
+       }
+      ],
+      "of": "proved"
+     },
+     "numeric": {
+      "parts": [
+       {
+        "n": 2,
+        "kind": "calendar-impossible date"
+       }
+      ],
+      "of": "proved",
+      "quote": "Calendar-impossible date 2"
+     }
+    },
+    "sample": {
+     "checked": 160,
+     "correct": 144,
+     "of": "stratified independent precision audit across 10 active classes (the 160 'probable' items)",
+     "by": null,
+     "quote": "Independent precision audit 90.0% (144 / 160 confirmed across all 10 active classes)"
+    }
    },
    "todo": "Inspired by the Italian DVNS project (italy-dvns); Lean checks stated facts, not the extraction.",
    "kind": "project",
@@ -22055,7 +23402,14 @@
     "units": 1761,
     "unit": "federal acts in force (three language versions)",
     "basis": "README of 2026-12-12 (Fedlex snapshot 2026-12-10)",
-    "note": "Two proved classes of differences between language versions in the body of the acts: 1,804 elements present in one version and absent from another, and 34 repealed stubs that have text in another version. Precision was judged by three language models on samples (98.3 percent and 100 percent), not by lawyers. Footnote links: 0 to targets missing from the index, 1,349 to acts no longer in force. A difference is a fact about the published texts, not a judgement on the legislator."
+    "note": "Two proved classes of differences between language versions in the body of the acts: 1,804 elements present in one version and absent from another, and 34 repealed stubs that have text in another version. Precision was judged by three language models on samples (98.3 percent and 100 percent), not by lawyers. Footnote links: 0 to targets missing from the index, 1,349 to acts no longer in force. A difference is a fact about the published texts, not a judgement on the legislator.",
+    "sample": {
+     "checked": 60,
+     "correct": 59,
+     "of": "'missing' class findings (round 1; round 2 also 59 of 60), judged by a council of three language models",
+     "by": "AI",
+     "quote": "missing (eId absent in another language) (round 1) | 1,804 | 60 | 59 | 0 | 1 | 0 | 98.3 %"
+    }
    }
   },
   {
@@ -22116,7 +23470,21 @@
     "refs_checked": 27560,
     "faults_read": 16,
     "basis": "README of 2026-12-11",
-    "note": "Lean proves which references point at repealed, annulled or missing text; most are intended transitional references. Of 69 suspicious references read twice, 16 are dangling where both readings agree. Findings are candidates to review; none checked by a lawyer."
+    "note": "Lean proves which references point at repealed, annulled or missing text; most are intended transitional references. Of 69 suspicious references read twice, 16 are dangling where both readings agree. Findings are candidates to review; none checked by a lawyer.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Second readings: 16 dangling, 48 intended, 3 unclear, 2 where the readings differ",
+      "n": 16,
+      "of": "read"
+     }
+    },
+    "sample": {
+     "checked": 69,
+     "correct": 16,
+     "of": "suspicious references to repealed/annulled/missing text read twice: 16 dangling where both readings agree",
+     "by": null,
+     "quote": "69 suspicious references were read twice"
+    }
    },
    "techniques": [
     {
@@ -22205,7 +23573,31 @@
     "faults_proved": 35,
     "faults_read": 218,
     "basis": "README of 2026-12-11",
-    "note": "253 faults in reference, numbering, wording, logic and outdated classes: 35 proved in the kernel, 218 recorded from reading. Separately, the amendment linter found 24 faults in 5 amending acts, 22 true by manual review."
+    "note": "253 faults in reference, numbering, wording, logic and outdated classes: 35 proved in the kernel, 218 recorded from reading. Separately, the amendment linter found 24 faults in 5 amending acts, 22 true by manual review.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "refToInactive | 29 | Proved in Lean",
+      "n": 29,
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "duplicateDesignation | 3 | Proved in Lean",
+      "n": 3,
+      "of": "proved"
+     },
+     "conflicts": {
+      "quote": "conflictingDefinition | 9 | Recorded: definition comparison",
+      "n": 9,
+      "of": "read"
+     }
+    },
+    "sample": {
+     "checked": 46,
+     "correct": 46,
+     "of": "staleName faults (162 total) sampled against BOE text",
+     "by": null,
+     "quote": "46 of 162 `staleName` faults were sampled and all 46 were correct."
+    }
    },
    "techniques": [
     {
@@ -22437,7 +23829,77 @@
     "units": 10045,
     "unit": "in-force norms (6,865 state, 3,180 regional)",
     "basis": "README of 2026-12-12",
-    "note": "Three layers: 124,406 BOE links (2,692 do not resolve), 58,212 article-level references to other norms (1,265 do not resolve), 123,244 internal references (4,001 do not resolve; 36,970 explicit, 86,274 implicit). 1,166 broken references are traced to a later reform. Hand-checked samples: explicit references 8 of 10 real, implicit 0 of 10. Faults are candidates to review; some are deliberate transitional references."
+    "note": "Three layers: 124,406 BOE links (2,692 do not resolve), 58,212 article-level references to other norms (1,265 do not resolve), 123,244 internal references (4,001 do not resolve; 36,970 explicit, 86,274 implicit). 1,166 broken references are traced to a later reform. Hand-checked samples: explicit references 8 of 10 real, implicit 0 of 10. Faults are candidates to review; some are deliberate transitional references.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "2.692 no resuelven ... 1.265 no resuelven ... 4.001 no resuelven, 466 de ellas en remisiones explícitas",
+      "parts": [
+       {
+        "n": 2692,
+        "kind": "BOE links not resolving of 124,406"
+       },
+       {
+        "n": 1265,
+        "kind": "article-level references not resolving of 58,212"
+       },
+       {
+        "n": 4001,
+        "kind": "internal references not resolving of 123,244 (466 explicit)"
+       }
+      ]
+     },
+     "other": {
+      "quote": "191 citas con la fecha equivocada",
+      "n": 191
+     },
+     "numeric": {
+      "quote": "5 fechas imposibles (31 de septiembre, 31 de noviembre)",
+      "n": 5
+     },
+     "textual": {
+      "quote": "Fuera de Lean, 95 palabras repetidas (del del)",
+      "n": 95
+     }
+    },
+    "sample": {
+     "checked": 10,
+     "correct": 10,
+     "of": "BOE links (random, new sample)",
+     "by": "hand",
+     "quote": "Enlaces del BOE 10/10",
+     "also": [
+      {
+       "checked": 10,
+       "correct": 8,
+       "of": "references to an article of another norm",
+       "quote": "Remisiones a un artículo de otra norma 8/10"
+      },
+      {
+       "checked": 10,
+       "correct": 8,
+       "of": "explicit internal references",
+       "quote": "Remisiones internas explícitas 8/10"
+      },
+      {
+       "checked": 10,
+       "correct": 0,
+       "of": "implicit internal references",
+       "quote": "Remisiones internas implícitas 0/10"
+      },
+      {
+       "checked": 10,
+       "correct": 10,
+       "of": "text faults (dates, repeated words)",
+       "quote": "Fallos de texto 10/10"
+      },
+      {
+       "checked": 40,
+       "correct": 38,
+       "of": "article-level reference candidates reviewed by hand",
+       "quote": "Precisión en una muestra aleatoria de 40 candidatos revisados a mano: 38/40"
+      }
+     ]
+    }
    },
    "techniques": [
     {
@@ -22600,7 +24062,14 @@
     "unit": "sections of ITA, ITR and ETA scanned",
     "faults_proved": 67,
     "basis": "README of 2026-12-12",
-    "note": "README: 67 drafting defects (30 unclosed parentheses, 33 references to repealed provisions, 3 stray closing parentheses, 1 duplicate subsection number), found by a Python script and kept as a 'machine-verified catalog' in Lean. The README does not say how many are extraction artefacts. Tarjan analysis: 443 of 717 active ITA sections in one circular component; 61 sections declare 'notwithstanding any other provision'."
+    "note": "README: 67 drafting defects (30 unclosed parentheses, 33 references to repealed provisions, 3 stray closing parentheses, 1 duplicate subsection number), found by a Python script and kept as a 'machine-verified catalog' in Lean. The README does not say how many are extraction artefacts. Tarjan analysis: 443 of 717 active ITA sections in one circular component; 61 sections declare 'notwithstanding any other provision'.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "33 Dangling Active Cross-References to [Repealed] Provisions (excluding historical \"as it read\" savings clauses)",
+      "n": 33,
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -22678,7 +24147,13 @@
     "unit": "sections of the Civil and Commercial Code (corpus v3); Penal Code 448 sections",
     "faults_read": 47,
     "basis": "README of 2026-12-12",
-    "note": "README: mechanical findings proved by decide on the 2021 snapshots (a header number differing from its row id, duplicate ids, header typos, one malformed header); no dangling or cancelled intra-code references among 457 Civil and Commercial Code and 411 Penal Code body references. 47 reading-tier item-sequence candidates, mostly artefacts of flattened paragraphs. Later check of paragraph references on corpus v2: 142 paragraph and 2,312 section references, 0 mechanical findings."
+    "note": "README: mechanical findings proved by decide on the 2021 snapshots (a header number differing from its row id, duplicate ids, header typos, one malformed header); no dangling or cancelled intra-code references among 457 Civil and Commercial Code and 411 Penal Code body references. 47 reading-tier item-sequence candidates, mostly artefacts of flattened paragraphs. Later check of paragraph references on corpus v2: 142 paragraph and 2,312 section references, 0 mechanical findings.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Dangling / cancelled intra-code section references (§§457 CCC + 411 Penal body refs checked) | 0",
+      "n": 0
+     }
+    }
    },
    "techniques": [
     {
@@ -23376,7 +24851,14 @@
     "unit": "provisions read under two or more read-as clauses (as of 2026-11-17)",
     "faults_proved": 35,
     "basis": "README read 2026-12-12",
-    "note": "35 high-confidence read-as-quote warnings have kernel-checked certificates (36 certificates); the README says these describe the consolidated e-Gov text and a warning is not a finding of error in the law. Of the 4,854 provisions, 4,602 read the same in both orders and 219 differ."
+    "note": "35 high-confidence read-as-quote warnings have kernel-checked certificates (36 certificates); the README says these describe the consolidated e-Gov text and a warning is not a finding of error in the law. Of the 4,854 provisions, 4,602 read the same in both orders and 219 differ.",
+    "fault_types": {
+     "textual": {
+      "quote": "35 high-confidence read-as-quote warnings have kernel-checked certificates (36 certificates)",
+      "n": 35,
+      "of": "proved"
+     }
+    }
    },
    "techniques": [
     {
@@ -24093,7 +25575,19 @@
     "faults_read": 70,
     "confirmed": 78,
     "basis": "README of 2026-12-09",
-    "note": "78 confirmed findings: 8 serious errors, each with a Lean proof of a hand-made translation, and 70 slips. Three of the serious ones were found by scripts, five by model reading. 1,014 of 1,025 references point at a provision in force. No jurist has reviewed the findings."
+    "note": "78 confirmed findings: 8 serious errors, each with a Lean proof of a hand-made translation, and 70 slips. Three of the serious ones were found by scripts, five by model reading. 1,014 of 1,025 references point at a provision in force. No jurist has reviewed the findings.",
+    "fault_types": {
+     "dead_refs": {
+      "quote": "Três vieram dos scripts (remissões a dispositivo revogado) e cinco da leitura por modelo",
+      "n": 3,
+      "of": "proved"
+     },
+     "textual": {
+      "quote": "Ponto final no meio da lista (44 casos)",
+      "n": 44,
+      "of": "confirmed"
+     }
+    }
    },
    "techniques": [
     {

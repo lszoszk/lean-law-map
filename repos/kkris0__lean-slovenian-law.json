@@ -1,0 +1,62 @@
+{
+ "repo": "kkris0/lean-slovenian-law",
+ "url": "https://github.com/kkris0/lean-slovenian-law",
+ "checked_at": "2026-12-12T19:51+00:00",
+ "description": "Formal structural verification of Slovenian legislation (PISRS) in Lean 4",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-12T10:53:51Z",
+ "pushed_at": "2026-12-12T10:53:56Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 17,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-12T10:53:50Z",
+  "message": "Initial scaffold: Lean 4 Layer 1 core, Slovenian NPB parser, and PISRS client"
+ },
+ "commit_count": 1,
+ "root_files": [
+  ".gitignore",
+  "Gen",
+  "README.md",
+  "SiLaw.lean",
+  "SiLaw",
+  "data",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tests",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-slovenian-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"SiLaw\"]\n\n[[lean_lib]]\nname = \"SiLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Lean Slovenian Law (`lean-slovenian-law`) Formal structural verification of Slovenian legislation (**PISRS** — *Pravno-informacijski sistem Republike Slovenije*) in **Lean 4**, inspired by [`lexifina/lean-us-law`](https://github.com/lexifina/lean-us-law) and [`richardsondx/lean-canadian-law`](http",
+ "tree_truncated": false,
+ "n_files": 17,
+ "n_lean_files": 4,
+ "lean_bytes": 6675,
+ "ext_counts": {
+  ".lean": 4,
+  ".py": 4,
+  "(none)": 2,
+  ".json": 2,
+  ".sh": 2,
+  ".md": 1,
+  ".toml": 1,
+  ".csv": 1
+ },
+ "sample_lean_paths": [
+  "Gen/si-acts-01.lean",
+  "SiLaw.lean",
+  "SiLaw/Basic.lean",
+  "SiLaw/Index.lean"
+ ],
+ "workflows": [],
+ "recent_ci_runs": []
+}

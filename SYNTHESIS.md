@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 7b (12 December 2026). 218 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 8 (12 December 2026, evening). 256 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -112,16 +112,17 @@ Good practices worth copying whatever the route:
 - **A "what Lean proves" note** (Montréal).
 - **"Law or implementation?"**: re-checking each fault against the enacted text (Brazil civil).
 - **Explicit `Unknown`** (Indonesia, Japan tax).
+- **A silent rule kept as a parameter** (PARISIMAN, India's 2026 delimitation): the Acts give no rounding rule, so every rounding is computed side by side instead of picking one.
 - **Pre-registered evaluation** (Bommarito's Title 3 benchmark). There, compiled rules matched the answer key less often (68%) than a direct LLM reading (93%): faithfulness of the encoding, not the proof, is the bottleneck.
 
 ## Gap
 
-Human-rights and international law are no longer absent, but coverage is thin and structural: one human-rights treaty (the ICCPR: references, non-derogable list, derogation notices), the UN Treaty Series as a reference graph, and a trade treaty as rules. Treaty-body output (general comments, views, concluding observations) has not been formalised in any reviewed project. Regional human-rights law is limited to SeldenLean's ECtHR Article 6 replay. EU law now has three projects; the Charter sits inside one corpus but is not modelled. David Dao's UNFCCC decisions still have no public code.
+Human-rights and international law are no longer absent, but coverage is thin and structural: one human-rights treaty (the ICCPR: references, non-derogable list, derogation notices), the UN Treaty Series as a reference graph, and a trade treaty as rules. Treaty-body output (general comments, views, concluding observations) has not been formalised in any reviewed project. Regional human-rights law is limited to SeldenLean's ECtHR Article 6 replay and lean-echr (the Convention and Rules of Court with defeasible readings, added 12 Dec). EU law now has three projects; the Charter sits inside one corpus but is not modelled. David Dao's UNFCCC decisions still have no public code.
 
 ## Watch list for next runs
 
 - repos for Dao (UNFCCC) and Seferu (Brazil); Anno's repository (team-mirai/jp-law-lean) was found in run 2;
-- about 75 law repositories queued after runs 2–3 (Pakistan, Bangladesh, Nepal, Lithuania, Slovakia, Bulgaria, Iceland, Finland, more Canadian provinces, Korea, Brazil tax, Mexico, Ecuador, Philippines and others);
+- the run 2–3 backlog is cleared; still empty or without Lean files on 12 Dec: Guatemala, Honduras, a second Lithuania repo; Slovenia's repo waits for its full corpus;
 - santiberis's lean-latam-law and godel-americas; opencompliance-foundation/lean4-controls (the only public code found using LegalLean's FormalisationBoundary);
 - a Lexifina page on formalising US case law, cited on X but not yet read;
 - the Legalese list, for projects this log has not yet seen;

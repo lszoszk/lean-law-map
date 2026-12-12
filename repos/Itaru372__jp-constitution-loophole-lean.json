@@ -1,0 +1,57 @@
+{
+ "repo": "Itaru372/jp-constitution-loophole-lean",
+ "url": "https://github.com/Itaru372/jp-constitution-loophole-lean",
+ "checked_at": "2026-12-12T19:51+00:00",
+ "description": "Lean 4 formal proofs of structural loopholes in the Japanese Constitution and related statutes, plus legal verification of the drama Political Pan (zero sorry, zero extra axioms)",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-12T13:06:26Z",
+ "pushed_at": "2026-12-12T16:07:36Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 23,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-12T16:07:35Z",
+  "message": "docs: polish README and add CHANGELOG.md and CONTRIBUTING.md for v0.1.0"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".gitignore",
+  "CHANGELOG.md",
+  "CONTRIBUTING.md",
+  "JpConstitutionLoophole.lean",
+  "JpConstitutionLoophole",
+  "LICENSE",
+  "README.md",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"jp_constitution_loophole\"\nversion = \"0.1.0\"\ndefaultTargets = [\"JpConstitutionLoophole\"]\n\n[[lean_lib]]\nname = \"JpConstitutionLoophole\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# jp-constitution-loophole-lean [![Lean v4.36.0](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/) ![Axioms: 0 (zero sorry)](https://img.shields.io/badge/Axioms-0%20(zero%20sorry)-brightgreen.svg) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICEN",
+ "tree_truncated": false,
+ "n_files": 11,
+ "n_lean_files": 3,
+ "lean_bytes": 33167,
+ "ext_counts": {
+  "(none)": 3,
+  ".md": 3,
+  ".lean": 3,
+  ".json": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "JpConstitutionLoophole.lean",
+  "JpConstitutionLoophole/JapaneseConstitutionLoophole.lean",
+  "JpConstitutionLoophole/PoliticalPanVerification.lean"
+ ],
+ "workflows": [],
+ "recent_ci_runs": []
+}

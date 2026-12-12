@@ -1,0 +1,125 @@
+{
+ "repo": "elcomparemaquito/chilean-law-in-lean",
+ "url": "https://github.com/elcomparemaquito/chilean-law-in-lean",
+ "checked_at": "2026-12-12T19:51+00:00",
+ "description": "Chilean Law in Lean 4 · Derecho chileno formalizado con Lean y Catala. Pruebas, plazos y evidencia incompleta. Taller de finiquitos en español y experimentos reproducibles.",
+ "homepage": "https://elcomparemaquito.github.io/chilean-law-in-lean/",
+ "licence": "MIT",
+ "created_at": "2026-12-09T00:22:07Z",
+ "pushed_at": "2026-12-12T16:02:22Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 7551,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-12T15:58:50Z",
+  "message": "Aísla las descargas de cada ejercicio en Chromium y registra la entrega pública"
+ },
+ "commit_count": 20,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "LeyChilena.lean",
+  "LeyChilena",
+  "Main.lean",
+  "README-historico.md",
+  "README.md",
+  "benchmarks",
+  "catala",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.sharded.toml",
+  "lakefile.toml",
+  "lean-toolchain",
+  "mcp",
+  "papers",
+  "scripts",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.14.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"ley-chilena-lean\"\nversion = \"1.0.0\"\ndefaultTargets = [\"LeyChilena\"]\n\n[[lean_lib]]\nname = \"LeyChilena\"\n\n[[lean_exe]]\nname = \"leychilena\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Chilean Law in Lean 4 · Ley chilena en Lean 4 **¿Qué puede demostrar un expediente cuando faltan documentos?** Este proyecto abierto estudia preguntas del derecho chileno con pruebas en Lean 4, cálculos ejecutables en Catala y un taller en español que funciona en el navegador. **[Abrir el taller d",
+ "tree_truncated": false,
+ "n_files": 388,
+ "n_lean_files": 168,
+ "lean_bytes": 4699182,
+ "ext_counts": {
+  ".lean": 168,
+  ".py": 59,
+  ".md": 54,
+  ".json": 20,
+  ".js": 20,
+  ".pdf": 10,
+  ".yml": 9,
+  ".txt": 7,
+  ".html": 6,
+  "(none)": 5,
+  ".mjs": 5,
+  ".png": 4
+ },
+ "sample_lean_paths": [
+  "LeyChilena.lean",
+  "LeyChilena/Analisis/AuditoriaCompleta.lean",
+  "LeyChilena/Analisis/CasosPracticos.lean",
+  "LeyChilena/Analisis/Discordancias.lean",
+  "LeyChilena/Analisis/Expediente.lean",
+  "LeyChilena/Analisis/NuevasDiscordancias.lean",
+  "LeyChilena/Analisis/PruebasCalendario.lean",
+  "LeyChilena/Analisis/PruebasCiegas.lean",
+  "LeyChilena/Analisis/Temporalidad.lean",
+  "LeyChilena/Catalogo.lean",
+  "LeyChilena/Codigos/COT_Completo.lean",
+  "LeyChilena/Codigos/CPC_Completo.lean",
+  "LeyChilena/Codigos/CPP_Completo.lean",
+  "LeyChilena/Codigos/CodigoAeronautico_Completo.lean",
+  "LeyChilena/Codigos/CodigoAguas_Completo.lean"
+ ],
+ "workflows": [
+  "Docs, Web Calculators & Release",
+  "Lean CI",
+  "Sync BCN Nightly & Radar Diario Oficial",
+  "Publicar taller de investigación",
+  "Taller e investigación 0.4"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Sync BCN Nightly & Radar Diario Oficial",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-12T19:12:42Z"
+  },
+  {
+   "name": "Taller e investigación 0.4",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T15:59:02Z"
+  },
+  {
+   "name": "Lean CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T15:58:53Z"
+  },
+  {
+   "name": "Taller e investigación 0.4",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T15:55:07Z"
+  },
+  {
+   "name": "Lean CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-12T15:55:07Z"
+  }
+ ]
+}

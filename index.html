@@ -1412,7 +1412,7 @@ function renderMap(pulseIds) {
   } else {
     $('legend').innerHTML = '';
   }
-  const rest = E.filter(e => !e.xy).sort((a, b) => (val(b, state.metric) || 0) - (val(a, state.metric) || 0));
+  const rest = E.filter(e => !e.xy && e.kind !== 'commentary').sort((a, b) => (val(b, state.metric) || 0) - (val(a, state.metric) || 0));
   const shown = shelfAll ? rest : rest.slice(0, 8);
   $('shelf').innerHTML = `<span>No single jurisdiction</span>` + shown.map(e =>
     `<button type="button" class="chip${e.id === state.sel ? ' sel' : ''}${e.ref ? ' ref' : ''}" data-id="${e.id}" aria-pressed="${visible(e)}" title="${esc(e.title)}">` +
@@ -1799,7 +1799,7 @@ function renderTable() {
   const REPOS = E.filter(e => e.repo), AUD = E.filter(e => e.au);
   const allAud = tab === 'audits' ? AUD.filter(visible) : [];
   const gq = tab === 'audits' ? fold(state.grpQuery.trim()) : '';
-  const baseRows = tab === 'projects' ? E.filter(visible) : tab === 'github' ? REPOS.filter(visible)
+  const baseRows = tab === 'projects' ? E.filter(e => visible(e) && e.kind !== 'commentary') : tab === 'github' ? REPOS.filter(visible)
     : tab === 'audits' ? allAud.filter(e => {
         const k = e.iso || '~';
         if (state.grpCountries.size && !state.grpCountries.has(k)) return false;

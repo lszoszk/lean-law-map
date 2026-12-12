@@ -6862,10 +6862,6 @@
     {
      "title": "Further Swiss repositories, not reviewed (three-language comparison)",
      "url": "https://github.com/apapez/swiss-law-lean"
-    },
-    {
-     "title": "Further Swiss repository, not reviewed",
-     "url": "https://github.com/jessems/lean-swiss-law"
     }
    ],
    "corpus": {
@@ -9793,7 +9789,8 @@
    },
    "derived_projects": [
     "france-loi-francaise",
-    "hungary-aranyi"
+    "hungary-aranyi",
+    "switzerland-jessems"
    ],
    "first_seen": "2026-12-10",
    "last_checked": "2026-12-10",
@@ -17908,6 +17905,94 @@
     {
      "id": "source-fidelity",
      "evidence": "372 verbatim articles with offsets and hash checked by cited_articles_in_source"
+    }
+   ]
+  },
+  {
+   "id": "switzerland-jessems",
+   "kind": "project",
+   "title": "lean-swiss-law (jessems): Swiss federal and cantonal law in DE/FR/IT",
+   "short": "Switzerland (jessems)",
+   "who": "jessems (GitHub)",
+   "jurisdiction": "Switzerland (federal and cantonal)",
+   "legal_domain": "1,761 in-force federal acts (SR 1–9, treaties excluded) in DE/FR/IT, plus cantonal layer (4 multilingual cantons for cross-language comparison; 23 cantons for numbering consistency)",
+   "posts": [],
+   "sources": [
+    {
+     "url": "https://jessems.github.io/lean-swiss-law/",
+     "title": "Dashboard (GitHub Pages)"
+    }
+   ],
+   "corpus": {
+    "description": "Fedlex Akoma Ntoso XML (snapshot 2026-12-10) for 1,761 of 1,785 in-force federal acts in DE/FR/IT, plus cantonal law from benjamin-arfa/swiss-law, jonashertner/swisslaw-git and official cantonal portals",
+    "size": "1,761 federal acts (7,003 cross-language & footnote-link theorems + 5,283 numbering theorems); 2,449 multilingual cantonal acts & 16,882 cantonal act versions checked; 8,583 Lean files (378.8 MB)",
+    "official_source": "yes (Fedlex for federal; third-party renderings spot-checked against official cantonal portals plus direct portal readers)"
+   },
+   "repo": {
+    "url": "https://github.com/jessems/lean-swiss-law",
+    "licence": "MIT (code; Fedlex and cantonal data separate)",
+    "created": "2026-12-11",
+    "last_commit": "2026-12-11",
+    "commits": 61,
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "contributors": 1,
+    "stats_checked": "2026-12-12"
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no",
+    "build": "lake build across 4 targets (ChLaw, ChLawCantons, ChLawConsistency, ChLawFedConsistency); no sorry, no native_decide, standard axioms only, with mutation tests in CI",
+    "builds": "GitHub Actions verify workflow: success",
+    "verdict": "CI green across federal and cantonal targets; core Lean only with guard scripts and mutation tests",
+    "ci": "green"
+   },
+   "audit": {
+    "units": 1761,
+    "unit": "federal acts",
+    "refs_checked": 53178,
+    "faults_proved": 1838,
+    "confirmed": null,
+    "faults_read": null,
+    "basis": "README, Fedlex snapshot 2026-12-10",
+    "note": "1,804 body missing-eId differences (98.3% precision across two 60-item blind 3-LLM samples) and 34 repealed-vs-live differences (34/34 = 100%) across DE/FR/IT; 53,178 tagged footnote links checked (0 missing from Fedlex index, 1,349 to acts no longer in force). Separate federal numbering checks (5,283 theorems) and cantonal layer (2,449 multilingual acts, 0 headline; 16,882 act versions across 23 cantons). Tier B text heuristics kept separate."
+   },
+   "approach": {
+    "route": "A",
+    "bommarito_level": "L1",
+    "summary": "Modelled on lean-dutch-law (with method credit to lean-us-law and lean-canadian-law). Proves exact lists of cross-language structural differences (missing eIds and repealed-stub vs live-text mismatches) across DE/FR/IT and footnote-link statuses against the Fedlex index, with specifications proved for all inputs (cross_spec, linkReport_eq_spec, jumps_spec, dups_spec). Adds single-language numbering and duplicate-eId checks for federal and cantonal law, gates published finding classes at >=90% precision via blind 3-LLM sampling and portal checks, and separates Tier B text heuristics from kernel-proved results."
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-11",
+   "last_checked": "2026-12-12",
+   "geo": {
+    "lat": 46.95,
+    "lon": 7.45,
+    "place": "Bern",
+    "iso3": "CHE"
+   },
+   "techniques": [
+    {
+     "id": "multilingual",
+     "evidence": "Cross-language comparison of 1,761 federal acts (DE/FR/IT) and 2,449 cantonal acts across 4 multilingual cantons (cross_spec)"
+    },
+    {
+     "id": "ref-resolve",
+     "evidence": "53,178 tagged footnote links checked against the Fedlex index (linkReport_eq_spec)"
+    },
+    {
+     "id": "in-force",
+     "evidence": "Distinguishes footnote links to acts in force from 1,349 links to acts no longer in force, and flags repealed-stub vs live-text mismatches"
+    },
+    {
+     "id": "numbering",
+     "evidence": "5,283 federal and 16,882 cantonal numbering-consistency theorems prove gaps, ordering breaks and duplicate eIds/labels (jumps_spec, dups_spec)"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "Keeps kernel-proved XML markup findings separate from Tier B text heuristics and blind 3-LLM precision samples"
     }
    ]
   }

@@ -2250,18 +2250,31 @@
      ]
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "title": "Executable examples and proof scope",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-criminal-code/blob/85b0afb6f126ca15de6232cb313bffa805129300/CASES.md"
+    },
+    {
+     "title": "Proofs against the Federal Constitution",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-criminal-code/blob/85b0afb6f126ca15de6232cb313bffa805129300/BrPenal/Compatibility.lean"
+    },
+    {
+     "title": "Pinned constitutional dependency",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-criminal-code/blob/85b0afb6f126ca15de6232cb313bffa805129300/lakefile.toml"
+    }
+   ],
    "corpus": {
-    "description": "Planalto official compilation",
-    "size": "52 .lean files; every article and unit incl. penalty lines",
-    "official_source": "official compilation"
+    "description": "Criminal Code and eleven other federal laws or excerpts, including procedural provisions",
+    "size": "651 articles, 2,531 units and 416 penalties",
+    "official_source": "Planalto"
    },
    "repo": {
     "url": "https://github.com/renoirvieir4/lean-brazilian-criminal-code",
     "licence": "MIT",
     "created": "2026-12-09",
-    "last_commit": "2026-12-09",
-    "commits": 1,
+    "last_commit": "2026-12-12",
+    "commits": 3,
     "stars": 17,
     "forks": 1,
     "watchers": 0,
@@ -2282,19 +2295,19 @@
    "replication": {
     "lean": "leanprover/lean4:v4.23.0",
     "mathlib": "no",
-    "build": "REPRODUCE.md; about half a minute and 3.3 GB memory",
-    "builds": "only GitHub Pages CI",
-    "verdict": "light; single commit",
+    "build": "lake build and lake test",
+    "builds": "GitHub Pages only, no Lean CI",
+    "verdict": "Pinned Lean 4.23.0, build instructions in REPRODUCE.md",
     "ci": "none"
    },
    "approach": {
-    "route": "A+B",
-    "bommarito_level": "L1 + L3 (penalties)",
-    "summary": "Lexifina-style reference layer; in addition the kernel reads each penalty from the words and computes consequences (prescription, small-claims court, suspension of proceedings, non-prosecution agreement, pre-trial detention). Rules typed by one reader and checked by a second. Same author on this map: Lean Brazilian Civil Code; Brazil Constitution."
+    "route": "A+B+C",
+    "bommarito_level": "L3 (selected rules), L1–L2 (corpus)",
+    "summary": "Reads penalties from the text and proves conditions for non-prosecution agreements, sentence substitution and limitation periods. The legality model handles prior law, retroactivity and decriminalisation. These models use the Brazilian Federal Constitution’s shared logic to check selected guarantees in arts. 5 and 228. The reader supplies evaluative facts such as whether a later provision favours the defendant."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-12",
    "geo": {
     "lat": -15.79,
     "lon": -47.88,
@@ -2328,12 +2341,36 @@
      "evidence": "page SHA-256 recorded; kernel proves rules quote words exactly"
     },
     {
+     "id": "calc-properties",
+     "evidence": "Substitution.credit_floor_iff and credit_monotone prove the floor and monotonicity for time served"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Agreement.propose_iff characterises the art. 28-A proposal stage"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Agreement.propose returns a permission only when the applicable checks pass"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "The reader judges the necessity and sufficiency of an agreement"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "Missing facts and reserved judgments have distinct outcomes in the agreement screen"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "Agreement.history_iff models the exception for insignificant prior offences"
+    },
+    {
      "id": "conflicts",
      "evidence": "duplicate procurement crimes with different penalties proved in Lean"
     },
     {
      "id": "proved-vs-read",
-     "evidence": "faults split into mechanical versus found by reading"
+     "evidence": "REPORT.md separates Lean proofs, mechanical checks and readings"
     },
     {
      "id": "llm-extraction",
@@ -2345,22 +2382,35 @@
    "id": "brazil-civil",
    "kind": "project",
    "title": "Lean Brazilian Civil Code",
-   "who": "renoirvieir4 (same author as brazil-criminal)",
+   "who": "Renoir Vieira (@renoirvieira)",
    "jurisdiction": "Brazil (federal)",
    "legal_domain": "Civil Code (Lei 10.406/2002)",
    "posts": [],
-   "sources": [],
+   "sources": [
+    {
+     "title": "Executable examples and proof scope",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/e6421e32e1db0cc4ecd44eb7c2e8c9341d66b617/CASES.md"
+    },
+    {
+     "title": "Proofs against the Federal Constitution",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/e6421e32e1db0cc4ecd44eb7c2e8c9341d66b617/BrLaw/Compatibility.lean"
+    },
+    {
+     "title": "Pinned constitutional dependency",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/e6421e32e1db0cc4ecd44eb7c2e8c9341d66b617/lakefile.toml"
+    }
+   ],
    "corpus": {
-    "description": "Code as published in the Diário Oficial (2002) and amending laws",
-    "size": "85 .lean files; 44 inconsistencies reported",
-    "official_source": "yes"
+    "description": "Civil Code as compiled by the Presidency, with findings compared against enacted texts",
+    "size": "2,092 articles and 3,866 units",
+    "official_source": "Planalto"
    },
    "repo": {
     "url": "https://github.com/renoirvieir4/lean-brazilian-civil-code",
     "licence": "MIT",
     "created": "2026-12-09",
-    "last_commit": "2026-12-09",
-    "commits": 4,
+    "last_commit": "2026-12-12",
+    "commits": 6,
     "stars": 100,
     "forks": 6,
     "watchers": 1,
@@ -2393,21 +2443,21 @@
    "replication": {
     "lean": "leanprover/lean4:v4.23.0",
     "mathlib": "no",
-    "build": "lake build BrLaw; tools/no_sorry.py; tools/axioms.lean",
-    "builds": "only GitHub Pages CI",
-    "verdict": "light",
+    "build": "lake build and lake test",
+    "builds": "GitHub Pages only, no Lean CI",
+    "verdict": "Pinned Lean 4.23.0, build instructions in REPRODUCE.md",
     "ci": "none"
    },
    "approach": {
-    "route": "A",
-    "bommarito_level": "L1 + typed rules by reading",
-    "summary": "Same template; typed rules (duties, prohibitions, permissions, definitions, invalidities) by two readers; each fault checked against the enacted text. Same author on this map: Lean Brazilian Criminal Code; Brazil Constitution."
+    "route": "A+B+C",
+    "bommarito_level": "L3 (selected rules), L1–L2 (corpus)",
+    "summary": "Checks statutory references and computes limitation periods, contractual penalties, notice and acquisition by possession. The urban and rural possession tests are proved equivalent to the modelled conditions of constitutional arts. 183 and 191. It imports the Brazilian Federal Constitution’s logic and priority rules. Missing evidence, reserved judgments and defeated rules have separate outcomes."
    },
    "derived_projects": [
     "paraguay-civil-code"
    ],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-12",
    "geo": {
     "lat": -15.79,
     "lon": -47.88,
@@ -2447,12 +2497,44 @@
      "evidence": "Each article carries in-force, revoked or vetoed status"
     },
     {
+     "id": "numbering",
+     "evidence": "check_gaps and check_dups verify the numbering of the Code"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "Possession.quotes verifies the cited words and their status against the pinned text"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Penalty.ceiling_iff bounds contractual penalties for every principal and stipulated amount"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Prescription.exhausted_iff relates elapsed years to the statutory limitation period"
+    },
+    {
      "id": "deontic-types",
      "evidence": "Rules typed as duties, prohibitions, permissions, definitions, invalidities"
     },
     {
+     "id": "open-texture",
+     "evidence": "The reader assesses manifest excess in the art. 413 reduction rule"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "Notice.notice sends gaps and overlaps to review, as characterised by gap_iff and overlap_iff"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "Possession.public_bar blocks all four routes for public property"
+    },
+    {
      "id": "conflicts",
      "evidence": "Conflicting definitions and rules proved over a model"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "REPORT.md distinguishes proved findings from readings checked against the text"
     },
     {
      "id": "llm-extraction",
@@ -4532,7 +4614,7 @@
    "approach": {
     "route": "D",
     "bommarito_level": "n/a (logic, not law)",
-    "summary": "Proves properties of a deontic logic itself, not of any statute. The only 'deontic logic embedded in Lean' found so far with real proofs."
+    "summary": "Proves properties of a deontic logic itself, not of any statute."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
@@ -11373,22 +11455,43 @@
    "id": "brazil-constitution",
    "kind": "project",
    "title": "Brazilian Federal Constitution of 1988, ADCT and all amendments in Lean 4",
-   "who": "renoirvieir4 (GitHub)",
-   "jurisdiction": "Brazil",
-   "legal_domain": "Constitution of 1988, ADCT and 148 amendments; Civil Code and criminal laws checked against it",
+   "who": "Renoir Vieira (@renoirvieira)",
+   "jurisdiction": "Brazil (federal)",
+   "legal_domain": "Constitution of 1988, transitional provisions (ADCT) and amendments",
    "posts": [],
-   "sources": [],
+   "sources": [
+    {
+     "title": "Executable examples and proof scope",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/CASES.md"
+    },
+    {
+     "title": "Modal semantics and metatheory",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/BrConst/Deontic.lean"
+    },
+    {
+     "title": "Defeasible rules and missing evidence",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/BrConst/Reasoning.lean"
+    },
+    {
+     "title": "Constitutional priority",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/BrConst/Compatibility.lean"
+    },
+    {
+     "title": "Combined audit of both codes",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/CROSSCHECK.md"
+    }
+   ],
    "corpus": {
-    "description": "Constitution, ADCT and amendments; Civil Code and criminal statutes for the cross-check",
-    "size": "148 amendments; 214 Lean files",
-    "official_source": "yes (Planalto texts, per README)"
+    "description": "Federal Constitution, ADCT and the separate provisions of 148 amendments",
+    "size": "1,040 articles, including amendment clauses, and 4,705 units",
+    "official_source": "Planalto"
    },
    "repo": {
     "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution",
     "licence": "MIT",
     "created": "2026-12-09",
-    "last_commit": "2026-12-09",
-    "commits": 2,
+    "last_commit": "2026-12-12",
+    "commits": 6,
     "stars": 5,
     "forks": 0,
     "watchers": 0,
@@ -11405,15 +11508,15 @@
    "replication": {
     "lean": "leanprover/lean4:v4.23.0",
     "mathlib": "no",
-    "build": "see README",
-    "builds": "no Lean CI (only Pages deployment)",
-    "verdict": "reproducible in principle",
+    "build": "lake build and lake test, plus lake -d audit build BrCross",
+    "builds": "GitHub Pages only, no Lean CI",
+    "verdict": "Pinned Lean 4.23.0, build instructions in REPRODUCE.md",
     "ci": "none"
    },
    "approach": {
-    "route": "A",
-    "bommarito_level": "L2",
-    "summary": "Lexifina's fault kinds applied to the Constitution: conflicting figures, vacuous conditions, gaps; plus a cross-check of ordinary law against the Constitution. Bilingual EN/PT, searchable site. Same author on this map: Lean Brazilian Criminal Code; Lean Brazilian Civil Code."
+    "route": "A+B+C+D",
+    "bommarito_level": "L3 (selected rules), L1–L2 (corpus)",
+    "summary": "Checks references and quantities and proves outcomes for amendment votes, candidacy and municipal limits. The independent constitutional library defines defeasible rules and proves priority over conflicting code rules on the same issue. Its statute-independent logic characterises seriality by axiom D and proves the finite consistency test sound and complete. The Civil Code and Criminal Code projects import this library. A separate audit checks both codes against the Constitution."
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
@@ -11424,12 +11527,15 @@
     "place": "Brazil",
     "iso3": "BRA"
    },
-   "short": "Brazil Constitution",
+   "short": "Brazilian Federal Constitution",
    "audit": {
     "faults_read": 53,
-    "basis": "README of 2026-12-12 (commit 9fd3076; compilation of 9 Dec 2026)",
+    "basis": "README and REPORT.md (compilation of 9 Dec 2026)",
     "note": "177 faults: 122 in the Constitution itself (45 citations that lead nowhere, 64 wording slips, 7 logical faults, 6 outdated provisions) and 55 in the official compilation only. By evidence over all 177: 97 proved, 27 mechanical, 53 by reading. Cross-check of the Civil Code and criminal laws against the Constitution: 24 faults, including 10 conflicting rules and 8 provisions held unconstitutional or not received.",
-    "faults_proved": 97
+    "faults_proved": 97,
+    "units": 1040,
+    "unit": "articles",
+    "refs_checked": 1582
    },
    "techniques": [
     {
@@ -11437,12 +11543,56 @@
      "evidence": "references in Constitution and amendments checked"
     },
     {
-     "id": "conflicts",
-     "evidence": "ordinary law checked against the Constitution"
+     "id": "in-force",
+     "evidence": "Ref.ok checks the status of each citation target"
+    },
+    {
+     "id": "numbering",
+     "evidence": "Checks.lean proves the article sequences for the Constitution, ADCT and amendments"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "Guarantees.quotes checks words and legal status against the hash-pinned corpus"
     },
     {
      "id": "versions",
-     "evidence": "all 148 amendments applied"
+     "evidence": "The consolidated text retains amendment notes and provisions of 148 amendments"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Municipality.within_limit_iff proves the spending threshold for all revenue bases and amounts"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Legislation.passes_iff and screen_iff cover quorums and the two rounds in each house"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Deontic.Holds interprets duty, permission and prohibition on serial frames"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "The amendment screen takes the assessment of protected matters as an explicit judgment"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "Reasoning.Result separates missing facts from pending judgments and blocked rules"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "Reasoning.exceptWhen handles exceptions and Compatibility.priority limits when a code rule can control"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Compatibility.conflict proves that a direct clash leaves the constitutional rules in control"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "REPORT.md separates proofs, mechanical checks and readings"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "Lean checks the locations and quotations of the rules extracted by two readers"
     }
    ]
   },

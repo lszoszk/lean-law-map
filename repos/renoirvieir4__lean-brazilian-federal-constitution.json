@@ -1,29 +1,32 @@
 {
  "repo": "renoirvieir4/lean-brazilian-federal-constitution",
  "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution",
- "checked_at": "2026-12-10T07:57+00:00",
+ "checked_at": "2026-12-13T00:21+00:00",
  "description": "Brazilian Federal Constitution of 1988, ADCT and all 148 amendments in Lean 4. 122 faults in the law itself: 2 conflicting figures, 2 vacuous conditions, 3 gaps, 115 others; 55 compilation slips. Cross-check of the Civil Code and criminal laws against it: 24 faults (10 conflicting rules, 8 held unconstitutional). Indexed, searchable. EN/PT",
  "homepage": "https://renoirvieir4.github.io/lean-brazilian-federal-constitution/",
  "licence": "NOASSERTION",
  "created_at": "2026-12-09T17:53:17Z",
- "pushed_at": "2026-12-09T22:19:10Z",
+ "pushed_at": "2026-12-12T22:51:08Z",
  "stars": 5,
  "forks": 0,
- "size_kb": 8042,
+ "size_kb": 8141,
  "archived": false,
  "is_fork_of": null,
  "default_branch": "main",
  "last_commit": {
-  "date": "2026-12-09T22:19:07Z",
-  "message": "Check the Civil Code and the criminal laws against the Constitution, for Lexifina's kinds of fault"
+  "date": "2026-12-12T22:51:07Z",
+  "message": "Audit both published codes and prove recorded findings prevent automatic approval"
  },
- "commit_count": 2,
+ "commit_count": 6,
  "root_files": [
   ".gitignore",
   "BrConst.lean",
   "BrConst",
   "BrCross.lean",
   "BrCross",
+  "BrReview.lean",
+  "BrReview",
+  "CASES.md",
   "CROSSCHECK.md",
   "LICENSE",
   "LOGIC.md",
@@ -32,8 +35,10 @@
   "REPORT.md",
   "REPRODUCE.md",
   "REPRODUCE.pt-BR.md",
+  "audit",
   "data",
   "docs",
+  "examples",
   "index",
   "lake-manifest.json",
   "lakefile.toml",
@@ -44,73 +49,78 @@
  ],
  "lean_toolchain": "leanprover/lean4:v4.23.0",
  "lakefile_name": "lakefile.toml",
- "lakefile_head": "name = \"lean-brazilian-federal-constitution\"\nversion = \"0.1.0\"\ndefaultTargets = [\"BrConst\", \"BrCross\"]\n\n[[lean_lib]]\nname = \"BrConst\"\n\n# The cross-check of the Civil Code and the criminal laws against the Constitution (BrCross) imports both codes.\n[[require]]\nname = \"lean-brazilian-civil-code\"\ngit = \"https://github.com/renoirvieir4/lean-brazilian-civil-code.git\"\nrev = \"ce16e739e439e5550ac527cfebf26cc8c0b99098\"\n\n[[require]]\nname = \"lean-brazilian-criminal-code\"\ngit = \"https://github.com/renoirvieir4/lean-brazilian-criminal-code.git\"\nrev = \"a49ad4b8e80af05bc87f5d2c460bc65efdfd4035\"\n\n[[lean_lib]]\nname = \"BrCross\"",
- "lake_deps": [
-  {
-   "name": "«lean-brazilian-criminal-code»",
-   "rev": "a49ad4b8e80a",
-   "inputRev": "a49ad4b8e80af05bc87f5d2c460bc65efdfd4035",
-   "url": "https://github.com/renoirvieir4/lean-brazilian-criminal-code.git"
-  },
-  {
-   "name": "«lean-brazilian-civil-code»",
-   "rev": "ce16e739e439",
-   "inputRev": "ce16e739e439e5550ac527cfebf26cc8c0b99098",
-   "url": "https://github.com/renoirvieir4/lean-brazilian-civil-code.git"
-  }
- ],
+ "lakefile_head": "name = \"lean-brazilian-federal-constitution\"\nversion = \"0.1.0\"\ntestDriver = \"cases\"\ndefaultTargets = [\"BrConst\"]\n\n[[lean_lib]]\nname = \"BrConst\"\n\n[[lean_exe]]\nname = \"cases\"\nroot = \"BrConst.Run\"\n\n# Optional review data shared by the two codes and the combined audit.\n[[lean_lib]]\nname = \"BrReview\"",
+ "lake_deps": [],
  "uses_mathlib": false,
  "readme_head": "# Lean Brazilian Federal Constitution **A Constituição da República Federativa do Brasil de 1988 em Lean.** The Brazilian Federal Constitution of 1988, the Ato das Disposições Constitucionais Transitórias (ADCT) and the own articles of every one of its 148 amendments (EC 1/1992 to EC 142/2026, and t",
  "tree_truncated": false,
- "n_files": 2776,
- "n_lean_files": 214,
- "lean_bytes": 6529776,
+ "n_files": 2801,
+ "n_lean_files": 234,
+ "lean_bytes": 6582623,
  "ext_counts": {
-  ".json": 1171,
-  ".md": 1135,
-  ".lean": 214,
+  ".json": 1172,
+  ".md": 1136,
+  ".lean": 234,
   ".htm": 150,
   ".html": 50,
   ".py": 36,
   ".csv": 10,
+  "(none)": 4,
   ".jsonl": 4,
-  "(none)": 3,
-  ".sqlite": 1,
-  ".toml": 1,
-  ".sh": 1
+  ".toml": 2,
+  ".sh": 2,
+  ".sqlite": 1
  },
  "sample_lean_paths": [
   "BrConst.lean",
+  "BrConst/CaseJson.lean",
+  "BrConst/Cases.lean",
+  "BrConst/Cases/Elections.lean",
+  "BrConst/Cases/Legislation.lean",
+  "BrConst/Cases/Municipality.lean",
+  "BrConst/Cases/Source.lean",
+  "BrConst/Cases/Tests.lean",
+  "BrConst/Catalog.lean",
   "BrConst/Checks.lean",
+  "BrConst/Compatibility.lean",
   "BrConst/Corpus.lean",
   "BrConst/Data/ADCT01.lean",
   "BrConst/Data/ADCT02.lean",
-  "BrConst/Data/CF01.lean",
-  "BrConst/Data/CF02.lean",
-  "BrConst/Data/CF03.lean",
-  "BrConst/Data/EC1.lean",
-  "BrConst/Data/EC10.lean",
-  "BrConst/Data/EC100.lean",
-  "BrConst/Data/EC101.lean",
-  "BrConst/Data/EC102.lean",
-  "BrConst/Data/EC103.lean",
-  "BrConst/Data/EC104.lean"
+  "BrConst/Data/CF01.lean"
  ],
  "workflows": [
   "pages-build-deployment"
  ],
  "recent_ci_runs": [
   {
-   "name": "pages build and deployment",
-   "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-09T22:19:11Z"
+   "date": "2026-12-12T22:51:10Z",
+   "name": "pages build and deployment",
+   "status": "completed"
   },
   {
-   "name": "pages build and deployment",
-   "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-09T17:53:32Z"
+   "date": "2026-12-12T22:45:35Z",
+   "name": "pages build and deployment",
+   "status": "completed"
+  },
+  {
+   "conclusion": "success",
+   "date": "2026-12-12T22:44:10Z",
+   "name": "pages build and deployment",
+   "status": "completed"
+  },
+  {
+   "conclusion": "success",
+   "date": "2026-12-12T22:14:34Z",
+   "name": "pages build and deployment",
+   "status": "completed"
+  },
+  {
+   "conclusion": "success",
+   "date": "2026-12-09T22:19:11Z",
+   "name": "pages build and deployment",
+   "status": "completed"
   }
  ]
 }

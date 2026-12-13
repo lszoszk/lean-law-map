@@ -16,8 +16,8 @@ The other routes predate the wave and do something else. Executable rule models 
 |---|---|---|
 | L0 official text and provenance | which text is the law, and on which date | Lexifina global-law (law as git history), pinned sources with SHA-256 in most repos |
 | L1 outline and cross-references | sections exist, are in force, references resolve | **Route A**: Lexifina US, Canada (two projects), Ontario, Quebec, Macau, Japan, Hungary, Wales, Brazil, Poland (Sobczak), UNFCCC (Dao), Germany, Switzerland, Sweden, Norway, Australia, Mexico, El Salvador, India, Georgia, Toronto, London (Ont.), UK social security |
-| L2 typed quantities, dates, definitions | thresholds, comparators, units | Quebec (59 boundary faults), parts of China, Brazil criminal |
-| L3 executable rules and solver checks | compute outcomes, prove properties for all inputs | **Route B**: Lexifina tax models, Pramaana (India), Indonesia, US food law, IRC §351, tax and benefit models for the US, California, the UK, France, Russia, Argentina, China, Korea and India. **Route C**: Austria, LegalLean, PolishLawLean, Japan tax, Hungary's Fundamental Law, Spain's Constitution, Chile, Vietnam, the AI Act × GDPR readings. Non-Lean reference points: Catala, Axeyum (SMT) |
+| L2 typed quantities, dates, definitions | thresholds, comparators, units | Quebec (59 boundary faults), parts of China, Brazilian penalties and constitutional quantities |
+| L3 executable rules and solver checks | compute outcomes, prove properties for all inputs | **Route B**: Lexifina tax models, Pramaana (India), Indonesia, US food law, IRC §351, tax and benefit models for the US, California, the UK, France, Russia, Argentina, China, Korea and India, plus selected rules in Brazil’s Constitution, Civil Code and Criminal Code. **Route C**: Austria, LegalLean, PolishLawLean, Japan tax, Hungary's Fundamental Law, Spain's Constitution, Chile, Vietnam, the AI Act × GDPR readings. Non-Lean reference points: Catala, Axeyum (SMT) |
 | L4 facts, judgment, legal weight | nothing | where courts decide. Matthan's "A Lean for Law" aims here |
 
 ## The routes
@@ -45,9 +45,11 @@ The sweep added constitutional and interpretive models to this route:
 - the EU AI Act Art. 26(6) against GDPR Art. 17(1) across 16 readings, proving which interpretive question decides the collision;
 - Vietnam's alcohol-harm law as 77 deontic norms, and Tollens, which checks the form of arguments (including court reasoning) with negative controls.
 
+Brazil’s Federal Constitution supplies the priority rule used by both the Civil Code and Criminal Code projects. The caller selects provisions on the same issue and supplies the facts and judgments. A direct conflict between resolved rules leaves the constitutional rule in control. A recorded finding prevents automatic approval.
+
 Run 2 added three reasoning projects of a different kind: SeldenLean formalises Horty's factor model of precedent and replays an ECtHR Article 6 cutoff from existing annotations; a canon-law project combines a citation graph, Z3 checks, contrary-to-duty logic and a benchmark of 36 decided tribunal cases; H-KM3 types Hohfeldian relations with three-valued answers (its CI is failing).
 
-**D. Deontic logic metatheory.** Kjos-Hanssen's Lean/Mathlib classification for contrary-to-duty obligations, which DeepMind also formalised. It is about the logic, not any statute. It is the only "deontic logic embedded in Lean" found with real proofs.
+**D. Deontic logic metatheory.** Kjos-Hanssen's Lean/Mathlib classification for contrary-to-duty obligations, which DeepMind also formalised. The Brazilian Federal Constitution project also contains a general result in core Lean. It proves that axiom D characterises serial frames and that its consistency test accepts exactly the realisable lists of duties, permissions and prohibitions on a single act.
 
 **What run 2 (10 Dec) changed.** The copying wave continued: about 50 more law repositories appeared on GitHub on 9–10 December, 15 were reviewed and the rest wait in the queue. New jurisdictions include Italy (1,658 faults, each confirmed on the official text), the Netherlands (1,079 dangling links among 581,242 officially tagged ones), Malaysia, Taiwan, Denmark, Czechia, New Zealand, Alberta and British Columbia, and Lexifina added six African countries. Three things are new rather than more of the same:
 - references now cross legal orders: Denmark resolves links into EU acts, Czechia adds checks against EU law and treaties, Brazil checks ordinary law against its Constitution;
@@ -92,7 +94,7 @@ On X, the L4 project (Legalese) announced an independent re-test of the substant
 ## Where they converge, where they diverge
 
 Converge:
-- core Lean, no Mathlib, for large corpora (only the C-frameworks and the deontic logic pull in Mathlib);
+- core Lean for large corpora and for the Brazilian projects’ shared logic, with Mathlib used by some reasoning and logic projects;
 - generated data plus a small hand-written kernel;
 - audits for `sorry` and axioms;
 - CI on GitHub so readers need not install Lean;

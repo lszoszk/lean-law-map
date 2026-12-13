@@ -1,27 +1,28 @@
 {
  "repo": "renoirvieir4/lean-brazilian-civil-code",
  "url": "https://github.com/renoirvieir4/lean-brazilian-civil-code",
- "checked_at": "2026-12-09T19:20+00:00",
+ "checked_at": "2026-12-13T00:21+00:00",
  "description": "Brazilian Civil Code (Lei 10.406/2002) in Lean 4, indexed and searchable. 44 faults in the law itself: 8 broken or misaimed citations, 22 wording slips, 10 outdated, 4 logic: 1 conflicting definition, 1 conflicting rule, 2 gaps; 0 conflicting figures, 0 circular definitions, 0 vacuous conditions. Reform bill PL 4/2025 linted: 224 findings. EN/PT",
  "homepage": "https://renoirvieir4.github.io/lean-brazilian-civil-code/",
  "licence": "NOASSERTION",
  "created_at": "2026-12-09T01:38:04Z",
- "pushed_at": "2026-12-09T04:35:46Z",
- "stars": 66,
- "forks": 5,
- "size_kb": 13602,
+ "pushed_at": "2026-12-12T22:48:42Z",
+ "stars": 100,
+ "forks": 6,
+ "size_kb": 13674,
  "archived": false,
  "is_fork_of": null,
  "default_branch": "main",
  "last_commit": {
-  "date": "2026-12-09T04:35:44Z",
-  "message": "Look for Lexifina's five logical kinds; report faults in the form of Lexifina's reports"
+  "date": "2026-12-12T22:48:41Z",
+  "message": "Check civil rules against the Constitution and prove possession requirements"
  },
- "commit_count": 4,
+ "commit_count": 6,
  "root_files": [
   ".gitignore",
   "BrLaw.lean",
   "BrLaw",
+  "CASES.md",
   "LICENSE",
   "LOGIC.md",
   "README.md",
@@ -42,18 +43,25 @@
  ],
  "lean_toolchain": "leanprover/lean4:v4.23.0",
  "lakefile_name": "lakefile.toml",
- "lakefile_head": "name = \"lean-brazilian-civil-code\"\nversion = \"0.1.0\"\ndefaultTargets = [\"BrLaw\"]\n\n[[lean_lib]]\nname = \"BrLaw\"",
- "lake_deps": [],
+ "lakefile_head": "name = \"lean-brazilian-civil-code\"\nversion = \"0.1.0\"\ntestDriver = \"cases\"\ndefaultTargets = [\"BrLaw\"]\n\n[[require]]\nname = \"lean-brazilian-federal-constitution\"\ngit = \"https://github.com/renoirvieir4/lean-brazilian-federal-constitution.git\"\nrev = \"8202a3672b2017774ac4038d6dd2b5041c910c38\"\n\n[[lean_lib]]\nname = \"BrLaw\"\n\n[[lean_exe]]\nname = \"cases\"\nroot = \"BrLaw.Run\"",
+ "lake_deps": [
+  {
+   "name": "«lean-brazilian-federal-constitution»",
+   "rev": "8202a3672b20",
+   "inputRev": "8202a3672b2017774ac4038d6dd2b5041c910c38",
+   "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution.git"
+  }
+ ],
  "uses_mathlib": false,
  "readme_head": "# Lean Brazilian Civil Code **O Código Civil brasileiro em Lean.** The Brazilian Civil Code, Lei nº 10.406, de 10 de janeiro de 2002, written in Lean 4, so a proof checker can check what the Code says about itself and find where it fails. Every article and every unit below it (caput, incisos, alínea",
  "tree_truncated": false,
- "n_files": 5940,
- "n_lean_files": 85,
- "lean_bytes": 6414066,
+ "n_files": 5952,
+ "n_lean_files": 96,
+ "lean_bytes": 6444507,
  "ext_counts": {
   ".json": 3359,
-  ".md": 2436,
-  ".lean": 85,
+  ".md": 2437,
+  ".lean": 96,
   ".py": 26,
   ".htm": 8,
   ".csv": 8,
@@ -86,16 +94,28 @@
  ],
  "recent_ci_runs": [
   {
-   "name": "pages build and deployment",
-   "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-09T04:35:48Z"
+   "date": "2026-12-12T22:48:44Z",
+   "name": "pages build and deployment",
+   "status": "completed"
   },
   {
-   "name": "pages build and deployment",
-   "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-09T02:56:10Z"
+   "date": "2026-12-12T22:13:46Z",
+   "name": "pages build and deployment",
+   "status": "completed"
+  },
+  {
+   "conclusion": "success",
+   "date": "2026-12-09T04:35:48Z",
+   "name": "pages build and deployment",
+   "status": "completed"
+  },
+  {
+   "conclusion": "success",
+   "date": "2026-12-09T02:56:10Z",
+   "name": "pages build and deployment",
+   "status": "completed"
   }
  ]
 }

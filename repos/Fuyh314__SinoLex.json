@@ -1,0 +1,93 @@
+{
+ "repo": "Fuyh314/SinoLex",
+ "url": "https://github.com/Fuyh314/SinoLex",
+ "checked_at": "2026-12-13T08:42+00:00",
+ "description": "Formal verification, automated multi-step loophole auditing, and CEGAR false-positive triage for Chinese securities regulations in Lean 4.",
+ "homepage": "",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-13T07:07:04Z",
+ "pushed_at": "2026-12-13T07:11:43Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 80,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-13T07:10:32Z",
+  "message": "docs: add CI status badge, repository links, and author metadata"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CHANGELOG.md",
+  "CITATION.cff",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "Main.lean",
+  "README.md",
+  "README_EN.md",
+  "SinoLex.lean",
+  "SinoLex",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "scripts"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"SinoLex\"\nversion = \"0.1.0\"\ndefaultTargets = [\"sinolex\"]\n\n[[lean_lib]]\nname = \"SinoLex\"\n\n[[lean_exe]]\nname = \"sinolex\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# SinoLex **面向中国大陆成文法（首期聚焦证券监管体系）的 Lean 4 形式化验证、多步状态机自动漏洞穷举与 CEGAR 假阳性分诊审计框架** [English README](README_EN.md) · [详细审计报告](docs/AUDIT_REPORT.md) · [架构与方法论](docs/ARCHITECTURE.md) · [官方法规溯源清单](docs/STATUTES_SOURCES.md) · [贡献指南](CONTRIBUTING.md) [![Lean 4 CI](https://github.com/Fuyh314/SinoLex/actions/wo",
+ "tree_truncated": false,
+ "n_files": 34,
+ "n_lean_files": 16,
+ "lean_bytes": 128606,
+ "ext_counts": {
+  ".lean": 16,
+  ".md": 10,
+  "(none)": 3,
+  ".yml": 1,
+  ".cff": 1,
+  ".json": 1,
+  ".toml": 1,
+  ".py": 1
+ },
+ "sample_lean_paths": [
+  "Main.lean",
+  "SinoLex.lean",
+  "SinoLex/Audit/CSRC224_Audit.lean",
+  "SinoLex/Audit/CSRC224_AutoSearch.lean",
+  "SinoLex/Audit/FullDomain_Top10_Audit.lean",
+  "SinoLex/Audit/Subsystem1_EquityTrading.lean",
+  "SinoLex/Audit/Subsystem2_GovernanceDisclosureInsider.lean",
+  "SinoLex/Audit/Subsystem3_IPOAndIntermediaries.lean",
+  "SinoLex/Audit/Subsystem4_FraudRemedies.lean",
+  "SinoLex/Audit/Subsystem5_FundsDerivativesBankruptcy.lean",
+  "SinoLex/Core/Deontic.lean",
+  "SinoLex/Core/Search.lean",
+  "SinoLex/Properties/RegulatoryIntents.lean",
+  "SinoLex/Statutes/CSRC224_ShareReduction.lean",
+  "SinoLex/Statutes/CrossDomain_Models.lean"
+ ],
+ "workflows": [
+  "Lean 4 Formal Verification CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean 4 Formal Verification CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T07:11:45Z"
+  },
+  {
+   "name": "Lean 4 Formal Verification CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T07:09:36Z"
+  }
+ ]
+}

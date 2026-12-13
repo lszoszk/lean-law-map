@@ -40,3 +40,6 @@ tomaszkania/no-universal-banach-algebra
 vangogh7777/c202-lean
 yw090453-web/LEAN-CHINA-LAW
 zxc676767/fixed-denominator-dedekind-sums
+promptitative/laws-of-lean
+stinkyyyyy/lean-mexican-law-enoe
+ukituki/awesome-proofs

@@ -1,0 +1,122 @@
+{
+ "repo": "caarlos0/lean-brlaw",
+ "url": "https://github.com/caarlos0/lean-brlaw",
+ "checked_at": "2026-12-13T08:43+00:00",
+ "description": "Formal verification of Brazilian municipal legislation in Lean 4",
+ "homepage": "https://lean.caarlos0.dev/",
+ "licence": "MIT",
+ "created_at": "2026-12-10T16:33:58Z",
+ "pushed_at": "2026-12-13T08:24:24Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 15074,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-13T08:24:02Z",
+  "message": "feat(lean): verify colisao_normativa_simultanea extraction in kernel (#176)"
+ },
+ "commit_count": 194,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  ".node-version",
+  ".prettierignore",
+  ".prettierrc",
+  "AGENTS.md",
+  "BrLaw.lean",
+  "BrLaw",
+  "LICENSE",
+  "README.md",
+  "Taskfile.yaml",
+  "config",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "pyproject.toml",
+  "resultados",
+  "scripts",
+  "tests",
+  "uv.lock"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"BrLaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"BrLaw\", \"BrLawExemplos\", \"BrLawAchados\"]\nmoreLeanArgs = [\"-M\", \"2048\"]\n\n[[lean_lib]]\nname = \"BrLaw\"\n\n[[lean_lib]]\nname = \"BrLawExemplos\"\nroots = [\"BrLaw.Exemplos\"]\n\n[[lean_lib]]\nname = \"BrLawAchadosMcr\"\nroots = [\"BrLaw.Achados.McrRoot\"]\n# Run independent shards in parallel instead of starting a worker pool per shard.\nweakLeanArgs = [\"-j1\"]\n\n[[lean_lib]]\nname = \"BrLawAchadosGua\"\nroots = [\"BrLaw.Achados.GuaRoot\"]\n# Run independent shards in parallel instead of starting a worker pool per shard.\nweakLeanArgs = [\"-j1\"]\n\n[[lean_lib]]\nname = \"BrLawAchadosSth\"\nroots = [\"BrLaw.Achados.SthRoot\"]\n# Run independent shards in parallel instead of starting a worker pool per shard.\nweakLeanArgs = [\"-j1\"]\n\n[[lean_lib]]\nname = \"BrLawAchadosMer\"\nroots = [\"BrLaw.Achados.MerRoot\"]\n# Run independent shards in parallel instead of starting a worker pool per shard.\nweakLeanArgs = [\"-j1\"]\n\n[[lean_lib]]\nname = \"BrLawAchadosNsr\"\nroots = [\"BrLaw.Achados.NsrRoot\"]\n# Run independent shards in parallel instead of starting a worker pool per shard.\nweakLeanArgs = [\"-j1\"]\n\n[[lean_lib]]\nname = \"BrLawAchadosCac\"\nroots = [\"BrLaw.Achados.CacRoot\"]\n# Run independent shards in parallel instead of starting a worker pool per shard.\nweakLeanArgs = [\"-j1\"]\n\n[[lean_lib]]\nname = \"BrLawAchadosEro\"\nroots = [\"BrLaw.Achados.EroRoot\"]\n# Run independent shards in parallel instead of starting a worker pool per shard.\nweakLeanArgs = [\"-j1\"]\n\n[[lean_lib]]\nname = \"BrLawAchados\"\nroots = [\"BrLaw.Achados\"]\n# Run independent shards in parallel instead of starting a worker pool per shard.\nweakLeanArgs = [\"-j1\"]",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-brlaw Formal verification of Brazilian municipal legislation in Lean 4. The project started in Marechal Cândido Rondon (PR) and now audits several municipalities. It uses LexML URNs and rules from Brazil's Complementary Law 95/1998. Browse the municipal audits at [lean.caarlos0.dev](https://l",
+ "tree_truncated": false,
+ "n_files": 747,
+ "n_lean_files": 577,
+ "lean_bytes": 14214264,
+ "ext_counts": {
+  ".lean": 577,
+  ".py": 81,
+  ".json": 33,
+  ".png": 12,
+  ".csv": 7,
+  ".html": 7,
+  "(none)": 6,
+  ".svg": 5,
+  ".css": 5,
+  ".md": 3,
+  ".toml": 3,
+  ".yml": 2
+ },
+ "sample_lean_paths": [
+  "BrLaw.lean",
+  "BrLaw/Achados.lean",
+  "BrLaw/Achados/CacRoot.lean",
+  "BrLaw/Achados/Cac_alinea_duplicada.lean",
+  "BrLaw/Achados/Cac_clausula_revogacao_generica.lean",
+  "BrLaw/Achados/Cac_credito_adicional_sem_fonte_ou_ilimitado.lean",
+  "BrLaw/Achados/Cac_formatacao_artigo_lc95.lean",
+  "BrLaw/Achados/Cac_inciso_duplicado000.lean",
+  "BrLaw/Achados/Cac_inciso_duplicado001.lean",
+  "BrLaw/Achados/Cac_inciso_duplicado0100000.lean",
+  "BrLaw/Achados/Cac_inciso_duplicado0100001.lean",
+  "BrLaw/Achados/Cac_inciso_duplicado01001.lean",
+  "BrLaw/Achados/Cac_inciso_duplicado0101.lean",
+  "BrLaw/Achados/Cac_inciso_duplicado011.lean",
+  "BrLaw/Achados/Cac_inciso_duplicado100.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Dependabot Updates",
+  "Dependency Graph"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "in_progress",
+   "conclusion": null,
+   "date": "2026-12-13T08:24:05Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T07:35:54Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T06:39:09Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T06:25:27Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T05:58:44Z"
+  }
+ ]
+}

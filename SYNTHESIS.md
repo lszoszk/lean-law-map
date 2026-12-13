@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 8 (12 December 2026, evening). 256 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 9 (13 December 2026). 265 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -105,6 +105,7 @@ Diverge:
 - **Structure or meaning:** route A stores rule content as strings, which Lean never checks. Route C encodes conditions as propositions.
 - **Open texture:** hidden inside strings (A), made a type or parameter (C), or returned as `Unknown` (B).
 - **Lean versions:** anywhere from 4.12 to 4.37-rc1 (and a floating `stable`), and until run 6 with no shared library: each jurisdiction reinvented `Section`/`Ref`. lean-law-core (Dec 11) is the first attempt at a common core; nothing like Mathlib for law exists yet, which is what Bommarito and Matthan call for.
+- **Answering "proof is not meaning":** most projects answer inside Lean (propositions, open-texture types). The author of the Canadian corpus answers outside it, with a separate checker of semantic claims (Semantica, Python) tested against government guidance on four provisions.
 - **Licences:** mostly CC0/MIT/Apache, but Quebec, the China atlas and the deontic repo have none.
 
 Good practices worth copying whatever the route:
@@ -113,16 +114,18 @@ Good practices worth copying whatever the route:
 - **"Law or implementation?"**: re-checking each fault against the enacted text (Brazil civil).
 - **Explicit `Unknown`** (Indonesia, Japan tax).
 - **A silent rule kept as a parameter** (PARISIMAN, India's 2026 delimitation): the Acts give no rounding rule, so every rounding is computed side by side instead of picking one.
+- **A dated recheck of dead references** (Netherlands, with VLRS): of 1,079 dangling references, 499 worked when written and broke later, 236 were broken from the start, and 48 were errors in the register's own tags.
+- **Two blind specifications proved equivalent** (Romania's coerent): the same tax engine is written twice from the statute, and Lean proves where the two agree or gives a counterexample.
 - **Pre-registered evaluation** (Bommarito's Title 3 benchmark). There, compiled rules matched the answer key less often (68%) than a direct LLM reading (93%): faithfulness of the encoding, not the proof, is the bottleneck.
 
 ## Gap
 
-Human-rights and international law are no longer absent, but coverage is thin and structural: one human-rights treaty (the ICCPR: references, non-derogable list, derogation notices), the UN Treaty Series as a reference graph, and a trade treaty as rules. Treaty-body output (general comments, views, concluding observations) has not been formalised in any reviewed project. Regional human-rights law is limited to SeldenLean's ECtHR Article 6 replay and lean-echr (the Convention and Rules of Court with defeasible readings, added 12 Dec). EU law now has three projects; the Charter sits inside one corpus but is not modelled. David Dao's UNFCCC decisions still have no public code.
+Human-rights and international law are no longer absent, but coverage is thin and structural: one human-rights treaty (the ICCPR: references, non-derogable list, derogation notices), the UN Treaty Series as a reference graph, and a trade treaty as rules. Treaty-body output (general comments, views, concluding observations) has not been formalised as rules in any reviewed project; the Turkish lean-tr-law checks the cross-references of three Human Rights Committee general comments and the ICCPR and ECHR texts against the official PDFs, which is structure only. Regional human-rights law is limited to SeldenLean's ECtHR Article 6 replay and lean-echr (the Convention and Rules of Court with defeasible readings, added 12 Dec). EU law now has three projects; the Charter sits inside one corpus but is not modelled. The first cross-jurisdiction reuse appeared on 12 Dec: the Mexican team ran a Mexican AI bill and the EU AI Act through one Lean program, using eu-law-lean. David Dao's UNFCCC decisions still have no public code.
 
 ## Watch list for next runs
 
 - repos for Dao (UNFCCC) and Seferu (Brazil); Anno's repository (team-mirai/jp-law-lean) was found in run 2;
-- the run 2–3 backlog is cleared; still empty or without Lean files on 12 Dec: Guatemala, Honduras, a second Lithuania repo; Slovenia's repo waits for its full corpus;
+- the run 2–3 backlog is cleared; still without Lean files on 13 Dec: Honduras and a second Lithuania repo (Guatemala was filled and added in run 9); Slovenia's repo waits for its full corpus;
 - santiberis's lean-latam-law and godel-americas; opencompliance-foundation/lean4-controls (the only public code found using LegalLean's FormalisationBoundary);
 - a Lexifina page on formalising US case law, cited on X but not yet read;
 - the Legalese list, for projects this log has not yet seen;
@@ -132,4 +135,7 @@ Human-rights and international law are no longer absent, but coverage is thin an
 - whether other projects adopt lean-law-core, the first shared Lean library for law;
 - Open World Laws (lefttocodify), another world map of law in Lean;
 - the Legalese L4 re-test of the substantive findings (announced 12 Dec);
-- mancap314/swiss-law-audit, named in a Swiss README, not yet reviewed.
+- mancap314/swiss-law-audit, named in a Swiss README, not yet reviewed;
+- a repository for the Indian Income-tax Act 2025 model shared only as a web-editor link (Somala);
+- Semantica and its planned library of formal interpretations, as a test of whether meaning can be checked outside Lean;
+- religious and customary law: a Hanbali kernel on a deontic algebra (13 Dec) joins the ketubah model.

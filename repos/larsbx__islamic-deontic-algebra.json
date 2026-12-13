@@ -1,0 +1,65 @@
+{
+ "repo": "larsbx/islamic-deontic-algebra",
+ "url": "https://github.com/larsbx/islamic-deontic-algebra",
+ "checked_at": "2026-12-13T08:50+00:00",
+ "description": "Thin Lean interface to the existing Islamic Deontic Algebra implementation.",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-13T01:24:42Z",
+ "pushed_at": "2026-12-13T01:26:06Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 6,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-13T01:26:02Z",
+  "message": "Establish revision-pinned Islamic Deontic Algebra facade and scoped Lean checks"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "IDAReuseChecks.lean",
+  "IslamicDeonticAlgebra.lean",
+  "README.md",
+  "check_axioms.py",
+  "docs",
+  "lakefile.toml",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.34.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"islamicDeonticAlgebra\"\nversion = \"0.1.0\"\ndefaultTargets = [\"IslamicDeonticAlgebra\", \"IDAReuseChecks\"]\n\n[[require]]\nname = \"usul\"\ngit = \"https://github.com/larsbx/usul-al-fiqh-deontic-circuits.git\"\nrev = \"6df5be0b5d12bd36a0696a9052fc90b9b08e28e9\"\nsubDir = \"formal/lean\"\n\n[[lean_lib]]\nname = \"IslamicDeonticAlgebra\"\n\n[[lean_lib]]\nname = \"IDAReuseChecks\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Islamic Deontic Algebra A thin Lean entrypoint for the existing Islamic Deontic Algebra research programme. There is one canonical implementation of the mathematical algebra, typed judgments, and derivation/admission semantics: [usul-al-fiqh-deontic-circuits](https://github.com/larsbx/usul-al-fiqh",
+ "tree_truncated": false,
+ "n_files": 9,
+ "n_lean_files": 2,
+ "lean_bytes": 2348,
+ "ext_counts": {
+  "(none)": 2,
+  ".lean": 2,
+  ".md": 2,
+  ".yml": 1,
+  ".py": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "IDAReuseChecks.lean",
+  "IslamicDeonticAlgebra.lean"
+ ],
+ "workflows": [
+  "Scoped IDA façade checks"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Scoped IDA façade checks",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T01:26:11Z"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "repo": "larsbx/hanbali-muamalat-research",
+ "url": "https://github.com/larsbx/hanbali-muamalat-research",
+ "checked_at": "2026-12-13T08:50+00:00",
+ "description": "Transaction and commercial-law semantics, consent constraints, and guarded validation.",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-13T01:26:44Z",
+ "pushed_at": "2026-12-13T01:27:36Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 4,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-13T01:27:35Z",
+  "message": "Establish source-bound Hanbali research foundation"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "HanbaliMuamalat.lean",
+  "README.md",
+  "lakefile.toml",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.34.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"hanbaliMuamalat\"\nversion = \"0.1.0\"\ndefaultTargets = [\"HanbaliMuamalat\"]\n\n[[require]]\nname = \"hanbaliFormalKernel\"\ngit = \"https://github.com/larsbx/hanbali-formal-kernel.git\"\nrev = \"e3ab076964f3ce3f98ce5a7fe93c9cf5b276e09e\"\n\n[[lean_lib]]\nname = \"HanbaliMuamalat\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Hanbali commercial semantics ## First theorem: unchecked conditions cannot silently become clearance `HanbaliMuamalat.lean` models a four-category initial screen with explicit checked-clear, identified-defect, and unknown inputs. A known defect blocks this screen, unknown inputs remain unresolved,",
+ "tree_truncated": false,
+ "n_files": 6,
+ "n_lean_files": 1,
+ "lean_bytes": 3414,
+ "ext_counts": {
+  "(none)": 2,
+  ".yml": 1,
+  ".lean": 1,
+  ".md": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "HanbaliMuamalat.lean"
+ ],
+ "workflows": [
+  "Lean checks"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean checks",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-13T01:27:41Z"
+  }
+ ]
+}

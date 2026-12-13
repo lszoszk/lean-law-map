@@ -1,0 +1,60 @@
+{
+ "repo": "larsbx/hanbali-usul-al-fiqh-research",
+ "url": "https://github.com/larsbx/hanbali-usul-al-fiqh-research",
+ "checked_at": "2026-12-13T08:50+00:00",
+ "description": "Source-bound legal theory, typed deontic judgments, and scoped default semantics.",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-13T01:26:07Z",
+ "pushed_at": "2026-12-13T01:27:19Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 4,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-13T01:27:11Z",
+  "message": "Establish source-bound Hanbali research foundation"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "HanbaliUsul.lean",
+  "README.md",
+  "lakefile.toml",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.34.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"hanbaliUsul\"\nversion = \"0.1.0\"\ndefaultTargets = [\"HanbaliUsul\"]\n\n[[require]]\nname = \"hanbaliFormalKernel\"\ngit = \"https://github.com/larsbx/hanbali-formal-kernel.git\"\nrev = \"e3ab076964f3ce3f98ce5a7fe93c9cf5b276e09e\"\n\n[[lean_lib]]\nname = \"HanbaliUsul\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Hanbali legal theory: domain-scoped deontic reasoning ## First theorem: unresolved evidence is not a default ruling The existing [Islamic Deontic Algebra (IDA)](https://github.com/larsbx/usul-al-fiqh-deontic-circuits) provides the five-valued `Usul.Hukm`, the taklīfī/waḍʿī question distinction, an",
+ "tree_truncated": false,
+ "n_files": 6,
+ "n_lean_files": 1,
+ "lean_bytes": 3954,
+ "ext_counts": {
+  "(none)": 2,
+  ".yml": 1,
+  ".lean": 1,
+  ".md": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "HanbaliUsul.lean"
+ ],
+ "workflows": [
+  "Lean checks"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean checks",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-13T01:27:25Z"
+  }
+ ]
+}

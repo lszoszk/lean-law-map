@@ -1,23 +1,23 @@
 {
  "repo": "pCwOrM/lean-tr-law",
  "url": "https://github.com/pCwOrM/lean-tr-law",
- "checked_at": "2026-12-12T08:10+00:00",
+ "checked_at": "2026-12-13T19:54+00:00",
  "description": "Machine-checked formal verification of Turkish legislation in Core Lean 4 (zero Mathlib, 0 sorry) with Gunes Dili deterministic parser, Kelsen hierarchy, AYM m.153/3 engine, and WERR architecture.",
  "homepage": "https://pcworm.github.io/lean-tr-law/",
  "licence": "NOASSERTION",
  "created_at": "2026-12-10T23:49:42Z",
- "pushed_at": "2026-12-12T03:54:22Z",
- "stars": 2,
- "forks": 1,
- "size_kb": 525,
+ "pushed_at": "2026-12-13T12:43:10Z",
+ "stars": 6,
+ "forks": 2,
+ "size_kb": 8044,
  "archived": false,
  "is_fork_of": null,
  "default_branch": "main",
  "last_commit": {
-  "date": "2026-12-12T03:54:20Z",
-  "message": "security: expand secret/privacy CI scan and harden .gitignore"
+  "date": "2026-12-13T12:43:09Z",
+  "message": "docs(corpus): update Sun Language v2.0 Zenodo DOI to 10.5281/zenodo.25154049"
  },
- "commit_count": 16,
+ "commit_count": 39,
  "root_files": [
   ".github",
   ".gitignore",
@@ -45,23 +45,24 @@
  "lakefile_head": "name = \"lean-tr-law\"\nversion = \"0.3.3\"\ndefaultTargets = [\"TrLaw\"]\n\n[[lean_lib]]\nname = \"TrLaw\"\n\n[[lean_exe]]\nname = \"trlaw_eval\"\nroot = \"TrLaw.Eval\"",
  "lake_deps": [],
  "uses_mathlib": false,
- "readme_head": "# lean-tr-law **Machine-Checked Formal Verification of Turkish Legislation in Core Lean 4 (Route A+B+C, Bommarito L3)** [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE) [![Lean 4.21.0](https://img.shields.io/badge/Lean-v4.21.0_(Zero_Mathlib)-purple.svg)](le",
+ "readme_head": "# lean-tr-law **Machine-Checked Formal Models of Selected Turkish Legislation in Core Lean 4** [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE) [![Lean 4.21.0](https://img.shields.io/badge/Lean-v4.21.0_(Zero_Mathlib)-purple.svg)](lean-toolchain) [![Theorems",
  "tree_truncated": false,
- "n_files": 99,
- "n_lean_files": 62,
- "lean_bytes": 287658,
+ "n_files": 122,
+ "n_lean_files": 69,
+ "lean_bytes": 588865,
  "ext_counts": {
-  ".lean": 62,
-  ".py": 8,
-  ".json": 7,
+  ".lean": 69,
+  ".py": 14,
+  ".json": 13,
   ".md": 6,
-  ".html": 5,
+  ".html": 6,
   "(none)": 4,
   ".js": 3,
+  ".png": 2,
   ".yml": 1,
   ".cff": 1,
-  ".css": 1,
-  ".toml": 1
+  ".mp4": 1,
+  ".css": 1
  },
  "sample_lean_paths": [
   "NegativeControls/NC01_TckUnder12Liable.lean",
@@ -89,31 +90,31 @@
    "name": "Lean 4 & Python CI",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-12T03:54:24Z"
+   "date": "2026-12-13T12:43:12Z"
   },
   {
    "name": "pages build and deployment",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-12T03:54:24Z"
+   "date": "2026-12-13T12:43:11Z"
   },
   {
    "name": "Lean 4 & Python CI",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-12T03:50:50Z"
+   "date": "2026-12-13T11:34:10Z"
   },
   {
    "name": "pages build and deployment",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-12T03:50:49Z"
+   "date": "2026-12-13T11:34:09Z"
   },
   {
    "name": "Lean 4 & Python CI",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-12T03:40:42Z"
+   "date": "2026-12-13T08:27:10Z"
   }
  ]
 }

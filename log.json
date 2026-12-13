@@ -11510,6 +11510,10 @@
     {
      "title": "VLRS run NL: the 1,079 rechecked (draft Verified Legal Reference Standard, Steddle / Checkable Law)",
      "url": "https://vlrs.org/runs/nl"
+    },
+    {
+     "title": "Correction proposed by the author of the recheck (issue #10)",
+     "url": "https://github.com/lszoszk/lean-law-map/issues/10"
     }
    ],
    "corpus": {
@@ -11653,6 +11657,18 @@
     {
      "title": "Lexifina, shared standards for formal-law projects, draft 0.1 (9 Dec 2026), which VLRS extends",
      "url": "https://github.com/lexifina/awesome-formal-law/blob/main/STANDARDS.md"
+    },
+    {
+     "title": "Checkable CLI, a second checker in Rust (Apache-2.0)",
+     "url": "https://github.com/checkablelaw/checkable-cli"
+    },
+    {
+     "title": "VLRS runs: the NL run and the trial runs on five Lean projects",
+     "url": "https://vlrs.org/runs"
+    },
+    {
+     "title": "Proposed for the map by a person connected to VLRS (issue #9)",
+     "url": "https://github.com/lszoszk/lean-law-map/issues/9"
     }
    ],
    "corpus": {
@@ -11694,7 +11710,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-13",
    "geo": {
     "lat": 52.37,
     "lon": 4.9,
@@ -17121,9 +17137,9 @@
     }
    ],
    "corpus": {
-    "description": "Hand-written models of selected provisions from 15 statutory and treaty modules; 39 verbatim excerpts pinned by SHA-256 to mevzuat.gov.tr, resmigazete.gov.tr, OHCHR and the ECHR text. v0.4.0 adds parser audits: Official Gazette 2022–2026 (250 laws, 700 Constitutional Court norm-review decisions, annulment candidates marked for legal review) and six pinned UN and Council of Europe PDFs (ICCPR, OP-ICCPR, ECHR in English and Turkish, General Comments 29, 32 and 34)",
-    "size": "38 Lean files in TrLaw (v0.4.1); README: 424 theorems (349 original, 75 adapted from CC0 code), 27 negative controls, 371 golden vectors against Python",
-    "official_source": "yes (39 pinned excerpts)"
+    "description": "Hand-written models of selected provisions from 16 statutory and treaty modules; 42 verbatim excerpts pinned by SHA-256 to mevzuat.gov.tr, resmigazete.gov.tr, OHCHR and the ECHR text. Parser audits: Official Gazette 2022–2026 (250 laws, 700 Constitutional Court norm-review decisions, annulment candidates marked for legal review) and six pinned UN and Council of Europe PDFs (ICCPR, OP-ICCPR, ECHR in English and Turkish, General Comments 29, 32 and 34). v0.5.0 adds a layer over the citation graph of eonurk/TR-law (a Python project under MIT: 5,144 acts and 59,783 citations from mevzuat.gov.tr, snapshot of 8 Dec 2026)",
+    "size": "40 Lean files in TrLaw (v0.5.0); docs/verified_metrics.json: 516 theorems (441 original, 75 adapted from CC0 code), 28 negative controls, 387 golden vectors against Python, 42 pinned sources",
+    "official_source": "yes (42 pinned excerpts)"
    },
    "repo": {
     "url": "https://github.com/pCwOrM/lean-tr-law",
@@ -17165,13 +17181,13 @@
     "mathlib": "no",
     "build": "lake build; lake env lean TrLaw/Verify.lean",
     "builds": "GitHub Actions Lean 4 and Python CI: success",
-    "verdict": "CI green (v0.4.1, commit 99a9d4b). After issue #1 the treaty cross-reference audit was rebuilt: each ICCPR, ECHR and General Comment reference now carries the quoted phrase and its position in the source text (e.g., article 4(2) names articles 6, 7, 8, 11, 15, 16 and 18), and reservations printed after the Covenant are no longer read as treaty text",
+    "verdict": "CI green (v0.5.0, commit dd9464b; latest run on main, 13 Dec 2026, also passed). In v0.4.1, after issue #1 the treaty cross-reference audit was rebuilt: each ICCPR, ECHR and General Comment reference now carries the quoted phrase and its position in the source text (e.g., article 4(2) names articles 6, 7, 8, 11, 15, 16 and 18), and reservations printed after the Covenant are no longer read as treaty text",
     "ci": "green"
    },
    "approach": {
     "route": "B",
     "bommarito_level": "L3",
-    "summary": "v0.4.1 models selected Turkish provisions as executable rules (age brackets, notice periods, lease caps, inheritance shares, VAT rates, deadlines) with properties proved for all inputs, a four-valued verdict that keeps open texture apart from violation, and a norm hierarchy. A treaty-body module encodes a few rules from HRC General Comments 29, 32 and 34, OP-ICCPR admissibility and ECHR Arts. 35 and 46 as hand-written Boolean evaluators. New parser audits count laws, decisions and articles in the Official Gazette and in six treaty PDFs; treaty cross-references are tied to quoted phrases in the source (see Replication). An algebra module (order properties, divisibility by 3 presented as a Z/9Z ideal) is not tied to any provision."
+    "summary": "Models selected Turkish provisions as executable rules (age brackets, notice periods, lease caps, inheritance shares, VAT rates, deadlines) with properties proved for all inputs, a four-valued verdict that keeps open texture apart from violation, and a norm hierarchy. A treaty-body module encodes a few rules from HRC General Comments 29, 32 and 34, OP-ICCPR admissibility and ECHR Arts. 35 and 46 as hand-written Boolean evaluators. New parser audits count laws, decisions and articles in the Official Gazette and in six treaty PDFs; treaty cross-references are tied to quoted phrases in the source (see Replication). An algebra module (order properties, divisibility by 3 presented as a Z/9Z ideal) is not tied to any provision. v0.5.0 adds a maritime module (liability limits by tonnage under Book 5 of the Commercial Code, general average, cabotage) and proofs about the size of its own open-texture summaries. Over the citation graph of eonurk/TR-law, it sorts the broken references by rank in the hierarchy of norms and splits the 70 references to provisions annulled by the Constitutional Court into 59 still operative and 11 historical, as the project reports. The broken-reference findings themselves (1,174) come from the upstream project and are not counted here."
    },
    "geo": {
     "lat": 39.93,
@@ -17186,7 +17202,7 @@
     },
     {
      "id": "differential",
-     "evidence": "compiled Lean evaluator matches Python on 365 golden vectors"
+     "evidence": "compiled Lean evaluator matches Python on 387 golden vectors"
     },
     {
      "id": "open-texture",
@@ -17198,7 +17214,7 @@
     },
     {
      "id": "source-fidelity",
-     "evidence": "39 official excerpts pinned by SHA-256 and found verbatim in Lean"
+     "evidence": "42 official excerpts pinned by SHA-256 and found verbatim in Lean"
     },
     {
      "id": "versions",
@@ -17221,6 +17237,18 @@
     {
      "url": "https://github.com/pCwOrM/lean-tr-law/issues/1",
      "title": "Treaty cross-reference audit: issue opened by the map's curator (12.12.2026), fixed in v0.4.1"
+    },
+    {
+     "url": "https://github.com/lszoszk/lean-law-map/issues/8",
+     "title": "Update requested by the author (issue #8: v0.4.1 and v0.5.0)"
+    },
+    {
+     "url": "https://github.com/pCwOrM/lean-tr-law/releases/tag/v0.5.0",
+     "title": "Release v0.5.0 (12 Dec 2026)"
+    },
+    {
+     "url": "https://github.com/eonurk/TR-law",
+     "title": "eonurk/TR-law: the Turkish citation graph and broken-reference checker (Python, MIT) used from v0.5.0"
     }
    ]
   },

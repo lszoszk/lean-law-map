@@ -1,0 +1,106 @@
+{
+ "repo": "renoirvieir4/lean-brazilian-law",
+ "url": "https://github.com/renoirvieir4/lean-brazilian-law",
+ "checked_at": "2026-12-13T20:59+00:00",
+ "description": "Brazilian constitutional, civil and criminal law in Lean 4. Executable rules, constitutional priority, cross-code checks and an agent skill for source-backed legal analysis and drafting.",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-13T19:55:10Z",
+ "pushed_at": "2026-12-13T20:06:36Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 25432,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-13T20:06:34Z",
+  "message": "Test every unit, annotation and catalog index against the compiled Lean libraries"
+ },
+ "commit_count": 27,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "BrazilLaw.lean",
+  "BrazilLaw",
+  "LICENSE",
+  "Main.lean",
+  "README.md",
+  "civil",
+  "constitution",
+  "criminal",
+  "examples",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "law",
+  "lean-toolchain",
+  "skills",
+  "tests",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-brazilian-law\"\nversion = \"1.0.0\"\ndefaultTargets = [\"BrazilLaw\", \"BrCross.Axioms\", \"law\"]\ntestDriver = \"law\"\n\n[[lean_lib]]\nname = \"BrConst\"\nsrcDir = \"constitution\"\n\n[[lean_lib]]\nname = \"BrReview\"\nsrcDir = \"constitution\"\n\n[[lean_lib]]\nname = \"BrLaw\"\nsrcDir = \"civil\"\n\n[[lean_lib]]\nname = \"BrPenal\"\nsrcDir = \"criminal\"\n\n[[lean_lib]]\nname = \"BrCross\"\nsrcDir = \"constitution\"\n\n[[lean_lib]]\nname = \"BrazilLaw\"\n\n[[lean_exe]]\nname = \"law\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Brazilian law in Lean [![Lean CI](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml/badge.svg?branch=main)](https://github.com/renoirvieir4/lean-brazilian-law/actions/workflows/lean.yml) One Lean 4 package for the Brazilian Federal Constitution, Civil Code and criminal ",
+ "tree_truncated": false,
+ "n_files": 10287,
+ "n_lean_files": 400,
+ "lean_bytes": 16206675,
+ "ext_counts": {
+  ".json": 5201,
+  ".md": 4278,
+  ".lean": 400,
+  ".htm": 193,
+  ".py": 92,
+  ".html": 56,
+  ".csv": 27,
+  "(none)": 10,
+  ".jsonl": 10,
+  ".sh": 6,
+  ".txt": 4,
+  ".pdf": 3
+ },
+ "sample_lean_paths": [
+  "BrazilLaw.lean",
+  "BrazilLaw/Joint.lean",
+  "Main.lean",
+  "civil/BrLaw.lean",
+  "civil/BrLaw/Bill/Amended.lean",
+  "civil/BrLaw/Bill/Basic.lean",
+  "civil/BrLaw/Bill/Data.lean",
+  "civil/BrLaw/Bill/Data/I01.lean",
+  "civil/BrLaw/Bill/Data/I02.lean",
+  "civil/BrLaw/Bill/Data/I03.lean",
+  "civil/BrLaw/Bill/Data/I04.lean",
+  "civil/BrLaw/Bill/Data/I05.lean",
+  "civil/BrLaw/Bill/Data/I06.lean",
+  "civil/BrLaw/Bill/Data/I07.lean",
+  "civil/BrLaw/Bill/Data/I08.lean"
+ ],
+ "workflows": [
+  "Lean CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T20:06:38Z"
+  },
+  {
+   "name": "Lean CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T20:03:41Z"
+  },
+  {
+   "name": "Lean CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T19:55:29Z"
+  }
+ ]
+}

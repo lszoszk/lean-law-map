@@ -1,0 +1,86 @@
+{
+ "repo": "yogkshem-technology/filing-scrutiny-formalisation",
+ "url": "https://github.com/yogkshem-technology/filing-scrutiny-formalisation",
+ "checked_at": "2026-12-13T20:59+00:00",
+ "description": "Machine-checked formalisations of five Supreme Court of India filing-scrutiny rules — Catala + Lean 4, kernel-checked, CI-verified.",
+ "homepage": "https://nyave.in",
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-13T19:50:00Z",
+ "pushed_at": "2026-12-13T20:02:41Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 41,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-13T19:48:33Z",
+  "message": "Formalising Supreme Court of India filing scrutiny: a five-rule slice in Catala and Lean 4 — encodings, kernel-checked obligations, pinned source excerpts, and "
+ },
+ "commit_count": 1,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "RESULTS.md",
+  "SOURCES.md",
+  "encoding",
+  "exhibits",
+  "lean_slice",
+  "sources"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Formalising Supreme Court of India filing scrutiny — a five-rule slice Machine-checked formalisations of five rules of Supreme Court of India filing scrutiny — the requirements the Registry checks a Special Leave Petition against before registration — encoded twice: - in **Catala** (`encoding/`), ",
+ "tree_truncated": false,
+ "n_files": 33,
+ "n_lean_files": 9,
+ "lean_bytes": 26148,
+ "ext_counts": {
+  ".catala_en": 9,
+  ".lean": 9,
+  ".md": 7,
+  "(none)": 3,
+  ".toml": 2,
+  ".yml": 1,
+  ".txt": 1,
+  ".json": 1
+ },
+ "sample_lean_paths": [
+  "lean_slice/Audit.lean",
+  "lean_slice/FormalSlice.lean",
+  "lean_slice/FormalSlice/AorChecklist.lean",
+  "lean_slice/FormalSlice/CondonationDelay.lean",
+  "lean_slice/FormalSlice/CustodyCertificate.lean",
+  "lean_slice/FormalSlice/Slice.lean",
+  "lean_slice/FormalSlice/Types.lean",
+  "lean_slice/FormalSlice/VakalatnamaExecution.lean",
+  "lean_slice/FormalSlice/VernacularTranslation.lean"
+ ],
+ "workflows": [
+  "CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T20:02:43Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T19:50:11Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T19:50:11Z"
+  }
+ ]
+}

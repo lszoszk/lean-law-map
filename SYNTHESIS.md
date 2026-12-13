@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 10 (13 December 2026). 268 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 11 (13 December 2026, late evening). 271 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -91,6 +91,8 @@ On X, the L4 project (Legalese) announced an independent re-test of the substant
 
 **What run 10 (13 Dec, evening) changed.** Three projects were added. A Nigerian repository models section 134 of the Constitution with its contested words as parameters (how to count two-thirds, the FCT, the meaning of "majority" for a run-off) and proves what each reading would have meant in the elections from 1979 to 2023 for which State figures were found; a Spanish route A run over 8,878 national laws is so far known only from X, with no repository. A Korean repository codes seven Constitutional Court impeachment decisions as yes/no aggravating factors and asks what every rule consistent with them says about the pending motion against the Chief Justice (reject on the confirmed facts, undecided once the open facts are allowed). Like SeldenLean, the Korean project starts from precedent rather than from statute text, and its README says the factors were coded with the outcomes already known. Two projects turned to new uses: Mexico's checked the General Law on Artificial Intelligence bill before the vote (a reference to a replaced law, an entry-into-force clause that ignores a needed constitutional reform), and Taiwan's project added a tax lab of threshold cliffs. Two audits went down after the projects cleaned their own data: the Swiss audit (mancap) from 666 to 540 findings after filtering out false positives in cantonal amendment schedules, and Israel's open law book from 1,346 to 1,287 references that point nowhere.
 
+**What run 11 (13 Dec, late evening) changed.** Three projects were added. A second Romanian project applies the Swiss route A method to 3,369 acts from the Ministry of Justice portal: Lean proves 1,623 findings against the extracted model, and every finding then had two AI readings, the second blind to the first, with the agreement rate reported (85%) and 1,370 findings kept as confirmed, 51 of them substantive. A California project turns statute sections into small Bool rules with the official text in each file and about 41,000 known answers as build checks (1.8% of sections so far; no theorems over all inputs). An Indian project encodes five Supreme Court filing-scrutiny rules twice, in Catala and in Lean, with an axiom audit in CI: the first repository in the log that puts the two tools side by side on the same rules. The three Brazilian projects of one author were joined into a single Lean package with joint checks.
+
 ## Where they converge, where they diverge
 
 Converge:
@@ -118,6 +120,7 @@ Good practices worth copying whatever the route:
 - **A silent rule kept as a parameter** (PARISIMAN, India's 2026 delimitation): the Acts give no rounding rule, so every rounding is computed side by side instead of picking one.
 - **A dated recheck of dead references** (Netherlands, with VLRS): of 1,079 dangling references, 499 worked when written and broke later, 236 were broken from the start, and 48 were errors in the register's own tags.
 - **Two blind specifications proved equivalent** (Romania's coerent): the same tax engine is written twice from the statute, and Lean proves where the two agree or gives a counterexample.
+- **A blind second reading with its agreement rate** (Romania's lean-ro-law): every finding read twice by AI reviewers who could not see the first verdict; 85% agreement is reported and disagreements are logged.
 - **Pre-registered evaluation** (Bommarito's Title 3 benchmark). There, compiled rules matched the answer key less often (68%) than a direct LLM reading (93%): faithfulness of the encoding, not the proof, is the bottleneck.
 
 ## Gap
@@ -138,6 +141,7 @@ Human-rights and international law are no longer absent, but coverage is thin an
 - Open World Laws (lefttocodify), another world map of law in Lean;
 - the Legalese L4 re-test of the substantive findings (announced 12 Dec);
 - mancap314/swiss-law-audit, named in a Swiss README, not yet reviewed;
+- Bosnia and Herzegovina (bih-law-lean): an unattended contradiction search with Lean certificates, no findings yet; an Australian repository still empty;
 - a repository for the Indian Income-tax Act 2025 model shared only as a web-editor link (Somala);
 - Semantica and its planned library of formal interpretations, as a test of whether meaning can be checked outside Lean;
 - religious and customary law: a Hanbali kernel on a deontic algebra (13 Dec) joins the ketubah model.

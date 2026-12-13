@@ -1,0 +1,85 @@
+{
+ "repo": "doomdagadiggiedahdah/lean-california-law",
+ "url": "https://github.com/doomdagadiggiedahdah/lean-california-law",
+ "checked_at": "2026-12-13T20:59+00:00",
+ "description": "California's statutes as small runnable Lean 4 rules, with the official text beside each one. AI-written, not reviewed by a lawyer.",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-13T18:52:53Z",
+ "pushed_at": "2026-12-13T19:10:13Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 7145,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-13T19:10:09Z",
+  "message": "All finished rules so far: 2,647 passed, 40 with doubts"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CaliforniaLaw",
+  "LICENSE",
+  "README.md",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "sections.csv"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-california-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"CaliforniaLaw\"]\n\n[[lean_lib]]\nname = \"CaliforniaLaw\"\nglobs = [\"CaliforniaLaw.+\"]",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# California law in Lean California's statutes as small rules you can run, one section of law at a time, in [Lean 4](https://lean-lang.org). You give a rule the facts of a situation and it gives you the section's answer. > **AI wrote and checked these rules. No lawyer has reviewed them, and this is ",
+ "tree_truncated": false,
+ "n_files": 2695,
+ "n_lean_files": 2687,
+ "lean_bytes": 30179263,
+ "ext_counts": {
+  ".lean": 2687,
+  "(none)": 3,
+  ".yml": 1,
+  ".md": 1,
+  ".json": 1,
+  ".toml": 1,
+  ".csv": 1
+ },
+ "sample_lean_paths": [
+  "CaliforniaLaw/BPC/S16600.lean",
+  "CaliforniaLaw/BPC/S16600_1.lean",
+  "CaliforniaLaw/BPC/S16600_5.lean",
+  "CaliforniaLaw/BPC/S16601.lean",
+  "CaliforniaLaw/BPC/S16602.lean",
+  "CaliforniaLaw/BPC/S16602_5.lean",
+  "CaliforniaLaw/BPC/S16603.lean",
+  "CaliforniaLaw/BPC/S16604.lean",
+  "CaliforniaLaw/BPC/S16605.lean",
+  "CaliforniaLaw/BPC/S16606.lean",
+  "CaliforniaLaw/BPC/S16607.lean",
+  "CaliforniaLaw/BPC/S16608.lean",
+  "CaliforniaLaw/BPC/S16701.lean",
+  "CaliforniaLaw/BPC/S16720.lean",
+  "CaliforniaLaw/BPC/S16721.lean"
+ ],
+ "workflows": [
+  "check"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T19:10:15Z"
+  },
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T18:53:04Z"
+  }
+ ]
+}

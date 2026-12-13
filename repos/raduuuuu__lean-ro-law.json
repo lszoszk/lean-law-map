@@ -1,0 +1,115 @@
+{
+ "repo": "raduuuuu/lean-ro-law",
+ "url": "https://github.com/raduuuuu/lean-ro-law",
+ "checked_at": "2026-12-13T20:59+00:00",
+ "description": "Automated audit of Romanian legislation: broken and stale citations, numbering errors and consolidation slips, with structural findings re-checked by the Lean 4 kernel. Explorer in English and Romanian.",
+ "homepage": "https://raduuuuu.github.io/lean-ro-law/",
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-12T17:40:38Z",
+ "pushed_at": "2026-12-13T18:20:27Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 6115,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-13T18:19:15Z",
+  "message": "README: what Lean is and why it is used here"
+ },
+ "commit_count": 21,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "LICENSE",
+  "NOTICE",
+  "README.md",
+  "README.ro.md",
+  "RoLaw.lean",
+  "RoLaw",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tests",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"RoLaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"RoLaw\"]\n\n[[lean_lib]]\nname = \"RoLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# `lean-ro-law`: errors in Romanian legislation, found by machine and reviewed one by one **English** · [Română](README.ro.md) An automated audit of Romanian normative acts as published in consolidated form on the **Portal Legislativ** ([legislatie.just.ro](https://legislatie.just.ro), Ministry of J",
+ "tree_truncated": false,
+ "n_files": 5441,
+ "n_lean_files": 5392,
+ "lean_bytes": 29914194,
+ "ext_counts": {
+  ".lean": 5392,
+  ".json": 20,
+  ".py": 16,
+  "(none)": 4,
+  ".md": 2,
+  ".csv": 2,
+  ".yml": 1,
+  ".txt": 1,
+  ".html": 1,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "RoLaw.lean",
+  "RoLaw/Acts/A100039.lean",
+  "RoLaw/Acts/A100040.lean",
+  "RoLaw/Acts/A100041.lean",
+  "RoLaw/Acts/A100133.lean",
+  "RoLaw/Acts/A100389.lean",
+  "RoLaw/Acts/A100391.lean",
+  "RoLaw/Acts/A100399.lean",
+  "RoLaw/Acts/A100524.lean",
+  "RoLaw/Acts/A100741.lean",
+  "RoLaw/Acts/A100879.lean",
+  "RoLaw/Acts/A100881.lean",
+  "RoLaw/Acts/A100882.lean",
+  "RoLaw/Acts/A100890.lean",
+  "RoLaw/Acts/A100956.lean"
+ ],
+ "workflows": [
+  "CI",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T18:20:29Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T18:20:29Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T18:15:54Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T17:37:58Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T17:33:34Z"
+  }
+ ]
+}

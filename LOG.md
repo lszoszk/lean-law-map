@@ -1,6 +1,6 @@
 # Lean & law watch – log
 
-Updated 2026-12-13. 266 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
+Updated 2026-12-13. 268 entries. Generated from `log.json`. Synthesis: [SYNTHESIS.md](SYNTHESIS.md).
 
 Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typed quantities and definitions, L3 executable rules and solver checks, L4 judgment and legal weight.
 
@@ -16,8 +16,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [Lean Macau Law (Chinese/Portuguese)](#macau) | China, Macao Special Administrative Regi | A | L1 + a few L3 case models | [repo](https://github.com/Witmanyin/lean-macau-law) | MIT | v4.12.0 | CI 'Lean 4 Kernel Verification': success |
 | [LEAN-CHINA-LAW (lean-cn-law)](#china-lean-cn-law) | People's Republic of China | A+B | L1 + L3 (boundary rules) | [repo](https://github.com/lean-cn-law/lean-cn-law) | Apache-2.0 | v4.36.0 | Workflow 'Verify Lean 4 Formalization & Corpus Sync' (ci.yml |
 | [China law Lean atlas (3D graph + condition compatibility)](#china-law-lean-atlas) | People's Republic of China | B | L3 | [repo](https://github.com/ai-yang/china-law-lean-atlas) | none | Lean 4.20.0 (per README; no le | no CI |
-| [Lean Brazilian Criminal Code (+ white-collar laws)](#brazil-criminal) | Brazil (federal) | A+B | L1 + L3 (penalties) | [repo](https://github.com/renoirvieir4/lean-brazilian-criminal-code) | MIT | v4.23.0 | only GitHub Pages CI |
-| [Lean Brazilian Civil Code](#brazil-civil) | Brazil (federal) | A | L1 + typed rules by reading | [repo](https://github.com/renoirvieir4/lean-brazilian-civil-code) | MIT | v4.23.0 | only GitHub Pages CI |
+| [Lean Brazilian Criminal Code (+ white-collar laws)](#brazil-criminal) | Brazil (federal) | A+B+C | L3 (selected rules), L1–L2 (corpus) | [repo](https://github.com/renoirvieir4/lean-brazilian-criminal-code) | MIT | v4.23.0 | GitHub Pages only, no Lean CI |
+| [Lean Brazilian Civil Code](#brazil-civil) | Brazil (federal) | A+B+C | L3 (selected rules), L1–L2 (corpus) | [repo](https://github.com/renoirvieir4/lean-brazilian-civil-code) | MIT | v4.23.0 | GitHub Pages only, no Lean CI |
 | [Seferu: Brazilian law cites articles that do not exist](#brazil-seferu) | Brazil | A | L1 (probably) | none found |  | unknown | n/a |
 | [Hukum Indonesia Lean](#indonesia) | Indonesia | B | L3 | [repo](https://github.com/thoriqakbar0/hukum-id-lean) | MIT | v4.19.0 | Workflow 'Lean checks' (lean.yml) is workflow_dispatch only |
 | [austrian-law-lean: Austrian law with supreme-court case law](#austria) | Austria | C | L3 (semantic rules and properties) | [repo](https://github.com/haraldschilly/austrian-law-lean) | Apache-2.0 | v4.37.0-rc1 | CI 'Lean build': success |
@@ -99,7 +99,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [SeldenLean: Horty's precedential constraint in Lean 4, with ](#selden-precedent) | General (case-law reasoning); empirical  | C | L3 (within the model) | [repo](https://github.com/vinicius-pi/SeldenLean) | Apache-2.0 | v4.35.0 | GitHub Actions on the default branch: SeldenLean proof and p |
 | [H-KM3 Calculus: Hohfeldian legal relations as a type system](#hkm3-hohfeld) | General | D | n/a (logic) | [repo](https://github.com/titusng0110/Hohfeld-McCarthy-Calculus) | MIT | not stated | GitHub Actions Lean Action CI: failure (last three runs) |
 | [Code of Canon Law (1983) and Eastern Code (1990) in Lean 4 a](#canon-law) | Catholic Church (canon law) | C | L3 | [repo](https://github.com/bcmccarty/canon-law-lean) | none stated (no LICENSE file) | v4.35.0 | GitHub Actions Lean 4 & Z3 workflow: latest run success, two |
-| [Brazilian Federal Constitution of 1988, ADCT and all amendme](#brazil-constitution) | Brazil | A | L2 | [repo](https://github.com/renoirvieir4/lean-brazilian-federal-constitution) | MIT | v4.23.0 | no Lean CI (only Pages deployment) |
+| [Brazilian Federal Constitution of 1988, ADCT and all amendme](#brazil-constitution) | Brazil | A+B+C+D | L3 (selected rules), L1–L2 (corpus) | [repo](https://github.com/renoirvieir4/lean-brazilian-federal-constitution) | MIT | v4.23.0 | GitHub Pages only, no Lean CI |
 | [Lean Alberta Law](#alberta) | Alberta (Canada) | A | L1 | [repo](https://github.com/richardsondx/lean-alberta-law) | MIT | v4.23.0 | GitHub Actions lean workflow: success |
 | [Lean British Columbia Law](#british-columbia) | British Columbia (Canada) | A | L1 | [repo](https://github.com/richardsondx/lean-british-columbia-law) | MIT | v4.23.0 | GitHub Actions on the default branch: lean=success (2026-12- |
 | [lean-cz-law: Czech statutes in force (starter corpus)](#czech-cz-law) | Czechia | A | L1 | [repo](https://github.com/thewulf7/lean-cz-law) | none stated (no LICENSE file) | v4.35.0 | no Lean CI (Pages deployment failing) |
@@ -270,8 +270,10 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 | [korean-law-lean: Constitutional Court impeachment standards ](#korea-impeachment-miyosep) | Republic of Korea | C | L3 | [repo](https://github.com/miyosep/korean-law-lean) | none stated | v4.8.0 | no CI runs on GitHub |
 | [hanbali-formal-kernel: source-aware finite scaffolding for H](#hanbali-formal-kernel-larsbx) | Hanbali school of Islamic law (not tied  | C | L3 | [repo](https://github.com/larsbx/hanbali-formal-kernel) | none (no LICENSE file) | v4.34.1 | Lean workflow (lean.yml): push, pull_request |
 | [leanformalization-constitution-78: five Lean 4 amendment che](#spain-constitution-78-checkers-aureliusf) | Spain | B | L3 | [repo](https://github.com/Aureliusf/leanformalization-constitution-78) | none (no LICENSE file) | v4.36.0 | Lean Action CI (lean_action_ci.yml): push and pull_request,  |
+| [Spanish national law: references to articles that no longer ](#spain-hgongra) | Spain | A | L1 | none found |  |  | no public repository |
 | [lean-brlaw: Lean 4 audits of municipal legislation in Paraná](#brazil-brlaw-caarlos0) | Brazil: municipal law of seven municipal | A | L2 | [repo](https://github.com/caarlos0/lean-brlaw) | MIT | v4.36.0 | CI workflow (ci.yml): push to main and pull_request |
 | [lean-guatemalan-law: 89 Guatemalan legal texts as Lean 4 dat](#guatemala-lean-guatemalan-law-esnorki2008) | Guatemala | A | L2 | [repo](https://github.com/esnorki2008/lean-guatemalan-law) | none (no LICENSE file) | v4.36.0 | no workflows |
+| [Section 134 of Nigeria's Constitution: the presidential win ](#nigeria-s134) | Nigeria | C+B | L3 | [repo](https://github.com/ridwan-sharomi/lean-nigeria-s134) | CC0-1.0 | v4.36.0 | Workflow 'build' (build.yml) on push and pull_request: regen |
 
 ## A. Structural reference layer (the Lexifina template)
 
@@ -407,20 +409,6 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@weiwenyin, 2026-12-09](https://x.com/weiwenyin/status/2130530147568890308) – 3,481 enactments; 129,913 articles; 73,490 cross-references; 30,043 kernel theorems, 0 sorry.
 - Post: [@weiwenyin, 2026-12-09](https://x.com/weiwenyin/status/2130530374791139352) – 'Inspired by lean-canadian-law'.
 - First seen 2026-12-09, last checked 2026-12-10.
-
-<a id="brazil-civil"></a>
-### Lean Brazilian Civil Code
-
-- **Who:** renoirvieir4 (same author as brazil-criminal)
-- **Jurisdiction / domain:** Brazil (federal) – Civil Code (Lei 10.406/2002)
-- **Corpus:** Code as published in the Diário Oficial (2002) and amending laws. Size: 85 .lean files; 44 inconsistencies reported. Official source: yes.
-- **Repository:** https://github.com/renoirvieir4/lean-brazilian-civil-code – licence MIT, created 2026-12-09, last commit 2026-12-12, 6 commits, 100 stars
-- **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: lake build BrLaw; tools/no_sorry.py; tools/axioms.lean. Status: only GitHub Pages CI. Verdict: light.
-- **Corpus and faults (as reported):** 2,092 articles; 330 references checked; 9 faults proved in Lean; n/a confirmed genuine; 32 found by reading. Basis: README of 2026-12-13 (REPORT.md). 45 faults (44 the law's, 1 the compilation's only): 9 proved, 4 mechanical (program check, not read, not Lean-proved as faults), 32 by two-reader review; 330 citations read.
-- **Techniques:** ref-resolve (Kernel proves which cross-references in articles point nowhere); in-force (Each article carries in-force, revoked or vetoed status); deontic-types (Rules typed as duties, prohibitions, permissions, definitions, invalidities); conflicts (Conflicting definitions and rules proved over a model); llm-extraction (Two readers extract rules; faults checked against enacted text)
-- **Approach (A, L1 + typed rules by reading):** Same template; typed rules (duties, prohibitions, permissions, definitions, invalidities) by two readers; each fault checked against the enacted text. Same author on this map: Lean Brazilian Criminal Code; Brazil Constitution.
-- **Copied by:** paraguay-civil-code
-- First seen 2026-12-09, last checked 2026-12-13.
 
 <a id="brazil-seferu"></a>
 ### Seferu: Brazilian law cites articles that do not exist
@@ -758,19 +746,6 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Corpus and faults (as reported):** 29,512 statutes and administrative rules; 1,120,712 references checked; n/a faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: README of 2026-12-12 (commit 7f4639a), snapshot 2026-12-09, re-analysed 2026-12-10. 1,094,409 of 1,120,712 references valid; the remainder are mechanical candidate signals (16,987 structural, 65 conflict candidates) that the project says are not defects. For the 167,988 local ordinances the README gives 1,622,003 of 1,677,377 valid references, 146,691 structural signals and 179 conflict candidates, on the same basis.
 - **Techniques:** ref-resolve (1.09M of 1.12M citations resolved and checked in Lean); conflicts (norm conflict candidates narrowed and graded (65 for statutes, 179 for ordinances)); defeasibility (default-logic and exclusivity resolutions (2,076 for statutes)); source-fidelity (round-trip fidelity to official XML 99.997%)
 - **Approach (A, L2):** Grammar-based parser (Earley/SPPF) into a norm intermediate representation, then Lean theorems on citations, norm conflicts, numeric contradictions and delegation scope. No LLM at run time; README claims no sorry or native_decide across 350,675 audited declarations for statutes and 1,390,631 (summed over 16 split builds) for local ordinances. Reports structural signals, conflict candidates and delegation candidates as mechanical signals, not as defects.
-- First seen 2026-12-10, last checked 2026-12-13.
-
-<a id="brazil-constitution"></a>
-### Brazilian Federal Constitution of 1988, ADCT and all amendments in Lean 4
-
-- **Who:** renoirvieir4 (GitHub)
-- **Jurisdiction / domain:** Brazil – Constitution of 1988, ADCT and 148 amendments; Civil Code and criminal laws checked against it
-- **Corpus:** Constitution, ADCT and amendments; Civil Code and criminal statutes for the cross-check. Size: 148 amendments; 214 Lean files. Official source: yes (Planalto texts, per README).
-- **Repository:** https://github.com/renoirvieir4/lean-brazilian-federal-constitution – licence MIT, created 2026-12-09, last commit 2026-12-12, 6 commits, 5 stars
-- **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: see README. Status: no Lean CI (only Pages deployment). Verdict: reproducible in principle.
-- **Corpus and faults (as reported):** n/a units; n/a references checked; 97 faults proved in Lean; n/a confirmed genuine; 53 found by reading. Basis: README of 2026-12-12 (commit d4d2abe; REPORT.md). 177 faults: 122 in the Constitution itself (45 citations that lead nowhere, 64 wording slips, 7 logical faults, 6 outdated provisions) and 55 in the official compilation only. By evidence over all 177: 97 proved, 27 mechanical, 53 by reading. Cross-check of the Civil Code and criminal laws against the Constitution: 24 faults, including 10 conflicting rules and 8 provisions held unconstitutional or not received.
-- **Techniques:** ref-resolve (references in Constitution and amendments checked); conflicts (ordinary law checked against the Constitution); versions (all 148 amendments applied)
-- **Approach (A, L2):** Lexifina's fault kinds applied to the Constitution: conflicting figures, vacuous conditions, gaps; plus a cross-check of ordinary law against the Constitution. Bilingual EN/PT, searchable site. Same author on this map: Lean Brazilian Criminal Code; Lean Brazilian Civil Code.
 - First seen 2026-12-10, last checked 2026-12-13.
 
 <a id="alberta"></a>
@@ -1986,6 +1961,20 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Source: [Lower layer of the same project: article skeleton](https://github.com/Formalized-UA-Law/skeleton)
 - First seen 2026-12-13, last checked 2026-12-13.
 
+<a id="spain-hgongra"></a>
+### Spanish national law: references to articles that no longer exist, traced to the reform that broke them
+
+- **Who:** Hugo G. Grañena (@HGongra)
+- **Jurisdiction / domain:** Spain – All national laws in force (cross-references)
+- **Corpus:** Spanish national laws (as stated on X; source not named). Size: 8,878 laws; 271,033 cross-references (X thread, 13 Dec 2026). Official source: not stated.
+- **Repository:** none found
+- **Replication:** Lean None; Mathlib: None. Build: None. Status: no public repository. Verdict: claims on X only; no code, data or report to inspect.
+- **Corpus and faults (as reported):** 8,878 national laws; 271,033 references checked; 1,382 faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: X thread of 2026-12-13 (no repository). As stated on X, without code or data: 1,382 references point to articles that no longer exist, each said to be proved in Lean; 8,816 references point to laws repealed in full; 2023 and 2026 alone broke 320 references. The author says these are outdated references, not always legal gaps.
+- **Techniques:** ref-resolve (references checked against the articles in force (X thread)); in-force (each dead reference traced to the reform that broke it (X thread))
+- **Approach (A, L1):** Route A run over Spanish national law, following Lexifina's method: references to articles that no longer exist are traced to the reform that moved or repealed them. Examples in the thread: a February 2026 decree moved the workplace-accident insurance rates into the Social Security Act and 24 regulations still point to the repealed table (91 references); Law 30/1992 on administrative procedure, repealed in 2016, is still cited 1,753 times, and 8,816 references point to laws repealed in full. The author's caveat: these are outdated references, not always legal gaps, since repealing laws sometimes redirect old citations. No repository has been published.
+- Post: [@HGongra, 2026-12-13](https://x.com/HGongra/status/2132124491589583346) – Author, quoting Lexifina's launch: all 8,878 national laws, 271,033 cross-references, 1,382 pointing to articles that no longer exist, each traced to the reform that broke it and proved in Lean.
+- First seen 2026-12-13, last checked 2026-12-13.
+
 <a id="brazil-brlaw-caarlos0"></a>
 ### lean-brlaw: Lean 4 audits of municipal legislation in Paraná, Brazil
 
@@ -2034,20 +2023,6 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Source: [Lean CN Law community website](https://lean-cn-law.github.io/)
 - Source: [cn-law-files: source texts and index for the project (Markdown with version and source per text, 13 Dec 2026)](https://github.com/lean-cn-law/cn-law-files)
 - Post: [@itsAlexFan, 2026-12-12](https://x.com/itsAlexFan/status/2131746749173932082) – Chinese-language introduction of the project as the domestic counterpart of lean-us-law.
-- First seen 2026-12-09, last checked 2026-12-13.
-
-<a id="brazil-criminal"></a>
-### Lean Brazilian Criminal Code (+ white-collar laws)
-
-- **Who:** Renoir Vieira (@renoirvieira)
-- **Jurisdiction / domain:** Brazil (federal) – Criminal Code (DL 2.848/1940) and white-collar, financial and money-laundering crime
-- **Corpus:** Planalto official compilation. Size: 52 .lean files; every article and unit incl. penalty lines. Official source: official compilation.
-- **Repository:** https://github.com/renoirvieir4/lean-brazilian-criminal-code – licence MIT, created 2026-12-09, last commit 2026-12-12, 3 commits, 17 stars
-- **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: REPRODUCE.md; about half a minute and 3.3 GB memory. Status: only GitHub Pages CI. Verdict: light; single commit.
-- **Corpus and faults (as reported):** 651 articles; 296 references checked; 19 faults proved in Lean; n/a confirmed genuine; 59 found by reading. Basis: README and results/faults.csv. 96 faults in total (77 in the law, 19 compilation only); 18 more are mechanical, not Lean-proved. 296 citations inside corpus.
-- **Techniques:** ref-resolve (every cross-reference resolved; kernel proves those pointing nowhere); in-force (citations of revoked or vetoed provisions proved); numbering (numbering checked in Lean; numbering faults listed); source-fidelity (page SHA-256 recorded; kernel proves rules quote words exactly); conflicts (duplicate procurement crimes with different penalties proved in Lean); proved-vs-read (faults split into mechanical versus found by reading); llm-extraction (Haiku and Opus encode rules; kernel checks quotes and units)
-- **Approach (A+B, L1 + L3 (penalties)):** Lexifina-style reference layer; in addition the kernel reads each penalty from the words and computes consequences (prescription, small-claims court, suspension of proceedings, non-prosecution agreement, pre-trial detention). Rules typed by one reader and checked by a second. Same author on this map: Lean Brazilian Civil Code; Brazil Constitution.
-- Post: [@renoirvieira, 2026-12-09](https://x.com/renoirvieira/status/2130590776182686152) – Launch; repo link.
 - First seen 2026-12-09, last checked 2026-12-13.
 
 <a id="wales"></a>
@@ -2117,11 +2092,12 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build (README: core Lean only, no Mathlib). Status: GitHub Actions: Lean 4 Formal Modules & Site CI = success (builds the hand-written modules and runs an axiom audit). Verdict: CI green for the 23 hand-written modules; the generated corpus is large (853 .lean files, ~64 MB).
 - **Corpus and faults (as reported):** 261,217 articles (824 statutes); 67,591 references checked; n/a faults proved in Lean; 253 confirmed genuine; n/a found by reading. Basis: README of 2026-12-13. 67,591 kernel-verified citations (52,017 within a law, 15,574 across laws); 253 confirmed citation defects across 113 families (240 open, 13 pending entry into force), plus 2 CFF Art. 82 orphan sanctions proved in Lean, stated separately. Earlier 255 in 114 families no longer stated.
 - **Techniques:** ref-resolve (Structure and citation index over 824 laws, 67,591 citations kernel-checked); in-force (Per-fraction repeal check over 9,022 fraction citations); calc-properties (Standalone modules prove universally quantified theorems, e.g. workweek transition)
-- **Approach (A+B, L1 (corpus); L3 in about 8 small rule modules):** Structure and citation layer for 824 texts, with a repeal-aware check at fraction level and a list of confirmed defects with official gazette dates. Hand-written modules (e.g. the 2027 workweek transition, payroll subsidy cliffs, CFF fines) prove universally quantified statements over exact arithmetic. A complete audit of the 136 articles of the Constitution types 499 rules and proves 8 Lean theorems (e.g. a vacuous pay exception, off-by-one citations, duplicate labels); a 272-article audit of the Ley de Amparo adds 5 theorems and a 490-article audit of the criminal procedure code adds 7. README of 12 Dec: MIT/CC0 licences, green CI with axiom audit on 130 theorems, 20 formal modules (retirement matrix, condominium quorums, verified legislative patches, payroll optimality).
+- **Approach (A+B, L1 (corpus); L3 in about 8 small rule modules):** Structure and citation layer for 824 texts, with a repeal-aware check at fraction level and a list of confirmed defects with official gazette dates. Hand-written modules (e.g. the 2027 workweek transition, payroll subsidy cliffs, CFF fines) prove universally quantified statements over exact arithmetic. A complete audit of the 136 articles of the Constitution types 499 rules and proves 8 Lean theorems (e.g. a vacuous pay exception, off-by-one citations, duplicate labels); a 272-article audit of the Ley de Amparo adds 5 theorems and a 490-article audit of the criminal procedure code adds 7. README of 12 Dec: MIT/CC0 licences, green CI with axiom audit on 130 theorems, 20 formal modules (retirement matrix, condominium quorums, verified legislative patches, payroll optimality). On 12 Dec 2026 the team used the corpus to check a bill before the vote, the General Law on Artificial Intelligence (240 articles): its article 9 names the General Law on Regulatory Improvement, replaced in July 2025, and its entry into force does not wait for the reform of constitutional article 73 that its own statement of reasons says is needed; the 144 citations between its articles resolve and 48 of the 49 laws it names are in the audited set (X thread, no separate report).
 - Source: [Outside analysis (Python, not Lean): labour-survey exposure to the statutory thresholds checked in this repository (12 Dec 2026)](https://github.com/stinkyyyyy/lean-mexican-law-enoe)
 - Post: [@QuetzalRG, 2026-12-10](https://x.com/QuetzalRG/status/2131104680331849977) – Mexican laws in Lean: 758 laws (462 federal, 296 state), 247,266 articles.
 - Post: [@QuetzalRG, 2026-12-10](https://x.com/QuetzalRG/status/2131075408863101010) – Thread on tax cliffs: a floor in art. 93 LISR proved in Lean to avoid them; site with 25 reform proposals.
 - Post: [@QuetzalRG, 2026-12-12](https://x.com/QuetzalRG/status/2131885686500246012) – Cross-check in Lean of a Mexican Senate bill for a general AI law against the EU AI Act, using the eu-law-lean repository: six sample startups run through both; the answer to "stricter than the EU" depends on the product (fines, timing of obligations, certification routes and prohibitions differ).
+- Post: [@QuetzalRG, 2026-12-13](https://x.com/QuetzalRG/status/2131827013967024587) – Thread: the General Law on Artificial Intelligence bill (240 articles) checked before the vote; two points to correct, 144 internal citations resolve.
 - First seen 2026-12-09, last checked 2026-12-13.
 
 <a id="sweden"></a>
@@ -3496,9 +3472,11 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build; website shows which articles apply on a date. Status: no CI runs. Verdict: not built; no CI.
 - **Corpus and faults (as reported):** n/a laws and regulations (8,239); 254,000 references checked; 868 faults proved in Lean; 868 confirmed genuine; n/a found by reading. Basis: README of 2026-12-12 (commit d6cf2d9). README now says Lean proves each of the 868 faults confirmed by a second reading (by an AI model, not a lawyer) from the text: 600 structural, 244 mentions of repealed laws, 9 circular definitions, 15 missing words. 1,531 candidate theorems out of 1,546 candidates. References checked are given as about 254,000. No lawyer reviewed the results. Separate, not counted above: for the National Health Insurance rule books, 78 candidates, of which 40 structural ones were read again and 39 confirmed (37 other candidates not yet reviewed); the Tax Lab lists overlap and contain false positives.
 - **Techniques:** versions (which instrument version is in force on a date); in-force (articles suspended or partly applied over time); ref-resolve (references across 8,239 laws and regulations); proved-vs-read (868 confirmed by second reading, each proved in Lean from the text; 600 of them structural); procedure (five procedures as rules: amendment, acting president, impeachment, recall, confirmation)
-- **Approach (C, L2):** Models which constitutional articles apply, are modified or suspended on any date, including the 2000 interpretation voiding the 1999 amendment; five procedures as rules by version of the constitution; 297 statements, 265 of them proved by decide +kernel. Interpretations No. 1 to 813 are read for the articles they cite; five are modelled as rules, the rest are text and citations only. Statute-wide check and health insurance rule-book check reported separately; a separate Tax Lab models selected rules from 24 tax and customs acts.
+- **Approach (C, L2):** Models which constitutional articles apply, are modified or suspended on any date, including the 2000 interpretation voiding the 1999 amendment; five procedures as rules by version of the constitution; 297 statements, 265 of them proved by decide +kernel. Interpretations No. 1 to 813 are read for the articles they cite; five are modelled as rules, the rest are text and citations only. Statute-wide check and health insurance rule-book check reported separately; a separate Tax Lab models selected rules from 24 tax and customs acts. A separate Tax Lab in the same repository scans 1,237 central tax and customs instruments (41,385 articles; 6,247 direct references checked, 9,489 more tried through aliases) and models selected rules from 24 acts; the author reports 67 case studies backed by 134 Lean theorems, mostly cliffs where one more unit of income or one more error changes a deduction or a fine. The README says the scan lists overlap and contain false positives.
 - **To do:** No LICENSE file.
+- Source: [Taiwan Tax Lab (tax and customs scan, case studies)](https://taiwan-tax-law-lean.ian-xiao.workers.dev/)
 - Post: [@ian_hsiao_tw, 2026-12-11](https://x.com/ian_hsiao_tw/status/2131437097026568376) – Constitution in Lean, then the same method on all 8,239 laws and regulations: 250,000 references checked, 868 errors confirmed by a second reading.
+- Post: [@ian_hsiao_tw, 2026-12-13](https://x.com/ian_hsiao_tw/status/2132012154547229142) – Author: the same project applied to Taiwan's tax laws (1,237 instruments, 41,385 articles, 67 case studies with 134 Lean theorems), with examples of threshold cliffs and stale references.
 - First seen 2026-12-12, last checked 2026-12-13.
 
 <a id="lean-law-core"></a>
@@ -3728,9 +3706,9 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Repository:** https://github.com/bjoernkjoshanssen/deontic – licence none (no LICENSE file), created 2025-02-14, last commit 2026-06-07, 52 commits, 2 stars
 - **Replication:** Lean leanprover/lean4:v4.27.0-rc1; Mathlib: yes (master at the pinned manifest). Build: lake build; blueprint. Status: CI 'Compile blueprint': success. Verdict: reproducible.
 - **Techniques:** deontic-types (proves properties of a deontic logic embedded in Lean)
-- **Approach (D, n/a (logic, not law)):** Proves properties of a deontic logic itself, not of any statute. The only 'deontic logic embedded in Lean' found so far with real proofs.
+- **Approach (D, n/a (logic, not law)):** Proves properties of a deontic logic itself, not of any statute.
 - Post: [@kjoshanssen, 2026-12-06](https://x.com/kjoshanssen/status/2129637242125894056) – Google DeepMind also formalised his classification result for deontic logic, which he had formalised in Lean himself.
-- First seen 2026-12-09, last checked 2026-12-09.
+- First seen 2026-12-09, last checked 2026-12-13.
 
 <a id="hkm3-hohfeld"></a>
 ### H-KM3 Calculus: Hohfeldian legal relations as a type system
@@ -3896,6 +3874,62 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **To do:** Same author's earlier post (9 Dec) is under commentary-other. Figures in the parody are invented, not an audit; do not count it in the Faults tab.
 - Post: [@27upon2, 2026-12-10](https://x.com/27upon2/status/2131084359457472817) – Parody launch post: 194 countries, 35,812 theorems, 2,854 errors 'proved', 4.1M pages processed, 0 understood, 0 lawyers consulted; 'Dependent String Matching Theory'.
 - First seen 2026-12-10, last checked 2026-12-10.
+
+## A+B+C. Combined approaches
+
+<a id="brazil-criminal"></a>
+### Lean Brazilian Criminal Code (+ white-collar laws)
+
+- **Who:** Renoir Vieira (@renoirvieira)
+- **Jurisdiction / domain:** Brazil (federal) – Criminal Code (DL 2.848/1940) and white-collar, financial and money-laundering crime
+- **Corpus:** Criminal Code and eleven other federal laws or excerpts, including procedural provisions. Size: 651 articles, 2,531 units and 416 penalties. Official source: Planalto.
+- **Repository:** https://github.com/renoirvieir4/lean-brazilian-criminal-code – licence MIT, created 2026-12-09, last commit 2026-12-12, 3 commits, 17 stars
+- **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: lake build and lake test. Status: GitHub Pages only, no Lean CI. Verdict: Pinned Lean 4.23.0, build instructions in REPRODUCE.md.
+- **Corpus and faults (as reported):** 651 articles; 296 references checked; 19 faults proved in Lean; n/a confirmed genuine; 59 found by reading. Basis: README and results/faults.csv. 96 faults in total (77 in the law, 19 compilation only); 18 more are mechanical, not Lean-proved. 296 citations inside corpus.
+- **Techniques:** ref-resolve (every cross-reference resolved; kernel proves those pointing nowhere); in-force (citations of revoked or vetoed provisions proved); numbering (numbering checked in Lean; numbering faults listed); source-fidelity (page SHA-256 recorded; kernel proves rules quote words exactly); calc-properties (Substitution.credit_floor_iff and credit_monotone prove the floor and monotonicity for time served); procedure (Agreement.propose_iff characterises the art. 28-A proposal stage); deontic-types (Agreement.propose returns a permission only when the applicable checks pass); open-texture (The reader judges the necessity and sufficiency of an agreement); three-valued (Missing facts and reserved judgments have distinct outcomes in the agreement screen); defeasibility (Agreement.history_iff models the exception for insignificant prior offences); conflicts (duplicate procurement crimes with different penalties proved in Lean); proved-vs-read (REPORT.md separates Lean proofs, mechanical checks and readings); llm-extraction (Haiku and Opus encode rules; kernel checks quotes and units)
+- **Approach (A+B+C, L3 (selected rules), L1–L2 (corpus)):** Reads penalties from the text and proves conditions for non-prosecution agreements, sentence substitution and limitation periods. The legality model handles prior law, retroactivity and decriminalisation. These models use the Brazilian Federal Constitution’s shared logic to check selected guarantees in arts. 5 and 228. The reader supplies evaluative facts such as whether a later provision favours the defendant. Same author on this map: Lean Brazilian Civil Code; Brazil Constitution.
+- Source: [Executable examples and proof scope](https://github.com/renoirvieir4/lean-brazilian-criminal-code/blob/85b0afb6f126ca15de6232cb313bffa805129300/CASES.md)
+- Source: [Proofs against the Federal Constitution](https://github.com/renoirvieir4/lean-brazilian-criminal-code/blob/85b0afb6f126ca15de6232cb313bffa805129300/BrPenal/Compatibility.lean)
+- Source: [Pinned constitutional dependency](https://github.com/renoirvieir4/lean-brazilian-criminal-code/blob/85b0afb6f126ca15de6232cb313bffa805129300/lakefile.toml)
+- Post: [@renoirvieira, 2026-12-09](https://x.com/renoirvieira/status/2130590776182686152) – Launch; repo link.
+- First seen 2026-12-09, last checked 2026-12-13.
+
+<a id="brazil-civil"></a>
+### Lean Brazilian Civil Code
+
+- **Who:** Renoir Vieira (@renoirvieira)
+- **Jurisdiction / domain:** Brazil (federal) – Civil Code (Lei 10.406/2002)
+- **Corpus:** Civil Code as compiled by the Presidency, with findings compared against enacted texts. Size: 2,092 articles and 3,866 units. Official source: Planalto.
+- **Repository:** https://github.com/renoirvieir4/lean-brazilian-civil-code – licence MIT, created 2026-12-09, last commit 2026-12-12, 6 commits, 100 stars
+- **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: lake build and lake test. Status: GitHub Pages only, no Lean CI. Verdict: Pinned Lean 4.23.0, build instructions in REPRODUCE.md.
+- **Corpus and faults (as reported):** 2,092 articles; 330 references checked; 9 faults proved in Lean; n/a confirmed genuine; 32 found by reading. Basis: README of 2026-12-13 (REPORT.md). 45 faults (44 the law's, 1 the compilation's only): 9 proved, 4 mechanical (program check, not read, not Lean-proved as faults), 32 by two-reader review; 330 citations read.
+- **Techniques:** ref-resolve (Kernel proves which cross-references in articles point nowhere); in-force (Each article carries in-force, revoked or vetoed status); numbering (check_gaps and check_dups verify the numbering of the Code); source-fidelity (Possession.quotes verifies the cited words and their status against the pinned text); calc-properties (Penalty.ceiling_iff bounds contractual penalties for every principal and stipulated amount); procedure (Prescription.exhausted_iff relates elapsed years to the statutory limitation period); deontic-types (Rules typed as duties, prohibitions, permissions, definitions, invalidities); open-texture (The reader assesses manifest excess in the art. 413 reduction rule); three-valued (Notice.notice sends gaps and overlaps to review, as characterised by gap_iff and overlap_iff); defeasibility (Possession.public_bar blocks all four routes for public property); conflicts (Conflicting definitions and rules proved over a model); proved-vs-read (REPORT.md distinguishes proved findings from readings checked against the text); llm-extraction (Two readers extract rules; faults checked against enacted text)
+- **Approach (A+B+C, L3 (selected rules), L1–L2 (corpus)):** Checks statutory references and computes limitation periods, contractual penalties, notice and acquisition by possession. The urban and rural possession tests are proved equivalent to the modelled conditions of constitutional arts. 183 and 191. It imports the Brazilian Federal Constitution’s logic and priority rules. Missing evidence, reserved judgments and defeated rules have separate outcomes. Same author on this map: Lean Brazilian Criminal Code; Brazil Constitution.
+- **Copied by:** paraguay-civil-code
+- Source: [Executable examples and proof scope](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/e6421e32e1db0cc4ecd44eb7c2e8c9341d66b617/CASES.md)
+- Source: [Proofs against the Federal Constitution](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/e6421e32e1db0cc4ecd44eb7c2e8c9341d66b617/BrLaw/Compatibility.lean)
+- Source: [Pinned constitutional dependency](https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/e6421e32e1db0cc4ecd44eb7c2e8c9341d66b617/lakefile.toml)
+- First seen 2026-12-09, last checked 2026-12-13.
+
+## A+B+C+D. Combined approaches
+
+<a id="brazil-constitution"></a>
+### Brazilian Federal Constitution of 1988, ADCT and all amendments in Lean 4
+
+- **Who:** Renoir Vieira (@renoirvieira)
+- **Jurisdiction / domain:** Brazil – Constitution of 1988, transitional provisions (ADCT) and amendments
+- **Corpus:** Federal Constitution, ADCT and the separate provisions of 148 amendments. Size: 1,040 articles, including amendment clauses, and 4,705 units. Official source: Planalto.
+- **Repository:** https://github.com/renoirvieir4/lean-brazilian-federal-constitution – licence MIT, created 2026-12-09, last commit 2026-12-12, 6 commits, 5 stars
+- **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: lake build and lake test, plus lake -d audit build BrCross. Status: GitHub Pages only, no Lean CI. Verdict: Pinned Lean 4.23.0, build instructions in REPRODUCE.md.
+- **Corpus and faults (as reported):** n/a units; n/a references checked; 97 faults proved in Lean; n/a confirmed genuine; 53 found by reading. Basis: README of 2026-12-12 (commit d4d2abe; REPORT.md). 177 faults: 122 in the Constitution itself (45 citations that lead nowhere, 64 wording slips, 7 logical faults, 6 outdated provisions) and 55 in the official compilation only. By evidence over all 177: 97 proved, 27 mechanical, 53 by reading. Cross-check of the Civil Code and criminal laws against the Constitution: 24 faults, including 10 conflicting rules and 8 provisions held unconstitutional or not received.
+- **Techniques:** ref-resolve (references in Constitution and amendments checked); in-force (Ref.ok checks the status of each citation target); numbering (Checks.lean proves the article sequences for the Constitution, ADCT and amendments); source-fidelity (Guarantees.quotes checks words and legal status against the hash-pinned corpus); versions (The consolidated text retains amendment notes and provisions of 148 amendments); calc-properties (Municipality.within_limit_iff proves the spending threshold for all revenue bases and amounts); procedure (Legislation.passes_iff and screen_iff cover quorums and the two rounds in each house); deontic-types (Deontic.Holds interprets duty, permission and prohibition on serial frames); open-texture (The amendment screen takes the assessment of protected matters as an explicit judgment); three-valued (Reasoning.Result separates missing facts from pending judgments and blocked rules); defeasibility (Reasoning.exceptWhen handles exceptions and Compatibility.priority limits when a code rule can control); conflicts (Compatibility.conflict proves that a direct clash leaves the constitutional rules in control); proved-vs-read (REPORT.md separates proofs, mechanical checks and readings); llm-extraction (Lean checks the locations and quotations of the rules extracted by two readers)
+- **Approach (A+B+C+D, L3 (selected rules), L1–L2 (corpus)):** Checks references and quantities and proves outcomes for amendment votes, candidacy and municipal limits. The independent constitutional library defines defeasible rules and proves priority over conflicting code rules on the same issue. Its statute-independent logic characterises seriality by axiom D and proves the finite consistency test sound and complete. The Civil Code and Criminal Code projects import this library. A separate audit checks both codes against the Constitution. Same author on this map: Lean Brazilian Criminal Code; Lean Brazilian Civil Code.
+- Source: [Executable examples and proof scope](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/CASES.md)
+- Source: [Modal semantics and metatheory](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/BrConst/Deontic.lean)
+- Source: [Defeasible rules and missing evidence](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/BrConst/Reasoning.lean)
+- Source: [Constitutional priority](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/BrConst/Compatibility.lean)
+- Source: [Combined audit of both codes](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/CROSSCHECK.md)
+- First seen 2026-12-10, last checked 2026-12-13.
 
 ## A+C. Combined approaches
 
@@ -4065,3 +4099,20 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Approach (B+V, L3):** Hierarchy-of-norms review: one model reads bylaws against their law and reports conflicts with quotes; a stronger model tries to refute each finding from the official texts; quotes checked by script. Separately, a Lean model of personal taxation and contributions. EU-law findings marked unsure where EU texts were not checked.
 - **To do:** Open lean/ to see what the tax model proves; read REPORT.md for counts.
 - First seen 2026-12-10, last checked 2026-12-10.
+
+## C+B. Combined approaches
+
+<a id="nigeria-s134"></a>
+### Section 134 of Nigeria's Constitution: the presidential win rule under its contested readings
+
+- **Who:** Ridwan Oluwabusayo Sharomi
+- **Jurisdiction / domain:** Nigeria – Constitutional and election law: the first-ballot spread requirement and the choice of the second candidate for a presidential run-off
+- **Corpus:** 1999 Constitution ss 134, 299 and 320; State results for 2003, 2015, 2019 and 2023 (37 units each); 1979 State shares; NigeriaLII summary of Awolowo v Shagari (1979); Atiku v INEC and Obi v INEC (2023). Size: 5 elections on State returns (1979, 2003, 2015, 2019, 2023); 21 quotations checked against hashed sources. Official source: partly (consolidated Constitution; INEC's own sheet only for the 2015 State rows; INEC national totals for 2015, 2019 and 2023; other State rows from secondary tables, reconciled).
+- **Repository:** https://github.com/ridwan-sharomi/lean-nigeria-s134 – licence CC0-1.0, created 2026-12-13, last commit 2026-12-13, 8 commits, 0 stars
+- **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no (core only). Build: lake build; tools/check_totals.py and tools/check_quotes.py. Status: Workflow 'build' (build.yml) on push and pull_request: regenerates the case files and diffs them, reconciles totals with INEC, runs lake build, and checks that the explorer matches Lean; latest run on main 13 Dec 2026 succeeded (run 49089713930) (CI judge, 13 Dec 2026). Verdict: small and self-contained (16 .lean files, core Lean only); answer-key theorem per election, so a wrong figure or rule breaks the build.
+- **Techniques:** open-texture (Rule.lean: TwoThirds, FCTRule and Majority as parameters); calc-properties (Theorems.lean: at_most_one, gain_keeps_winner, void_never_helps, scaled_eq_wholeUnits); procedure (Rule.lean: secondCandidate for s.134(3)(b)); differential (CI checks that the Python explorer agrees with the Lean verdicts); source-fidelity (tools/check_quotes.py against SHA-256 pinned sources; INEC totals reconciled in CI)
+- **Approach (C+B, L3):** Models s.134(2)(b) and (3)(b) of the 1999 Constitution with the contested words as parameters: three ways of counting two-thirds of 19 or 37 units (round up, the 1979 12⅔ method, the petitioner's scaling), the FCT as one of the States or a separate hurdle, and three meanings of 'a majority of votes' for the run-off. Who is deemed elected, under each reading, in 1979, 2003, 2015, 2019 and 2023 is a kernel theorem; general theorems over any return show that at most one candidate is elected, that gaining votes never loses the office, that voiding a State never helps, and that the petitioner's 1979 method equals rounding up. Under the FCT reading rejected in 2023 nobody would have been elected, and the run-off opponent would depend on the meaning of 'majority' (Labour Party under 'more than half', PDP under both other readings). The README gives the author's own reading and its limits, and says the code and first draft were written with Claude under the author's direction.
+- Source: [Entry proposed in issue #12 of this map (13 Dec 2026)](https://github.com/lszoszk/lean-law-map/issues/12)
+- Source: [docs/REVIEW.md: the project read against the 1979 judgment](https://github.com/ridwan-sharomi/lean-nigeria-s134/blob/main/docs/REVIEW.md)
+- Source: [docs/DECISIONS.md: modelling choices and their alternatives](https://github.com/ridwan-sharomi/lean-nigeria-s134/blob/main/docs/DECISIONS.md)
+- First seen 2026-12-13, last checked 2026-12-13.

@@ -2467,11 +2467,24 @@
      ]
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "title": "Executable examples and proof scope",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-criminal-code/blob/85b0afb6f126ca15de6232cb313bffa805129300/CASES.md"
+    },
+    {
+     "title": "Proofs against the Federal Constitution",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-criminal-code/blob/85b0afb6f126ca15de6232cb313bffa805129300/BrPenal/Compatibility.lean"
+    },
+    {
+     "title": "Pinned constitutional dependency",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-criminal-code/blob/85b0afb6f126ca15de6232cb313bffa805129300/lakefile.toml"
+    }
+   ],
    "corpus": {
-    "description": "Planalto official compilation",
-    "size": "52 .lean files; every article and unit incl. penalty lines",
-    "official_source": "official compilation"
+    "description": "Criminal Code and eleven other federal laws or excerpts, including procedural provisions",
+    "size": "651 articles, 2,531 units and 416 penalties",
+    "official_source": "Planalto"
    },
    "repo": {
     "url": "https://github.com/renoirvieir4/lean-brazilian-criminal-code",
@@ -2499,15 +2512,15 @@
    "replication": {
     "lean": "leanprover/lean4:v4.23.0",
     "mathlib": "no",
-    "build": "REPRODUCE.md; about half a minute and 3.3 GB memory",
-    "builds": "only GitHub Pages CI",
-    "verdict": "light; single commit",
+    "build": "lake build and lake test",
+    "builds": "GitHub Pages only, no Lean CI",
+    "verdict": "Pinned Lean 4.23.0, build instructions in REPRODUCE.md",
     "ci": "none"
    },
    "approach": {
-    "route": "A+B",
-    "bommarito_level": "L1 + L3 (penalties)",
-    "summary": "Lexifina-style reference layer; in addition the kernel reads each penalty from the words and computes consequences (prescription, small-claims court, suspension of proceedings, non-prosecution agreement, pre-trial detention). Rules typed by one reader and checked by a second. Same author on this map: Lean Brazilian Civil Code; Brazil Constitution."
+    "route": "A+B+C",
+    "bommarito_level": "L3 (selected rules), L1–L2 (corpus)",
+    "summary": "Reads penalties from the text and proves conditions for non-prosecution agreements, sentence substitution and limitation periods. The legality model handles prior law, retroactivity and decriminalisation. These models use the Brazilian Federal Constitution’s shared logic to check selected guarantees in arts. 5 and 228. The reader supplies evaluative facts such as whether a later provision favours the defendant. Same author on this map: Lean Brazilian Civil Code; Brazil Constitution."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
@@ -2545,12 +2558,36 @@
      "evidence": "page SHA-256 recorded; kernel proves rules quote words exactly"
     },
     {
+     "id": "calc-properties",
+     "evidence": "Substitution.credit_floor_iff and credit_monotone prove the floor and monotonicity for time served"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Agreement.propose_iff characterises the art. 28-A proposal stage"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Agreement.propose returns a permission only when the applicable checks pass"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "The reader judges the necessity and sufficiency of an agreement"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "Missing facts and reserved judgments have distinct outcomes in the agreement screen"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "Agreement.history_iff models the exception for insignificant prior offences"
+    },
+    {
      "id": "conflicts",
      "evidence": "duplicate procurement crimes with different penalties proved in Lean"
     },
     {
      "id": "proved-vs-read",
-     "evidence": "faults split into mechanical versus found by reading"
+     "evidence": "REPORT.md separates Lean proofs, mechanical checks and readings"
     },
     {
      "id": "llm-extraction",
@@ -2562,15 +2599,28 @@
    "id": "brazil-civil",
    "kind": "project",
    "title": "Lean Brazilian Civil Code",
-   "who": "renoirvieir4 (same author as brazil-criminal)",
+   "who": "Renoir Vieira (@renoirvieira)",
    "jurisdiction": "Brazil (federal)",
    "legal_domain": "Civil Code (Lei 10.406/2002)",
    "posts": [],
-   "sources": [],
+   "sources": [
+    {
+     "title": "Executable examples and proof scope",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/e6421e32e1db0cc4ecd44eb7c2e8c9341d66b617/CASES.md"
+    },
+    {
+     "title": "Proofs against the Federal Constitution",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/e6421e32e1db0cc4ecd44eb7c2e8c9341d66b617/BrLaw/Compatibility.lean"
+    },
+    {
+     "title": "Pinned constitutional dependency",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-civil-code/blob/e6421e32e1db0cc4ecd44eb7c2e8c9341d66b617/lakefile.toml"
+    }
+   ],
    "corpus": {
-    "description": "Code as published in the Diário Oficial (2002) and amending laws",
-    "size": "85 .lean files; 44 inconsistencies reported",
-    "official_source": "yes"
+    "description": "Civil Code as compiled by the Presidency, with findings compared against enacted texts",
+    "size": "2,092 articles and 3,866 units",
+    "official_source": "Planalto"
    },
    "repo": {
     "url": "https://github.com/renoirvieir4/lean-brazilian-civil-code",
@@ -2610,15 +2660,15 @@
    "replication": {
     "lean": "leanprover/lean4:v4.23.0",
     "mathlib": "no",
-    "build": "lake build BrLaw; tools/no_sorry.py; tools/axioms.lean",
-    "builds": "only GitHub Pages CI",
-    "verdict": "light",
+    "build": "lake build and lake test",
+    "builds": "GitHub Pages only, no Lean CI",
+    "verdict": "Pinned Lean 4.23.0, build instructions in REPRODUCE.md",
     "ci": "none"
    },
    "approach": {
-    "route": "A",
-    "bommarito_level": "L1 + typed rules by reading",
-    "summary": "Same template; typed rules (duties, prohibitions, permissions, definitions, invalidities) by two readers; each fault checked against the enacted text. Same author on this map: Lean Brazilian Criminal Code; Brazil Constitution."
+    "route": "A+B+C",
+    "bommarito_level": "L3 (selected rules), L1–L2 (corpus)",
+    "summary": "Checks statutory references and computes limitation periods, contractual penalties, notice and acquisition by possession. The urban and rural possession tests are proved equivalent to the modelled conditions of constitutional arts. 183 and 191. It imports the Brazilian Federal Constitution’s logic and priority rules. Missing evidence, reserved judgments and defeated rules have separate outcomes. Same author on this map: Lean Brazilian Criminal Code; Brazil Constitution."
    },
    "derived_projects": [
     "paraguay-civil-code"
@@ -2664,12 +2714,44 @@
      "evidence": "Each article carries in-force, revoked or vetoed status"
     },
     {
+     "id": "numbering",
+     "evidence": "check_gaps and check_dups verify the numbering of the Code"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "Possession.quotes verifies the cited words and their status against the pinned text"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Penalty.ceiling_iff bounds contractual penalties for every principal and stipulated amount"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Prescription.exhausted_iff relates elapsed years to the statutory limitation period"
+    },
+    {
      "id": "deontic-types",
      "evidence": "Rules typed as duties, prohibitions, permissions, definitions, invalidities"
     },
     {
+     "id": "open-texture",
+     "evidence": "The reader assesses manifest excess in the art. 413 reduction rule"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "Notice.notice sends gaps and overlaps to review, as characterised by gap_iff and overlap_iff"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "Possession.public_bar blocks all four routes for public property"
+    },
+    {
      "id": "conflicts",
      "evidence": "Conflicting definitions and rules proved over a model"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "REPORT.md distinguishes proved findings from readings checked against the text"
     },
     {
      "id": "llm-extraction",
@@ -4845,11 +4927,11 @@
    "approach": {
     "route": "D",
     "bommarito_level": "n/a (logic, not law)",
-    "summary": "Proves properties of a deontic logic itself, not of any statute. The only 'deontic logic embedded in Lean' found so far with real proofs."
+    "summary": "Proves properties of a deontic logic itself, not of any statute."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-13",
    "geo": null,
    "techniques": [
     {
@@ -7926,6 +8008,12 @@
        "views": 2191
       }
      ]
+    },
+    {
+     "url": "https://x.com/QuetzalRG/status/2131827013967024587",
+     "author": "@QuetzalRG",
+     "date": "2026-12-13",
+     "note": "Thread: the General Law on Artificial Intelligence bill (240 articles) checked before the vote; two points to correct, 144 internal citations resolve."
     }
    ],
    "sources": [
@@ -7997,7 +8085,7 @@
    "approach": {
     "route": "A+B",
     "bommarito_level": "L1 (corpus); L3 in about 8 small rule modules",
-    "summary": "Structure and citation layer for 824 texts, with a repeal-aware check at fraction level and a list of confirmed defects with official gazette dates. Hand-written modules (e.g. the 2027 workweek transition, payroll subsidy cliffs, CFF fines) prove universally quantified statements over exact arithmetic. A complete audit of the 136 articles of the Constitution types 499 rules and proves 8 Lean theorems (e.g. a vacuous pay exception, off-by-one citations, duplicate labels); a 272-article audit of the Ley de Amparo adds 5 theorems and a 490-article audit of the criminal procedure code adds 7. README of 12 Dec: MIT/CC0 licences, green CI with axiom audit on 130 theorems, 20 formal modules (retirement matrix, condominium quorums, verified legislative patches, payroll optimality)."
+    "summary": "Structure and citation layer for 824 texts, with a repeal-aware check at fraction level and a list of confirmed defects with official gazette dates. Hand-written modules (e.g. the 2027 workweek transition, payroll subsidy cliffs, CFF fines) prove universally quantified statements over exact arithmetic. A complete audit of the 136 articles of the Constitution types 499 rules and proves 8 Lean theorems (e.g. a vacuous pay exception, off-by-one citations, duplicate labels); a 272-article audit of the Ley de Amparo adds 5 theorems and a 490-article audit of the criminal procedure code adds 7. README of 12 Dec: MIT/CC0 licences, green CI with axiom audit on 130 theorems, 20 formal modules (retirement matrix, condominium quorums, verified legislative patches, payroll optimality). On 12 Dec 2026 the team used the corpus to check a bill before the vote, the General Law on Artificial Intelligence (240 articles): its article 9 names the General Law on Regulatory Improvement, replaced in July 2025, and its entry into force does not wait for the reform of constitutional article 73 that its own statement of reasons says is needed; the 144 citations between its articles resolve and 48 of the 49 laws it names are in the audited set (X thread, no separate report)."
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
@@ -12039,15 +12127,36 @@
    "id": "brazil-constitution",
    "kind": "project",
    "title": "Brazilian Federal Constitution of 1988, ADCT and all amendments in Lean 4",
-   "who": "renoirvieir4 (GitHub)",
+   "who": "Renoir Vieira (@renoirvieira)",
    "jurisdiction": "Brazil",
-   "legal_domain": "Constitution of 1988, ADCT and 148 amendments; Civil Code and criminal laws checked against it",
+   "legal_domain": "Constitution of 1988, transitional provisions (ADCT) and amendments",
    "posts": [],
-   "sources": [],
+   "sources": [
+    {
+     "title": "Executable examples and proof scope",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/CASES.md"
+    },
+    {
+     "title": "Modal semantics and metatheory",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/BrConst/Deontic.lean"
+    },
+    {
+     "title": "Defeasible rules and missing evidence",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/BrConst/Reasoning.lean"
+    },
+    {
+     "title": "Constitutional priority",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/BrConst/Compatibility.lean"
+    },
+    {
+     "title": "Combined audit of both codes",
+     "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/CROSSCHECK.md"
+    }
+   ],
    "corpus": {
-    "description": "Constitution, ADCT and amendments; Civil Code and criminal statutes for the cross-check",
-    "size": "148 amendments; 214 Lean files",
-    "official_source": "yes (Planalto texts, per README)"
+    "description": "Federal Constitution, ADCT and the separate provisions of 148 amendments",
+    "size": "1,040 articles, including amendment clauses, and 4,705 units",
+    "official_source": "Planalto"
    },
    "repo": {
     "url": "https://github.com/renoirvieir4/lean-brazilian-federal-constitution",
@@ -12071,15 +12180,15 @@
    "replication": {
     "lean": "leanprover/lean4:v4.23.0",
     "mathlib": "no",
-    "build": "see README",
-    "builds": "no Lean CI (only Pages deployment)",
-    "verdict": "reproducible in principle",
+    "build": "lake build and lake test, plus lake -d audit build BrCross",
+    "builds": "GitHub Pages only, no Lean CI",
+    "verdict": "Pinned Lean 4.23.0, build instructions in REPRODUCE.md",
     "ci": "none"
    },
    "approach": {
-    "route": "A",
-    "bommarito_level": "L2",
-    "summary": "Lexifina's fault kinds applied to the Constitution: conflicting figures, vacuous conditions, gaps; plus a cross-check of ordinary law against the Constitution. Bilingual EN/PT, searchable site. Same author on this map: Lean Brazilian Criminal Code; Lean Brazilian Civil Code."
+    "route": "A+B+C+D",
+    "bommarito_level": "L3 (selected rules), L1–L2 (corpus)",
+    "summary": "Checks references and quantities and proves outcomes for amendment votes, candidacy and municipal limits. The independent constitutional library defines defeasible rules and proves priority over conflicting code rules on the same issue. Its statute-independent logic characterises seriality by axiom D and proves the finite consistency test sound and complete. The Civil Code and Criminal Code projects import this library. A separate audit checks both codes against the Constitution. Same author on this map: Lean Brazilian Criminal Code; Lean Brazilian Civil Code."
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
@@ -12103,12 +12212,56 @@
      "evidence": "references in Constitution and amendments checked"
     },
     {
-     "id": "conflicts",
-     "evidence": "ordinary law checked against the Constitution"
+     "id": "in-force",
+     "evidence": "Ref.ok checks the status of each citation target"
+    },
+    {
+     "id": "numbering",
+     "evidence": "Checks.lean proves the article sequences for the Constitution, ADCT and amendments"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "Guarantees.quotes checks words and legal status against the hash-pinned corpus"
     },
     {
      "id": "versions",
-     "evidence": "all 148 amendments applied"
+     "evidence": "The consolidated text retains amendment notes and provisions of 148 amendments"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Municipality.within_limit_iff proves the spending threshold for all revenue bases and amounts"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Legislation.passes_iff and screen_iff cover quorums and the two rounds in each house"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "Deontic.Holds interprets duty, permission and prohibition on serial frames"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "The amendment screen takes the assessment of protected matters as an explicit judgment"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "Reasoning.Result separates missing facts from pending judgments and blocked rules"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "Reasoning.exceptWhen handles exceptions and Compatibility.priority limits when a code rule can control"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Compatibility.conflict proves that a direct clash leaves the constitutional rules in control"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "REPORT.md separates proofs, mechanical checks and readings"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "Lean checks the locations and quotations of the rules extracted by two readers"
     }
    ]
   },
@@ -19892,9 +20045,20 @@
        "views": 44173
       }
      ]
+    },
+    {
+     "url": "https://x.com/ian_hsiao_tw/status/2132012154547229142",
+     "author": "@ian_hsiao_tw",
+     "date": "2026-12-13",
+     "note": "Author: the same project applied to Taiwan's tax laws (1,237 instruments, 41,385 articles, 67 case studies with 134 Lean theorems), with examples of threshold cliffs and stale references."
     }
    ],
-   "sources": [],
+   "sources": [
+    {
+     "title": "Taiwan Tax Lab (tax and customs scan, case studies)",
+     "url": "https://taiwan-tax-law-lean.ian-xiao.workers.dev/"
+    }
+   ],
    "corpus": {
     "description": "Constitution and its amending instruments; all 813 interpretations of the Grand Justices (1949-2021); 8,239 laws and regulations in force; health insurance rule books; the separate Tax Lab scans 1,237 central instruments",
     "size": "32 .lean files; 297 kernel-checked statements",
@@ -19970,7 +20134,7 @@
    "approach": {
     "route": "C",
     "bommarito_level": "L2",
-    "summary": "Models which constitutional articles apply, are modified or suspended on any date, including the 2000 interpretation voiding the 1999 amendment; five procedures as rules by version of the constitution; 297 statements, 265 of them proved by decide +kernel. Interpretations No. 1 to 813 are read for the articles they cite; five are modelled as rules, the rest are text and citations only. Statute-wide check and health insurance rule-book check reported separately; a separate Tax Lab models selected rules from 24 tax and customs acts."
+    "summary": "Models which constitutional articles apply, are modified or suspended on any date, including the 2000 interpretation voiding the 1999 amendment; five procedures as rules by version of the constitution; 297 statements, 265 of them proved by decide +kernel. Interpretations No. 1 to 813 are read for the articles they cite; five are modelled as rules, the rest are text and citations only. Statute-wide check and health insurance rule-book check reported separately; a separate Tax Lab models selected rules from 24 tax and customs acts. A separate Tax Lab in the same repository scans 1,237 central tax and customs instruments (41,385 articles; 6,247 direct references checked, 9,489 more tried through aliases) and models selected rules from 24 acts; the author reports 67 case studies backed by 134 Lean theorems, mostly cliffs where one more unit of income or one more error changes a deduction or a fine. The README says the scan lists overlap and contain false positives."
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
@@ -29090,6 +29254,79 @@
    ]
   },
   {
+   "id": "spain-hgongra",
+   "kind": "project",
+   "title": "Spanish national law: references to articles that no longer exist, traced to the reform that broke them",
+   "short": "Spain dead refs (HGongra)",
+   "who": "Hugo G. Grañena (@HGongra)",
+   "jurisdiction": "Spain",
+   "legal_domain": "All national laws in force (cross-references)",
+   "posts": [
+    {
+     "url": "https://x.com/HGongra/status/2132124491589583346",
+     "author": "@HGongra",
+     "date": "2026-12-13",
+     "note": "Author, quoting Lexifina's launch: all 8,878 national laws, 271,033 cross-references, 1,382 pointing to articles that no longer exist, each traced to the reform that broke it and proved in Lean."
+    }
+   ],
+   "sources": [],
+   "corpus": {
+    "description": "Spanish national laws (as stated on X; source not named)",
+    "size": "8,878 laws; 271,033 cross-references (X thread, 13 Dec 2026)",
+    "official_source": "not stated"
+   },
+   "repo": null,
+   "replication": {
+    "lean": null,
+    "mathlib": null,
+    "build": null,
+    "builds": "no public repository",
+    "verdict": "claims on X only; no code, data or report to inspect",
+    "ci": "no_repo"
+   },
+   "approach": {
+    "route": "A",
+    "bommarito_level": "L1",
+    "summary": "Route A run over Spanish national law, following Lexifina's method: references to articles that no longer exist are traced to the reform that moved or repealed them. Examples in the thread: a February 2026 decree moved the workplace-accident insurance rates into the Social Security Act and 24 regulations still point to the repealed table (91 references); Law 30/1992 on administrative procedure, repealed in 2016, is still cited 1,753 times, and 8,816 references point to laws repealed in full. The author's caveat: these are outdated references, not always legal gaps, since repealing laws sometimes redirect old citations. No repository has been published."
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "references checked against the articles in force (X thread)"
+    },
+    {
+     "id": "in-force",
+     "evidence": "each dead reference traced to the reform that broke it (X thread)"
+    }
+   ],
+   "audit": {
+    "units": 8878,
+    "unit": "national laws",
+    "refs_checked": 271033,
+    "faults_proved": 1382,
+    "confirmed": null,
+    "faults_read": null,
+    "basis": "X thread of 2026-12-13 (no repository)",
+    "note": "As stated on X, without code or data: 1,382 references point to articles that no longer exist, each said to be proved in Lean; 8,816 references point to laws repealed in full; 2023 and 2026 alone broke 320 references. The author says these are outdated references, not always legal gaps.",
+    "fault_types": {
+     "dead_refs": {
+      "n": 1382,
+      "of": "proved",
+      "quote": "1,382 point to articles that no longer exist. Every fault traced to the reform that broke it, and proved in Lean."
+     }
+    }
+   },
+   "derived_projects": [],
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "geo": {
+    "lat": 40.42,
+    "lon": -3.7,
+    "place": "Madrid",
+    "iso3": "ESP"
+   }
+  },
+  {
    "id": "brazil-brlaw-caarlos0",
    "kind": "project",
    "title": "lean-brlaw: Lean 4 audits of municipal legislation in Paraná, Brazil",
@@ -29272,6 +29509,98 @@
     "refs_checked": 675,
     "basis": "HALLAZGOS.md of 2026-12-13",
     "note": "675 singular mentions with an identifiable destination were classified by Lean: 652 single unmarked heading, 13 no heading, 10 several matches, 0 marked as repealed. The 23 alerts include repeated mentions and are items to review, not stated faults; extraction is not claimed to be exhaustive."
+   }
+  },
+  {
+   "id": "nigeria-s134",
+   "kind": "project",
+   "title": "Section 134 of Nigeria's Constitution: the presidential win rule under its contested readings",
+   "short": "Nigeria s.134 (Sharomi)",
+   "who": "Ridwan Oluwabusayo Sharomi",
+   "jurisdiction": "Nigeria",
+   "legal_domain": "Constitutional and election law: the first-ballot spread requirement and the choice of the second candidate for a presidential run-off",
+   "posts": [],
+   "sources": [
+    {
+     "title": "Entry proposed in issue #12 of this map (13 Dec 2026)",
+     "url": "https://github.com/lszoszk/lean-law-map/issues/12"
+    },
+    {
+     "title": "docs/REVIEW.md: the project read against the 1979 judgment",
+     "url": "https://github.com/ridwan-sharomi/lean-nigeria-s134/blob/main/docs/REVIEW.md"
+    },
+    {
+     "title": "docs/DECISIONS.md: modelling choices and their alternatives",
+     "url": "https://github.com/ridwan-sharomi/lean-nigeria-s134/blob/main/docs/DECISIONS.md"
+    }
+   ],
+   "corpus": {
+    "description": "1999 Constitution ss 134, 299 and 320; State results for 2003, 2015, 2019 and 2023 (37 units each); 1979 State shares; NigeriaLII summary of Awolowo v Shagari (1979); Atiku v INEC and Obi v INEC (2023)",
+    "size": "5 elections on State returns (1979, 2003, 2015, 2019, 2023); 21 quotations checked against hashed sources",
+    "official_source": "partly (consolidated Constitution; INEC's own sheet only for the 2015 State rows; INEC national totals for 2015, 2019 and 2023; other State rows from secondary tables, reconciled)"
+   },
+   "repo": {
+    "url": "https://github.com/ridwan-sharomi/lean-nigeria-s134",
+    "licence": "CC0-1.0",
+    "created": "2026-12-13",
+    "last_commit": "2026-12-13",
+    "commits": 8,
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "contributors": 1,
+    "stats_checked": "2026-12-13",
+    "star_series": [
+     [
+      "2026-12-13T18:00Z",
+      0
+     ]
+    ]
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "no (core only)",
+    "build": "lake build; tools/check_totals.py and tools/check_quotes.py",
+    "builds": "Workflow 'build' (build.yml) on push and pull_request: regenerates the case files and diffs them, reconciles totals with INEC, runs lake build, and checks that the explorer matches Lean; latest run on main 13 Dec 2026 succeeded (run 49089713930) (CI judge, 13 Dec 2026)",
+    "verdict": "small and self-contained (16 .lean files, core Lean only); answer-key theorem per election, so a wrong figure or rule breaks the build",
+    "ci": "green"
+   },
+   "approach": {
+    "route": "C+B",
+    "bommarito_level": "L3",
+    "summary": "Models s.134(2)(b) and (3)(b) of the 1999 Constitution with the contested words as parameters: three ways of counting two-thirds of 19 or 37 units (round up, the 1979 12⅔ method, the petitioner's scaling), the FCT as one of the States or a separate hurdle, and three meanings of 'a majority of votes' for the run-off. Who is deemed elected, under each reading, in 1979, 2003, 2015, 2019 and 2023 is a kernel theorem; general theorems over any return show that at most one candidate is elected, that gaining votes never loses the office, that voiding a State never helps, and that the petitioner's 1979 method equals rounding up. Under the FCT reading rejected in 2023 nobody would have been elected, and the run-off opponent would depend on the meaning of 'majority' (Labour Party under 'more than half', PDP under both other readings). The README gives the author's own reading and its limits, and says the code and first draft were written with Claude under the author's direction."
+   },
+   "techniques": [
+    {
+     "id": "open-texture",
+     "evidence": "Rule.lean: TwoThirds, FCTRule and Majority as parameters"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "Theorems.lean: at_most_one, gain_keeps_winner, void_never_helps, scaled_eq_wholeUnits"
+    },
+    {
+     "id": "procedure",
+     "evidence": "Rule.lean: secondCandidate for s.134(3)(b)"
+    },
+    {
+     "id": "differential",
+     "evidence": "CI checks that the Python explorer agrees with the Lean verdicts"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "tools/check_quotes.py against SHA-256 pinned sources; INEC totals reconciled in CI"
+    }
+   ],
+   "derived_projects": [],
+   "first_seen": "2026-12-13",
+   "last_checked": "2026-12-13",
+   "geo": {
+    "lat": 9.08,
+    "lon": 7.4,
+    "place": "Abuja",
+    "iso3": "NGA"
    }
   }
  ]

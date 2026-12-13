@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 10 (13 December 2026). 266 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 10 (13 December 2026). 268 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -47,7 +47,7 @@ The sweep added constitutional and interpretive models to this route:
 
 Run 2 added three reasoning projects of a different kind: SeldenLean formalises Horty's factor model of precedent and replays an ECtHR Article 6 cutoff from existing annotations; a canon-law project combines a citation graph, Z3 checks, contrary-to-duty logic and a benchmark of 36 decided tribunal cases; H-KM3 types Hohfeldian relations with three-valued answers (its CI is failing).
 
-**D. Deontic logic metatheory.** Kjos-Hanssen's Lean/Mathlib classification for contrary-to-duty obligations, which DeepMind also formalised. It is about the logic, not any statute. It is the only "deontic logic embedded in Lean" found with real proofs.
+**D. Deontic logic metatheory.** Kjos-Hanssen's Lean/Mathlib classification for contrary-to-duty obligations, which DeepMind also formalised. It is about the logic, not any statute. Since 13 December a second project has such proofs: Brazil's constitutional library characterises seriality by axiom D and proves a finite consistency test sound and complete, and the Civil and Criminal Code projects of the same author import it.
 
 **What run 2 (10 Dec) changed.** The copying wave continued: about 50 more law repositories appeared on GitHub on 9–10 December, 15 were reviewed and the rest wait in the queue. New jurisdictions include Italy (1,658 faults, each confirmed on the official text), the Netherlands (1,079 dangling links among 581,242 officially tagged ones), Malaysia, Taiwan, Denmark, Czechia, New Zealand, Alberta and British Columbia, and Lexifina added six African countries. Three things are new rather than more of the same:
 - references now cross legal orders: Denmark resolves links into EU acts, Czechia adds checks against EU law and treaties, Brazil checks ordinary law against its Constitution;
@@ -89,7 +89,7 @@ On X, the L4 project (Legalese) announced an independent re-test of the substant
 - **agency and sub-statutory layers**: Swedish agency regulations (406 references to repealed law, each matched to the printed text) and a Swiss audit of 846,244 federal and cantonal articles, which publishes a 160-item precision check alongside its 666 findings;
 - **version diffs as an object**: a Chinese framework (LawDiff) compares two versions of a rule set, and India's GST project replays 176 dated amendments.
 
-**What run 10 (13 Dec, evening) changed.** One project was added: a Korean repository codes seven Constitutional Court impeachment decisions as yes/no aggravating factors and asks what every rule consistent with them says about the pending motion against the Chief Justice (reject on the confirmed facts, undecided once the open facts are allowed). Like SeldenLean, it starts from precedent rather than from statute text, and its README says the factors were coded with the outcomes already known. Two audits went down after the projects cleaned their own data: the Swiss audit (mancap) from 666 to 540 findings after filtering out false positives in cantonal amendment schedules, and Israel's open law book from 1,346 to 1,287 references that point nowhere.
+**What run 10 (13 Dec, evening) changed.** Three projects were added. A Nigerian repository models section 134 of the Constitution with its contested words as parameters (how to count two-thirds, the FCT, the meaning of "majority" for a run-off) and proves what each reading would have meant in the elections from 1979 to 2023 for which State figures were found; a Spanish route A run over 8,878 national laws is so far known only from X, with no repository. A Korean repository codes seven Constitutional Court impeachment decisions as yes/no aggravating factors and asks what every rule consistent with them says about the pending motion against the Chief Justice (reject on the confirmed facts, undecided once the open facts are allowed). Like SeldenLean, the Korean project starts from precedent rather than from statute text, and its README says the factors were coded with the outcomes already known. Two projects turned to new uses: Mexico's checked the General Law on Artificial Intelligence bill before the vote (a reference to a replaced law, an entry-into-force clause that ignores a needed constitutional reform), and Taiwan's project added a tax lab of threshold cliffs. Two audits went down after the projects cleaned their own data: the Swiss audit (mancap) from 666 to 540 findings after filtering out false positives in cantonal amendment schedules, and Israel's open law book from 1,346 to 1,287 references that point nowhere.
 
 ## Where they converge, where they diverge
 

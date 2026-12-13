@@ -1,23 +1,23 @@
 {
- "checked": "2026-12-13T11:20:03Z",
+ "checked": "2026-12-13T17:20:04Z",
  "repos": [
   {
    "created": "2026-12-13",
-   "description": "Robert J. Barro: Ricardian equivalence, tax smoothing, Barro-Gordon credibility and cross-country conditional convergence (Economics candidate) / 罗伯特·巴罗：Ricardian等价、税收平滑、Barro-Gordon政策可信度与跨国条件收敛（经济学候选",
+   "description": "Finds, resolves and checks citations of Hungarian law. C11, no dependencies, never guesses.",
    "language": "Lean",
-   "name": "haibo18/doubao-nobel-barro-ricardian-convergence-skill",
+   "name": "artalis-io/citation-kane",
    "pushed": "2026-12-13",
    "stars": 0,
-   "url": "https://github.com/haibo18/doubao-nobel-barro-ricardian-convergence-skill"
+   "url": "https://github.com/artalis-io/citation-kane"
   },
   {
-   "created": "2026-12-10",
-   "description": "Lean 4 checker and Bangla site for the Bangladesh Constitution's amendments",
-   "language": "Lean",
-   "name": "dhrupo/bangladesher-songbidhan",
+   "created": "2026-12-13",
+   "description": "Laws written in Lean, by country",
+   "language": "HTML",
+   "name": "kaminskypavel/lean-world-laws",
    "pushed": "2026-12-13",
-   "stars": 1,
-   "url": "https://github.com/dhrupo/bangladesher-songbidhan"
+   "stars": 0,
+   "url": "https://github.com/kaminskypavel/lean-world-laws"
   }
  ],
  "window_days": 60

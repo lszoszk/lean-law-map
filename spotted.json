@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T17:20:04Z",
+ "checked": "2026-12-13T23:20:04Z",
  "repos": [
   {
    "created": "2026-12-13",
@@ -18,6 +18,24 @@
    "pushed": "2026-12-13",
    "stars": 0,
    "url": "https://github.com/kaminskypavel/lean-world-laws"
+  },
+  {
+   "created": "2026-12-08",
+   "description": "Instant zero-server TreeDB WASM search & legal fault atlas for lexifina/lean-us-law (law.treedb.dev)",
+   "language": "Go",
+   "name": "tree-db/lean-us-law-index",
+   "pushed": "2026-12-13",
+   "stars": 0,
+   "url": "https://github.com/tree-db/lean-us-law-index"
+  },
+  {
+   "created": "2026-12-07",
+   "description": "ai repo for submodules (math proofs and stuff)",
+   "language": "Shell",
+   "name": "Abhinav-Kumar012/ai_repo_submodules",
+   "pushed": "2026-12-13",
+   "stars": 1,
+   "url": "https://github.com/Abhinav-Kumar012/ai_repo_submodules"
   }
  ],
  "window_days": 60

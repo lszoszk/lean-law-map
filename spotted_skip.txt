@@ -43,3 +43,4 @@ zxc676767/fixed-denominator-dedekind-sums
 promptitative/laws-of-lean
 stinkyyyyy/lean-mexican-law-enoe
 ukituki/awesome-proofs
+haibo18/doubao-nobel-barro-ricardian-convergence-skill

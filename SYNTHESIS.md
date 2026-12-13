@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 9 (13 December 2026). 265 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 10 (13 December 2026). 266 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -88,6 +88,8 @@ On X, the L4 project (Legalese) announced an independent re-test of the substant
 **Backlog review (run 7b, 12 Dec).** The queue of older candidates (50 lines, 9–12 December) was cleared: 29 projects added, 1 attached, 3 rejected (an abstract "structural flow" kernel, IT-security controls, and contract economics without legal rules), and 14 skipped as empty, deleted or without Lean files. New on the map: Bulgaria, Bangladesh and Croatia's second index, plus second or third projects for France (two on the labour code), Australia, Austria, Denmark, Russia (election law, Constitution), Sweden (agency regulations), Korea, India, Pakistan, Mexico, the Philippines and the US (tax code, Constitution, parole). Two patterns stand out:
 - **agency and sub-statutory layers**: Swedish agency regulations (406 references to repealed law, each matched to the printed text) and a Swiss audit of 846,244 federal and cantonal articles, which publishes a 160-item precision check alongside its 666 findings;
 - **version diffs as an object**: a Chinese framework (LawDiff) compares two versions of a rule set, and India's GST project replays 176 dated amendments.
+
+**What run 10 (13 Dec, evening) changed.** One project was added: a Korean repository codes seven Constitutional Court impeachment decisions as yes/no aggravating factors and asks what every rule consistent with them says about the pending motion against the Chief Justice (reject on the confirmed facts, undecided once the open facts are allowed). Like SeldenLean, it starts from precedent rather than from statute text, and its README says the factors were coded with the outcomes already known. Two audits went down after the projects cleaned their own data: the Swiss audit (mancap) from 666 to 540 findings after filtering out false positives in cantonal amendment schedules, and Israel's open law book from 1,346 to 1,287 references that point nowhere.
 
 ## Where they converge, where they diverge
 

@@ -1,0 +1,108 @@
+{
+ "repo": "dhrupo/bangladesher-songbidhan",
+ "url": "https://github.com/dhrupo/bangladesher-songbidhan",
+ "checked_at": "2026-12-13T16:34+00:00",
+ "description": "Lean 4 checker and Bangla site for the Bangladesh Constitution's amendments",
+ "homepage": "https://dhrupo.github.io/bangladesher-songbidhan/",
+ "licence": null,
+ "created_at": "2026-12-10T17:19:42Z",
+ "pushed_at": "2026-12-13T11:21:17Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 250,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "first-version",
+ "last_commit": {
+  "date": "2026-12-13T11:21:13Z",
+  "message": "Link the live site from the README (#7)"
+ },
+ "commit_count": 10,
+ "root_files": [
+  ".gitignore",
+  "Main.lean",
+  "README.md",
+  "Songbidhan.lean",
+  "Songbidhan",
+  "Tests.lean",
+  "data",
+  "docs",
+  "e2e",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "package-lock.json",
+  "package.json",
+  "playwright.config.mjs",
+  "scripts"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"songbidhan\"\ndefaultTargets = [\"Songbidhan\", \"songbidhan\", \"Tests\"]\n\n[[lean_lib]]\nname = \"Songbidhan\"\n\n[[lean_lib]]\nname = \"Tests\"\n\n[[lean_exe]]\nname = \"songbidhan\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Bangladesher Songbidhan A Lean 4 checker for the Constitution of the People's Republic of Bangladesh, as published on [bdlaws](https://bdlaws.minlaw.gov.bd/act-367.html). Inspired by [Leanvidhan](https://github.com/Kuberwastaken/leanvidhan), which does the same for India. bdlaws marks every change",
+ "tree_truncated": false,
+ "n_files": 34,
+ "n_lean_files": 10,
+ "lean_bytes": 175178,
+ "ext_counts": {
+  ".lean": 10,
+  ".json": 9,
+  ".py": 5,
+  "(none)": 2,
+  ".mjs": 2,
+  ".sh": 2,
+  ".md": 1,
+  ".js": 1,
+  ".html": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "Main.lean",
+  "Songbidhan.lean",
+  "Songbidhan/Amendments.lean",
+  "Songbidhan/Basic.lean",
+  "Songbidhan/Checks.lean",
+  "Songbidhan/Citation.lean",
+  "Songbidhan/Data.lean",
+  "Songbidhan/Export.lean",
+  "Songbidhan/History.lean",
+  "Tests.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T11:21:15Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T10:23:48Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T09:12:28Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T08:51:47Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T01:53:16Z"
+  }
+ ]
+}

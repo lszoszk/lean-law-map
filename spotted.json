@@ -1,6 +1,60 @@
 {
- "checked": "2026-12-12T23:20:04Z",
+ "checked": "2026-12-13T05:20:04Z",
  "repos": [
+  {
+   "created": "2026-12-13",
+   "description": "Transaction and commercial-law semantics, consent constraints, and guarded validation.",
+   "language": "Lean",
+   "name": "larsbx/hanbali-muamalat-research",
+   "pushed": "2026-12-13",
+   "stars": 0,
+   "url": "https://github.com/larsbx/hanbali-muamalat-research"
+  },
+  {
+   "created": "2026-12-13",
+   "description": "Source-bound legal theory, typed deontic judgments, and scoped default semantics.",
+   "language": "Lean",
+   "name": "larsbx/hanbali-usul-al-fiqh-research",
+   "pushed": "2026-12-13",
+   "stars": 0,
+   "url": "https://github.com/larsbx/hanbali-usul-al-fiqh-research"
+  },
+  {
+   "created": "2026-12-13",
+   "description": "Legal maxims, invariants, and exception-aware formalization.",
+   "language": "Lean",
+   "name": "larsbx/hanbali-qawaid-research",
+   "pushed": "2026-12-13",
+   "stars": 0,
+   "url": "https://github.com/larsbx/hanbali-qawaid-research"
+  },
+  {
+   "created": "2026-12-13",
+   "description": "Thin Lean interface to the existing Islamic Deontic Algebra implementation.",
+   "language": "Lean",
+   "name": "larsbx/islamic-deontic-algebra",
+   "pushed": "2026-12-13",
+   "stars": 0,
+   "url": "https://github.com/larsbx/islamic-deontic-algebra"
+  },
+  {
+   "created": "2026-12-13",
+   "description": "Shared Lean kernel for source-bound Hanbali formalization, built on Islamic Deontic Algebra.",
+   "language": "Lean",
+   "name": "larsbx/hanbali-formal-kernel",
+   "pushed": "2026-12-13",
+   "stars": 0,
+   "url": "https://github.com/larsbx/hanbali-formal-kernel"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "",
+   "language": "Lean",
+   "name": "esnorki2008/lean-guatemalan-law",
+   "pushed": "2026-12-13",
+   "stars": 0,
+   "url": "https://github.com/esnorki2008/lean-guatemalan-law"
+  },
   {
    "created": "2026-12-12",
    "description": "Romanian Fiscal Code in Lean 4. Check a tax calculation, trace the law and replay its proof.",
@@ -32,15 +86,6 @@
    "created": "2026-12-12",
    "description": "",
    "language": null,
-   "name": "esnorki2008/lean-guatemalan-law",
-   "pushed": "2026-12-12",
-   "stars": 0,
-   "url": "https://github.com/esnorki2008/lean-guatemalan-law"
-  },
-  {
-   "created": "2026-12-12",
-   "description": "",
-   "language": null,
    "name": "J0Ss3/lean-honduran-law",
    "pushed": "2026-12-12",
    "stars": 0,
@@ -57,12 +102,30 @@
   },
   {
    "created": "2026-12-11",
+   "description": "Five Lean 4 checkers for the Spanish Constitution. Reproducible tests compare their APIs, invariants and handling of inconsistent inputs.",
+   "language": "Lean",
+   "name": "Aureliusf/leanformalization-constitution-78",
+   "pushed": "2026-12-13",
+   "stars": 0,
+   "url": "https://github.com/Aureliusf/leanformalization-constitution-78"
+  },
+  {
+   "created": "2026-12-11",
    "description": "",
    "language": null,
    "name": "linas-p/lean-lithuanian-law",
    "pushed": "2026-12-12",
    "stars": 0,
    "url": "https://github.com/linas-p/lean-lithuanian-law"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "Formal verification of Brazilian municipal legislation in Lean 4",
+   "language": "Lean",
+   "name": "caarlos0/lean-brlaw",
+   "pushed": "2026-12-13",
+   "stars": 1,
+   "url": "https://github.com/caarlos0/lean-brlaw"
   }
  ],
  "window_days": 60

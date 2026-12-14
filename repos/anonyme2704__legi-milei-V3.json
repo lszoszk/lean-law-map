@@ -1,0 +1,98 @@
+{
+ "repo": "anonyme2704/legi-milei-V3",
+ "url": "https://github.com/anonyme2704/legi-milei-V3",
+ "checked_at": "2026-12-14T19:39+00:00",
+ "description": "Simplification du droit français au crible d'une grille Milei V3 (Claude Opus 5.5, Loi vs Décret, explorateur interactif)",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-11-27T12:05:40Z",
+ "pushed_at": "2026-12-10T17:49:29Z",
+ "stars": 2,
+ "forks": 1,
+ "size_kb": 26788,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T17:48:37Z",
+  "message": "V4.12: Injecteur local UE anti-surtransposition (CELLAR -> Prompt V3.5) + audit 0 EUR marges UE et sur-codification (17/17 tests OK)"
+ },
+ "commit_count": 29,
+ "root_files": [
+  ".env.example",
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "analyses",
+  "data",
+  "docs",
+  "formal",
+  "inventory",
+  "legi_milei.py",
+  "methodology",
+  "pipeline",
+  "requirements.txt",
+  "scripts",
+  "tests"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Legi-Milei V3 — Simplification du droit français (Claude Opus 5.5) Troisième itération du projet [`anonyme2704/legi-milei`](https://github.com/anonyme2704/legi-milei) (après la v1 Mistral Small 4 et la [V2 DeepSeek V4](https://github.com/anonyme2704/legi-milei-V2)), propulsée par **Claude Opus 5.5",
+ "tree_truncated": false,
+ "n_files": 234,
+ "n_lean_files": 2,
+ "lean_bytes": 14396,
+ "ext_counts": {
+  ".csv": 76,
+  ".txt": 72,
+  ".py": 51,
+  ".json": 14,
+  ".pdf": 8,
+  ".html": 5,
+  "(none)": 3,
+  ".md": 2,
+  ".lean": 2,
+  ".example": 1
+ },
+ "sample_lean_paths": [
+  "formal/CodeTravailRupture.lean",
+  "formal/DroitFrancaisPreuves.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T17:49:31Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T16:39:05Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T15:27:02Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T14:14:36Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-09T12:26:44Z"
+  }
+ ]
+}

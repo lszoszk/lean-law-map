@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 12 (14 December 2026). 281 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 13 (14 December 2026, evening). 288 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -95,6 +95,8 @@ On X, the L4 project (Legalese) announced an independent re-test of the substant
 
 **What run 12 (14 Dec) changed.** Ten entries were added. New on the map are Egypt (constitutional, labour, tax and social-insurance provisions as Lean functions beside hash-pinned official copies, theorems over all inputs, a payslip that chains the rules) and US immigration law (the national-interest waiver as typed findings where an undetermined input blocks a result, compared with appeal decisions). Oregon builds city and state housing rules on a pinned copy of the US federal corpus, a first case of one project vendoring another as its base layer; a US Constitution project models procedures (veto clock, Article V, electors) and replays historical events against them. Religious law grew into a small cluster of executable models: inheritance shares of the Quran and the Torah, proved to divide the estate exactly, and Mishnah Kinnim with Mathlib (route B). Spain and Ukraine got further route A projects (BOE state norms; the Tax Code's internal references). A blog post sorted what the mapped projects check into 25 types with one Lean-proved finding each, and showed a "duplicate" section that was only a struck-out copy the scraper missed. On X, a Kazakh launch headlined a USD 2.68 billion budget gap; a reader traced it to one extra digit between the Russian and Kazakh texts, and the author agreed it looks like a typo: a language-version discrepancy, not a missing sum. Five projects now count as Checked after their CI was judged (the three Brazilian codes, Poland, Japan's hourei). Reported figures moved in six audits: the Swiss cantonal audit to 564 proved findings (sample 168 of 184 correct), the federal Swiss one to 391 confirmed, the Philippines to 93 proved and 87 read, Sweden to 921, Northern Cyprus to 5 confirmed of 178 candidates, and Australia now reports 737 definition hazards.
 
+**What run 13 (14 Dec, evening) changed.** Seven entries were added, all from GitHub (X was not searched in this run). Bosnia and Herzegovina's unattended contradiction search now has results: 10 conflicts proved in Lean, each counted only after a second formalisation, written without seeing the first, proves it too (22 candidates, 37 rejected). Two route C projects work on reasoning rather than corpora: lawn evaluates structured legal arguments (ASPIC+ under grounded semantics) and lists every premise and authority a conclusion rests on; a Colorado atlas proves general criteria for when two scoped rules apply together and conflict, and audits the axioms of every theorem. Ontario's Residential Tenancies Act family and a Commonwealth/NSW project on editions and commencement add route A+B work; an Israeli pension and tax model and a French project (mostly an LLM screening of codes, with one Lean file on numeric gaps) add small route B layers. Korea's atlas restated its figures as review-pending candidates in three layers, and Spain's BOE project updated its counts.
+
 ## Where they converge, where they diverge
 
 Converge:
@@ -122,6 +124,7 @@ Good practices worth copying whatever the route:
 - **A silent rule kept as a parameter** (PARISIMAN, India's 2026 delimitation): the Acts give no rounding rule, so every rounding is computed side by side instead of picking one.
 - **A dated recheck of dead references** (Netherlands, with VLRS): of 1,079 dangling references, 499 worked when written and broke later, 236 were broken from the start, and 48 were errors in the register's own tags.
 - **Two blind specifications proved equivalent** (Romania's coerent): the same tax engine is written twice from the statute, and Lean proves where the two agree or gives a counterexample.
+- **Two blind formalisations before a conflict counts** (Bosnia and Herzegovina): a finding is certified only when an independent second encoding also proves it.
 - **A blind second reading with its agreement rate** (Romania's lean-ro-law): every finding read twice by AI reviewers who could not see the first verdict; 85% agreement is reported and disagreements are logged.
 - **Pre-registered evaluation** (Bommarito's Title 3 benchmark). There, compiled rules matched the answer key less often (68%) than a direct LLM reading (93%): faithfulness of the encoding, not the proof, is the bottleneck.
 
@@ -143,7 +146,6 @@ Human-rights and international law are no longer absent, but coverage is thin an
 - Open World Laws (lefttocodify), another world map of law in Lean;
 - the Legalese L4 re-test of the substantive findings (announced 12 Dec);
 - mancap314/swiss-law-audit, named in a Swiss README, not yet reviewed;
-- Bosnia and Herzegovina (bih-law-lean): an unattended contradiction search with Lean certificates, no findings yet; an Australian repository (lean-australian-law) still empty;
 - a repository for the Indian Income-tax Act 2025 model shared only as a web-editor link (Somala);
 - Semantica and its planned library of formal interpretations, as a test of whether meaning can be checked outside Lean;
 - religious and customary law: a Hanbali kernel on a deontic algebra (13 Dec) joins the ketubah model; inheritance models for the Quran and the Torah and Mishnah Kinnim added 14 Dec;

@@ -1,0 +1,115 @@
+{
+ "repo": "assafch/lean-israel-pension",
+ "url": "https://github.com/assafch/lean-israel-pension",
+ "checked_at": "2026-12-14T19:36+00:00",
+ "description": "Open-source Lean 4 formalisation & pre-retirement tax optimizer for Israeli pension law",
+ "homepage": "https://assafch.github.io/lean-israel-pension/",
+ "licence": null,
+ "created_at": "2026-12-14T12:29:10Z",
+ "pushed_at": "2026-12-14T15:37:26Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 2092,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-14T15:37:25Z",
+  "message": "Unify Dark Marine & Emerald visual system across all 18 site pages (header, page-hero, footer)"
+ },
+ "commit_count": 20,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Gen",
+  "IlPension.lean",
+  "IlPension",
+  "README.md",
+  "blocks",
+  "content",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "samples",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-israel-pension\"\nversion = \"0.1.0\"\ndefaultTargets = [\"IlPension\"]\n\n[[lean_lib]]\nname = \"IlPension\"\n\n[[lean_lib]]\nname = \"Gen\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Lean Israel Pension (`lean-israel-pension`) מערכת קוד פתוח למידול פורמלי, אימות הפניות ואופטימיזציית פרישה ומקלטי מס בישראל באמצעות **Lean 4** (Core Lean 4 בלבד, ללא Mathlib). * **אתר ואפליקציה חיה (GitHub Pages):** https://assafch.github.io/lean-israel-pension/ * **אופטימייזר פרישה (5 שאלות · אפס",
+ "tree_truncated": false,
+ "n_files": 69,
+ "n_lean_files": 15,
+ "lean_bytes": 75132,
+ "ext_counts": {
+  ".html": 18,
+  ".lean": 15,
+  ".json": 8,
+  ".md": 4,
+  ".xml": 4,
+  ".txt": 4,
+  "(none)": 3,
+  ".jpg": 3,
+  ".py": 3,
+  ".js": 2,
+  ".yml": 1,
+  ".png": 1
+ },
+ "sample_lean_paths": [
+  "Gen/Instruments.lean",
+  "IlPension.lean",
+  "IlPension/Basic.lean",
+  "IlPension/CouplesOpt.lean",
+  "IlPension/DrawdownOrder.lean",
+  "IlPension/EdgeReleases.lean",
+  "IlPension/Form161dSchedule.lean",
+  "IlPension/Index.lean",
+  "IlPension/MandatoryPension.lean",
+  "IlPension/Mislaka.lean",
+  "IlPension/OwnerOpt.lean",
+  "IlPension/PensionClaims.lean",
+  "IlPension/PolicyImpact.lean",
+  "IlPension/RetirementOpt.lean",
+  "IlPension/TaxBenefits.lean"
+ ],
+ "workflows": [
+  "Daily SEO & GEO Blog Bot (Nano Banana + GitHub Pages)",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T15:37:28Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T15:34:07Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T15:29:27Z"
+  },
+  {
+   "name": "Daily SEO & GEO Blog Bot (Nano Banana + GitHub Pages)",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T15:28:56Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T15:19:13Z"
+  }
+ ]
+}

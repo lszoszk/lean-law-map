@@ -1,6 +1,15 @@
 {
- "checked": "2026-12-14T05:20:03Z",
+ "checked": "2026-12-14T11:20:03Z",
  "repos": [
+  {
+   "created": "2026-12-14",
+   "description": "Egyptian law as Lean 4 code, each rule checked against the official text. Not legal advice.",
+   "language": "HTML",
+   "name": "essamgouda97/lean-egyptian-law",
+   "pushed": "2026-12-14",
+   "stars": 0,
+   "url": "https://github.com/essamgouda97/lean-egyptian-law"
+  },
   {
    "created": "2026-12-14",
    "description": "",
@@ -12,12 +21,12 @@
   },
   {
    "created": "2026-12-14",
-   "description": "Egyptian law as Lean 4 code, each rule checked against the official text. Not legal advice.",
+   "description": "The United States Constitution in Lean 4: machine-checked proofs about the text, its amendments and procedures, tested against history, with its readings named.",
    "language": "HTML",
-   "name": "essamgouda97/lean-egyptian-law",
+   "name": "hamley241/we-the-provers",
    "pushed": "2026-12-14",
    "stars": 0,
-   "url": "https://github.com/essamgouda97/lean-egyptian-law"
+   "url": "https://github.com/hamley241/we-the-provers"
   },
   {
    "created": "2026-12-13",
@@ -27,6 +36,15 @@
    "pushed": "2026-12-14",
    "stars": 0,
    "url": "https://github.com/artalis-io/citation-kane"
+  },
+  {
+   "created": "2026-12-13",
+   "description": "Source-aware legal inference and guarded precedence validation on the shared formal kernel.",
+   "language": "Lean",
+   "name": "larsbx/hanbali-legal-inference",
+   "pushed": "2026-12-14",
+   "stars": 0,
+   "url": "https://github.com/larsbx/hanbali-legal-inference"
   },
   {
    "created": "2026-12-13",
@@ -43,7 +61,7 @@
    "language": "HTML",
    "name": "kaminskypavel/lean-world-laws",
    "pushed": "2026-12-13",
-   "stars": 0,
+   "stars": 3,
    "url": "https://github.com/kaminskypavel/lean-world-laws"
   },
   {

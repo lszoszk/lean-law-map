@@ -1,14 +1,41 @@
 {
- "checked": "2026-12-13T23:20:04Z",
+ "checked": "2026-12-14T05:20:03Z",
  "repos": [
+  {
+   "created": "2026-12-14",
+   "description": "",
+   "language": "Python",
+   "name": "web3jenks/lean4-au-law",
+   "pushed": "2026-12-14",
+   "stars": 0,
+   "url": "https://github.com/web3jenks/lean4-au-law"
+  },
+  {
+   "created": "2026-12-14",
+   "description": "Egyptian law as Lean 4 code, each rule checked against the official text. Not legal advice.",
+   "language": "HTML",
+   "name": "essamgouda97/lean-egyptian-law",
+   "pushed": "2026-12-14",
+   "stars": 0,
+   "url": "https://github.com/essamgouda97/lean-egyptian-law"
+  },
   {
    "created": "2026-12-13",
    "description": "Finds, resolves and checks citations of Hungarian law. C11, no dependencies, never guesses.",
    "language": "Lean",
    "name": "artalis-io/citation-kane",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-14",
    "stars": 0,
    "url": "https://github.com/artalis-io/citation-kane"
+  },
+  {
+   "created": "2026-12-13",
+   "description": "Lean 4: внутрішні посилання Податкового кодексу — чи існує те, на що посилається текст",
+   "language": "Lean",
+   "name": "Formalized-UA-Law/tax-references",
+   "pushed": "2026-12-13",
+   "stars": 0,
+   "url": "https://github.com/Formalized-UA-Law/tax-references"
   },
   {
    "created": "2026-12-13",

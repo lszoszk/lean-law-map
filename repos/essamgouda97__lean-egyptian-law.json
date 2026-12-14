@@ -1,0 +1,115 @@
+{
+ "repo": "essamgouda97/lean-egyptian-law",
+ "url": "https://github.com/essamgouda97/lean-egyptian-law",
+ "checked_at": "2026-12-14T12:16+00:00",
+ "description": "Egyptian law as Lean 4 code, each rule checked against the official text. Not legal advice.",
+ "homepage": "https://mizanmasr.com/law/",
+ "licence": "MIT",
+ "created_at": "2026-12-14T00:32:27Z",
+ "pushed_at": "2026-12-14T04:55:11Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 2939,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-14T04:55:09Z",
+  "message": "chore(ci): add Arch Atlas manifest and GitHub Actions workflow"
+ },
+ "commit_count": 11,
+ "root_files": [
+  ".arch.yml",
+  ".github",
+  ".gitignore",
+  "EgLaw.lean",
+  "EgLaw",
+  "GOAL.md",
+  "LICENSE",
+  "README.md",
+  "assets",
+  "calculator",
+  "examples",
+  "goal.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "rules",
+  "sources",
+  "tools",
+  "verifications"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-egyptian-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"EgLaw\"]\n\n[[lean_lib]]\nname = \"EgLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Lean Egyptian Law Egyptian law written as [Lean 4](https://lean-lang.org) code, next to the official text it comes from. Lean accepts the code only if every claim made about it is proved, so anyone can run the checks and see that the code says what the law says. Read it alongside the official text",
+ "tree_truncated": false,
+ "n_files": 89,
+ "n_lean_files": 12,
+ "lean_bytes": 30027,
+ "ext_counts": {
+  ".json": 36,
+  ".txt": 22,
+  ".lean": 12,
+  ".yml": 3,
+  "(none)": 3,
+  ".pdf": 3,
+  ".py": 3,
+  ".md": 2,
+  ".mjs": 2,
+  ".svg": 1,
+  ".toml": 1,
+  ".html": 1
+ },
+ "sample_lean_paths": [
+  "EgLaw.lean",
+  "EgLaw/Constitution.lean",
+  "EgLaw/ConstitutionChecks.lean",
+  "EgLaw/IncomeTax.lean",
+  "EgLaw/IncomeTaxChecks.lean",
+  "EgLaw/Labour.lean",
+  "EgLaw/LabourChecks.lean",
+  "EgLaw/Money.lean",
+  "EgLaw/Norm.lean",
+  "EgLaw/Payslip.lean",
+  "EgLaw/SocialInsurance.lean",
+  "EgLaw/SocialInsuranceChecks.lean"
+ ],
+ "workflows": [
+  "Architecture Atlas",
+  "check"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Architecture Atlas",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T04:55:13Z"
+  },
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T04:55:13Z"
+  },
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T01:36:05Z"
+  },
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T01:24:47Z"
+  },
+  {
+   "name": "check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T00:43:25Z"
+  }
+ ]
+}

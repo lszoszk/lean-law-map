@@ -1,0 +1,94 @@
+{
+ "repo": "Solarity-AI/torah-in-lean",
+ "url": "https://github.com/Solarity-AI/torah-in-lean",
+ "checked_at": "2026-12-14T12:17+00:00",
+ "description": "Torah inheritance law (Numbers 27:8-11, 36:6-9, Deuteronomy 21:15-17) in Lean 4, proved to always name exactly 1 class of heirs and divide the whole estate. Draft, not yet checked by scholars.",
+ "homepage": "https://torah-in-lean.solarityai.com",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-13T21:09:31Z",
+ "pushed_at": "2026-12-13T21:15:54Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 2369,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-13T21:15:54Z",
+  "message": "Torah inheritance law in Lean 4, with verses, checks and website (#1) (#2)"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "DESIGN.md",
+  "Export.lean",
+  "LICENSE",
+  "PLAN.md",
+  "README.md",
+  "TRADEMARKS.md",
+  "TorahLean.lean",
+  "TorahLean",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools",
+  "wrangler.toml"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.35.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"torah-in-lean\"\ndefaultTargets = [\"TorahLean\", \"export\"]\n\n[[lean_lib]]\nname = \"TorahLean\"\n\n[[lean_exe]]\nname = \"export\"\nroot = \"Export\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p align=\"center\"><a href=\"https://solarityai.com\"><img src=\"docs/assets/solarity-ai-logo.png\" alt=\"Solarity AI\" height=\"44\"></a></p> # Torah in Lean <!-- solarity-loc:start --> ![~1,600 lines of code](.github/badges/lines-of-code.svg) <!-- solarity-loc:end --> The Torah's inheritance law, written i",
+ "tree_truncated": false,
+ "n_files": 44,
+ "n_lean_files": 9,
+ "lean_bytes": 44580,
+ "ext_counts": {
+  ".lean": 9,
+  "(none)": 5,
+  ".md": 5,
+  ".py": 5,
+  ".png": 4,
+  ".sh": 4,
+  ".json": 3,
+  ".tsv": 2,
+  ".toml": 2,
+  ".svg": 1,
+  ".yml": 1,
+  ".html": 1
+ },
+ "sample_lean_paths": [
+  "Export.lean",
+  "TorahLean.lean",
+  "TorahLean/Inheritance/Basic.lean",
+  "TorahLean/Inheritance/Examples.lean",
+  "TorahLean/Inheritance/Order.lean",
+  "TorahLean/Inheritance/Shares.lean",
+  "TorahLean/Inheritance/Tribes.lean",
+  "TorahLean/Text/Citations.lean",
+  "TorahLean/Text/Verses.lean"
+ ],
+ "workflows": [
+  "Lean proofs"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T06:15:32Z"
+  },
+  {
+   "name": "Lean proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T21:14:03Z"
+  }
+ ]
+}

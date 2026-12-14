@@ -1,0 +1,125 @@
+{
+ "repo": "browniefed/oregon-lean",
+ "url": "https://github.com/browniefed/oregon-lean",
+ "checked_at": "2026-12-14T12:17+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-13T00:17:49Z",
+ "pushed_at": "2026-12-14T11:22:46Z",
+ "stars": 2,
+ "forks": 0,
+ "size_kb": 756663,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-14T11:22:27Z",
+  "message": "Replace the Sisters contents extract with Oregon charter, municipal and development code text"
+ },
+ "commit_count": 21,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "API.md",
+  "CHANGELOG.md",
+  "Examples.lean",
+  "LICENSE",
+  "LICENSING.md",
+  "Metro.lean",
+  "Metro",
+  "MunicipalReview.lean",
+  "Oregon.lean",
+  "Oregon",
+  "Portland.lean",
+  "Portland",
+  "README.md",
+  "TODO.md",
+  "assets",
+  "audit",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "supplements",
+  "tools",
+  "vendor"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"portland\"\nversion = \"0.6.0\"\ndefaultTargets = [\"Oregon\", \"Portland\", \"Metro\", \"Examples\", \"LocusOR\", \"MunicipalReview\"]\n\n[[lean_lib]]\nname = \"Portland\"\n\n[[lean_lib]]\nname = \"Examples\"\n\n[[lean_lib]]\nname = \"UsLaw\"\nsrcDir = \"vendor/lean-us-law\"\nroots = [\"UsLaw.Kernel.Basic\", \"UsLaw.Kernel.Norm\", \"UsLaw.Kernel.Fault\", \"UsLaw.Kernel.Index\", \"UsLaw.Kernel.Chars\", \"UsLaw.Kernel.Words\"]\n\n[[lean_lib]]\nname = \"States\"\nsrcDir = \"vendor/lean-us-law\"\nroots = [\"States.OR\"]\n\n[[lean_lib]]\nname = \"Oregon\"\n\n[[lean_lib]]\nname = \"Metro\"\n\n[[lean_lib]]\nname = \"LocusOR\"\nsrcDir = \"supplements/locus\"\n\n[[lean_lib]]\nname = \"MunicipalReview\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<img src=\"assets/icon.svg\" width=\"64\" height=\"64\" alt=\"\"> # Oregon Lean Oregon Lean is a Lean 4 library and a searchable offline collection of Oregon statutes, rules, local codes and related publications. It includes executable checks for selected questions about housing, zoning and other topics. [D",
+ "tree_truncated": false,
+ "n_files": 10360,
+ "n_lean_files": 6996,
+ "lean_bytes": 167270734,
+ "ext_counts": {
+  ".lean": 6996,
+  ".jsonl": 2274,
+  ".json": 846,
+  ".csv": 121,
+  ".py": 90,
+  ".md": 19,
+  "(none)": 5,
+  ".yml": 3,
+  ".toml": 2,
+  ".txt": 2,
+  ".svg": 1,
+  ".swift": 1
+ },
+ "sample_lean_paths": [
+  "Examples.lean",
+  "Metro.lean",
+  "Metro/Catalog.lean",
+  "Metro/Expansion.lean",
+  "Metro/Expansion/Books.lean",
+  "Metro/Expansion/Data.lean",
+  "Metro/FullerRoad.lean",
+  "Metro/Historical.lean",
+  "Metro/Lebanon.lean",
+  "Metro/Planning.lean",
+  "Metro/Publications.lean",
+  "Metro/PublisherReview.lean",
+  "Metro/Recovered.lean",
+  "Metro/Search.lean",
+  "Metro/Sections.lean"
+ ],
+ "workflows": [
+  "Compare publisher snapshots",
+  "Stage Portland and Oregon statutory updates",
+  "Check Oregon snapshot"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Check Oregon snapshot",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T11:22:48Z"
+  },
+  {
+   "name": "Check Oregon snapshot",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T10:50:58Z"
+  },
+  {
+   "name": "Check Oregon snapshot",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T22:55:53Z"
+  },
+  {
+   "name": "Check Oregon snapshot",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T22:06:11Z"
+  },
+  {
+   "name": "Check Oregon snapshot",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-13T17:08:35Z"
+  }
+ ]
+}

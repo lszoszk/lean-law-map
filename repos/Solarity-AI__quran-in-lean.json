@@ -1,0 +1,120 @@
+{
+ "repo": "Solarity-AI/quran-in-lean",
+ "url": "https://github.com/Solarity-AI/quran-in-lean",
+ "checked_at": "2026-12-14T12:17+00:00",
+ "description": "Quran inheritance shares (4:11, 4:12, 4:176) in Lean 4, proved to always divide the estate exactly. Draft, not yet checked by scholars.",
+ "homepage": "quran-in-lean.solarityai.com",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-13T00:20:28Z",
+ "pushed_at": "2026-12-13T04:10:56Z",
+ "stars": 2,
+ "forks": 0,
+ "size_kb": 7068,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-13T04:10:56Z",
+  "message": "docs: update the README code size badge (#33) (#34)"
+ },
+ "commit_count": 18,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "DESIGN.md",
+  "Export.lean",
+  "LICENSE",
+  "PLAN-NEXT-10.md",
+  "PLAN.md",
+  "QuranLean.lean",
+  "QuranLean",
+  "README.md",
+  "TRADEMARKS.md",
+  "TextDump.lean",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools",
+  "wrangler.toml"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.35.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"quran-in-lean\"\ndefaultTargets = [\"QuranLean\", \"export\"]\n\n[[lean_lib]]\nname = \"QuranLean\"\n\n[[lean_exe]]\nname = \"export\"\nroot = \"Export\"\n\n[[lean_exe]]\nname = \"textdump\"\nroot = \"TextDump\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p align=\"center\"><a href=\"https://solarityai.com\"><img src=\"docs/assets/solarity-ai-logo.png\" alt=\"Solarity AI\" height=\"44\"></a></p> # Quran in Lean <!-- solarity-loc:start --> ![~2,600 lines of code](.github/badges/lines-of-code.svg) <!-- solarity-loc:end --> The inheritance shares of Surah an-Nis",
+ "tree_truncated": false,
+ "n_files": 232,
+ "n_lean_files": 145,
+ "lean_bytes": 2822802,
+ "ext_counts": {
+  ".lean": 145,
+  ".jpg": 35,
+  ".jsonl": 14,
+  ".py": 8,
+  ".md": 7,
+  "(none)": 4,
+  ".sh": 4,
+  ".json": 3,
+  ".txt": 2,
+  ".html": 2,
+  ".toml": 2,
+  ".svg": 1
+ },
+ "sample_lean_paths": [
+  "Export.lean",
+  "QuranLean.lean",
+  "QuranLean/Faraid/Basic.lean",
+  "QuranLean/Faraid/Hanbali.lean",
+  "QuranLean/Faraid/Jafari.lean",
+  "QuranLean/Faraid/Maliki.lean",
+  "QuranLean/Faraid/Shafii.lean",
+  "QuranLean/Faraid/Sunni.lean",
+  "QuranLean/Faraid/Theorems.lean",
+  "QuranLean/Kernel/Reading.lean",
+  "QuranLean/Kernel/Ref.lean",
+  "QuranLean/Kernel/Tension.lean",
+  "QuranLean/Text/Counts.lean",
+  "QuranLean/Text/Meta.lean",
+  "QuranLean/Text/Order.lean"
+ ],
+ "workflows": [
+  "Lean proofs",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T04:10:58Z"
+  },
+  {
+   "name": "Lean proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T04:08:24Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T03:36:34Z"
+  },
+  {
+   "name": "Lean proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T03:33:54Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T02:54:31Z"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "repo": "Formalized-UA-Law/tax-references",
+ "url": "https://github.com/Formalized-UA-Law/tax-references",
+ "checked_at": "2026-12-14T12:17+00:00",
+ "description": "Lean 4: внутрішні посилання Податкового кодексу — чи існує те, на що посилається текст",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-13T23:29:52Z",
+ "pushed_at": "2026-12-13T23:38:39Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 102,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-13T23:38:37Z",
+  "message": "Зріз закріплено на каркасі з Податковим кодексом, заголовки звірено з каркасом."
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".gitignore",
+  "README.md",
+  "TaxReferences.lean",
+  "TaxReferences",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"taxReferences\"\nversion = \"0.1.0\"\ndefaultTargets = [\"TaxReferences\"]\n\n[[lean_lib]]\nname = \"TaxReferences\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Внутрішні посилання Податкового кодексу Третій шар над корпусом [Formalized-UA-Law/source-of-truth](https://github.com/Formalized-UA-Law/source-of-truth) і каркасом [Formalized-UA-Law/skeleton](https://github.com/Formalized-UA-Law/skeleton). Тут перевірено внутрішні посилання Податкового кодексу У",
+ "tree_truncated": false,
+ "n_files": 11,
+ "n_lean_files": 3,
+ "lean_bytes": 498606,
+ "ext_counts": {
+  ".lean": 3,
+  "(none)": 2,
+  ".json": 2,
+  ".py": 2,
+  ".md": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "TaxReferences.lean",
+  "TaxReferences/Basic.lean",
+  "TaxReferences/Generated.lean"
+ ],
+ "workflows": [],
+ "recent_ci_runs": []
+}

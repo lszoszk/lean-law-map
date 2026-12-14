@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 11 (13 December 2026, late evening). 271 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 12 (14 December 2026). 281 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -93,6 +93,8 @@ On X, the L4 project (Legalese) announced an independent re-test of the substant
 
 **What run 11 (13 Dec, late evening) changed.** Three projects were added. A second Romanian project applies the Swiss route A method to 3,369 acts from the Ministry of Justice portal: Lean proves 1,623 findings against the extracted model, and every finding then had two AI readings, the second blind to the first, with the agreement rate reported (85%) and 1,370 findings kept as confirmed, 51 of them substantive. A California project turns statute sections into small Bool rules with the official text in each file and about 41,000 known answers as build checks (1.8% of sections so far; no theorems over all inputs). An Indian project encodes five Supreme Court filing-scrutiny rules twice, in Catala and in Lean, with an axiom audit in CI: the first repository in the log that puts the two tools side by side on the same rules. The three Brazilian projects of one author were joined into a single Lean package with joint checks.
 
+**What run 12 (14 Dec) changed.** Ten entries were added. New on the map are Egypt (constitutional, labour, tax and social-insurance provisions as Lean functions beside hash-pinned official copies, theorems over all inputs, a payslip that chains the rules) and US immigration law (the national-interest waiver as typed findings where an undetermined input blocks a result, compared with appeal decisions). Oregon builds city and state housing rules on a pinned copy of the US federal corpus, a first case of one project vendoring another as its base layer; a US Constitution project models procedures (veto clock, Article V, electors) and replays historical events against them. Religious law grew into a small cluster of executable models: inheritance shares of the Quran and the Torah, proved to divide the estate exactly, and Mishnah Kinnim with Mathlib (route B). Spain and Ukraine got further route A projects (BOE state norms; the Tax Code's internal references). A blog post sorted what the mapped projects check into 25 types with one Lean-proved finding each, and showed a "duplicate" section that was only a struck-out copy the scraper missed. On X, a Kazakh launch headlined a USD 2.68 billion budget gap; a reader traced it to one extra digit between the Russian and Kazakh texts, and the author agreed it looks like a typo: a language-version discrepancy, not a missing sum. Five projects now count as Checked after their CI was judged (the three Brazilian codes, Poland, Japan's hourei). Reported figures moved in six audits: the Swiss cantonal audit to 564 proved findings (sample 168 of 184 correct), the federal Swiss one to 391 confirmed, the Philippines to 93 proved and 87 read, Sweden to 921, Northern Cyprus to 5 confirmed of 178 candidates, and Australia now reports 737 definition hazards.
+
 ## Where they converge, where they diverge
 
 Converge:
@@ -141,7 +143,9 @@ Human-rights and international law are no longer absent, but coverage is thin an
 - Open World Laws (lefttocodify), another world map of law in Lean;
 - the Legalese L4 re-test of the substantive findings (announced 12 Dec);
 - mancap314/swiss-law-audit, named in a Swiss README, not yet reviewed;
-- Bosnia and Herzegovina (bih-law-lean): an unattended contradiction search with Lean certificates, no findings yet; an Australian repository still empty;
+- Bosnia and Herzegovina (bih-law-lean): an unattended contradiction search with Lean certificates, no findings yet; an Australian repository (lean-australian-law) still empty;
 - a repository for the Indian Income-tax Act 2025 model shared only as a web-editor link (Somala);
 - Semantica and its planned library of formal interpretations, as a test of whether meaning can be checked outside Lean;
-- religious and customary law: a Hanbali kernel on a deontic algebra (13 Dec) joins the ketubah model.
+- religious and customary law: a Hanbali kernel on a deontic algebra (13 Dec) joins the ketubah model; inheritance models for the Quran and the Torah and Mishnah Kinnim added 14 Dec;
+- one project's corpus used as another's base layer (Oregon on the US federal corpus): whether vendoring spreads;
+- an Australian repository with one provision (web3jenks) and the Hungarian citation resolver (citation-kane, no findings on real law yet).

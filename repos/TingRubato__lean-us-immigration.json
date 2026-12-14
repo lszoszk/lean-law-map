@@ -1,0 +1,115 @@
+{
+ "repo": "TingRubato/lean-us-immigration",
+ "url": "https://github.com/TingRubato/lean-us-immigration",
+ "checked_at": "2026-12-14T12:17+00:00",
+ "description": "Open-source formal verification and policy change tracking for U.S. immigration law, powered by Lean 4. Starting with EB-2 National Interest Waivers.",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-13T18:00:00Z",
+ "pushed_at": "2026-12-14T08:15:20Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 1562,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-14T04:54:11Z",
+  "message": "[feat] Connect positioning findings to page-cited AAO case comparisons"
+ },
+ "commit_count": 18,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "Audit.lean",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "NOTICE",
+  "README.md",
+  "README.zh-CN.md",
+  "SECURITY.md",
+  "USImmigration.lean",
+  "USImmigration",
+  "corpus",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "reports",
+  "scripts",
+  "site"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"us-immigration\"\nversion = \"0.1.0\"\ndefaultTargets = [\"USImmigration\"]\n\n[[lean_lib]]\nname = \"USImmigration\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-us-immigration [简体中文](README.zh-CN.md) · [Interactive findings](https://tingrubato.github.io/lean-us-immigration/) · [Legal mapping](docs/legal-mapping.md) · [Status](docs/STATUS.md) · [Roadmap](docs/ROADMAP.md) Open-source formal verification and policy change tracking for U.S. immigration l",
+ "tree_truncated": false,
+ "n_files": 100,
+ "n_lean_files": 6,
+ "lean_bytes": 20375,
+ "ext_counts": {
+  ".py": 26,
+  ".json": 21,
+  ".md": 14,
+  ".bin": 12,
+  ".lean": 6,
+  "(none)": 5,
+  ".yml": 4,
+  ".xml": 2,
+  ".csv": 2,
+  ".service": 2,
+  ".timer": 2,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "Audit.lean",
+  "USImmigration.lean",
+  "USImmigration/EB2.lean",
+  "USImmigration/Kernel.lean",
+  "USImmigration/NIW.lean",
+  "USImmigration/Physician.lean"
+ ],
+ "workflows": [
+  "Check AAO observations",
+  "Monitor official sources",
+  "Publish findings",
+  "Verify"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Publish findings",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T04:55:06Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T04:54:15Z"
+  },
+  {
+   "name": "Publish findings",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T04:31:09Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T04:30:30Z"
+  },
+  {
+   "name": "Publish findings",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T04:25:51Z"
+  }
+ ]
+}

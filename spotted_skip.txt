@@ -1,13 +1,16 @@
 # Covered in log.json under another entry's sources or archived alias
 # Repositories reviewed and rejected as off topic (one owner/repo per line); the VM refresh leaves them out of spotted.json.
+Abhinav-Kumar012/ai_repo_submodules
 Barnes70/lem-lean
 EdibleMass/lean-Vancouver-law
 IntoTheDerk/lean-law-bar
 Isaac-Kwon/lawlean-website
+James-AdaptIntel/proved-rules
 OdeenChang/ca-law-lean
 OdeenChang/cn-law-lean
 OdeenChang/de-law-lean
 OdeenChang/jp-law-lean
+Vikmanou/lean-roblox-creator-docs
 aaronher1030-glitch/lean-ph-law-empty-placeholder
 alexanderflint/tensorlock_lean
 andrew-jeremy/triaxial_numbers_lean_code
@@ -17,6 +20,7 @@ darwin/lean-czech-law
 freialx/german-law-in-lean
 gribeiro/deterministic-factoring-lean
 haibo18/doubao-nobel-albie-sachs-reconciliation-rule-of-law-peace-skill
+haibo18/doubao-nobel-barro-ricardian-convergence-skill
 haibo18/doubao-nobel-genocide-convention-prevention-punishment-peace-skill
 haibo18/doubao-nobel-helsinki-osce-conflict-prevention-peace-skill
 haibo18/doubao-nobel-icj-international-court-justice-peace-skill
@@ -26,6 +30,7 @@ hamiltoneyeinc/p03-scleral-settling-oxygen
 hamiltoneyeinc/p07-thermal-mgd-dose-law
 hamiltoneyeinc/p08-tomography-comparability
 huam54925-cpu/uav-routing-certification
+kaminskypavel/lean-world-laws
 lean-cn-law/lean-cn-law.github.io
 lean-is-law/lean-is-law-site
 lexifina/lean-brazil-law
@@ -35,12 +40,12 @@ nkya12585-ux/spectra-of-transitive-contractions
 pinnerwt/contract_audits
 planetnepal/laws-lean
 praxisfoundry001/Constitutional_Maintenance_Program_Stage_A
+promptitative/laws-of-lean
+racoci/metaethics
 sntnthb/bac-finite-codimension-bai-lean4
+stinkyyyyy/lean-mexican-law-enoe
 tomaszkania/no-universal-banach-algebra
+ukituki/awesome-proofs
 vangogh7777/c202-lean
 yw090453-web/LEAN-CHINA-LAW
 zxc676767/fixed-denominator-dedekind-sums
-promptitative/laws-of-lean
-stinkyyyyy/lean-mexican-law-enoe
-ukituki/awesome-proofs
-haibo18/doubao-nobel-barro-ricardian-convergence-skill

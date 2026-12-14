@@ -1,0 +1,111 @@
+{
+ "repo": "racoci/metaethics",
+ "url": "https://github.com/racoci/metaethics",
+ "checked_at": "2026-12-14T12:18+00:00",
+ "description": "The Unitary Normative Core (UNC) is a mechanically verified metatheory of normativity implemented in Isabelle/HOL (LogiKEy) and Lean 4, proving theorems of deontic equivalence, metaethical bridge constraints, and normative bisimulation   invariance to systematically compare and translate competing metaethical positions.",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-09-01T21:06:17Z",
+ "pushed_at": "2026-10-05T22:48:27Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 150,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-10-05T22:47:06Z",
+  "message": "fix(ci): add .gitmodules configuration and optimize CI checkout without redundant submodule download"
+ },
+ "commit_count": 30,
+ "root_files": [
+  ".gemini",
+  ".github",
+  ".gitignore",
+  ".gitmodules",
+  "LogiKEy",
+  "Main.lean",
+  "README.md",
+  "UNC.lean",
+  "UNC",
+  "conductor",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "paper",
+  "verify.sh"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.32.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"UNC\"\nversion = \"0.1.0\"\ndefaultTargets = [\"unc\"]\n\n[[lean_lib]]\nname = \"UNC\"\n\n[[lean_exe]]\nname = \"unc\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Unitary Normative Core (UNC): A Formal Metatheory of Normativity A mechanically verified metatheory of normativity designed to represent, compare, and translate diverse metaethical positions (Realism, Constructivism, Expressivism, and Transcendental Pragmatics) within a unified logical framework. ",
+ "tree_truncated": false,
+ "n_files": 85,
+ "n_lean_files": 12,
+ "lean_bytes": 39935,
+ "ext_counts": {
+  ".md": 42,
+  ".lean": 12,
+  ".thy": 11,
+  ".json": 9,
+  "(none)": 4,
+  ".html": 2,
+  ".yml": 1,
+  ".toml": 1,
+  ".tex": 1,
+  ".bib": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "Main.lean",
+  "UNC.lean",
+  "UNC/Basic.lean",
+  "UNC/Bisimulation.lean",
+  "UNC/Category.lean",
+  "UNC/Confrontation.lean",
+  "UNC/Dialogical.lean",
+  "UNC/DiscourseEthics.lean",
+  "UNC/Gewirth.lean",
+  "UNC/GrandSynthesis.lean",
+  "UNC/Pragmatics.lean",
+  "UNC/Reasons.lean"
+ ],
+ "workflows": [
+  "Symmetrical Verification CI & Documentation Deploy"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Symmetrical Verification CI & Documentation Deploy",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-10-05T22:48:29Z"
+  },
+  {
+   "name": "Symmetrical Verification CI & Documentation Deploy",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-10-05T22:24:03Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-09-08T21:33:41Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-09-08T20:20:13Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-09-08T19:36:03Z"
+  }
+ ]
+}

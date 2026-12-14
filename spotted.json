@@ -1,24 +1,5 @@
 {
- "checked": "2026-12-14T17:20:03Z",
- "repos": [
-  {
-   "created": "2026-12-14",
-   "description": "",
-   "language": "Lean",
-   "name": "sandsowkd/lean-colorado-laws",
-   "pushed": "2026-12-14",
-   "stars": 0,
-   "url": "https://github.com/sandsowkd/lean-colorado-laws"
-  },
-  {
-   "created": "2026-12-14",
-   "description": "Open-source Lean 4 formalisation & pre-retirement tax optimizer for Israeli pension law",
-   "language": "Python",
-   "name": "assafch/lean-israel-pension",
-   "pushed": "2026-12-14",
-   "stars": 0,
-   "url": "https://github.com/assafch/lean-israel-pension"
-  }
- ],
+ "checked": "2026-12-14T23:20:04Z",
+ "repos": [],
  "window_days": 60
 }

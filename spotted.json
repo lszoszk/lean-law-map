@@ -1,41 +1,14 @@
 {
- "checked": "2026-12-15T11:20:03Z",
+ "checked": "2026-12-15T17:20:04Z",
  "repos": [
   {
    "created": "2026-12-15",
-   "description": "An experimental language for writing and testing legal rules in Lean 4, with readable clauses, disputed evidence and reproducible trials.",
+   "description": "Besley-Persson state capacity: fiscal and legal capacity complementarity, development clusters and the three pillars of prosperity / 贝斯里-佩尔松国家能力：财政与法律能力互补、发展集群与繁荣三支柱。",
    "language": "Lean",
-   "name": "elazarg/law",
+   "name": "haibo18/doubao-nobel-state-capacity-besley-persson-skill",
    "pushed": "2026-12-15",
    "stars": 0,
-   "url": "https://github.com/elazarg/law"
-  },
-  {
-   "created": "2026-12-15",
-   "description": "Formally verified Lean 4 math for crypto tax, prediction market P&L, and Form 1099-DA CSV reconciliation",
-   "language": "Lean",
-   "name": "mejiasd3v/crypto-tax-lean",
-   "pushed": "2026-12-15",
-   "stars": 0,
-   "url": "https://github.com/mejiasd3v/crypto-tax-lean"
-  },
-  {
-   "created": "2026-12-15",
-   "description": "Nova Scotia law formalized in Lean 4: every consolidated statute and regulation as structural data, with kernel-proved cross-reference checks and a published fault list.",
-   "language": null,
-   "name": "richardsondx/lean-nova-scotia-law",
-   "pushed": "2026-12-15",
-   "stars": 0,
-   "url": "https://github.com/richardsondx/lean-nova-scotia-law"
-  },
-  {
-   "created": "2026-12-11",
-   "description": "Kontrola konzistence českého práva z otevřených dat e-Sbírky (vzorek)",
-   "language": "C#",
-   "name": "pavelkudrna83/lean-czech-law",
-   "pushed": "2026-12-15",
-   "stars": 0,
-   "url": "https://github.com/pavelkudrna83/lean-czech-law"
+   "url": "https://github.com/haibo18/doubao-nobel-state-capacity-besley-persson-skill"
   }
  ],
  "window_days": 60

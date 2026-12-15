@@ -374,6 +374,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@RichardsonDx, 2026-12-12](https://x.com/RichardsonDx/status/2131833901609816303) – Answers the objection that a correct proof does not show the code captures the law: announces Semantica, a separate open-source checker of semantic claims (Python, with a community library of formal interpretations). Reports 1,000 synthetic problems and 418 scenarios on four Canadian provisions matching government guidance; says broad interpretive accuracy is unproven.
 - Post: [@ShreeshaJay, 2026-12-13](https://x.com/ShreeshaJay/status/2132225536877633999) – Explainer thread on a fork: separates structural reference checks from rule-level formalisation.
 - Post: [@ShreeshaJay, 2026-12-13](https://x.com/ShreeshaJay/status/2132226076961358285) – Fork release v1.0.0 with added bilingual and reference-cycle proofs; credits this repo and Justice Canada XML.
+- Post: [@RichardsonDx, 2026-12-14](https://x.com/RichardsonDx/status/2132527524920123859) – Launches the Lean Canadian Law website: findings audit page, interactive rule library, contributor and sponsor pages.
+- Post: [@RichardsonDx, 2026-12-14](https://x.com/RichardsonDx/status/2132527534961213884) – Same thread: Semantica integrated to test how a change in wording changes outcomes before a vote.
 - First seen 2026-12-09, last checked 2026-12-15.
 
 <a id="ontario"></a>
@@ -1196,7 +1198,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Replication:** Lean leanprover/lean4:v4.23.0; Mathlib: no. Build: see README. Status: GitHub Actions CI: success. Verdict: CI green; no licence.
 - **Techniques:** ref-resolve (non-membership proofs for references); proved-vs-read (stratified precision audit named in README); calc-properties (Labour Code pilot)
 - **Approach (A, L1 + L3 pilot):** Core Lean only. Claims kernel-certified non-membership proofs, a stratified precision audit and a Labour Code pilot at L3. Latest runs mixed (one cancelled, the Pages deploy failing). No licence.
-- First seen 2026-12-11, last checked 2026-12-11.
+- Post: [@0xpatrik, 2026-12-14](https://x.com/0xpatrik/status/2132534891967561910) – Reply sharing the Slovak repository; no new figures.
+- First seen 2026-12-11, last checked 2026-12-15.
 
 <a id="saskatchewan-richardsondx"></a>
 ### lean-saskatchewan-law
@@ -1383,7 +1386,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@CarterCole, 2026-12-11](https://x.com/CarterCole/status/2131447644996382729) – Says the project goes beyond structure to definitions and checks.
 - Post: [@CarterCole, 2026-12-11](https://x.com/CarterCole/status/2131482502762266841) – Asks people formalising law in Lean to use his shared core, lean-law-core; accepting pull requests.
 - Post: [@CarterCole, 2026-12-11](https://x.com/CarterCole/status/2131487460467060891) – Proposes to Lexifina a common set of law definitions.
-- First seen 2026-12-12, last checked 2026-12-14.
+- Post: [@CarterCole, 2026-12-15](https://x.com/CarterCole/status/2132619368580423924) – Explains that case facts are compiled into Lean and proofs check that they yield the court's outcome (example: a 2013 Court of Criminal Appeals case).
+- First seen 2026-12-12, last checked 2026-12-15.
 
 <a id="india-pramana-satyam"></a>
 ### Pramana: Indian Constitution and central Acts in Lean (Lexifina design)
@@ -1733,6 +1737,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Techniques:** ref-resolve (references to repealed or non-existent acts and articles); in-force (target repeal dates compared with audit date); multilingual (DE/FR/IT reference and number divergences); numbering (duplicate article numbering checked, zero found); proved-vs-read (stratified 160-item precision audit)
 - **Approach (A, L2):** Python extracts facts from official XML; each finding becomes a small Lean theorem proved by decide over dates, repeal status or reference lists. Lean does not check the extraction; the README adds a 160-item precision audit.
 - **To do:** Inspired by the Italian DVNS project (italy-dvns); Lean checks stated facts, not the extraction.
+- Post: [@manueldcapel, 2026-12-14](https://x.com/manueldcapel/status/2132582856203567511) – Author post: 846,244 Swiss articles checked; examples of language-version and repealed-law faults still in force; four executable models with CI.
+- Post: [@manueldcapel, 2026-12-14](https://x.com/manueldcapel/status/2132584448956735668) – Follow-up: dashboard and MIT repository linked; invites pull requests for more Swiss cities.
 - First seen 2026-12-12, last checked 2026-12-15.
 
 <a id="switzerland-jessems"></a>
@@ -3459,6 +3465,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@Ha_Sch, 2026-12-09](https://x.com/Ha_Sch/status/2130720910378422350) – Technical details: aixiv.online/abs/2612.02726; PDF in repo.
 - Post: [@Ha_Sch, 2026-12-09](https://x.com/Ha_Sch/status/2130759027940266400) – RIS is the source; notes odd contradictions found (e.g. digital motorway toll vs vignettes already bought).
 - Post: [@Ha_Sch, 2026-12-11](https://x.com/Ha_Sch/status/2131427309676597705) – English technical paper: about 377k lines of Lean, about 14.2k proved theorems, fundamental-rights map, obligation workflows with 3-valued logic.
+- Post: [@Ha_Sch, 2026-12-14](https://x.com/Ha_Sch/status/2132561643918045467) – First round of the site redesign done, with more content and examples; no new figures.
 - First seen 2026-12-09, last checked 2026-12-15.
 
 <a id="japan-tax"></a>
@@ -4169,7 +4176,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@ekwilibrator, 2026-12-12](https://x.com/ekwilibrator/status/2131859212007612607) – Sceptical question: consistency checks are easy once rules are mathematical statements, but the difficulty of law is the nuanced, ambiguous translation from natural language.
 - Post: [@mengwong, 2026-12-12](https://x.com/mengwong/status/2131822354464637401) – On the week's many non-monotonic tax functions found in Lean: cliffs are an expected, routine part of tax law, so those findings are not news; others are.
 - Post: [@StevenObiajulu, 2026-12-13](https://x.com/StevenObiajulu/status/2131938450404426054) – Statutes are orderly and so attract engineers, but most US law is judge-made common law, and statutes are interpreted case by case; Lean does not help there.
-- First seen 2026-12-09, last checked 2026-12-13.
+- Post: [@Tsubaki_Yutaka, 2026-12-15](https://x.com/Tsubaki_Yutaka/status/2132672034404725209) – Japanese patent attorney: when a design change avoids infringement, written as logic and checked in Lean (blog post).
+- First seen 2026-12-09, last checked 2026-12-15.
 
 <a id="china-criminal-formalization"></a>
 ### china-criminal-law-formalization: archive of a PRC Criminal Law modelling project
@@ -4362,7 +4370,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@val_strch, 2026-12-12](https://x.com/val_strch/status/2131867223295668567) – Progress note: more than half of the acts started and over a quarter of their articles; 17 stars.
 - Post: [@val_strch, 2026-12-13](https://x.com/val_strch/status/2132088229692113281) – Author: 1,000 EU acts reached (README: 1,010 of 1,972 started in Lean).
 - Post: [@val_strch, 2026-12-13](https://x.com/val_strch/status/2132184093433455057) – Author notes the repository's GitHub stars (21); no new figures.
-- First seen 2026-12-10, last checked 2026-12-13.
+- Post: [@val_strch, 2026-12-14](https://x.com/val_strch/status/2132586143950721469) – Progress note: 10,000 articles reached.
+- First seen 2026-12-10, last checked 2026-12-15.
 
 <a id="kenya-constitution"></a>
 ### CoK2010inLean4: the Constitution of Kenya, 2010, as checkable arithmetic

@@ -1387,10 +1387,10 @@
      "metrics": {
       "replies": 14,
       "reposts": 23,
-      "likes": 168,
-      "bookmarks": 157,
-      "views": 26509,
-      "checked": "2026-12-14"
+      "likes": 170,
+      "bookmarks": 159,
+      "views": 27048,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -1416,6 +1416,14 @@
        "likes": 168,
        "bookmarks": 157,
        "views": 26509
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 14,
+       "reposts": 23,
+       "likes": 170,
+       "bookmarks": 159,
+       "views": 27048
       }
      ]
     },
@@ -1429,8 +1437,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 12,
-      "checked": "2026-12-14"
+      "views": 14,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -1440,6 +1448,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 12
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 14
       }
      ]
     },
@@ -1453,8 +1469,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 22,
-      "checked": "2026-12-14"
+      "views": 26,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -1464,6 +1480,62 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 22
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 26
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/RichardsonDx/status/2132527524920123859",
+     "author": "@RichardsonDx",
+     "date": "2026-12-14",
+     "note": "Launches the Lean Canadian Law website: findings audit page, interactive rule library, contributor and sponsor pages.",
+     "metrics": {
+      "replies": 17,
+      "reposts": 53,
+      "likes": 448,
+      "bookmarks": 300,
+      "views": 15223,
+      "checked": "2026-12-15"
+     },
+     "history": [
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 17,
+       "reposts": 53,
+       "likes": 448,
+       "bookmarks": 300,
+       "views": 15223
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/RichardsonDx/status/2132527534961213884",
+     "author": "@RichardsonDx",
+     "date": "2026-12-14",
+     "note": "Same thread: Semantica integrated to test how a change in wording changes outcomes before a vote.",
+     "metrics": {
+      "replies": 1,
+      "reposts": 0,
+      "likes": 6,
+      "bookmarks": 3,
+      "views": 577,
+      "checked": "2026-12-15"
+     },
+     "history": [
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 6,
+       "bookmarks": 3,
+       "views": 577
       }
      ]
     }
@@ -2388,8 +2460,8 @@
       "reposts": 1,
       "likes": 2,
       "bookmarks": 0,
-      "views": 179,
-      "checked": "2026-12-14"
+      "views": 222,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -2415,6 +2487,14 @@
        "likes": 2,
        "bookmarks": 0,
        "views": 179
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 1,
+       "likes": 2,
+       "bookmarks": 0,
+       "views": 222
       }
      ]
     },
@@ -2424,12 +2504,12 @@
      "date": "2026-12-14",
      "note": "Update: over 1,000 merged pull requests in under a week; says the repo ranks third on a trending list.",
      "metrics": {
-      "replies": 1,
+      "replies": 2,
       "reposts": 0,
-      "likes": 1,
+      "likes": 3,
       "bookmarks": 0,
-      "views": 71,
-      "checked": "2026-12-14"
+      "views": 105,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -2439,6 +2519,14 @@
        "likes": 1,
        "bookmarks": 0,
        "views": 71
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 2,
+       "reposts": 0,
+       "likes": 3,
+       "bookmarks": 0,
+       "views": 105
       }
      ]
     }
@@ -3452,6 +3540,30 @@
        "views": 1775
       }
      ]
+    },
+    {
+     "url": "https://x.com/Ha_Sch/status/2132561643918045467",
+     "author": "@Ha_Sch",
+     "date": "2026-12-14",
+     "note": "First round of the site redesign done, with more content and examples; no new figures.",
+     "metrics": {
+      "replies": 1,
+      "reposts": 0,
+      "likes": 17,
+      "bookmarks": 11,
+      "views": 967,
+      "checked": "2026-12-15"
+     },
+     "history": [
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 17,
+       "bookmarks": 11,
+       "views": 967
+      }
+     ]
     }
    ],
    "sources": [
@@ -4235,8 +4347,8 @@
       "reposts": 0,
       "likes": 1,
       "bookmarks": 0,
-      "views": 43,
-      "checked": "2026-12-14"
+      "views": 45,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -4262,6 +4374,14 @@
        "likes": 1,
        "bookmarks": 0,
        "views": 43
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 1,
+       "bookmarks": 0,
+       "views": 45
       }
      ]
     }
@@ -5084,10 +5204,10 @@
      "metrics": {
       "replies": 15,
       "reposts": 45,
-      "likes": 347,
+      "likes": 348,
       "bookmarks": 210,
-      "views": 39536,
-      "checked": "2026-12-14"
+      "views": 39959,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -5113,6 +5233,14 @@
        "likes": 347,
        "bookmarks": 210,
        "views": 39536
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 15,
+       "reposts": 45,
+       "likes": 348,
+       "bookmarks": 210,
+       "views": 39959
       }
      ]
     }
@@ -7020,8 +7148,8 @@
       "reposts": 1,
       "likes": 5,
       "bookmarks": 0,
-      "views": 216,
-      "checked": "2026-12-14"
+      "views": 221,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -7047,6 +7175,14 @@
        "likes": 5,
        "bookmarks": 0,
        "views": 216
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 1,
+       "likes": 5,
+       "bookmarks": 0,
+       "views": 221
       }
      ]
     },
@@ -7244,8 +7380,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 52,
-      "checked": "2026-12-14"
+      "views": 55,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -7271,6 +7407,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 52
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 55
       }
      ]
     },
@@ -7284,8 +7428,8 @@
       "reposts": 0,
       "likes": 1,
       "bookmarks": 0,
-      "views": 70,
-      "checked": "2026-12-14"
+      "views": 75,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -7311,6 +7455,14 @@
        "likes": 1,
        "bookmarks": 0,
        "views": 70
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 1,
+       "bookmarks": 0,
+       "views": 75
       }
      ]
     },
@@ -7324,8 +7476,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 24,
-      "checked": "2026-12-14"
+      "views": 28,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -7351,6 +7503,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 24
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 28
       }
      ]
     },
@@ -7364,8 +7524,8 @@
       "reposts": 0,
       "likes": 2,
       "bookmarks": 0,
-      "views": 78,
-      "checked": "2026-12-14"
+      "views": 82,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -7391,6 +7551,38 @@
        "likes": 2,
        "bookmarks": 0,
        "views": 78
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 2,
+       "bookmarks": 0,
+       "views": 82
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/Tsubaki_Yutaka/status/2132672034404725209",
+     "author": "@Tsubaki_Yutaka",
+     "date": "2026-12-15",
+     "note": "Japanese patent attorney: when a design change avoids infringement, written as logic and checked in Lean (blog post).",
+     "metrics": {
+      "replies": 0,
+      "reposts": 0,
+      "likes": 3,
+      "bookmarks": 0,
+      "views": 267,
+      "checked": "2026-12-15"
+     },
+     "history": [
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 3,
+       "bookmarks": 0,
+       "views": 267
       }
      ]
     }
@@ -7408,7 +7600,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-15",
    "geo": null
   },
   {
@@ -8601,10 +8793,10 @@
      "metrics": {
       "replies": 5,
       "reposts": 9,
-      "likes": 39,
+      "likes": 40,
       "bookmarks": 19,
-      "views": 3044,
-      "checked": "2026-12-14"
+      "views": 3154,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -8630,6 +8822,14 @@
        "likes": 39,
        "bookmarks": 19,
        "views": 3044
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 5,
+       "reposts": 9,
+       "likes": 40,
+       "bookmarks": 19,
+       "views": 3154
       }
      ]
     },
@@ -8642,9 +8842,9 @@
       "replies": 6,
       "reposts": 41,
       "likes": 267,
-      "bookmarks": 168,
-      "views": 11668,
-      "checked": "2026-12-14"
+      "bookmarks": 167,
+      "views": 11863,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -8662,6 +8862,14 @@
        "likes": 267,
        "bookmarks": 168,
        "views": 11668
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 6,
+       "reposts": 41,
+       "likes": 267,
+       "bookmarks": 167,
+       "views": 11863
       }
      ]
     }
@@ -9033,8 +9241,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 38,
-      "checked": "2026-12-14"
+      "views": 44,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -9044,6 +9252,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 38
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 44
       }
      ]
     }
@@ -12181,8 +12397,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 1,
-      "views": 128,
-      "checked": "2026-12-14"
+      "views": 132,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -12208,6 +12424,14 @@
        "likes": 0,
        "bookmarks": 1,
        "views": 128
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 1,
+       "views": 132
       }
      ]
     }
@@ -12887,8 +13111,8 @@
       "reposts": 0,
       "likes": 19,
       "bookmarks": 5,
-      "views": 1543,
-      "checked": "2026-12-14"
+      "views": 1861,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -12906,6 +13130,14 @@
        "likes": 19,
        "bookmarks": 5,
        "views": 1543
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 19,
+       "bookmarks": 5,
+       "views": 1861
       }
      ]
     }
@@ -14551,8 +14783,8 @@
       "reposts": 3,
       "likes": 23,
       "bookmarks": 7,
-      "views": 914,
-      "checked": "2026-12-14"
+      "views": 920,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -14578,6 +14810,14 @@
        "likes": 23,
        "bookmarks": 7,
        "views": 914
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 3,
+       "reposts": 3,
+       "likes": 23,
+       "bookmarks": 7,
+       "views": 920
       }
      ]
     },
@@ -14591,8 +14831,8 @@
       "reposts": 0,
       "likes": 13,
       "bookmarks": 4,
-      "views": 657,
-      "checked": "2026-12-14"
+      "views": 662,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -14618,6 +14858,14 @@
        "likes": 13,
        "bookmarks": 4,
        "views": 657
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 13,
+       "bookmarks": 4,
+       "views": 662
       }
      ]
     },
@@ -14631,8 +14879,8 @@
       "reposts": 1,
       "likes": 12,
       "bookmarks": 1,
-      "views": 703,
-      "checked": "2026-12-14"
+      "views": 719,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -14658,6 +14906,14 @@
        "likes": 12,
        "bookmarks": 1,
        "views": 703
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 2,
+       "reposts": 1,
+       "likes": 12,
+       "bookmarks": 1,
+       "views": 719
       }
      ]
     },
@@ -14671,8 +14927,8 @@
       "reposts": 0,
       "likes": 12,
       "bookmarks": 0,
-      "views": 515,
-      "checked": "2026-12-14"
+      "views": 535,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -14690,6 +14946,14 @@
        "likes": 12,
        "bookmarks": 0,
        "views": 515
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 12,
+       "bookmarks": 0,
+       "views": 535
       }
      ]
     },
@@ -14701,10 +14965,10 @@
      "metrics": {
       "replies": 2,
       "reposts": 0,
-      "likes": 9,
+      "likes": 11,
       "bookmarks": 0,
-      "views": 641,
-      "checked": "2026-12-14"
+      "views": 706,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -14722,6 +14986,38 @@
        "likes": 9,
        "bookmarks": 0,
        "views": 641
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 2,
+       "reposts": 0,
+       "likes": 11,
+       "bookmarks": 0,
+       "views": 706
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/val_strch/status/2132586143950721469",
+     "author": "@val_strch",
+     "date": "2026-12-14",
+     "note": "Progress note: 10,000 articles reached.",
+     "metrics": {
+      "replies": 0,
+      "reposts": 0,
+      "likes": 14,
+      "bookmarks": 1,
+      "views": 351,
+      "checked": "2026-12-15"
+     },
+     "history": [
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 14,
+       "bookmarks": 1,
+       "views": 351
       }
      ]
     }
@@ -14807,7 +15103,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-15",
    "todo": "Statute-book checks (cross-references) not inspected in code; reports folder has the dangling-reference write-ups. Two other EU projects reviewed separately: eu-lean-eu-law (Fredrikson) and eu-law-pzauner.",
    "geo": null,
    "techniques": [
@@ -17401,9 +17697,9 @@
       "replies": 0,
       "reposts": 4,
       "likes": 34,
-      "bookmarks": 21,
-      "views": 1569,
-      "checked": "2026-12-14"
+      "bookmarks": 20,
+      "views": 1577,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -17429,6 +17725,14 @@
        "likes": 34,
        "bookmarks": 21,
        "views": 1569
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 4,
+       "likes": 34,
+       "bookmarks": 20,
+       "views": 1577
       }
      ]
     }
@@ -18035,9 +18339,9 @@
       "replies": 7,
       "reposts": 10,
       "likes": 42,
-      "bookmarks": 54,
-      "views": 2470,
-      "checked": "2026-12-14"
+      "bookmarks": 55,
+      "views": 2482,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -18063,6 +18367,14 @@
        "likes": 42,
        "bookmarks": 54,
        "views": 2470
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 7,
+       "reposts": 10,
+       "likes": 42,
+       "bookmarks": 55,
+       "views": 2482
       }
      ]
     },
@@ -18076,8 +18388,8 @@
       "reposts": 2,
       "likes": 4,
       "bookmarks": 6,
-      "views": 251,
-      "checked": "2026-12-14"
+      "views": 254,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -18103,6 +18415,14 @@
        "likes": 4,
        "bookmarks": 6,
        "views": 251
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 2,
+       "likes": 4,
+       "bookmarks": 6,
+       "views": 254
       }
      ]
     },
@@ -18115,9 +18435,9 @@
       "replies": 3,
       "reposts": 8,
       "likes": 22,
-      "bookmarks": 25,
-      "views": 1291,
-      "checked": "2026-12-14"
+      "bookmarks": 26,
+      "views": 1329,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -18143,6 +18463,14 @@
        "likes": 22,
        "bookmarks": 25,
        "views": 1291
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 3,
+       "reposts": 8,
+       "likes": 22,
+       "bookmarks": 26,
+       "views": 1329
       }
      ]
     },
@@ -18156,8 +18484,8 @@
       "reposts": 8,
       "likes": 27,
       "bookmarks": 24,
-      "views": 1554,
-      "checked": "2026-12-14"
+      "views": 1615,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -18183,6 +18511,14 @@
        "likes": 27,
        "bookmarks": 24,
        "views": 1554
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 3,
+       "reposts": 8,
+       "likes": 27,
+       "bookmarks": 24,
+       "views": 1615
       }
      ]
     }
@@ -18506,10 +18842,10 @@
      "metrics": {
       "replies": 63,
       "reposts": 96,
-      "likes": 1232,
-      "bookmarks": 538,
-      "views": 119125,
-      "checked": "2026-12-14"
+      "likes": 1239,
+      "bookmarks": 544,
+      "views": 120039,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -18535,6 +18871,14 @@
        "likes": 1232,
        "bookmarks": 538,
        "views": 119125
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 63,
+       "reposts": 96,
+       "likes": 1239,
+       "bookmarks": 544,
+       "views": 120039
       }
      ]
     },
@@ -18546,10 +18890,10 @@
      "metrics": {
       "replies": 9,
       "reposts": 2,
-      "likes": 159,
+      "likes": 160,
       "bookmarks": 23,
-      "views": 10639,
-      "checked": "2026-12-14"
+      "views": 10854,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -18575,6 +18919,14 @@
        "likes": 159,
        "bookmarks": 23,
        "views": 10639
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 9,
+       "reposts": 2,
+       "likes": 160,
+       "bookmarks": 23,
+       "views": 10854
       }
      ]
     }
@@ -18726,8 +19078,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 25,
-      "checked": "2026-12-14"
+      "views": 26,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -18753,6 +19105,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 25
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 26
       }
      ]
     }
@@ -18827,7 +19187,32 @@
    "who": "MartinMikusat (GitHub)",
    "jurisdiction": "Slovakia",
    "legal_domain": "Slovak consolidated acts, regulations, decrees, constitutional laws",
-   "posts": [],
+   "posts": [
+    {
+     "url": "https://x.com/0xpatrik/status/2132534891967561910",
+     "author": "@0xpatrik",
+     "date": "2026-12-14",
+     "note": "Reply sharing the Slovak repository; no new figures.",
+     "metrics": {
+      "replies": 2,
+      "reposts": 1,
+      "likes": 12,
+      "bookmarks": 12,
+      "views": 823,
+      "checked": "2026-12-15"
+     },
+     "history": [
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 2,
+       "reposts": 1,
+       "likes": 12,
+       "bookmarks": 12,
+       "views": 823
+      }
+     ]
+    }
+   ],
    "sources": [],
    "corpus": {
     "description": "Slov-Lex consolidated texts",
@@ -18880,7 +19265,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-15",
    "geo": {
     "lat": 48.15,
     "lon": 17.11,
@@ -19772,10 +20157,10 @@
      "metrics": {
       "replies": 3,
       "reposts": 1,
-      "likes": 14,
+      "likes": 15,
       "bookmarks": 2,
-      "views": 1124,
-      "checked": "2026-12-14"
+      "views": 1151,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -19801,6 +20186,14 @@
        "likes": 14,
        "bookmarks": 2,
        "views": 1124
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 3,
+       "reposts": 1,
+       "likes": 15,
+       "bookmarks": 2,
+       "views": 1151
       }
      ]
     },
@@ -19810,12 +20203,12 @@
      "date": "2026-12-11",
      "note": "Links the repo and a Polish blog post with the main findings and amendment histories.",
      "metrics": {
-      "replies": 8,
+      "replies": 9,
       "reposts": 12,
-      "likes": 166,
-      "bookmarks": 143,
-      "views": 13241,
-      "checked": "2026-12-14"
+      "likes": 168,
+      "bookmarks": 146,
+      "views": 13290,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -19841,6 +20234,14 @@
        "likes": 166,
        "bookmarks": 143,
        "views": 13241
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 9,
+       "reposts": 12,
+       "likes": 168,
+       "bookmarks": 146,
+       "views": 13290
       }
      ]
     }
@@ -20050,8 +20451,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 16,
-      "checked": "2026-12-14"
+      "views": 18,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -20077,6 +20478,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 16
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 18
       }
      ]
     }
@@ -20290,8 +20699,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 2,
-      "checked": "2026-12-14"
+      "views": 7,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -20301,6 +20710,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 2
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 7
       }
      ]
     },
@@ -20314,8 +20731,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 4,
-      "checked": "2026-12-14"
+      "views": 8,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -20325,6 +20742,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 4
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 8
       }
      ]
     }
@@ -20719,6 +21144,30 @@
        "views": 17
       }
      ]
+    },
+    {
+     "url": "https://x.com/CarterCole/status/2132619368580423924",
+     "author": "@CarterCole",
+     "date": "2026-12-15",
+     "note": "Explains that case facts are compiled into Lean and proofs check that they yield the court's outcome (example: a 2013 Court of Criminal Appeals case).",
+     "metrics": {
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "views": 45,
+      "checked": "2026-12-15"
+     },
+     "history": [
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 45
+      }
+     ]
     }
    ],
    "sources": [
@@ -20770,7 +21219,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-15",
    "geo": {
     "lat": 30.27,
     "lon": -97.74,
@@ -21282,10 +21731,10 @@
      "metrics": {
       "replies": 10,
       "reposts": 37,
-      "likes": 257,
-      "bookmarks": 145,
-      "views": 15387,
-      "checked": "2026-12-14"
+      "likes": 260,
+      "bookmarks": 148,
+      "views": 15663,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -21303,6 +21752,14 @@
        "likes": 257,
        "bookmarks": 145,
        "views": 15387
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 10,
+       "reposts": 37,
+       "likes": 260,
+       "bookmarks": 148,
+       "views": 15663
       }
      ]
     }
@@ -21488,12 +21945,12 @@
      "date": "2026-12-14",
      "note": "Launch thread: 21,180 articles, 6,714 machine-checked theorems; headline claims a USD 2.68 billion budget gap. In replies a reader traced it to one extra digit between the Russian and Kazakh texts, and the author agreed it looks like a typo.",
      "metrics": {
-      "replies": 15,
-      "reposts": 13,
-      "likes": 190,
-      "bookmarks": 98,
-      "views": 8799,
-      "checked": "2026-12-14"
+      "replies": 26,
+      "reposts": 33,
+      "likes": 376,
+      "bookmarks": 200,
+      "views": 19303,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -21503,6 +21960,14 @@
        "likes": 190,
        "bookmarks": 98,
        "views": 8799
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 26,
+       "reposts": 33,
+       "likes": 376,
+       "bookmarks": 200,
+       "views": 19303
       }
      ]
     }
@@ -23122,8 +23587,8 @@
       "reposts": 0,
       "likes": 1,
       "bookmarks": 0,
-      "views": 40,
-      "checked": "2026-12-14"
+      "views": 41,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -23141,6 +23606,14 @@
        "likes": 1,
        "bookmarks": 0,
        "views": 40
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 1,
+       "bookmarks": 0,
+       "views": 41
       }
      ]
     }
@@ -23248,8 +23721,8 @@
       "reposts": 0,
       "likes": 12,
       "bookmarks": 2,
-      "views": 712,
-      "checked": "2026-12-14"
+      "views": 721,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -23275,6 +23748,14 @@
        "likes": 12,
        "bookmarks": 2,
        "views": 712
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 12,
+       "bookmarks": 2,
+       "views": 721
       }
      ]
     }
@@ -23752,8 +24233,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 57,
-      "checked": "2026-12-14"
+      "views": 62,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -23779,6 +24260,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 57
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 62
       }
      ]
     }
@@ -26535,7 +27024,56 @@
    },
    "todo": "Inspired by the Italian DVNS project (italy-dvns); Lean checks stated facts, not the extraction.",
    "kind": "project",
-   "posts": [],
+   "posts": [
+    {
+     "url": "https://x.com/manueldcapel/status/2132582856203567511",
+     "author": "@manueldcapel",
+     "date": "2026-12-14",
+     "note": "Author post: 846,244 Swiss articles checked; examples of language-version and repealed-law faults still in force; four executable models with CI.",
+     "metrics": {
+      "replies": 1,
+      "reposts": 1,
+      "likes": 5,
+      "bookmarks": 0,
+      "views": 107,
+      "checked": "2026-12-15"
+     },
+     "history": [
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 1,
+       "likes": 5,
+       "bookmarks": 0,
+       "views": 107
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/manueldcapel/status/2132584448956735668",
+     "author": "@manueldcapel",
+     "date": "2026-12-14",
+     "note": "Follow-up: dashboard and MIT repository linked; invites pull requests for more Swiss cities.",
+     "metrics": {
+      "replies": 0,
+      "reposts": 0,
+      "likes": 3,
+      "bookmarks": 0,
+      "views": 44,
+      "checked": "2026-12-15"
+     },
+     "history": [
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 3,
+       "bookmarks": 0,
+       "views": 44
+      }
+     ]
+    }
+   ],
    "sources": [],
    "derived_projects": [],
    "first_seen": "2026-12-12",
@@ -26560,8 +27098,8 @@
       "reposts": 0,
       "likes": 1,
       "bookmarks": 0,
-      "views": 47,
-      "checked": "2026-12-14"
+      "views": 50,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -26587,6 +27125,14 @@
        "likes": 1,
        "bookmarks": 0,
        "views": 47
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 1,
+       "bookmarks": 0,
+       "views": 50
       }
      ]
     }
@@ -26702,8 +27248,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 39,
-      "checked": "2026-12-14"
+      "views": 45,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -26721,6 +27267,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 39
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 45
       }
      ]
     }
@@ -27268,8 +27822,8 @@
       "reposts": 0,
       "likes": 14,
       "bookmarks": 12,
-      "views": 745,
-      "checked": "2026-12-14"
+      "views": 754,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -27295,6 +27849,14 @@
        "likes": 14,
        "bookmarks": 12,
        "views": 745
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 3,
+       "reposts": 0,
+       "likes": 14,
+       "bookmarks": 12,
+       "views": 754
       }
      ]
     }
@@ -27955,8 +28517,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 15,
-      "checked": "2026-12-14"
+      "views": 17,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -27982,6 +28544,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 15
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 17
       }
      ]
     }
@@ -30033,8 +30603,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 62,
-      "checked": "2026-12-14"
+      "views": 71,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -30060,6 +30630,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 62
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 71
       }
      ]
     },
@@ -30073,8 +30651,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 28,
-      "checked": "2026-12-14"
+      "views": 34,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -30100,6 +30678,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 28
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 34
       }
      ]
     }
@@ -30643,8 +31229,8 @@
       "reposts": 0,
       "likes": 3,
       "bookmarks": 0,
-      "views": 225,
-      "checked": "2026-12-14"
+      "views": 228,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -30670,6 +31256,14 @@
        "likes": 3,
        "bookmarks": 0,
        "views": 225
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 3,
+       "bookmarks": 0,
+       "views": 228
       }
      ]
     }
@@ -30756,12 +31350,12 @@
      "date": "2026-12-13",
      "note": "Author, quoting Lexifina's launch: all 8,878 national laws, 271,033 cross-references, 1,382 pointing to articles that no longer exist, each traced to the reform that broke it and proved in Lean.",
      "metrics": {
-      "replies": 56,
-      "reposts": 288,
-      "likes": 1288,
-      "bookmarks": 651,
-      "views": 96559,
-      "checked": "2026-12-14"
+      "replies": 66,
+      "reposts": 331,
+      "likes": 1412,
+      "bookmarks": 717,
+      "views": 112432,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -30779,6 +31373,14 @@
        "likes": 1288,
        "bookmarks": 651,
        "views": 96559
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 66,
+       "reposts": 331,
+       "likes": 1412,
+       "bookmarks": 717,
+       "views": 112432
       }
      ]
     }
@@ -32124,10 +32726,10 @@
      "metrics": {
       "replies": 2,
       "reposts": 0,
-      "likes": 4,
+      "likes": 6,
       "bookmarks": 1,
-      "views": 137,
-      "checked": "2026-12-14"
+      "views": 170,
+      "checked": "2026-12-15"
      },
      "history": [
       {
@@ -32137,6 +32739,14 @@
        "likes": 4,
        "bookmarks": 1,
        "views": 137
+      },
+      {
+       "t": "2026-12-15T08:35+01:00",
+       "replies": 2,
+       "reposts": 0,
+       "likes": 6,
+       "bookmarks": 1,
+       "views": 170
       }
      ]
     }

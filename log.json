@@ -26836,14 +26836,14 @@
   },
   {
    "id": "switzerland-swiss-law-audit-mancap",
-   "title": "Swiss Law Audit: 666 reference, multilingual and date findings across Fedlex and 26 cantons, each with a Lean theorem",
+   "title": "Swiss Law Audit: 572 reference, multilingual and date findings across Fedlex and 26 cantons, plus four L3 statutory engines and constitutional reasoning",
    "short": "Switzerland (federal and cantons, audit)",
    "who": "mancap314 (GitHub)",
    "jurisdiction": "Switzerland (federal law and all 26 cantons)",
-   "legal_domain": "Cross-references to repealed or missing acts and articles, DE/FR/IT divergences in references and numbers, modal flips, orphaned ordinances, impossible dates",
+   "legal_domain": "Cross-references to repealed or missing acts and articles, DE/FR/IT divergences, modal flips, orphaned ordinances, impossible dates; plus executable 2026 engines for Federal Direct Tax (DBG), Supplementary Benefits (ELG), Inheritance (ZGB), Criminal Sentencing (StGB), and constitutional/deontic reasoning (BV Art. 36 & 49, PublG Art. 14)",
    "corpus": {
     "description": "Fedlex SPARQL catalogue and Akoma Ntoso XML; cantonal portals; extraction in Python, findings re-stated in Lean",
-    "size": "5 Lean files (0.1 MB); 846,244 articles; 17,342 federal acts catalogued",
+    "size": "10 Lean files (0.15 MB); 846,244 articles; 17,342 federal acts catalogued",
     "official_source": "yes (Fedlex and cantonal portals)"
    },
    "repo": {
@@ -26894,17 +26894,17 @@
     ]
    },
    "replication": {
-    "lean": "Lean 4.36.0 per README; CI installs the latest stable via elan",
+    "lean": "leanprover/lean4:stable (floating stable in root lean-toolchain; README cites Lean 4.36.0)",
     "mathlib": "no",
-    "build": "lean on SwissLawAudit.lean then four proof files (about 6 seconds per README)",
-    "builds": "Workflow 'Verify Lean 4 Proofs' (lean-verify.yml), push to main and pull_request, compiles the Lean file; latest completed run on main 12 Dec 2026 19:16 UTC: failure (CI judge, 13 Dec 2026)",
+    "build": "lake build across 7 default targets (SwissLawAudit, Proofs, DbgFormal, ElgFormal, ZgbInheritance, StgbSentencing, SwissLegalReasoning; ~22s in CI)",
+    "builds": "Workflow 'Verify Lean 4 Proofs' (lean-verify.yml), push to main and pull_request, runs leanprover/lean-action@v1 (lake build) plus zero-sorry/axiom and theorem-count parity checks; latest completed run on main 15 Dec 2026 00:43 UTC (run 49431698997, commit 9efa41f): success (checked 15 Dec 2026)",
     "verdict": "CI passes",
-    "ci": "failing"
+    "ci": "green"
    },
    "approach": {
-    "route": "A",
-    "bommarito_level": "L2",
-    "summary": "Python extracts facts from official XML; each finding becomes a small Lean theorem proved by decide over dates, repeal status or reference lists. Lean does not check the extraction; the README adds a 160-item precision audit."
+    "route": "A+B+C",
+    "bommarito_level": "L3 (four statutory engines + constitutional reasoning), L1–L2 (corpus)",
+    "summary": "Corpus audit (Route A, L1–L2): Python extracts facts from Fedlex XML and 26 cantonal portals; 572 findings are proved by decide in Lean (188-item precision audit: 172/188 = 91.5%; separate 11-city municipal pilot). Route B (L3): four executable 2026 statutory engines — DBG federal direct tax (with 20/20 differential check against the live ESTV calculator), ELG supplementary benefits, ZGB post-2023 inheritance/forced heirship (universal family theorems), and StGB sentencing/limitations (universal monotonicity and cap theorems). Route C: compact constitutional and deontic reasoning module (Art. 36 & 49 BV, Art. 14 PublG equal-authenticity undecidability). All 7 Lean libraries build in CI with zero sorry or axiom."
    },
    "geo": {
     "lat": 46.95,
@@ -26915,7 +26915,7 @@
    "techniques": [
     {
      "id": "ref-resolve",
-     "evidence": "references to repealed or non-existent acts and articles"
+     "evidence": "references to repealed or non-existent acts and articles across Fedlex and 26 cantons"
     },
     {
      "id": "in-force",
@@ -26923,7 +26923,7 @@
     },
     {
      "id": "multilingual",
-     "evidence": "DE/FR/IT reference and number divergences"
+     "evidence": "DE/FR/IT reference, numeric and modal divergences"
     },
     {
      "id": "numbering",
@@ -26931,7 +26931,27 @@
     },
     {
      "id": "proved-vs-read",
-     "evidence": "stratified 160-item precision audit"
+     "evidence": "stratified 188-item independent precision audit (172/188)"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "four executable 2026 engines: ZgbInheritance and StgbSentencing prove universal properties over all inputs; DbgFormal and ElgFormal prove threshold and cliff cases"
+    },
+    {
+     "id": "differential",
+     "evidence": "DbgFormal checked on 20 cases against the live ESTV 2026 tax calculator (20/20 exact matches)"
+    },
+    {
+     "id": "deontic-types",
+     "evidence": "typed Obligation, Permission and Prohibition modalities in SwissLegalReasoning.lean"
+    },
+    {
+     "id": "defeasibility",
+     "evidence": "cycle-free overrides hierarchy (Art. 49 BV federal supremacy, lex superior > lex specialis > lex posterior) proved asymmetric"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "Resolution.unresolvable models Art. 14 PublG multilingual equal-authenticity undecidability (instantiated on SR 742.161 Art. 47)"
     }
    ],
    "audit": {
@@ -26939,7 +26959,7 @@
     "unit": "articles",
     "faults_proved": 572,
     "basis": "README of 2026-12-15 (commit 9efa41f)",
-    "note": "572 verified findings (259 federal, 309 cantonal; 409 certain, 159 probable), each with a decide theorem; the independent precision check confirms 172 of 188. No total count of references is given.",
+    "note": "572 verified findings (commit 9efa41f; README parenthetical splits still show 259 federal + 309 cantonal and 409 certain + 159 probable = 568), each with a decide theorem; the independent precision check confirms 172 of 188 (91.5%; README badge prints 91.7%). Separate 11-city municipal pilot. No total count of references is given.",
     "fault_types": {
      "dead_refs": {
       "quote": "Reference to repealed act 190; Reference to repealed article / para 116; Reference to non-existent article 59",

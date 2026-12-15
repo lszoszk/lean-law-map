@@ -1,61 +1,77 @@
 {
  "repo": "mancap314/swiss-law-audit",
  "url": "https://github.com/mancap314/swiss-law-audit",
- "checked_at": "2026-12-12T07:56+00:00",
- "description": "Formal consistency check of Swiss Federal Law (Fedlex) & all 26 cantons (846,244 articles, 666 Lean 4 proofs, DE/FR/IT contradictions)",
+ "checked_at": "2026-12-15T10:59+00:00",
+ "description": "Formal consistency check of Swiss Federal Law (Fedlex) & all 26 cantons (846,244 articles, 572 Lean 4 proofs, DE/FR/IT contradictions)",
  "homepage": "https://mancap314.github.io/swiss-law-audit/",
  "licence": "NOASSERTION",
  "created_at": "2026-12-10T09:09:52Z",
- "pushed_at": "2026-12-12T00:19:06Z",
- "stars": 0,
- "forks": 0,
- "size_kb": 999,
+ "pushed_at": "2026-12-15T00:43:26Z",
+ "stars": 13,
+ "forks": 3,
+ "size_kb": 3969,
  "archived": false,
  "is_fork_of": null,
  "default_branch": "main",
  "last_commit": {
-  "date": "2026-12-12T00:18:39Z",
-  "message": "Update stale 637 counts in README to 666"
+  "date": "2026-12-15T00:42:50Z",
+  "message": "Add 4 verified strict-vs-non-strict boundary flips (CH00695-CH00698; 572 total)"
  },
- "commit_count": 16,
+ "commit_count": 43,
  "root_files": [
   ".github",
   ".gitignore",
   "LICENSE",
   "README.md",
+  "bv-reasoning",
   "data",
+  "dbg-formalization",
   "docs",
+  "elg-formalization",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
   "lean",
   "requirements.txt",
-  "scripts"
+  "scripts",
+  "stgb-formalization",
+  "zgb-formalization"
  ],
- "lean_toolchain": null,
- "lakefile_head": null,
+ "lean_toolchain": "leanprover/lean4:stable",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"swiss-law-audit\"\nversion = \"0.1.0\"\ndefaultTargets = [\"SwissLawAudit\", \"Proofs\", \"DbgFormal\", \"ElgFormal\", \"ZgbInheritance\", \"StgbSentencing\", \"SwissLegalReasoning\"]\n\n[[lean_lib]]\nname = \"SwissLawAudit\"\nsrcDir = \"lean\"\n\n[[lean_lib]]\nname = \"Proofs\"\nsrcDir = \"lean/proofs\"\nroots = [\"Proofs_001\", \"Proofs_002\", \"Proofs_003\", \"Proofs_004\"]\n\n[[lean_lib]]\nname = \"DbgFormal\"\nsrcDir = \"dbg-formalization/lean\"\n\n[[lean_lib]]\nname = \"ElgFormal\"\nsrcDir = \"elg-formalization/lean\"\n\n[[lean_lib]]\nname = \"ZgbInheritance\"\nsrcDir = \"zgb-formalization/lean\"\n\n[[lean_lib]]\nname = \"StgbSentencing\"\nsrcDir = \"stgb-formalization/lean\"\n\n[[lean_lib]]\nname = \"SwissLegalReasoning\"\nsrcDir = \"bv-reasoning/lean\"",
  "lake_deps": [],
  "uses_mathlib": false,
  "readme_head": "# Swiss Law Audit (`swiss-law-audit`) [![Verify Lean 4 Proofs](https://github.com/mancap314/swiss-law-audit/actions/workflows/lean-verify.yml/badge.svg)](https://github.com/mancap314/swiss-law-audit/actions/workflows/lean-verify.yml) [![Weekly Fedlex Quote-Drift](https://github.com/mancap314/swiss-l",
  "tree_truncated": false,
- "n_files": 39,
- "n_lean_files": 5,
- "lean_bytes": 118458,
+ "n_files": 60,
+ "n_lean_files": 10,
+ "lean_bytes": 148278,
  "ext_counts": {
+  ".json": 12,
   ".py": 11,
-  ".json": 8,
-  ".mjs": 6,
-  ".lean": 5,
+  ".lean": 10,
+  ".mjs": 9,
+  ".md": 6,
+  "(none)": 3,
   ".yml": 2,
-  "(none)": 2,
   ".html": 2,
-  ".md": 1,
   ".csv": 1,
-  ".txt": 1
+  ".svg": 1,
+  ".png": 1,
+  ".toml": 1
  },
  "sample_lean_paths": [
+  "bv-reasoning/lean/SwissLegalReasoning.lean",
+  "dbg-formalization/lean/DbgFormal.lean",
+  "elg-formalization/lean/ElgFormal.lean",
   "lean/SwissLawAudit.lean",
   "lean/proofs/Proofs_001.lean",
   "lean/proofs/Proofs_002.lean",
   "lean/proofs/Proofs_003.lean",
-  "lean/proofs/Proofs_004.lean"
+  "lean/proofs/Proofs_004.lean",
+  "stgb-formalization/lean/StgbSentencing.lean",
+  "zgb-formalization/lean/ZgbInheritance.lean"
  ],
  "workflows": [
   "Verify Lean 4 Proofs",
@@ -64,34 +80,34 @@
  ],
  "recent_ci_runs": [
   {
+   "name": "Weekly Live Fedlex Quote-Drift Check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T03:15:31Z"
+  },
+  {
    "name": "Verify Lean 4 Proofs",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-12T00:19:08Z"
+   "date": "2026-12-15T00:43:28Z"
   },
   {
    "name": "pages build and deployment",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-12T00:19:07Z"
+   "date": "2026-12-15T00:43:27Z"
   },
   {
    "name": "Verify Lean 4 Proofs",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-12T00:13:42Z"
+   "date": "2026-12-15T00:13:30Z"
   },
   {
    "name": "pages build and deployment",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-12T00:13:41Z"
-  },
-  {
-   "name": "Verify Lean 4 Proofs",
-   "status": "completed",
-   "conclusion": "success",
-   "date": "2026-12-12T00:01:14Z"
+   "date": "2026-12-15T00:13:29Z"
   }
  ]
 }

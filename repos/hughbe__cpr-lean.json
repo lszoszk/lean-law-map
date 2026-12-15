@@ -1,0 +1,104 @@
+{
+ "repo": "hughbe/cpr-lean",
+ "url": "https://github.com/hughbe/cpr-lean",
+ "checked_at": "2026-12-15T07:07+00:00",
+ "description": "The Civil Procedure Rules 1998 (England and Wales) formalised in Lean 4, with a QA note",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-14T23:41:56Z",
+ "pushed_at": "2026-12-15T06:45:48Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 2257,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-15T06:43:23Z",
+  "message": "Merge pull request #3 from hughbe/refactor/remove-duplication"
+ },
+ "commit_count": 14,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CONVENTIONS.md",
+  "CPR-QA-Note.md",
+  "CPR.lean",
+  "CPR",
+  "README.md",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "scripts"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"cpr\"\nversion = \"0.1.0\"\ndefaultTargets = [\"CPR\"]\n\n[[lean_lib]]\nname = \"CPR\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# The Civil Procedure Rules in Lean 4 A formalisation of the Civil Procedure Rules 1998 (England and Wales) in Lean 4 (v4.37.0), using only Lean's core library (no Mathlib). Its purpose is quality assurance of the rules: writing each rule as a checked definition shows where the text has a drafting s",
+ "tree_truncated": false,
+ "n_files": 154,
+ "n_lean_files": 146,
+ "lean_bytes": 3339039,
+ "ext_counts": {
+  ".lean": 146,
+  ".md": 3,
+  "(none)": 2,
+  ".yml": 1,
+  ".json": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "CPR.lean",
+  "CPR/Basic/Calendar.lean",
+  "CPR/Basic/Date.lean",
+  "CPR/Basic/Track.lean",
+  "CPR/ClosedMaterial.lean",
+  "CPR/Examples.lean",
+  "CPR/Part01/Main.lean",
+  "CPR/Part02/Interpretation.lean",
+  "CPR/Part02/Time.lean",
+  "CPR/Part03/Costs.lean",
+  "CPR/Part03/Main.lean",
+  "CPR/Part04/Main.lean",
+  "CPR/Part05/Main.lean",
+  "CPR/Part06/ClaimForm.lean",
+  "CPR/Part06/OtherDocuments.lean"
+ ],
+ "workflows": [
+  "Build and check"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Build and check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T06:43:27Z"
+  },
+  {
+   "name": "Build and check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T01:48:33Z"
+  },
+  {
+   "name": "Build and check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T00:17:56Z"
+  },
+  {
+   "name": "Build and check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T00:17:04Z"
+  },
+  {
+   "name": "Build and check",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T00:15:05Z"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "repo": "intelemi/leyes-ec",
+ "url": "https://github.com/intelemi/leyes-ec",
+ "checked_at": "2026-12-15T07:07+00:00",
+ "description": "Corpus abierto de las 420 leyes y 16 reglamentos vigentes del Ecuador + 187 hallazgos normativos verificados formalmente en Lean 4.36.0 y Z3.",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-15T06:42:24Z",
+ "pushed_at": "2026-12-15T07:02:08Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 0,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-15T07:02:06Z",
+  "message": "Renombrar referencias a intelemi/leyes-ec y mirror R2 https://fuentes.intelemi.com/leyes-ec"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "LICENSE-DATA",
+  "NOTICE",
+  "README.md",
+  "SECURITY.md",
+  "corpus",
+  "fuentes",
+  "informes",
+  "lean",
+  "leyes",
+  "reglamentos",
+  "reglas",
+  "scripts"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Leyes del Ecuador — Corpus Abierto y Verificación Formal (Lean 4 + Z3) Monorepo abierto y gratuito mantenido por **Intelemi** como bien público digital para la ciudadanía, juristas, academia y comunidad técnica del Ecuador. Consolida en un solo repositorio la legislación vigente estructurada, sus ",
+ "tree_truncated": false,
+ "n_files": 2126,
+ "n_lean_files": 634,
+ "lean_bytes": 14379272,
+ "ext_counts": {
+  ".jsonl": 860,
+  ".lean": 634,
+  ".md": 447,
+  ".json": 78,
+  ".py": 48,
+  ".yaml": 41,
+  "(none)": 7,
+  ".yml": 6,
+  ".csv": 2,
+  ".tsv": 1,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "lean/LeyesEc.lean",
+  "lean/LeyesEc/Basic.lean",
+  "lean/LeyesEc/Citas.lean",
+  "lean/LeyesEc/Citas/Alias.lean",
+  "lean/LeyesEc/Citas/Resumen.lean",
+  "lean/LeyesEc/Citas/S000.lean",
+  "lean/LeyesEc/Citas/S001.lean",
+  "lean/LeyesEc/Citas/S002.lean",
+  "lean/LeyesEc/Citas/S003.lean",
+  "lean/LeyesEc/Citas/S004.lean",
+  "lean/LeyesEc/Citas/S005.lean",
+  "lean/LeyesEc/Citas/S006.lean",
+  "lean/LeyesEc/Citas/S007.lean",
+  "lean/LeyesEc/Citas/S008.lean",
+  "lean/LeyesEc/Citas/S009.lean"
+ ],
+ "workflows": [
+  "CI — Validación Formal (Corpus + Z3 + Lean 4)",
+  "Monitor Semanal del Registro Oficial"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI — Validación Formal (Corpus + Z3 + Lean 4)",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T07:02:11Z"
+  },
+  {
+   "name": "CI — Validación Formal (Corpus + Z3 + Lean 4)",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T06:44:09Z"
+  }
+ ]
+}

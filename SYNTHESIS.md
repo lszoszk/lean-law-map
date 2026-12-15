@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 13 (14 December 2026, evening). 288 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 14 (15 December 2026, morning). 291 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -97,6 +97,8 @@ On X, the L4 project (Legalese) announced an independent re-test of the substant
 
 **What run 13 (14 Dec, evening) changed.** Seven entries were added, all from GitHub (X was not searched in this run). Bosnia and Herzegovina's unattended contradiction search now has results: 10 conflicts proved in Lean, each counted only after a second formalisation, written without seeing the first, proves it too (22 candidates, 37 rejected). Two route C projects work on reasoning rather than corpora: lawn evaluates structured legal arguments (ASPIC+ under grounded semantics) and lists every premise and authority a conclusion rests on; a Colorado atlas proves general criteria for when two scoped rules apply together and conflict, and audits the axioms of every theorem. Ontario's Residential Tenancies Act family and a Commonwealth/NSW project on editions and commencement add route A+B work; an Israeli pension and tax model and a French project (mostly an LLM screening of codes, with one Lean file on numeric gaps) add small route B layers. Korea's atlas restated its figures as review-pending candidates in three layers, and Spain's BOE project updated its counts.
 
+**What run 14 (15 Dec, morning) changed.** Three entries were added, all from GitHub (X was not searched in this run). The CPR project for England and Wales writes all 89 Parts of the Civil Procedure Rules as checked definitions (2,192 theorems, about 500 readings marked as modelling choices) and sends its 268 findings to whoever can act on them: the rule committee, the publisher of legislation.gov.uk, or the ministry's website. Its findings came from writing the rules out, and a Lean definition is named only where the model shows the point. A second Portuguese project (pt_lean) works article by article on rates, deadlines and penalty frames in integer arithmetic. Its README says the citation linter layer proves only what Python already looked up, and an independent review has confirmed 19 issues so far, against 129 that depend on the reading. Ecuador (Intelemi) adds route A over 420 laws in force, with Lean and Z3 proofs for 187 findings, of which 64 have been checked against official sources.
+
 ## Where they converge, where they diverge
 
 Converge:
@@ -124,6 +126,7 @@ Good practices worth copying whatever the route:
 - **A silent rule kept as a parameter** (PARISIMAN, India's 2026 delimitation): the Acts give no rounding rule, so every rounding is computed side by side instead of picking one.
 - **A dated recheck of dead references** (Netherlands, with VLRS): of 1,079 dangling references, 499 worked when written and broke later, 236 were broken from the start, and 48 were errors in the register's own tags.
 - **Two blind specifications proved equivalent** (Romania's coerent): the same tax engine is written twice from the statute, and Lean proves where the two agree or gives a counterexample.
+- **Findings sorted by who can fix them** (England and Wales CPR): the rule committee, the official publisher, or a ministry page that differs from the official text.
 - **Two blind formalisations before a conflict counts** (Bosnia and Herzegovina): a finding is certified only when an independent second encoding also proves it.
 - **A blind second reading with its agreement rate** (Romania's lean-ro-law): every finding read twice by AI reviewers who could not see the first verdict; 85% agreement is reported and disagreements are logged.
 - **Pre-registered evaluation** (Bommarito's Title 3 benchmark). There, compiled rules matched the answer key less often (68%) than a direct LLM reading (93%): faithfulness of the encoding, not the proof, is the bottleneck.
@@ -150,4 +153,5 @@ Human-rights and international law are no longer absent, but coverage is thin an
 - Semantica and its planned library of formal interpretations, as a test of whether meaning can be checked outside Lean;
 - religious and customary law: a Hanbali kernel on a deontic algebra (13 Dec) joins the ketubah model; inheritance models for the Quran and the Torah and Mishnah Kinnim added 14 Dec;
 - one project's corpus used as another's base layer (Oregon on the US federal corpus): whether vendoring spreads;
-- an Australian repository with one provision (web3jenks) and the Hungarian citation resolver (citation-kane, no findings on real law yet).
+- an Australian repository with one provision (web3jenks) and the Hungarian citation resolver (citation-kane, no findings on real law yet);
+- a Canadian monorepo (leancanada) with a plan but no Lean projects yet; Ecuador's 123 findings still awaiting an official check.

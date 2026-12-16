@@ -1,68 +1,14 @@
 {
- "checked": "2026-12-16T05:20:03Z",
+ "checked": "2026-12-16T11:20:04Z",
  "repos": [
   {
-   "created": "2026-12-15",
-   "description": "POC: Experimental Lean 4 formal verification models for bounded Philippine compliance rules (NOT official law or legal/tax advice)",
+   "created": "2026-12-16",
+   "description": "LLSV 法律起源、投资者保护与比较公司金融：La Porta、Lopez-de-Silanes、Shleifer、Vishny 的法与金融研究纲领 / LLSV legal origins, investor protection and comparative corporate finance: the law-and-finance program by La Porta, Lopez-d",
    "language": "Lean",
-   "name": "raphaelmans/ph-compliance-lean",
+   "name": "haibo18/doubao-nobel-llsv-legal-origin-investor-protection-corporate-finance-skill",
    "pushed": "2026-12-16",
    "stars": 0,
-   "url": "https://github.com/raphaelmans/ph-compliance-lean"
-  },
-  {
-   "created": "2026-12-15",
-   "description": "Source-pinned, locally assisted formalization of Australian legislation in Lean 4",
-   "language": "Lean",
-   "name": "liubosdzl33/lean4-au-law",
-   "pushed": "2026-12-16",
-   "stars": 0,
-   "url": "https://github.com/liubosdzl33/lean4-au-law"
-  },
-  {
-   "created": "2026-12-15",
-   "description": "",
-   "language": "Lean",
-   "name": "jyrkialakuijala/finnish-law-lean",
-   "pushed": "2026-12-15",
-   "stars": 0,
-   "url": "https://github.com/jyrkialakuijala/finnish-law-lean"
-  },
-  {
-   "created": "2026-12-15",
-   "description": "Besley-Persson state capacity: fiscal and legal capacity complementarity, development clusters and the three pillars of prosperity / 贝斯里-佩尔松国家能力：财政与法律能力互补、发展集群与繁荣三支柱。",
-   "language": "Lean",
-   "name": "haibo18/doubao-nobel-state-capacity-besley-persson-skill",
-   "pushed": "2026-12-15",
-   "stars": 0,
-   "url": "https://github.com/haibo18/doubao-nobel-state-capacity-besley-persson-skill"
-  },
-  {
-   "created": "2026-12-12",
-   "description": "Machine-checked audit of the Acts and Measures of the Senedd in Lean 4: 9,410 cross-references proved, 11 faults proved",
-   "language": null,
-   "name": "mischasigtermans/welsh-law-lean",
-   "pushed": "2026-12-15",
-   "stars": 0,
-   "url": "https://github.com/mischasigtermans/welsh-law-lean"
-  },
-  {
-   "created": "2026-12-11",
-   "description": "Formal verification and structural linting of Irish law in Lean 4",
-   "language": "Lean",
-   "name": "SeanC818/lean-irish-law",
-   "pushed": "2026-12-15",
-   "stars": 0,
-   "url": "https://github.com/SeanC818/lean-irish-law"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "The public contribution and sponsorship site for Lean Canadian Law, live at law.nshipyard.com. Bilingual EN/FR, static Next.js.",
-   "language": "HTML",
-   "name": "richardsondx/lean-canadian-law-site",
-   "pushed": "2026-12-16",
-   "stars": 0,
-   "url": "https://github.com/richardsondx/lean-canadian-law-site"
+   "url": "https://github.com/haibo18/doubao-nobel-llsv-legal-origin-investor-protection-corporate-finance-skill"
   }
  ],
  "window_days": 60

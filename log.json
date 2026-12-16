@@ -28833,7 +28833,7 @@
   {
    "id": "slovenia-kokelj",
    "kind": "project",
-   "title": "lean-slovenian-law: 62 Slovenian acts with every cross-reference checked in Lean",
+   "title": "lean-slovenian-law: all 2,079 Slovenian acts in force with every cross-reference checked in Lean",
    "short": "Slovenia (Kokelj)",
    "who": "Žiga Kokelj (GitHub)",
    "jurisdiction": "Slovenia",
@@ -28953,16 +28953,16 @@
     "iso3": "SVN"
    },
    "audit": {
-    "units": 2075,
-    "unit": "acts (63,302 articles; incl. 1,282 treaty ratifications)",
-    "refs_checked": 85656,
-    "faults_read": 16,
-    "basis": "README of 2026-12-16",
-    "note": "Lean proves which references point at repealed, annulled or missing text; most are intended transitional references. Of 69 suspicious references read twice, 16 are dangling where both readings agree. Findings are candidates to review; none checked by a lawyer. Lean has found 26 more references to a missing paragraph, still awaiting a second reading and not counted.",
+    "units": 2079,
+    "unit": "acts (63,354 articles; incl. 1,285 treaty ratifications)",
+    "refs_checked": 85671,
+    "faults_read": 14,
+    "basis": "README of 2026-12-16 (evening, after review commit)",
+    "note": "Lean proves which references point at repealed, annulled or missing text; most are intended transitional references. Of 69 suspicious references read twice and reviewed, 14 are dangling (51 intended or harmless, 3 unclear, 1 where readings differ). Findings are candidates; none checked by a lawyer. 26 more references to a missing paragraph await a second reading and are not counted.",
     "fault_types": {
      "dead_refs": {
-      "quote": "Second readings: 16 dangling, 48 intended, 3 unclear, 2 where the readings differ",
-      "n": 16,
+      "quote": "Second readings and review: 14 dangling, 51 intended or harmless, 3 unclear, 1 where the readings differ",
+      "n": 14,
       "of": "read"
      }
     },

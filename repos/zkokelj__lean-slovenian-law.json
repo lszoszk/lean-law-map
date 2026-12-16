@@ -1,12 +1,12 @@
 {
  "repo": "zkokelj/lean-slovenian-law",
  "url": "https://github.com/zkokelj/lean-slovenian-law",
- "checked_at": "2026-12-16T20:38+00:00",
+ "checked_at": "2026-12-16T21:22+00:00",
  "description": null,
  "homepage": null,
  "licence": "Apache-2.0",
  "created_at": "2026-12-10T09:47:27Z",
- "pushed_at": "2026-12-16T20:38:32Z",
+ "pushed_at": "2026-12-16T21:02:41Z",
  "stars": 0,
  "forks": 0,
  "size_kb": 58755,
@@ -14,10 +14,10 @@
  "is_fork_of": null,
  "default_branch": "main",
  "last_commit": {
-  "date": "2026-12-16T20:38:32Z",
-  "message": "Merge pull request #18 from zkokelj/ziga/fix/excluded_acts"
+  "date": "2026-12-16T21:02:41Z",
+  "message": "Merge pull request #19 from zkokelj/ziga/fix/review_dangling"
  },
- "commit_count": 80,
+ "commit_count": 82,
  "root_files": [
   ".gitignore",
   "LICENSE",
@@ -44,7 +44,7 @@
  "uses_mathlib": false,
  "readme_head": "<div align=\"center\"> # Slovenian law in Lean 4 ### Slovensko pravo v Lean 4 **Every article, paragraph and cross-reference of 2,079 Slovenian acts, as data a proof assistant can check.** [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE) [![Lean 4.36](https://im",
  "tree_truncated": false,
- "n_files": 12632,
+ "n_files": 12633,
  "n_lean_files": 8343,
  "lean_bytes": 25727990,
  "ext_counts": {
@@ -53,7 +53,7 @@
   ".py": 36,
   ".svg": 32,
   ".md": 22,
-  ".jsonl": 11,
+  ".jsonl": 12,
   "(none)": 5,
   ".csv": 3,
   ".toml": 1,

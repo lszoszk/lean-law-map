@@ -1,0 +1,118 @@
+{
+ "repo": "SeanC818/lean-irish-law",
+ "url": "https://github.com/SeanC818/lean-irish-law",
+ "checked_at": "2026-12-16T08:42+00:00",
+ "description": "Formal verification and structural linting of Irish law in Lean 4",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-11T20:13:52Z",
+ "pushed_at": "2026-12-15T19:08:10Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 28657,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-15T18:59:33Z",
+  "message": "Split the findings into sections, explain Article 12.4.1 in plain words, map the Constitution by Part and tidy the evidence panel"
+ },
+ "commit_count": 94,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CONTRIBUTING.md",
+  "IeLaw.lean",
+  "IeLaw",
+  "LICENSE",
+  "README.md",
+  "STATUS.md",
+  "bin",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "pyproject.toml",
+  "results",
+  "tools",
+  "uv.lock",
+  "video"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-irish-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"IeLaw\"]\n\n[[lean_lib]]\nname = \"IeLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-irish-law Irish law as open-source code. Live report: https://seanc818.github.io/lean-irish-law/ Independent project. Not a government website. It is not affiliated with the Government of Ireland, the Oireachtas or the Law Reform Commission, and it is not legal advice. ## What it does `lean-i",
+ "tree_truncated": false,
+ "n_files": 167,
+ "n_lean_files": 93,
+ "lean_bytes": 5422789,
+ "ext_counts": {
+  ".lean": 93,
+  ".py": 15,
+  ".md": 10,
+  ".tsx": 9,
+  ".json": 6,
+  ".csv": 6,
+  ".yml": 4,
+  "(none)": 4,
+  ".txt": 4,
+  ".woff2": 4,
+  ".ts": 4,
+  ".toml": 2
+ },
+ "sample_lean_paths": [
+  "IeLaw.lean",
+  "IeLaw/Acts.lean",
+  "IeLaw/Acts/Companies2014.lean",
+  "IeLaw/Acts/ConsumerRights2022.lean",
+  "IeLaw/Acts/DataProtection2018.lean",
+  "IeLaw/Acts/OrganisationOfWorkingTime1997.lean",
+  "IeLaw/Acts/PlanningAndDevelopment2000.lean",
+  "IeLaw/Acts/ResidentialTenancies2004.lean",
+  "IeLaw/Bills/AmendmentLint.lean",
+  "IeLaw/Bills/LiveLint.lean",
+  "IeLaw/Bills/PdfLint.lean",
+  "IeLaw/Constitution/Amendments.lean",
+  "IeLaw/Constitution/Bilingual.lean",
+  "IeLaw/Constitution/Corpus.lean",
+  "IeLaw/Constitution/Courts.lean"
+ ],
+ "workflows": [
+  "Deploy Interactive Report to GitHub Pages",
+  "Verify Irish Law in Lean 4"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Deploy Interactive Report to GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T19:08:12Z"
+  },
+  {
+   "name": "Verify Irish Law in Lean 4",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T19:08:12Z"
+  },
+  {
+   "name": "Verify Irish Law in Lean 4",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T18:39:09Z"
+  },
+  {
+   "name": "Deploy Interactive Report to GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T18:39:09Z"
+  },
+  {
+   "name": "Deploy Interactive Report to GitHub Pages",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-12-15T18:36:38Z"
+  }
+ ]
+}

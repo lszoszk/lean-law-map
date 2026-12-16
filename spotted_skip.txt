@@ -50,3 +50,5 @@ vangogh7777/c202-lean
 yw090453-web/LEAN-CHINA-LAW
 zxc676767/fixed-denominator-dedekind-sums
 mejiasd3v/crypto-tax-lean
+haibo18/doubao-nobel-state-capacity-besley-persson-skill
+richardsondx/lean-canadian-law-site

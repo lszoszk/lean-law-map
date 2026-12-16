@@ -1,0 +1,89 @@
+{
+ "repo": "salvaluslaw/lean4hk-law",
+ "url": "https://github.com/salvaluslaw/lean4hk-law",
+ "checked_at": "2026-12-16T15:45+00:00",
+ "description": "Hong Kong teaching law in Lean 4 — education statutes, citation checks and executable rules (agent pipeline + kernel verification)",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-16T12:49:20Z",
+ "pushed_at": "2026-12-16T13:47:23Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 1665,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-16T13:47:08Z",
+  "message": "修正五項 code review 問題：期限漏洞、snapshot drift、sum type、審計自動化、候選 triage"
+ },
+ "commit_count": 5,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "Audit.lean",
+  "LICENSE",
+  "Lean4HKLaw.lean",
+  "Lean4HKLaw",
+  "README.md",
+  "corpus",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "report",
+  "scripts",
+  "skills",
+  "tests"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"Lean4HKLaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"Lean4HKLaw\"]\n\n[[lean_lib]]\nname = \"Lean4HKLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Lean4HK_Law — 香港教學法律 Lean 4 形式化 **GitHub**：https://github.com/salvaluslaw/lean4hk-law · CI：Lean build + zero-trust audit（passing）· Licence：MIT（code/docs） > **範圍（phase 1）**：香港教學法律（Hong Kong education / teaching law），以官方 > Hong Kong e-Legislation（HKeL）open data XML 為唯一語料來源。 > 其他法律範疇留待後續 phase（見 `dat",
+ "tree_truncated": false,
+ "n_files": 87,
+ "n_lean_files": 7,
+ "lean_bytes": 86227,
+ "ext_counts": {
+  ".json": 28,
+  ".xml": 18,
+  ".py": 14,
+  ".md": 11,
+  ".lean": 7,
+  "(none)": 4,
+  ".csv": 2,
+  ".yml": 1,
+  ".txt": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "Audit.lean",
+  "Lean4HKLaw.lean",
+  "Lean4HKLaw/Core.lean",
+  "Lean4HKLaw/Generated/Checks.lean",
+  "Lean4HKLaw/Generated/Data.lean",
+  "Lean4HKLaw/Ladder.lean",
+  "Lean4HKLaw/Rules/Education.lean"
+ ],
+ "workflows": [
+  "Lean build + audit"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean build + audit",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T13:47:25Z"
+  },
+  {
+   "name": "Lean build + audit",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T12:52:50Z"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 16 (16 December 2026, morning). 301 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 17 (16 December 2026, evening). 305 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -103,6 +103,8 @@ On X, the L4 project (Legalese) announced an independent re-test of the substant
 
 **What run 16 (16 Dec, morning) changed.** Seven entries were added, five from GitHub and two from X. A first project on regulations for industry, ProvenGMP, writes 1,318 FDA good-manufacturing requirements as pairs: a "must not" and a "must", with one general proof that a system which does nothing meets every prohibition and fails every duty. Each requirement says whether it was drafted with AI help, checked by software or reviewed by a person. A second Irish project (lean-irish-law, CI green) proves cliff edges in 2026 Irish tax (a one-euro raise that lowers take-home pay, at 61 whole-euro incomes, none above 22,100 euro) and lists 419 citations of repealed sections in the Revised Acts as candidates for a lawyer, with transitional savings kept apart. Finland gets a second project, a broad set of executable rules taken from Finlex consolidated texts; the Philippines a compliance proof of concept that tags every input as law, provider policy, assumption or unresolved; and the Australian repository that stalled on 14 December continues under another account with 921 reviewed rule records and a record of what a local model left out. On X, an EU thread ran 1,911 EU texts through a contradiction search: 30 of the 33 AI Act matches came from one negated list ("Neither ... nor"), and the one real interaction modelled was the AI Act's safety exception, which does not lift the Platform Work Directive's ban on processing emotional data (no code published). A Rust and Z3 rule language (Stone) checked its error list against the original texts and found 9 of its 57 kept errors already reported by the US Lean corpus. The original Welsh repository is gone; a copy with the same commits stays public.
 
+**What run 17 (16 Dec, evening) changed.** Four entries were added. Uruguay's Lexigrafo (site only, no public code) loads all 11,045 laws since 1826 as Lean tables: each live reference is a kernel theorem and each fault a theorem that it exists, with findings split into 1,173 proved, 332 detected mechanically and 13 read, 14 false control claims rejected, and a separate check of the official IMPO text against Diario Oficial page images that lists 15 mistranscribed amounts. A Belgian project compares Dutch and French co-authentic texts and proves tax threshold cliffs; its 53 defects passed an automated refutation pass but, as its README says, no lawyer yet. A second Hong Kong project starts small (nine education ordinances) with a CI that regenerates the Lean files from the official XML and fails on any difference. Shulchan Aruch Lab, from the author of an Israeli legislation project, puts the whole religious code into Lean and encodes competing commentators' readings as explicit assumptions, so Lean shows where they agree, disagree or leave a case open. On X, critique of the wave continued (Lean used only for citation checks; hype), and the Polish author said plainly that Lean covers only the structural part of his audit.
+
 ## Where they converge, where they diverge
 
 Converge:
@@ -159,4 +161,5 @@ Human-rights and international law are no longer absent, but coverage is thin an
 - one project's corpus used as another's base layer (Oregon on the US federal corpus): whether vendoring spreads;
 - the Australian repository continued as liubosdzl33/lean4-au-law (logged 16 Dec); the Hungarian citation resolver (citation-kane, no findings on real law yet);
 - Lean code behind the AI Act × Platform Work Directive thread (apolmig); ProvenGMP beyond its first public draft;
-- a Canadian monorepo (leancanada) with a plan but no Lean projects yet; Ecuador's 123 findings still awaiting an official check.
+- a Canadian monorepo (leancanada) with a plan but no Lean projects yet; Ecuador's 123 findings still awaiting an official check;
+- code for Uruguay's Lexigrafo audit (site only); a lawyer review of the Belgian bilingual findings; whether the Shulchan Aruch reading layer is reused for state law.

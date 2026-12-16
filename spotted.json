@@ -1,23 +1,32 @@
 {
- "checked": "2026-12-15T23:20:04Z",
+ "checked": "2026-12-16T05:20:03Z",
  "repos": [
-  {
-   "created": "2026-12-15",
-   "description": "Source-pinned, locally assisted formalization of Australian legislation in Lean 4",
-   "language": "Lean",
-   "name": "liubosdzl33/ling4-au-law",
-   "pushed": "2026-12-15",
-   "stars": 0,
-   "url": "https://github.com/liubosdzl33/ling4-au-law"
-  },
   {
    "created": "2026-12-15",
    "description": "POC: Experimental Lean 4 formal verification models for bounded Philippine compliance rules (NOT official law or legal/tax advice)",
    "language": "Lean",
    "name": "raphaelmans/ph-compliance-lean",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "stars": 0,
    "url": "https://github.com/raphaelmans/ph-compliance-lean"
+  },
+  {
+   "created": "2026-12-15",
+   "description": "Source-pinned, locally assisted formalization of Australian legislation in Lean 4",
+   "language": "Lean",
+   "name": "liubosdzl33/lean4-au-law",
+   "pushed": "2026-12-16",
+   "stars": 0,
+   "url": "https://github.com/liubosdzl33/lean4-au-law"
+  },
+  {
+   "created": "2026-12-15",
+   "description": "",
+   "language": "Lean",
+   "name": "jyrkialakuijala/finnish-law-lean",
+   "pushed": "2026-12-15",
+   "stars": 0,
+   "url": "https://github.com/jyrkialakuijala/finnish-law-lean"
   },
   {
    "created": "2026-12-15",
@@ -27,15 +36,6 @@
    "pushed": "2026-12-15",
    "stars": 0,
    "url": "https://github.com/haibo18/doubao-nobel-state-capacity-besley-persson-skill"
-  },
-  {
-   "created": "2026-12-15",
-   "description": "",
-   "language": null,
-   "name": "jyrkialakuijala/finnish-law-lean",
-   "pushed": "2026-12-15",
-   "stars": 0,
-   "url": "https://github.com/jyrkialakuijala/finnish-law-lean"
   },
   {
    "created": "2026-12-12",
@@ -60,7 +60,7 @@
    "description": "The public contribution and sponsorship site for Lean Canadian Law, live at law.nshipyard.com. Bilingual EN/FR, static Next.js.",
    "language": "HTML",
    "name": "richardsondx/lean-canadian-law-site",
-   "pushed": "2026-12-15",
+   "pushed": "2026-12-16",
    "stars": 0,
    "url": "https://github.com/richardsondx/lean-canadian-law-site"
   }

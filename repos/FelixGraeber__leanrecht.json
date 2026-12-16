@@ -1,0 +1,115 @@
+{
+ "repo": "FelixGraeber/leanrecht",
+ "url": "https://github.com/FelixGraeber/leanrecht",
+ "checked_at": "2026-12-16T20:40+00:00",
+ "description": "Stichtagsbezogene formale Verifikation deutschen Bundesrechts in Rust und Lean 4 (leanrecht.de)",
+ "homepage": "https://leanrecht.de",
+ "licence": null,
+ "created_at": "2026-12-09T13:46:13Z",
+ "pushed_at": "2026-12-14T21:40:52Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 2689,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-14T21:40:50Z",
+  "message": "feat(muenchen): Live-Audit auf 23 Seiten/34 Fundstellen (Nr. 55, 273, 606, 614) & Dossier mit ACVV-Frist"
+ },
+ "commit_count": 67,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  ".vercelignore",
+  "AGENTS.md",
+  "Cargo.lock",
+  "Cargo.toml",
+  "README.md",
+  "crates",
+  "deploy",
+  "fixtures",
+  "lean",
+  "meldungen",
+  "muenchen-outreach",
+  "results",
+  "site",
+  "vercel.json"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# leanrecht.de Stichtagsbezogene formale Verifikation deutschen Bundesrechts in Rust und Lean 4: Verweisfehler im geltenden Recht mit Normfehler-Meldung, Gesetzentwürfe des 21. Bundestags als CI-Lauf gegen das ganze Bundesrecht, Transferentzugsraten 2026 und Fristberechnung in allen 16 Ländern – jed",
+ "tree_truncated": false,
+ "n_files": 334,
+ "n_lean_files": 174,
+ "lean_bytes": 2761256,
+ "ext_counts": {
+  ".lean": 174,
+  ".rs": 66,
+  ".md": 46,
+  ".json": 21,
+  ".toml": 7,
+  ".html": 6,
+  "(none)": 4,
+  ".yml": 2,
+  ".txt": 2,
+  ".lock": 1,
+  ".py": 1,
+  ".service": 1
+ },
+ "sample_lean_paths": [
+  "lean/LeanRecht.lean",
+  "lean/LeanRecht/AllCerts.lean",
+  "lean/LeanRecht/Certs/Anchor_AO31b3a_GwG50c.lean",
+  "lean/LeanRecht/Certs/B_awaffv_34_Nr_11_awaffv_12_Abs_2_Satz_2_IntraBezugsnormGebroc_ddf99d78.lean",
+  "lean/LeanRecht/Certs/B_b_rsg_2007_50_Abs_2_Nr_22_b_rsg_2007_26e_Satz_1_IntraBezugsn_04a23f66.lean",
+  "lean/LeanRecht/Certs/B_battdg_60_Abs_1_Nr_2_battdg_4_Abs_3_Nr_3_IntraBezugsnormGebr_d38a54ca.lean",
+  "lean/LeanRecht/Certs/B_bimschv_7_7_Nr_3_bimschv_7_8_IntraBezugsnormGebrochen_d58b852a.lean",
+  "lean/LeanRecht/Certs/B_bmg_54_Abs_2_Nr_5_bmg_28_Abs_4_IntraBezugsnormGebrochen_30ee00d5.lean",
+  "lean/LeanRecht/Certs/B_eigv_41_Abs_2_Nr_5_eigv_38_Abs_3_Satz_1_IntraBezugsnormGebro_1ad7fd13.lean",
+  "lean/LeanRecht/Certs/B_enefg_19_Abs_1_Nr_3_enefg_9_Abs_2_Satz_1_IntraBezugsnormGebr_5e39e293.lean",
+  "lean/LeanRecht/Certs/B_energiestv_111_Abs_1_Nr_17_energiestv_101_Abs_4_Satz_1_Intra_4ede1ebc.lean",
+  "lean/LeanRecht/Certs/B_energiestv_111_Abs_1_Nr_17_energiestv_101_Abs_4_Satz_2_Intra_98048fd5.lean",
+  "lean/LeanRecht/Certs/B_energiestv_111_Abs_1_Nr_1_energiestv_15_Abs_10_IntraBezugsno_0761cbd1.lean",
+  "lean/LeanRecht/Certs/B_energiestv_111_Abs_1_Nr_1_energiestv_19_Abs_10_IntraBezugsno_656acbdb.lean",
+  "lean/LeanRecht/Certs/B_energiestv_111_Abs_1_Nr_2_energiestv_101_Abs_4_IntraBezugsno_1ed03f80.lean"
+ ],
+ "workflows": [
+  "ci-pages",
+  "dip-watch"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "dip-watch",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T05:22:44Z"
+  },
+  {
+   "name": "dip-watch",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T05:29:04Z"
+  },
+  {
+   "name": "ci-pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T21:40:54Z"
+  },
+  {
+   "name": "ci-pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T21:22:05Z"
+  },
+  {
+   "name": "ci-pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T20:52:09Z"
+  }
+ ]
+}

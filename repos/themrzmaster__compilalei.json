@@ -1,0 +1,128 @@
+{
+ "repo": "themrzmaster/compilalei",
+ "url": "https://github.com/themrzmaster/compilalei",
+ "checked_at": "2026-12-16T20:39+00:00",
+ "description": null,
+ "homepage": "https://compilalei.vercel.app",
+ "licence": "MIT",
+ "created_at": "2026-12-08T12:14:11Z",
+ "pushed_at": "2026-12-14T00:39:33Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 3554,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-14T00:39:32Z",
+  "message": "chore(sync): atualizacao diaria automatica (2026-12-14)"
+ },
+ "commit_count": 9,
+ "root_files": [
+  ".env.example",
+  ".github",
+  ".gitignore",
+  "BillLint.lean",
+  "BillLint",
+  "BrLaw.lean",
+  "BrLaw",
+  "CONTRIBUTING.md",
+  "Dockerfile",
+  "LICENSE",
+  "README.md",
+  "REPORT.md",
+  "api",
+  "extension",
+  "fly.toml",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "public",
+  "registry",
+  "render.yaml",
+  "requirements.txt",
+  "results",
+  "src",
+  "tests",
+  "tools",
+  "vercel.json",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-br-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"BrLaw\", \"BillLint\"]\n\n[[lean_lib]]\nname = \"BrLaw\"\n\n[[lean_lib]]\nname = \"BillLint\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# CompilaLei Verificação formal de leis e decretos federais brasileiros em Lean 4. O projeto aplica à legislação brasileira o mesmo verificador formal usado com IA na matemática de ponta (inclusive na prova formal da Hipótese de Riemann verificada no kernel do Lean em novembro de 2026 e em problemas",
+ "tree_truncated": false,
+ "n_files": 2304,
+ "n_lean_files": 354,
+ "lean_bytes": 9853525,
+ "ext_counts": {
+  ".json": 643,
+  ".html": 624,
+  ".svg": 619,
+  ".lean": 354,
+  ".py": 29,
+  ".png": 6,
+  "(none)": 4,
+  ".md": 4,
+  ".js": 4,
+  ".css": 3,
+  ".yml": 2,
+  ".gz": 2
+ },
+ "sample_lean_paths": [
+  "BillLint.lean",
+  "BillLint/Demo.lean",
+  "BillLint/Engine.lean",
+  "BrLaw.lean",
+  "BrLaw/Faults/Proved.lean",
+  "BrLaw/Kernel/Basic.lean",
+  "BrLaw/Kernel/Fault.lean",
+  "BrLaw/Kernel/Norm.lean",
+  "BrLaw/Norms/CF88.lean",
+  "BrLaw/Norms/CF88Refs.lean",
+  "BrLaw/Norms/DL201_1967.lean",
+  "BrLaw/Norms/DL201_1967Refs.lean",
+  "BrLaw/Norms/DL2848_1940.lean",
+  "BrLaw/Norms/DL2848_1940Refs.lean",
+  "BrLaw/Norms/DL3689_1941.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Daily Sync & Formal Verification"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Daily Sync & Formal Verification",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-16T19:18:33Z"
+  },
+  {
+   "name": "Daily Sync & Formal Verification",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-16T04:08:16Z"
+  },
+  {
+   "name": "Daily Sync & Formal Verification",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-15T06:11:24Z"
+  },
+  {
+   "name": "Daily Sync & Formal Verification",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T00:34:27Z"
+  },
+  {
+   "name": "Daily Sync & Formal Verification",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T00:55:39Z"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 17 (16 December 2026, evening). 305 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 17 (16 December 2026, evening). 304 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 

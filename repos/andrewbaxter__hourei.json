@@ -1,0 +1,109 @@
+{
+ "repo": "andrewbaxter/hourei",
+ "url": "https://github.com/andrewbaxter/hourei",
+ "checked_at": "2026-12-16T20:39+00:00",
+ "description": "Japanese law",
+ "homepage": "https://hourei.isandrew.com/",
+ "licence": "0BSD",
+ "created_at": "2026-12-04T14:25:12Z",
+ "pushed_at": "2026-12-15T19:06:55Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 8036,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-15T19:06:03Z",
+  "message": "Terms and parties"
+ },
+ "commit_count": 75,
+ "root_files": [
+  ".genemichaels.json",
+  ".githooks",
+  ".github",
+  ".gitignore",
+  "Cargo.lock",
+  "Cargo.toml",
+  "agents",
+  "crates",
+  "default.nix",
+  "lean",
+  "license",
+  "nix",
+  "snapshots"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "tree_truncated": false,
+ "n_files": 2098,
+ "n_lean_files": 2035,
+ "lean_bytes": 31468421,
+ "ext_counts": {
+  ".lean": 2035,
+  ".rs": 31,
+  ".xml": 10,
+  ".toml": 9,
+  "(none)": 4,
+  ".nix": 3,
+  ".json": 2,
+  ".yml": 1,
+  ".lock": 1,
+  ".md": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "lean/Fixture.lean",
+  "lean/Fixture/Amend1.lean",
+  "lean/Fixture/Amend2.lean",
+  "lean/Fixture/Base.lean",
+  "lean/Fixture/BillA.lean",
+  "lean/Fixture/BillB.lean",
+  "lean/Fixture/BillC.lean",
+  "lean/Fixture/Export.lean",
+  "lean/Fixture/Guidance.lean",
+  "lean/Fixture/Licence.lean",
+  "lean/Fixture/Order.lean",
+  "lean/Fixture/Tests/Amend2.lean",
+  "lean/Fixture/Tests/Base.lean",
+  "lean/Horei.lean",
+  "lean/Horei/Attr.lean"
+ ],
+ "workflows": [
+  "ci"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T19:06:57Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T10:33:39Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T06:00:49Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T19:59:23Z"
+  },
+  {
+   "name": "ci",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-13T17:46:12Z"
+  }
+ ]
+}

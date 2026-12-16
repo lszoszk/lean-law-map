@@ -6386,9 +6386,9 @@
     "lean": "n/a (Rust; includes a small Lean-core kernel)",
     "mathlib": "n/a",
     "build": "browser WASM demos on axeyum.com",
-    "builds": "GitHub Actions CI and docs: failure (observed via API, 10 Dec 2026)",
+    "builds": "Rust repository (not a Lean build); GitHub Actions CI/docs observed via API, 10 Dec 2026",
     "verdict": "demos public; code status not checked",
-    "ci": "failing"
+    "ci": "na"
    },
    "approach": {
     "route": "E",
@@ -11453,7 +11453,7 @@
    },
    "repo": {
     "url": "https://github.com/mfurkanakinci/lean-turkish-law",
-    "licence": "MIT",
+    "licence": "Apache-2.0",
     "created": "2026-12-09",
     "last_commit": "2026-12-16",
     "stars": 2,
@@ -11876,9 +11876,9 @@
     "lean": "leanprover/lean4:v4.19.0",
     "mathlib": "no",
     "build": "make check, make proof (several GB of data; 15 GB free advised); python -m jplaw.prove --replay",
-    "builds": "CI 'Verify' (installs Lean via elan, runs make check): success",
-    "verdict": "large; old toolchain; 152 commits; whether CI runs the full proof build not confirmed",
-    "ci": "green"
+    "builds": "Repository returns HTTP 404 (observed 16 Dec 2026). Earlier CI 'Verify' had passed",
+    "verdict": "repository no longer public (404 as of 16 Dec 2026)",
+    "ci": "no_repo"
    },
    "approach": {
     "route": "A",
@@ -11887,7 +11887,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-16",
    "todo": "Check whether CI covers lake build; compare with existing Japanese entries to avoid overlap.",
    "geo": {
     "lat": 35.68,
@@ -15536,7 +15536,7 @@
     "build": "lean SLeanLaw.lean (per README)",
     "builds": "no CI",
     "verdict": "a single Lean file; the README says it compiles with no sorry and no custom axioms, 'which tells you nothing about the law'",
-    "ci": "none"
+    "ci": "na"
    },
    "approach": {
     "route": "V",
@@ -16162,7 +16162,7 @@
     "ci": "green"
    },
    "approach": {
-    "route": "B+A",
+    "route": "A+B",
     "bommarito_level": "L3",
     "summary": "Executable models of EU acts with property proofs, e.g. Regulation 261/2004 with Sturgeon: more delay never gives less compensation and amounts are always 0/250/400/600; comparison with amending Regulation 2026/2202 by departure date (a 3-hour delay gives 250 euros before and 0 after); GDPR deadlines computed under Regulation 1182/71; AI Act classification and GPAI compute thresholds. Modelling assumptions are stated per file; a coverage tool also checks cross-references of the statute book. CI checks that every declaration uses only the standard axioms (no sorry, no native_decide)."
    },
@@ -16731,9 +16731,9 @@
     "lean": "leanprover/lean4:v4.35.0",
     "mathlib": "no",
     "build": "lake build",
-    "builds": "no CI runs on GitHub",
+    "builds": "Workflow 'CI' (ci.yml) on push and pull_request runs leanprover/lean-action and tools/audyt.sh; latest completed run on main 16 Dec 2026 14:10 UTC succeeded (run 49816264810)",
     "verdict": "single commit; modelled on lexifina/lean-us-law, including a Gödel-style module on constitutional amendment",
-    "ci": "none"
+    "ci": "green"
    },
    "approach": {
     "route": "A+C",
@@ -18232,7 +18232,7 @@
     "ci": "none"
    },
    "approach": {
-    "route": "B+A",
+    "route": "A+B",
     "bommarito_level": "L1 (L3 for computed majorities and deadlines)",
     "summary": "Following Leanvidhan (India): Lean definitions of the figures the Constitution states in words (349 National Assembly members, two-thirds gender rule caps, override and impeachment majorities, election and assent deadlines, the Fifth Schedule's 49 legislative deadlines), each tied to a quotation proved to stand in the text; a script checks that all 264 articles are covered and that no cross-reference is left unresolved."
    },
@@ -18704,7 +18704,7 @@
     "official_source": "DILA; Conseil constitutionnel current text; Journal officiel"
    },
    "repo": {
-    "url": "https://github.com/paul-cch/frlean",
+    "url": "https://github.com/paul-cch/frLEAN",
     "licence": "Apache-2.0",
     "created": "2026-12-10",
     "last_commit": "2026-12-11",
@@ -19023,7 +19023,7 @@
     "official_source": "gacetaoficial.gob.ve and public archives"
    },
    "repo": {
-    "url": "https://github.com/igberroteran/lean-venezuelan-law",
+    "url": "https://github.com/igBerroteran/lean-venezuelan-law",
     "licence": "MIT",
     "created": "2026-12-11",
     "last_commit": "2026-12-11",
@@ -21361,9 +21361,9 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
     "build": "see README",
-    "builds": "GitHub Actions CI: success",
-    "verdict": "CI green",
-    "ci": "green"
+    "builds": "Workflow 'CI' (ci.yml) on push, pull_request and schedule runs leanprover/lean-action; latest run on main 14 Dec 2026 (schedule, run 49411846199) failed; earlier push runs passed (checked 16 Dec 2026)",
+    "verdict": "CI failing on scheduled check (earlier push runs passed)",
+    "ci": "failing"
    },
    "approach": {
     "route": "B",
@@ -21372,7 +21372,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-11",
-   "last_checked": "2026-12-11",
+   "last_checked": "2026-12-16",
    "geo": {
     "lat": 52.52,
     "lon": 13.4,
@@ -29120,86 +29120,6 @@
    ]
   },
   {
-   "id": "brazil-mcr-municipal",
-   "kind": "project",
-   "title": "mcr-law-lean: municipal laws of Marechal Cândido Rondon (Paraná) checked in Lean",
-   "short": "Marechal Cândido Rondon (Brazil)",
-   "who": "Carlos Alexandro Becker (@caarlos0)",
-   "jurisdiction": "Brazil – Marechal Cândido Rondon, Paraná (municipal)",
-   "legal_domain": "Municipal law: leis ordinárias and complementares, Lei Orgânica, amendments; dates, amounts, quorum, repeal and publication checks",
-   "posts": [],
-   "sources": [],
-   "corpus": {
-    "description": "Municipal SAPL catalogue and PDFs (text extraction, possibly OCR), LexML URNs, LC 95/1998 drafting rules",
-    "size": "README names the 153 Leis Complementares as the default run; 185 .lean files in the tree",
-    "official_source": "yes (municipal chamber SAPL); texts may come from OCR"
-   },
-   "repo": {
-    "url": "https://github.com/caarlos0/mcr-law-lean",
-    "licence": "MIT",
-    "created": "2026-12-10",
-    "last_commit": "2026-12-16",
-    "stars": 2,
-    "forks": 0,
-    "watchers": 0,
-    "open_issues": 2,
-    "commits": 235,
-    "contributors": 2,
-    "stats_checked": "2026-12-16",
-    "star_series": [
-     [
-      "2026-12-12T13:38Z",
-      1
-     ],
-     [
-      "2026-12-16T16:05Z",
-      2
-     ]
-    ]
-   },
-   "replication": {
-    "lean": "leanprover/lean4:v4.36.0",
-    "mathlib": "no (stdlib only)",
-    "build": "lake build; python3 -m scripts.run_mcr --verify-lean (task analyze)",
-    "builds": "Workflow 'CI' (ci.yml, job lean), push to main + pull_request, run 2026-12-12: success (CI judge, 12 Dec 2026)",
-    "verdict": "Findings promoted to kernel_verified only after lake build on the generated modules; README states the kernel does not authenticate the PDF, OCR or SAPL metadata",
-    "ci": "green"
-   },
-   "approach": {
-    "route": "A",
-    "bommarito_level": "L1 with small decidable rule checks",
-    "summary": "Adapts the DVNS and Lexifina approach to one municipality. Python extracts dates, amounts, percentages, quorum votes and catalogue metadata; Lean (decide +kernel) checks each finding, e.g. that a quoted '31 de novembro de 1989' decodes to a date that does not exist. Findings carry their source span, snapshot hash and an evidence status; the README draws a clear trust boundary (parsing runs outside Lean; OCR findings are only probable and must be checked against the official PDF). Designed to extend to Paraná and federal law via LexML."
-   },
-   "derived_projects": [],
-   "first_seen": "2026-12-12",
-   "last_checked": "2026-12-12",
-   "todo": "No X post found yet; README gives no headline counts of findings.",
-   "geo": {
-    "lat": -24.56,
-    "lon": -54.06,
-    "place": "Marechal Cândido Rondon",
-    "iso3": "BRA"
-   },
-   "techniques": [
-    {
-     "id": "source-fidelity",
-     "evidence": "findings carry source spans and snapshot hashes"
-    },
-    {
-     "id": "calc-properties",
-     "evidence": "amounts, percentages and quorum thresholds checked by decide"
-    },
-    {
-     "id": "in-force",
-     "evidence": "duplicate repeal and future-reference checks from catalogue"
-    },
-    {
-     "id": "proved-vs-read",
-     "evidence": "kernel_verified versus structurally_checked and OCR-probable statuses"
-    }
-   ]
-  },
-  {
    "id": "korea-kds5601",
    "kind": "project",
    "title": "Korean_Law_Lean: 87 Korean statutes with per-article Lean definitions and a contradiction checker",
@@ -29536,7 +29456,7 @@
    },
    "repo": {
     "url": "https://github.com/mfurkanakinci/lean-echr",
-    "licence": "MIT",
+    "licence": "Apache-2.0",
     "created": "2026-12-12",
     "last_commit": "2026-12-16",
     "stars": 2,
@@ -29568,7 +29488,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-16",
    "geo": null,
    "techniques": [
     {
@@ -29631,9 +29551,9 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "yes (rev v4.36.0)",
     "build": "lake build; lake exe canadian-tax; Python scripts need a local database that is not in the repository",
-    "builds": "Workflow 'Lean Action CI' (lean_action_ci.yml), push and pull_request, uses leanprover/lean-action; latest completed run on main 13 Dec 2026 07:29 UTC: failure (CI judge, 13 Dec 2026)",
+    "builds": "Workflow 'Lean Action CI' (lean_action_ci.yml) on push and pull_request uses leanprover/lean-action and lake exe; latest completed run on main 15 Dec 2026 10:44 UTC succeeded (run 49521687586)",
     "verdict": "README: zero sorry, zero warnings; 26 .lean files in the tree; the CI run passed",
-    "ci": "failing"
+    "ci": "green"
    },
    "approach": {
     "route": "A+B",
@@ -29642,7 +29562,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-16",
    "todo": "Source database is not in the repository, so the audit cannot be rerun from it. Check whether the unclosed-parenthesis defects are artefacts of extraction. Other Canadian entries: canada-federal, canada-federal-lean-law. No X post found yet.",
    "geo": {
     "lat": 45.42,
@@ -30364,9 +30284,9 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no (lakefile lists no dependencies)",
     "build": "cd lean && lake build; Python pipeline stages 01–07 and 17, local LLM server (Ollama or vLLM) for the LLM stages, days to weeks per full run",
-    "builds": "Workflow 'build' (build.yml), on push to main and pull_request, installs elan and runs scripts/dev/check.sh, which runs lake build in lean/ and the Lean validation suite; latest run on main 13 Dec 2026 21:06 UTC: success (CI judge, 13 Dec 2026)",
+    "builds": "Workflow 'build' (build.yml) on push to main and pull_request installs elan and runs scripts/dev/check.sh (lake build and Lean validation); latest completed runs on main 14–15 Dec 2026 failed (run 49491722742)",
     "verdict": "README states the build result of 2026-12-09; 20 .lean files in the tree; no statement on sorry or axioms",
-    "ci": "green"
+    "ci": "failing"
    },
    "approach": {
     "route": "A+C",
@@ -30375,7 +30295,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-16",
    "todo": "No X post found yet. No LICENSE file and no Lean CI. The README has no result counts and the Lean layer is mostly vocabulary and examples so far; check how many statutes get a compiled encoding. The Zenodo dataset DOI is commented out until published. GitHub lists the account 'claude' with most commits. Other Korean entries on the map: korea-krlaw, korea-lexkernel, korea-klaw.",
    "geo": {
     "lat": 37.57,
@@ -30628,7 +30548,7 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no (lake manifest lists no Mathlib)",
     "build": "run.sh: Python generates Lean from act text, then lake build; modes --samples, --offline, --fresh (REPRODUCE.md)",
-    "builds": "Workflow 'CI' (ci.yml), push to main + pull_request; its step ./run.sh --samples runs lake build; latest run 2026-12-11 failure at the 'Testy Pythona' step, six earlier runs that day succeeded. A nightly 'Lean nocny' workflow runs lake build (schedule and manual only, not counted) (read 12 Dec 2026)",
+    "builds": "Workflow 'CI' (ci.yml) on push and pull_request failed on 16 Dec 2026 19:25 UTC (run 49884222778); nightly 'Lean nocny' (schedule) passed at 13:00 UTC (checked 16 Dec 2026)",
     "verdict": "README: the kernel checks that internal references hit existing, non-repealed units, that unit ids are unique and that the reference graph has no cycles; CI runs tools/audit_lean.py for sorry, admit and axioms; 3,725 .lean files in the tree",
     "ci": "failing"
    },
@@ -30639,7 +30559,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-16",
    "todo": "Latest CI run on main fails at the Python tests step (not at lake build); recheck. README is a plan with no result counts yet; read results/ (faults.json, graph.json, werdykty) once the author publishes figures. Other Polish entries on the map are by different authors.",
    "geo": {
     "lat": 52.23,
@@ -32907,9 +32827,9 @@
     "lean": "leanprover/lean4:v4.34.1",
     "mathlib": "no",
     "build": "lake build (imports the upstream algebra, pinned at commit 6df5be0, package formal/lean)",
-    "builds": "Lean workflow (lean.yml): push, pull_request; latest run on main failed 2026-12-13 (run 49050923303), cause not read. VERIFICATION.md reports a local build of 19 jobs and a warnings-as-errors check. Facade repo islamic-deontic-algebra: its check workflow passed 2026-12-13; the three research repos: Lean workflow failed",
-    "verdict": "not built; CI failing",
-    "ci": "failing"
+    "builds": "Workflow 'Lean checks' (lean.yml) on push and pull_request runs lake build and lake env lean -DwarningAsError=true; latest completed run on main 15 Dec 2026 00:16 UTC succeeded (run 49427493521)",
+    "verdict": "CI green",
+    "ci": "green"
    },
    "approach": {
     "route": "C",
@@ -32918,7 +32838,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-16",
    "todo": "No LICENSE in any of the five repos; CI failing here and in three siblings; no historical text attestations yet. Re-check whether the upstream umbrella build error (FactorCount) is fixed.",
    "geo": null,
    "techniques": [
@@ -33222,7 +33142,7 @@
    "kind": "project",
    "title": "lean-brlaw: Lean 4 audits of municipal legislation in Paraná, Brazil",
    "short": "Brazil (lean-brlaw)",
-   "who": "GitHub caarlos0",
+   "who": "Carlos Alexandro Becker (@caarlos0)",
    "jurisdiction": "Brazil: municipal law of seven municipalities in Paraná (Marechal Cândido Rondon, Guaíra, Santa Helena, Mercedes, Entre Rios do Oeste, Nova Santa Rosa, Cascavel); the project began in Marechal Cândido Rondon",
    "legal_domain": "Municipal statutes and organic laws: drafting rules of Complementary Law 95/1998 (numbering, duplicated items, article formatting), impossible dates, written-out numerals against figures, fine ranges, quorum, publication and sanction dates, repeal clauses, budget credit clauses",
    "posts": [],
@@ -33259,6 +33179,10 @@
     "contributors": 2,
     "star_series": [
      [
+      "2026-12-12T13:38Z",
+      1
+     ],
+     [
       "2026-12-13T09:06Z",
       1
      ],
@@ -33282,7 +33206,7 @@
     "summary": "A Python pipeline fetches municipal norms, extracts text and metadata and writes one Lean theorem per finding, checked with decide +kernel. Checks cover numbering gaps and duplicates, article formatting under LC 95/1998, impossible dates (for example 31 November), mismatch between a figure and its written-out form, inverted or disjoint fine ranges and quorum arithmetic. Each finding records the exact quoted span with offsets and a SHA-256 of the text snapshot. The README states three evidence levels: extracted, checked by the Python analyser, and kernel-verified; for some categories the kernel decodes the quote itself, for others it checks the rule only over values Python extracted. Lean does not authenticate the PDF, OCR or catalogue. Findings from OCR text are marked probable. An optional triage script scores drafting style with an external model and is kept apart from the Lean results."
    },
    "derived_projects": [],
-   "first_seen": "2026-12-13",
+   "first_seen": "2026-12-12",
    "last_checked": "2026-12-13",
    "todo": "README gives no finding counts per city; re-check for published totals. Toledo is registered as planned.",
    "geo": {
@@ -33311,6 +33235,14 @@
     {
      "id": "proved-vs-read",
      "evidence": "findings labelled extracted, analyser-checked or kernel-verified"
+    },
+    {
+     "id": "calc-properties",
+     "evidence": "amounts, percentages and quorum thresholds checked by decide"
+    },
+    {
+     "id": "in-force",
+     "evidence": "duplicate repeal and future-reference checks from catalogue"
     }
    ]
   },
@@ -33462,7 +33394,7 @@
     "ci": "green"
    },
    "approach": {
-    "route": "C+B",
+    "route": "B+C",
     "bommarito_level": "L3",
     "summary": "Models s.134(2)(b) and (3)(b) of the 1999 Constitution with the contested words as parameters: three ways of counting two-thirds of 19 or 37 units (round up, the 1979 12⅔ method, the petitioner's scaling), the FCT as one of the States or a separate hurdle, and three meanings of 'a majority of votes' for the run-off. Who is deemed elected, under each reading, in 1979, 2003, 2015, 2019 and 2023 is a kernel theorem; general theorems over any return show that at most one candidate is elected, that gaining votes never loses the office, that voiding a State never helps, and that the petitioner's 1979 method equals rounding up. Under the FCT reading rejected in 2023 nobody would have been elected, and the run-off opponent would depend on the meaning of 'majority' (Labour Party under 'more than half', PDP under both other readings). The README gives the author's own reading and its limits, and says the code and first draft were written with Claude under the author's direction."
    },
@@ -34733,7 +34665,7 @@
     "ci": "none"
    },
    "approach": {
-    "route": "C+B",
+    "route": "B+C",
     "bommarito_level": "L3",
     "summary": "Models requirements, prohibitions, protected permissions and exceptions as typed rules and proves general criteria for when two scoped rules apply jointly and can directly conflict (Overlap.lean, Fragments.lean), and that a direct conflict persists under consistent extensions of the facts. Specific state-local comparisons (occupancy, sentencing caps, accessory units, HOA collections) take court readings as inputs. Executable rules cover statutory day counting and HOA checks, with Lean results compared against Python. An audit file walks the kernel dependencies of every theorem and fails on axioms beyond the standard three. The README states plainly what a passing check does not establish."
    },
@@ -35773,9 +35705,9 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
     "build": "see docs/REPRODUCE.md; tools/audit_lean_axioms.py checks for sorry, native_decide and project axioms after lake build",
-    "builds": "no CI",
+    "builds": "Workflow 'Lean and Python checks' (lean-checks.yml) on push and pull_request runs leanprover/lean-action, lake env lean and tools/audit_lean_axioms.py; latest completed run on main 16 Dec 2026 20:29 UTC succeeded (run 49897500721)",
     "verdict": "early; method documented in detail",
-    "ci": "none"
+    "ci": "green"
    },
    "approach": {
     "route": "B",

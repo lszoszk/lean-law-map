@@ -1,0 +1,117 @@
+{
+ "repo": "AlejoReyna/LEANstitucion_Mexicana",
+ "url": "https://github.com/AlejoReyna/LEANstitucion_Mexicana",
+ "checked_at": "2026-12-16T20:39+00:00",
+ "description": "La Constitución de México (1917-2026) como un programa de Lean 4: qué tanto del texto está gastado y las contradicciones que el kernel demuestra.",
+ "homepage": null,
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-11T08:05:11Z",
+ "pushed_at": "2026-12-12T03:15:59Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 1557,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-12T03:15:57Z",
+  "message": "CI: una caída de diputados.gob.mx avisa en vez de romper el job datos"
+ },
+ "commit_count": 13,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Audit.lean",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "Leanstitucion.lean",
+  "Leanstitucion",
+  "Main.lean",
+  "Makefile",
+  "NOTICE",
+  "README.md",
+  "assets",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "requirements.txt",
+  "scripts"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"leanstitucion\"\nversion = \"0.1.0\"\ndefaultTargets = [\"Leanstitucion\", \"reporte\"]\n# Sin Mathlib: sólo el núcleo de Lean 4. Todo lo que se afirma aquí lo revisa el kernel.\n\n[leanOptions]\nautoImplicit = false\nrelaxedAutoImplicit = false\n\n[[lean_lib]]\nname = \"Leanstitucion\"\n\n[[lean_exe]]\nname = \"reporte\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": true,
+ "readme_head": "<p align=\"center\"> <img src=\"assets/lean.png\" width=\"260\" alt=\"LEANstitución Mexicana: un vaso de unicel de la CPEUM, 1917 / 2026, decide +kernel\"> </p> <h1 align=\"center\">LEANstitución Mexicana</h1> <p align=\"center\"> La Constitución de México, de 1917 a 2026, escrita como un programa de <a href=\"h",
+ "tree_truncated": false,
+ "n_files": 234,
+ "n_lean_files": 189,
+ "lean_bytes": 3579764,
+ "ext_counts": {
+  ".lean": 189,
+  ".py": 15,
+  ".json": 10,
+  "(none)": 5,
+  ".md": 4,
+  ".svg": 4,
+  ".txt": 3,
+  ".yml": 1,
+  ".png": 1,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "Audit.lean",
+  "Leanstitucion.lean",
+  "Leanstitucion/Core/Estructura.lean",
+  "Leanstitucion/Core/Fecha.lean",
+  "Leanstitucion/Core/Instituciones.lean",
+  "Leanstitucion/Core/Reforma.lean",
+  "Leanstitucion/Core/Texto.lean",
+  "Leanstitucion/Core/Transitorio.lean",
+  "Leanstitucion/Datos/Fragmentos.lean",
+  "Leanstitucion/Datos/Transitorios.lean",
+  "Leanstitucion/Datos/Unidades.lean",
+  "Leanstitucion/Hallazgos/Derogados.lean",
+  "Leanstitucion/Hallazgos/DistritoFederal.lean",
+  "Leanstitucion/Hallazgos/PresidenciaSCJN.lean",
+  "Leanstitucion/Hallazgos/Sic.lean"
+ ],
+ "workflows": [
+  "CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T09:12:02Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T03:16:01Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-12T03:08:54Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T18:02:17Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T08:17:19Z"
+  }
+ ]
+}

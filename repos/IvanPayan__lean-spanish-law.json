@@ -1,0 +1,116 @@
+{
+ "repo": "IvanPayan/lean-spanish-law",
+ "url": "https://github.com/IvanPayan/lean-spanish-law",
+ "checked_at": "2026-12-16T20:38+00:00",
+ "description": "Toda la legislación consolidada del BOE (estatal y autonómica) en Lean 4: cada remisión comprobada por el kernel. Spanish law cross-references checked in Lean.",
+ "homepage": "https://ivanpayan.github.io/lean-spanish-law/",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-12T10:03:29Z",
+ "pushed_at": "2026-12-16T19:35:22Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 239823,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-16T18:36:05Z",
+  "message": "Explorador: el contador muestra fallos, no filas"
+ },
+ "commit_count": 26,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  ".nojekyll",
+  "CONTRIBUTING.md",
+  "CORRECTIONS.md",
+  "LICENSE",
+  "README.md",
+  "REPRODUCE.md",
+  "ROADMAP.md",
+  "SHA256SUMS",
+  "data",
+  "docs",
+  "index.html",
+  "lean",
+  "reproducir.sh",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<!-- Generado desde tools/README.plantilla.md por tools/readme.py. Edita la plantilla. --> # lean-spanish-law [![lean](https://github.com/IvanPayan/lean-spanish-law/actions/workflows/lean.yml/badge.svg)](https://github.com/IvanPayan/lean-spanish-law/actions/workflows/lean.yml) Toda la legislación co",
+ "tree_truncated": false,
+ "n_files": 308,
+ "n_lean_files": 137,
+ "lean_bytes": 47910556,
+ "ext_counts": {
+  ".lean": 137,
+  ".py": 45,
+  ".md": 35,
+  ".tsv": 27,
+  ".json": 24,
+  ".gz": 16,
+  ".csv": 10,
+  "(none)": 5,
+  ".html": 3,
+  ".sh": 2,
+  ".yml": 1,
+  ".txt": 1
+ },
+ "sample_lean_paths": [
+  "lean/EsLaw.lean",
+  "lean/EsLaw/Clasificacion.lean",
+  "lean/EsLaw/Definiciones.lean",
+  "lean/EsLaw/Enlaces.lean",
+  "lean/EsLaw/Enlaces/Enlaces001.lean",
+  "lean/EsLaw/Enlaces/Enlaces002.lean",
+  "lean/EsLaw/Enlaces/Enlaces003.lean",
+  "lean/EsLaw/Enlaces/Enlaces004.lean",
+  "lean/EsLaw/Enlaces/Enlaces005.lean",
+  "lean/EsLaw/Enlaces/Enlaces006.lean",
+  "lean/EsLaw/Enlaces/Enlaces007.lean",
+  "lean/EsLaw/Enlaces/Enlaces008.lean",
+  "lean/EsLaw/Enlaces/Enlaces009.lean",
+  "lean/EsLaw/Enlaces/Enlaces010.lean",
+  "lean/EsLaw/Enlaces/Enlaces011.lean"
+ ],
+ "workflows": [
+  "lean",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T19:35:24Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T19:35:23Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T18:01:08Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T18:01:08Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T09:53:47Z"
+  }
+ ]
+}

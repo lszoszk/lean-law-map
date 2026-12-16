@@ -1,0 +1,112 @@
+{
+ "repo": "conao3/rust-ritsulint",
+ "url": "https://github.com/conao3/rust-ritsulint",
+ "checked_at": "2026-12-16T20:39+00:00",
+ "description": "A linter for Japanese statutes (e-Gov law XML): quotations, references, numbers, tables of contents, brackets and defined terms that do not agree with the text. Rules for reading provisions are written in Lean 4 and compiled to Rust.",
+ "homepage": "https://ritsulint.conao3.com/",
+ "licence": "Apache-2.0",
+ "created_at": "2026-11-16T21:51:25Z",
+ "pushed_at": "2026-12-16T05:03:30Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 2483,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "master",
+ "last_commit": {
+  "date": "2026-12-16T04:57:57Z",
+  "message": "Unify warning reports and add CLI filters"
+ },
+ "commit_count": 52,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "Cargo.lock",
+  "Cargo.toml",
+  "LICENSE",
+  "Makefile",
+  "README.md",
+  "audit",
+  "docs",
+  "flake.lock",
+  "flake.nix",
+  "lean",
+  "leanfran.toml",
+  "rustfmt.toml",
+  "site",
+  "src",
+  "tests"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p align=\"center\"> <img src=\"docs/assets/banner.png\" alt=\"ritsulint: a linter for Japanese statutes\" width=\"880\"> </p> <p align=\"center\"><strong>A linter for Japanese statutes, with rules written in Lean 4</strong></p> <p align=\"center\"> <a href=\"https://github.com/conao3/rust-ritsulint/actions/work",
+ "tree_truncated": false,
+ "n_files": 74,
+ "n_lean_files": 9,
+ "lean_bytes": 180377,
+ "ext_counts": {
+  ".rs": 15,
+  ".lean": 9,
+  "(none)": 7,
+  ".toml": 6,
+  ".json": 6,
+  ".txt": 4,
+  ".lock": 3,
+  ".png": 3,
+  ".tsx": 3,
+  ".ts": 3,
+  ".yml": 2,
+  ".md": 2
+ },
+ "sample_lean_paths": [
+  "audit/Audit/Core.lean",
+  "audit/Audit/ReadAs.lean",
+  "lean/Ritsulint.lean",
+  "lean/Ritsulint/Api.lean",
+  "lean/Ritsulint/Core.lean",
+  "lean/Ritsulint/Findings.lean",
+  "lean/Ritsulint/Properties.lean",
+  "lean/Ritsulint/ReadAs.lean",
+  "lean/Ritsulint/Test.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Deploy",
+  "Dependabot Updates"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T05:03:32Z"
+  },
+  {
+   "name": "Deploy",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T20:37:33Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T20:30:54Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T09:14:06Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-14T09:13:57Z"
+  }
+ ]
+}

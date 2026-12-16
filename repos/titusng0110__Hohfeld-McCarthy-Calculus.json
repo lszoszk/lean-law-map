@@ -1,0 +1,97 @@
+{
+ "repo": "titusng0110/Hohfeld-McCarthy-Calculus",
+ "url": "https://github.com/titusng0110/Hohfeld-McCarthy-Calculus",
+ "checked_at": "2026-12-16T20:38+00:00",
+ "description": "The Hohfeld-McCarthy Calculus (HMC) models Hohfeldian relations, institutional actions, and four-valued TDNU legal snapshots.",
+ "homepage": "",
+ "licence": "MIT",
+ "created_at": "2026-11-28T18:02:13Z",
+ "pushed_at": "2026-12-10T22:18:02Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 412,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-10T22:17:44Z",
+  "message": "Complete the HMC meat-sale contract example"
+ },
+ "commit_count": 23,
+ "root_files": [
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "frontend",
+  "proof"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Hohfeld-McCarthy Calculus (HMC) HMC evaluates one legal snapshot. Rules establish Hohfeldian relations or emit institutional actions. Boolean observations describe what happened in that tick. TDNU describes which legal positions are active, defeated, dormant, or undefined. - [Haskell specification",
+ "tree_truncated": false,
+ "n_files": 34,
+ "n_lean_files": 14,
+ "lean_bytes": 87305,
+ "ext_counts": {
+  ".lean": 14,
+  ".hs": 8,
+  ".md": 4,
+  "(none)": 3,
+  ".cabal": 1,
+  ".txt": 1,
+  ".sh": 1,
+  ".json": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "proof/HMCConformance.lean",
+  "proof/HMCProof.lean",
+  "proof/HMCProof/Actions.lean",
+  "proof/HMCProof/Consistency.lean",
+  "proof/HMCProof/DefeatSoundness.lean",
+  "proof/HMCProof/Evaluation.lean",
+  "proof/HMCProof/Institutional.lean",
+  "proof/HMCProof/Jurisprudence.lean",
+  "proof/HMCProof/Logic.lean",
+  "proof/HMCProof/Planning.lean",
+  "proof/HMCProof/Properties.lean",
+  "proof/HMCProof/Syntax.lean",
+  "proof/HMCProof/Validation.lean",
+  "proof/HMCProof/Witnesses.lean"
+ ],
+ "workflows": [],
+ "recent_ci_runs": [
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-01T12:35:27Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-01T12:11:33Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-01T12:02:21Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-01T11:46:02Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-01T10:55:05Z"
+  }
+ ]
+}

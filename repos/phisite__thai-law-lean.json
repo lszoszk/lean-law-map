@@ -1,0 +1,115 @@
+{
+ "repo": "phisite/thai-law-lean",
+ "url": "https://github.com/phisite/thai-law-lean",
+ "checked_at": "2026-12-16T20:38+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-12T09:36:14Z",
+ "pushed_at": "2026-12-13T06:11:48Z",
+ "stars": 0,
+ "forks": 1,
+ "size_kb": 7603,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-13T05:32:20Z",
+  "message": "Penal Book I pilot (deterministic): age bands 73-75, mens rea 59, attempt 80 with penalty scaling"
+ },
+ "commit_count": 21,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "LICENSE",
+  "README.md",
+  "ThaiLaw.lean",
+  "ThaiLaw",
+  "build.ps1",
+  "build.sh",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "scripts",
+  "sources"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"thai-law-lean\"\nversion = \"0.1.0\"\ndefaultTargets = [\"ThaiLaw\"]\n\n[[lean_lib]]\nname = \"ThaiLaw\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Thai law in Lean — Phase 0 + 1 Formalizing Thai statute law in Lean 4 (core only, no Mathlib), modeled on [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law) and [madeyexz/taiwan-law-lean](https://github.com/madeyexz/taiwan-law-lean): statute text as kernel-checked data, rules anchored",
+ "tree_truncated": false,
+ "n_files": 63,
+ "n_lean_files": 15,
+ "lean_bytes": 904051,
+ "ext_counts": {
+  ".py": 17,
+  ".lean": 15,
+  ".md": 8,
+  ".txt": 7,
+  "(none)": 4,
+  ".csv": 4,
+  ".jsonl": 2,
+  ".yml": 1,
+  ".ps1": 1,
+  ".sh": 1,
+  ".json": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "ThaiLaw.lean",
+  "ThaiLaw/Basic.lean",
+  "ThaiLaw/CccBook1Data.lean",
+  "ThaiLaw/CccBook1SampleData.lean",
+  "ThaiLaw/CorpusIds.lean",
+  "ThaiLaw/Fault.lean",
+  "ThaiLaw/Faults.lean",
+  "ThaiLaw/Parse.lean",
+  "ThaiLaw/ParseAgreement.lean",
+  "ThaiLaw/PenalBook1.lean",
+  "ThaiLaw/PenalBook1Data.lean",
+  "ThaiLaw/Penalties.lean",
+  "ThaiLaw/Prescription.lean",
+  "ThaiLaw/Refs.lean",
+  "ThaiLaw/Rules.lean"
+ ],
+ "workflows": [
+  "CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "action_required",
+   "date": "2026-12-15T11:31:48Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T06:11:50Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T11:06:45Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T11:06:35Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T10:50:49Z"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "repo": "evengrey/canadian-tax-lean",
+ "url": "https://github.com/evengrey/canadian-tax-lean",
+ "checked_at": "2026-12-16T20:38+00:00",
+ "description": "Formal verification of the Canadian Tax Code (ITA, ETA, ITR, CCB, Pensions, RRSP, TFSA, T1 & Tax Court jurisprudence) in Lean 4 + Mathlib4",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-12T08:17:07Z",
+ "pushed_at": "2026-12-15T10:44:01Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 2676,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-15T10:43:59Z",
+  "message": "Fix CI Gate G1 live XML fetch: fallback to official justicecanada/laws-lois-xml mirror on 403"
+ },
+ "commit_count": 10,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CanTax.lean",
+  "CanTax",
+  "CanTaxExport.lean",
+  "CanadianTaxLean.lean",
+  "CanadianTaxLean",
+  "FINDINGS.md",
+  "LICENSE",
+  "Main.lean",
+  "README.md",
+  "corpus",
+  "export",
+  "forms",
+  "ingest",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "mutation",
+  "oracles",
+  "params",
+  "scripts",
+  "tools",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"canadian-tax-lean\"\nversion = \"0.2.0\"\nkeywords = [\"math\", \"law\", \"tax\", \"canada\"]\ndefaultTargets = [\"CanadianTaxLean\", \"CanTax\", \"canadian-tax\", \"cantax-export\"]\n\n[leanOptions]\npp.unicode.fun = true # pretty-prints `fun a ↦ b`\nrelaxedAutoImplicit = false\nweak.linter.mathlibStandardSet = true\nmaxSynthPendingDepth = 3\n\n[[require]]\nname = \"mathlib\"\nscope = \"leanprover-community\"\nrev = \"v4.36.0\"\n\n[[lean_lib]]\nname = \"CanadianTaxLean\"\n\n[[lean_lib]]\nname = \"CanTax\"\n\n[[lean_exe]]\nname = \"canadian-tax\"\nroot = \"Main\"\n\n[[lean_exe]]\nname = \"cantax-export\"\nroot = \"CanTaxExport\"",
+ "lake_deps": [
+  {
+   "name": "mathlib",
+   "rev": "fc4f59e577fe",
+   "inputRev": "v4.36.0",
+   "url": "https://github.com/leanprover-community/mathlib4"
+  },
+  {
+   "name": "plausible",
+   "rev": "054b228ce0ac",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/plausible"
+  },
+  {
+   "name": "LeanSearchClient",
+   "rev": "4fb58e749ef3",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/LeanSearchClient"
+  },
+  {
+   "name": "importGraph",
+   "rev": "8370c640afcd",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/import-graph"
+  },
+  {
+   "name": "proofwidgets",
+   "rev": "2f0f3520daea",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/ProofWidgets4"
+  },
+  {
+   "name": "aesop",
+   "rev": "66ff77cf0c4c",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/aesop"
+  },
+  {
+   "name": "Qq",
+   "rev": "ff055a2fcc83",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/quote4"
+  },
+  {
+   "name": "batteries",
+   "rev": "b4b25a3886a1",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/batteries"
+  },
+  {
+   "name": "Cli",
+   "rev": "50810f72af76",
+   "inputRev": "v4.36.0",
+   "url": "https://github.com/leanprover/lean4-cli"
+  }
+ ],
+ "uses_mathlib": true,
+ "readme_head": "# `canadian-tax-lean` (`v0.2.0`): Proof-Carrying Bilingual LIMS-XML Lean 4 + Mathlib4 Verification & Dual-Lens Workbench A zero-`sorry`, zero-warning, zero-`native_decide` **Lean 4 (`v4.36.0`) + Mathlib4** statutory formalization, transitive partial-order default calculus, standalone CRA worksheet r",
+ "tree_truncated": false,
+ "n_files": 97,
+ "n_lean_files": 40,
+ "lean_bytes": 919184,
+ "ext_counts": {
+  ".lean": 40,
+  ".json": 18,
+  ".py": 14,
+  ".js": 6,
+  ".parquet": 4,
+  ".yml": 3,
+  "(none)": 3,
+  ".yaml": 3,
+  ".md": 2,
+  ".toml": 1,
+  ".cjs": 1,
+  ".css": 1
+ },
+ "sample_lean_paths": [
+  "CanTax.lean",
+  "CanTax/Core/Types.lean",
+  "CanTax/Elab/Gates.lean",
+  "CanTax/Forms/LinkedT1AndSched6.lean",
+  "CanTax/Generated/FuzzDigest.lean",
+  "CanTax/Generated/LimsAnchors.lean",
+  "CanTax/Generated/LiveXmlHashes.lean",
+  "CanTax/Generated/Params.lean",
+  "CanTax/IR/Defeasible.lean",
+  "CanTax/IR/FormulaIR.lean",
+  "CanTax/ITA/S003_S111.lean",
+  "CanTax/ITA/S122_7_CWB.lean",
+  "CanTax/Props/PilotTheorems.lean",
+  "CanTaxExport.lean",
+  "CanadianTaxLean.lean"
+ ],
+ "workflows": [
+  "Create Release",
+  "Lean Action CI",
+  "Update Dependencies",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T10:44:03Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T10:44:03Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-14T07:10:49Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T07:10:48Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-14T05:02:36Z"
+  }
+ ]
+}

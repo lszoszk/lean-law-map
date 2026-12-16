@@ -1,0 +1,116 @@
+{
+ "repo": "kaijin7/constitution-ec",
+ "url": "https://github.com/kaijin7/constitution-ec",
+ "checked_at": "2026-12-16T20:40+00:00",
+ "description": "Investigacion experimental sobre verificacion formal de la Constitucion ecuatoriana con Lean 4 y Python.",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-10T16:11:21Z",
+ "pushed_at": "2026-12-11T03:44:23Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 474,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T03:44:20Z",
+  "message": "Publica CONSTITUTION.EC V1: investigacion formal y documentacion reproducible"
+ },
+ "commit_count": 31,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "BASE.md",
+  "CHECKPOINT.md",
+  "CODEX_HANDOFF.md",
+  "ConstitutionEC.lean",
+  "ConstitutionEC",
+  "LIMITATIONS.md",
+  "METHODOLOGY.md",
+  "README.md",
+  "REPRODUCE.md",
+  "RESEARCH.md",
+  "ROADMAP.md",
+  "SOURCES.md",
+  "benchmarks",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "requirements.txt",
+  "research",
+  "results",
+  "scripts",
+  "tests"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"constitution_ec\"\nversion = \"0.1.0\"\ndefaultTargets = [\"ConstitutionEC\"]\n\n[leanOptions]\nwarningAsError = true\n\n[[lean_lib]]\nname = \"ConstitutionEC\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# CONSTITUTION.EC **Verificación formal de la Constitución ecuatoriana.** Investigación experimental en derecho, lógica matemática e ingeniería de software. [![Verificación](https://github.com/kaijin7/constitution-ec/actions/workflows/check.yml/badge.svg)](https://github.com/kaijin7/constitution-ec/",
+ "tree_truncated": false,
+ "n_files": 255,
+ "n_lean_files": 47,
+ "lean_bytes": 127355,
+ "ext_counts": {
+  ".py": 77,
+  ".json": 76,
+  ".lean": 47,
+  ".md": 46,
+  "(none)": 3,
+  ".csv": 3,
+  ".yml": 1,
+  ".toml": 1,
+  ".txt": 1
+ },
+ "sample_lean_paths": [
+  "ConstitutionEC.lean",
+  "ConstitutionEC/Amendments2015.lean",
+  "ConstitutionEC/Apportionment2009.lean",
+  "ConstitutionEC/ApportionmentConservation.lean",
+  "ConstitutionEC/Art138.lean",
+  "ConstitutionEC/Art138Application.lean",
+  "ConstitutionEC/BoundaryGate.lean",
+  "ConstitutionEC/Calendar.lean",
+  "ConstitutionEC/CalendarSnapshot.lean",
+  "ConstitutionEC/CaseAudit.lean",
+  "ConstitutionEC/CompetenceHistory.lean",
+  "ConstitutionEC/Complement.lean",
+  "ConstitutionEC/ConsultationScope.lean",
+  "ConstitutionEC/DeadlineSet.lean",
+  "ConstitutionEC/Deadlines.lean"
+ ],
+ "workflows": [
+  "Verificación"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verificación",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T03:44:25Z"
+  },
+  {
+   "name": "Verificación",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T16:49:11Z"
+  },
+  {
+   "name": "Verificación",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T16:48:03Z"
+  },
+  {
+   "name": "Verificación",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T16:27:12Z"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "repo": "conao3/lean-ritsuryo",
+ "url": "https://github.com/conao3/lean-ritsuryo",
+ "checked_at": "2026-12-16T20:39+00:00",
+ "description": "Japanese statutory period computations (民法 期間計算, 年齢計算, 祝日) in Lean 4 with proofs on the shipped functions, and the ritsuryo CLI",
+ "homepage": null,
+ "licence": "Apache-2.0",
+ "created_at": "2026-11-02T23:14:41Z",
+ "pushed_at": "2026-12-16T07:27:27Z",
+ "stars": 7,
+ "forks": 0,
+ "size_kb": 1074,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "master",
+ "last_commit": {
+  "date": "2026-12-16T07:21:55Z",
+  "message": "Harden CLI validation and certify zero-day delinquency"
+ },
+ "commit_count": 50,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "BasisReport.lean",
+  "LICENSE",
+  "Main.lean",
+  "Makefile",
+  "README-ja.md",
+  "README.md",
+  "Ritsuryo.lean",
+  "Ritsuryo",
+  "TaxCliffs.lean",
+  "TestMain.lean",
+  "Tests",
+  "data",
+  "docs",
+  "flake.lock",
+  "flake.nix",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "scripts"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.35.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"ritsuryo\"\nversion = \"0.5.0\"\ndefaultTargets = [\"Ritsuryo\", \"ritsuryo\", \"tax-cliffs\"]\ntestDriver = \"tests\"\n\n[leanOptions]\nautoImplicit = false\n\n[[lean_lib]]\nname = \"Ritsuryo\"\n\n[[lean_exe]]\nname = \"ritsuryo\"\nroot = \"Main\"\n\n[[lean_lib]]\nname = \"Tests\"\nglobs = [\"Tests.+\"]\n\n[[lean_exe]]\nname = \"tests\"\nroot = \"TestMain\"\n\n[[lean_exe]]\nname = \"basis-report\"\nroot = \"BasisReport\"\n\n[[lean_exe]]\nname = \"tax-cliffs\"\nroot = \"TaxCliffs\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p align=\"center\"> <img src=\"docs/assets/banner.png\" alt=\"lean-ritsuryo — Japanese statutory computation, with proofs\" width=\"880\"> </p> <p align=\"center\"><strong>Japanese statutory computation, with proofs</strong></p> <p align=\"center\"> <a href=\"https://github.com/conao3/lean-ritsuryo/releases/lat",
+ "tree_truncated": false,
+ "n_files": 88,
+ "n_lean_files": 61,
+ "lean_bytes": 509199,
+ "ext_counts": {
+  ".lean": 61,
+  ".md": 6,
+  ".py": 5,
+  "(none)": 4,
+  ".yml": 3,
+  ".json": 3,
+  ".lock": 2,
+  ".csv": 1,
+  ".png": 1,
+  ".nix": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "BasisReport.lean",
+  "Main.lean",
+  "Ritsuryo.lean",
+  "Ritsuryo/Audit.lean",
+  "Ritsuryo/Basis.lean",
+  "Ritsuryo/Calendar/Arith.lean",
+  "Ritsuryo/Calendar/Date.lean",
+  "Ritsuryo/Calendar/Days.lean",
+  "Ritsuryo/Calendar/Proofs.lean",
+  "Ritsuryo/Calendar/Weekday.lean",
+  "Ritsuryo/Cli/Commands.lean",
+  "Ritsuryo/Cli/Core.lean",
+  "Ritsuryo/Cli/Envelope.lean",
+  "Ritsuryo/Cli/Json.lean",
+  "Ritsuryo/Cli/Period.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Holiday data",
+  "Release",
+  "Dependabot Updates"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T07:27:30Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T06:37:39Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T15:34:04Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T15:29:34Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T15:25:52Z"
+  }
+ ]
+}

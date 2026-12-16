@@ -1,0 +1,83 @@
+{
+ "repo": "remorses/stone-lang",
+ "url": "https://github.com/remorses/stone-lang",
+ "checked_at": "2026-12-16T20:40+00:00",
+ "description": "A language for laws and contracts: run them like a judge, check them for conflicts, gaps and cycles with the Z3 solver",
+ "homepage": "https://stonelang.org",
+ "licence": null,
+ "created_at": "2026-12-13T14:14:14Z",
+ "pushed_at": "2026-12-15T23:32:12Z",
+ "stars": 5,
+ "forks": 0,
+ "size_kb": 2321,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-15T22:21:32Z",
+  "message": "docs: stop selling Stone as Python syntax"
+ },
+ "commit_count": 112,
+ "root_files": [
+  ".gitignore",
+  "AGENTS.md",
+  "Cargo.lock",
+  "Cargo.toml",
+  "README.md",
+  "build.rs",
+  "docs",
+  "examples",
+  "laws",
+  "src",
+  "std",
+  "tests",
+  "website"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Stone A small language for **laws, contracts and norms**. You can **run** a law on the facts of a case, like a judge, and **check** it like a careful drafter: the checker finds conflicting rules, gaps, circular definitions and broken properties, and gives a concrete case for each one. Law written ",
+ "tree_truncated": false,
+ "n_files": 449,
+ "n_lean_files": 0,
+ "lean_bytes": 0,
+ "ext_counts": {
+  ".stone": 261,
+  ".json": 59,
+  ".md": 45,
+  ".mdx": 37,
+  ".rs": 35,
+  ".svg": 4,
+  "(none)": 2,
+  ".jsonc": 2,
+  ".lock": 1,
+  ".toml": 1,
+  ".yaml": 1,
+  ".ts": 1
+ },
+ "sample_lean_paths": [],
+ "workflows": [
+  "Release"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T23:00:14Z"
+  },
+  {
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T22:40:52Z"
+  },
+  {
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-15T22:31:34Z"
+  }
+ ]
+}

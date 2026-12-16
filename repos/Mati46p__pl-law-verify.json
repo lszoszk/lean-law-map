@@ -1,0 +1,129 @@
+{
+ "repo": "Mati46p/pl-law-verify",
+ "url": "https://github.com/Mati46p/pl-law-verify",
+ "checked_at": "2026-12-16T20:39+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-09T08:28:17Z",
+ "pushed_at": "2026-12-16T19:25:41Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 45357,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-16T19:25:38Z",
+  "message": "noc_przeliczenie: jeden przebieg danych 6129 ustaw i bramka, bez OCR i lake (Refs #104)"
+ },
+ "commit_count": 271,
+ "root_files": [
+  ".claude",
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  ".specify",
+  ".zenodo.json",
+  "CITATION.cff",
+  "LICENSE",
+  "LICENSE-DATA",
+  "NOTICE",
+  "PlLaw",
+  "README.md",
+  "REPRODUCE.md",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "requirements-api.txt",
+  "requirements-emb.txt",
+  "results",
+  "run.ps1",
+  "run.sh",
+  "samples",
+  "schema",
+  "specs",
+  "tests",
+  "tools",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"PlLaw\"\ndefaultTargets = [\"PlLaw\"]\n\n[[lean_lib]]\nname = \"PlLaw\"\nglobs = [\"PlLaw.+\"]",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# pl-law-verify Polskie prawo w mocy zapisane w Lean 4, żeby sprawdzarka dowodów wykazała, gdzie tekst przeczy sam sobie. Wzorzec: [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law). ## Źródła i licencje Repozytorium jest otwarte. Każde użycie, kopia albo praca pochodna musi wskazać aut",
+ "tree_truncated": false,
+ "n_files": 19118,
+ "n_lean_files": 14932,
+ "lean_bytes": 75654888,
+ "ext_counts": {
+  ".lean": 14932,
+  ".json": 3927,
+  ".py": 170,
+  ".md": 36,
+  ".html": 22,
+  ".ps1": 9,
+  "(none)": 8,
+  ".yml": 3,
+  ".jsonl": 3,
+  ".js": 3,
+  ".txt": 2,
+  ".cff": 1
+ },
+ "sample_lean_paths": [
+  "PlLaw/Acts.lean",
+  "PlLaw/Acts/DU_1920_178.lean",
+  "PlLaw/Acts/DU_1926_127.lean",
+  "PlLaw/Acts/DU_1927_109.lean",
+  "PlLaw/Acts/DU_1927_477.lean",
+  "PlLaw/Acts/DU_1927_484.lean",
+  "PlLaw/Acts/DU_1927_755.lean",
+  "PlLaw/Acts/DU_1927_822.lean",
+  "PlLaw/Acts/DU_1927_940.lean",
+  "PlLaw/Acts/DU_1928_346.lean",
+  "PlLaw/Acts/DU_1928_363.lean",
+  "PlLaw/Acts/DU_1928_463.lean",
+  "PlLaw/Acts/DU_1928_504.lean",
+  "PlLaw/Acts/DU_1928_568.lean",
+  "PlLaw/Acts/DU_1929_113.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Lean nocny"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-16T19:25:44Z"
+  },
+  {
+   "name": "Lean nocny",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T13:00:07Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-16T05:39:35Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-16T05:38:02Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-16T05:03:16Z"
+  }
+ ]
+}

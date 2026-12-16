@@ -3,6 +3,7 @@
   "upload_type": "dataset",
   "access_right": "open",
   "license": "cc-by-4.0",
+  "publication_date": "2026-12-16",
   "description": "A curated, regularly updated register of projects that formalise law, legal rules or legal reasoning in the Lean 4 theorem prover: jurisdiction and corpus, published code, replication (Lean toolchain, Mathlib, CI status), approach (route, Bommarito level, techniques), audit figures as reported by each project, and attention on GitHub and X. Data in log.json (one entry per project), repository inspection snapshots in repos/, and a self-contained browsable site (index.html). Figures are copied from each project's README and not re-run.",
   "creators": [
     {

@@ -1,0 +1,120 @@
+{
+ "repo": "Kingsley1116/macau-law-lean",
+ "url": "https://github.com/Kingsley1116/macau-law-lean",
+ "checked_at": "2026-12-16T20:39+00:00",
+ "description": "用 Lean 4 研究《澳門基本法》145 條正文，對讀中葡公報，探索 31 個研究發現。｜Estudo da Lei Básica de Macau em Lean 4 e comparação das versões chinesa e portuguesa do Boletim Oficial.",
+ "homepage": "https://macau-law-lean.agmcs.workers.dev/",
+ "licence": null,
+ "created_at": "2026-12-12T13:42:20Z",
+ "pushed_at": "2026-12-12T21:03:33Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 50060,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-12T20:53:57Z",
+  "message": "Document local preview and package the prebuilt Worker for manual deployment"
+ },
+ "commit_count": 80,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CheckProvisions.lean",
+  "Export.lean",
+  "MacauLaw.lean",
+  "MacauLaw",
+  "README.md",
+  "README.pt.md",
+  "REPORT.md",
+  "Run-MacauLaw.command",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "requirements.txt",
+  "results",
+  "scripts",
+  "site",
+  "tests",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"MacauLaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"MacauLaw\", \"moexport\", \"mocheck\"]\n\n[[lean_lib]]\nname = \"MacauLaw\"\n\n[[lean_exe]]\nname = \"moexport\"\nroot = \"Export\"\n\n[[lean_exe]]\nname = \"mocheck\"\nroot = \"CheckProvisions\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# 澳門法例形式化研究 · Macau Law in Lean [Português](README.pt.md) · [公眾網頁版](web/README.md) · [研究報告](REPORT.md) · [離線閱讀器](site/index.html) · [核查紀錄](results/release.json) · [重現方法](docs/REPRODUCE.md) [公眾網頁版](web/README.md)以繁體中文和葡文介紹 31 個研究發現。讀者可以逐筆核對分期款項、試算時薪和提名比例，再跳到《基本法》或公報文書對讀。網頁可在本機預覽，也可部署到 Cloudflare Work",
+ "tree_truncated": false,
+ "n_files": 161,
+ "n_lean_files": 20,
+ "lean_bytes": 82640,
+ "ext_counts": {
+  ".py": 50,
+  ".gz": 22,
+  ".lean": 20,
+  ".ts": 15,
+  ".json": 9,
+  ".md": 6,
+  ".tsv": 6,
+  ".js": 6,
+  "(none)": 4,
+  ".avif": 4,
+  ".txt": 3,
+  ".sh": 3
+ },
+ "sample_lean_paths": [
+  "CheckProvisions.lean",
+  "Export.lean",
+  "MacauLaw.lean",
+  "MacauLaw/Annex.lean",
+  "MacauLaw/Catalogue.lean",
+  "MacauLaw/Confirmations.lean",
+  "MacauLaw/Constitution.lean",
+  "MacauLaw/Continuity.lean",
+  "MacauLaw/Corrections.lean",
+  "MacauLaw/Definitions.lean",
+  "MacauLaw/Encoding.lean",
+  "MacauLaw/Instalments.lean",
+  "MacauLaw/MinimumWage.lean",
+  "MacauLaw/Paired.lean",
+  "MacauLaw/Provisions.lean"
+ ],
+ "workflows": [
+  "Check Macau Law"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Check Macau Law",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T21:03:35Z"
+  },
+  {
+   "name": "Check Macau Law",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T20:20:05Z"
+  },
+  {
+   "name": "Check Macau Law",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T18:01:23Z"
+  },
+  {
+   "name": "Check Macau Law",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-12T15:14:49Z"
+  },
+  {
+   "name": "Check Macau Law",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-12T13:42:36Z"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "repo": "nochinxx/venLEAN",
+ "url": "https://github.com/nochinxx/venLEAN",
+ "checked_at": "2026-12-16T20:40+00:00",
+ "description": "La Constitución de Venezuela como programa en Lean 4: el texto vigente y su cadena de enmiendas, replicada con cita de Gaceta Oficial en cada paso.",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-11T03:31:05Z",
+ "pushed_at": "2026-12-11T06:51:56Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 14128,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-11T05:29:17Z",
+  "message": "Caso 006: a una edicion oficial le falta texto, y era nuestra base"
+ },
+ "commit_count": 17,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Analisis",
+  "CONTRIBUYE.md",
+  "Casos",
+  "FUENTES.md",
+  "Historico",
+  "LICENSE",
+  "README.md",
+  "VenLEAN.lean",
+  "VenLEAN",
+  "fuentes",
+  "herramientas",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"venLEAN\"\nversion = \"0.1.0\"\ndefaultTargets = [\"VenLEAN\"]\n\n# Sin dependencias a propósito. En particular, **sin mathlib**: formalizar un\n# texto constitucional no necesita la biblioteca de matemáticas, y añadirla\n# costaría varios GB de descarga y compilación sin aportar nada.\n# Si alguna vez hiciera falta una dependencia, debe justificarse en el PR.\n\n[[lean_lib]]\nname = \"VenLEAN\"",
+ "lake_deps": [],
+ "uses_mathlib": true,
+ "readme_head": "# venLEAN — la Constitución de Venezuela como programa en Lean 4 [![Lean Action CI](https://github.com/nochinxx/venLEAN/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/nochinxx/venLEAN/actions/workflows/lean_action_ci.yml) Este repositorio codifica la **Constitución de la Repúbli",
+ "tree_truncated": false,
+ "n_files": 111,
+ "n_lean_files": 7,
+ "lean_bytes": 260195,
+ "ext_counts": {
+  ".txt": 29,
+  ".pdf": 28,
+  ".md": 20,
+  ".py": 12,
+  ".json": 10,
+  ".lean": 7,
+  "(none)": 3,
+  ".yml": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "VenLEAN.lean",
+  "VenLEAN/Const/Articulo230.lean",
+  "VenLEAN/Const/Corpus.lean",
+  "VenLEAN/Const/Reeleccion.lean",
+  "VenLEAN/Const/Referencias.lean",
+  "VenLEAN/Prueba.lean",
+  "VenLEAN/Reformas/Cadena.lean"
+ ],
+ "workflows": [
+  "Lean Action CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T06:51:59Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T06:06:16Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T06:01:58Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T05:29:21Z"
+  },
+  {
+   "name": "Lean Action CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T05:26:15Z"
+  }
+ ]
+}

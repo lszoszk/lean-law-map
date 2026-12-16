@@ -1,0 +1,122 @@
+{
+ "repo": "mejiasd3v/spanish-law-lean",
+ "url": "https://github.com/mejiasd3v/spanish-law-lean",
+ "checked_at": "2026-12-16T20:38+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-08T20:35:55Z",
+ "pushed_at": "2026-12-11T08:39:18Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 5166,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "master",
+ "last_commit": {
+  "date": "2026-12-11T08:39:18Z",
+  "message": "Merge pull request #1 from mejiasd3v/feat/spanish-law-roadmap"
+ },
+ "commit_count": 60,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "BillLint.lean",
+  "BillLint",
+  "CONTRIBUTING.md",
+  "EsLaw.lean",
+  "EsLaw",
+  "LICENSE",
+  "NOTICE",
+  "README.md",
+  "REPORT.md",
+  "ROADMAP.md",
+  "TaxCalc.lean",
+  "TaxCalc",
+  "TaxMandate.lean",
+  "TaxMandate",
+  "TitleX.lean",
+  "TitleX",
+  "assets",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "rules",
+  "tests",
+  "tools",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"EsLaw\"\ndefaultTargets = [\"EsLaw\", \"BillLint\", \"TitleX\", \"TaxCalc\", \"TaxMandate\", \"taxcalc\"]\n\n[[lean_lib]]\nname = \"EsLaw\"\n\n[[lean_lib]]\nname = \"BillLint\"\n\n[[lean_lib]]\nname = \"TitleX\"\n\n[[lean_lib]]\nname = \"TaxCalc\"\n\n[[lean_lib]]\nname = \"TaxMandate\"\n\n[[lean_exe]]\nname = \"taxcalc\"\nroot = \"TaxCalc.Demo\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<img src=\"assets/icon.svg\" width=\"64\" height=\"64\" alt=\"\"> # Ley Probada: Spanish Law in Lean 4 Live at **[leyprobada.mejiasdev.com](https://leyprobada.mejiasdev.com)**. Spanish legislation as Lean 4 data, with machine-checked proofs about its structure, cross-references, rules, and one tax. The corp",
+ "tree_truncated": false,
+ "n_files": 342,
+ "n_lean_files": 198,
+ "lean_bytes": 9323620,
+ "ext_counts": {
+  ".lean": 198,
+  ".py": 30,
+  ".go": 27,
+  ".md": 18,
+  ".json": 17,
+  ".tsx": 14,
+  "(none)": 12,
+  ".html": 3,
+  ".sh": 3,
+  ".ts": 3,
+  ".svg": 2,
+  ".toml": 2
+ },
+ "sample_lean_paths": [
+  "BillLint.lean",
+  "BillLint/DemoOriginal.lean",
+  "BillLint/DemoRevised.lean",
+  "BillLint/Kernel.lean",
+  "BillLint/KernelChecks.lean",
+  "BillLint/Replay/LO1_2015_CP.lean",
+  "BillLint/Replay/LO1_2015_CP_T0.lean",
+  "BillLint/Replay/LO1_2015_CP_T1.lean",
+  "BillLint/Replay/LO1_2015_CP_T10.lean",
+  "BillLint/Replay/LO1_2015_CP_T11.lean",
+  "BillLint/Replay/LO1_2015_CP_T12.lean",
+  "BillLint/Replay/LO1_2015_CP_T13.lean",
+  "BillLint/Replay/LO1_2015_CP_T14.lean",
+  "BillLint/Replay/LO1_2015_CP_T15.lean",
+  "BillLint/Replay/LO1_2015_CP_T16.lean"
+ ],
+ "workflows": [
+  "CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T08:39:23Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T08:35:44Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-11T01:57:00Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-10T23:43:30Z"
+  }
+ ]
+}

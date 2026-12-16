@@ -10,7 +10,7 @@ authors:
 url: "https://lszoszk.github.io/lean-law-map/"
 repository-code: "https://github.com/lszoszk/lean-law-map"
 license: CC-BY-4.0
-date-released: 2026-12-09
+date-released: 2026-12-16
 keywords:
   - Lean 4
   - formal verification

@@ -1,5 +1,33 @@
 {
- "checked": "2026-12-16T17:20:04Z",
- "repos": [],
+ "checked": "2026-12-16T23:20:04Z",
+ "repos": [
+  {
+   "created": "2026-12-16",
+   "description": "",
+   "language": "HTML",
+   "name": "leolca/lean-br-law",
+   "pushed": "2026-12-16",
+   "stars": 0,
+   "url": "https://github.com/leolca/lean-br-law"
+  },
+  {
+   "created": "2026-12-12",
+   "description": "",
+   "language": null,
+   "name": "J0Ss3/lean-honduran-law",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/J0Ss3/lean-honduran-law"
+  },
+  {
+   "created": "2026-12-11",
+   "description": "",
+   "language": null,
+   "name": "linas-p/lean-lithuanian-law",
+   "pushed": "2026-12-12",
+   "stars": 0,
+   "url": "https://github.com/linas-p/lean-lithuanian-law"
+  }
+ ],
  "window_days": 60
 }

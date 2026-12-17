@@ -8726,6 +8726,20 @@
        "views": 23
       }
      ]
+    },
+    {
+     "url": "https://x.com/nikogrupen/status/2132318090809709028",
+     "author": "@nikogrupen",
+     "date": "2026-12-14",
+     "note": "Short video post: a legal agent benchmark said to be compiled in Lean, shown as a visualisation; no code or method linked. Replies are mostly mocking.",
+     "metrics": {
+      "replies": 32,
+      "reposts": 97,
+      "likes": 633,
+      "bookmarks": 644,
+      "views": 195850,
+      "checked": "2026-12-17"
+     }
     }
    ],
    "sources": [],
@@ -19312,6 +19326,20 @@
        "views": 1581
       }
      ]
+    },
+    {
+     "url": "https://x.com/RaillyHugo/status/2131570655560925205",
+     "author": "@RaillyHugo",
+     "date": "2026-12-12",
+     "note": "Quote of the Crafter Research launch: a statute whose minimum fine exceeds its maximum, 17 collisions in pending bills, 453 theorems, open source observatory.",
+     "metrics": {
+      "replies": 11,
+      "reposts": 47,
+      "likes": 351,
+      "bookmarks": 208,
+      "views": 16298,
+      "checked": "2026-12-17"
+     }
     }
    ],
    "corpus": {
@@ -19409,7 +19437,7 @@
    ],
    "kind": "project",
    "first_seen": "2026-12-11",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-17",
    "derived_projects": [],
    "sources": []
   },

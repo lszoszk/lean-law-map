@@ -1132,7 +1132,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Techniques:** source-fidelity (Official snapshot pinned with SHA-256); ref-resolve (Cross-references to in-force and repealed norms checked); in-force (Repealed references separated from valid ones)
 - **Approach (A, L1):** Structural, arithmetic and textual facts about a pinned snapshot, plus a public observatory site. The README states the theorems are not legal advice and cites a preregistration.
 - Post: [@CrafterStation, 2026-12-12](https://x.com/CrafterStation/status/2131569807854100565) – Says everything is public under MIT on official SPIJ/SPLey texts, with a public observatory site; certifies textual facts, not legal advice.
-- First seen 2026-12-11, last checked 2026-12-13.
+- Post: [@RaillyHugo, 2026-12-12](https://x.com/RaillyHugo/status/2131570655560925205) – Quote of the Crafter Research launch: a statute whose minimum fine exceeds its maximum, 17 collisions in pending bills, 453 theorems, open source observatory.
+- First seen 2026-12-11, last checked 2026-12-17.
 
 <a id="south-africa-rsa-lean"></a>
 ### rsa-lean: the Constitution of South Africa (and Botswana) on a shared Lean core
@@ -4479,6 +4480,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@pranesh, 2026-12-16](https://x.com/pranesh/status/2133156394866212869) – Critique: the wave of projects shows hype; few asked whether representing laws in Lean with coding agents makes sense.
 - Post: [@mengwong, 2026-12-17](https://x.com/mengwong/status/2133367143723065354) – L4 author proposes embedding L4 in Lean as an upgrade path for law-in-Lean projects, keeping Lean as the brand while adding formal semantics.
 - Post: [@mengwong, 2026-12-17](https://x.com/mengwong/status/2133371743385583974) – Notes that the Canadian project, criticised for lacking formal semantics, is now working on semantics; shares a history of legal formalisation.
+- Post: [@nikogrupen, 2026-12-14](https://x.com/nikogrupen/status/2132318090809709028) – Short video post: a legal agent benchmark said to be compiled in Lean, shown as a visualisation; no code or method linked. Replies are mostly mocking.
 - First seen 2026-12-09, last checked 2026-12-17.
 
 <a id="china-criminal-formalization"></a>

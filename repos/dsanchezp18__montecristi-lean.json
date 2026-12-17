@@ -1,0 +1,113 @@
+{
+ "repo": "dsanchezp18/montecristi-lean",
+ "url": "https://github.com/dsanchezp18/montecristi-lean",
+ "checked_at": "2026-12-17T08:03+00:00",
+ "description": "Formalización en Lean 4 de la Constitución del Ecuador y el Código del Trabajo",
+ "homepage": "https://dsanchezp18.github.io/montecristi-lean/",
+ "licence": "MIT",
+ "created_at": "2026-12-10T00:18:22Z",
+ "pushed_at": "2026-12-14T13:54:35Z",
+ "stars": 9,
+ "forks": 1,
+ "size_kb": 3836,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-14T13:48:25Z",
+  "message": "Merge pull request #16 from dsanchezp18/claude/vigilant-pascal-a3foxu"
+ },
+ "commit_count": 285,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "LICENSE",
+  "LeyesEcuador.lean",
+  "LeyesEcuador",
+  "README.md",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "scripts",
+  "sitio"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"LeyesEcuador\"\nversion = \"0.1.0\"\ndefaultTargets = [\"LeyesEcuador\"]\n\n[[lean_lib]]\nname = \"LeyesEcuador\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p align=\"center\"><img src=\"sitio/sello.svg\" alt=\"Sello de Montecristi.lean: una balanza apoyada en el Chimborazo, bajo el sol\" width=\"200\"></p> # Montecristi.lean Formalización de normas ecuatorianas en [Lean 4](https://lean-lang.org/). Página del proyecto: <https://danielstats.io/montecristi/>. La",
+ "tree_truncated": false,
+ "n_files": 270,
+ "n_lean_files": 203,
+ "lean_bytes": 2160088,
+ "ext_counts": {
+  ".lean": 203,
+  ".csv": 29,
+  ".py": 20,
+  ".md": 5,
+  ".json": 4,
+  "(none)": 3,
+  ".yml": 2,
+  ".toml": 1,
+  ".html": 1,
+  ".svg": 1,
+  ".png": 1
+ },
+ "sample_lean_paths": [
+  "LeyesEcuador.lean",
+  "LeyesEcuador/Acuerdos/SalarioBasico.lean",
+  "LeyesEcuador/Basico.lean",
+  "LeyesEcuador/COGEP/Apremios.lean",
+  "LeyesEcuador/COGEP/Concursal.lean",
+  "LeyesEcuador/COGEP/Demanda.lean",
+  "LeyesEcuador/COGEP/EjecucionYRemate.lean",
+  "LeyesEcuador/COGEP/FormasDeConclusion.lean",
+  "LeyesEcuador/COGEP/Recursos.lean",
+  "LeyesEcuador/COGEP/Recusacion.lean",
+  "LeyesEcuador/COGEP/Terminos.lean",
+  "LeyesEcuador/COGEP/TiposDeProceso.lean",
+  "LeyesEcuador/COIP/Ejecucion.lean",
+  "LeyesEcuador/COIP/Instruccion.lean",
+  "LeyesEcuador/COIP/MedidasCautelares.lean"
+ ],
+ "workflows": [
+  "Build",
+  "Página"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T13:48:33Z"
+  },
+  {
+   "name": "Página",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T13:48:33Z"
+  },
+  {
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-14T13:46:07Z"
+  },
+  {
+   "name": "Página",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T14:08:02Z"
+  },
+  {
+   "name": "Build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-13T14:08:02Z"
+  }
+ ]
+}

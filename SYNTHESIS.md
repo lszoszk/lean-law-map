@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 17 (16 December 2026, evening). 304 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 18 (17 December 2026, morning). 306 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -105,6 +105,8 @@ On X, the L4 project (Legalese) announced an independent re-test of the substant
 
 **What run 17 (16 Dec, evening) changed.** Four entries were added. Uruguay's Lexigrafo (site only, no public code) loads all 11,045 laws since 1826 as Lean tables: each live reference is a kernel theorem and each fault a theorem that it exists, with findings split into 1,173 proved, 332 detected mechanically and 13 read, 14 false control claims rejected, and a separate check of the official IMPO text against Diario Oficial page images that lists 15 mistranscribed amounts. A Belgian project compares Dutch and French co-authentic texts and proves tax threshold cliffs; its 53 defects passed an automated refutation pass but, as its README says, no lawyer yet. A second Hong Kong project starts small (nine education ordinances) with a CI that regenerates the Lean files from the official XML and fails on any difference. Shulchan Aruch Lab, from the author of an Israeli legislation project, puts the whole religious code into Lean and encodes competing commentators' readings as explicit assumptions, so Lean shows where they agree, disagree or leave a case open. On X, critique of the wave continued (Lean used only for citation checks; hype), and the Polish author said plainly that Lean covers only the structural part of his audit.
 
+**What run 18 (17 Dec, morning) changed.** Two entries were added, both from GitHub. CGI Lean audits the French General Tax Code and three related codes on two dated LEGI snapshots: 261 findings with a structural proof are kept after review, 8 have since been corrected by the legislator and 4 were excluded as false positives with reasons, and a separate test of rule typing reports 80 to 85% agreement with a blind language-model reading; the README says no tax professional has validated the results. A Brazilian team publishes a Python linter for federal codes with a small Lean layer of hand-modelled pension, penalty and procedure rules, and a technical report and law-journal article. Romania's coerent was republished under a new name with a single commit, and Ecuador's Montecristi repository was renamed. On X, the Israeli project asked lawyers for comments before adding case law (how to tell a binding holding from a minority view) and showed a contributed rule that passed its proof while misreading a time limit; the Canadian project opened a meaning layer to contributors, and Bommarito replied that meaning is often left open on purpose and rests on unresolved precedent; the author of L4 offered law-in-Lean projects an embedding of L4 in Lean as a route to formal semantics. Reported figures moved in three audits: Bosnia and Herzegovina to 123 certified findings (now including gaps and dead rules, not only conflicts), Bulgaria to 177 probable faults in 41 acts, and the French labour code (DakotaTexas) to 324 broken references.
+
 ## Where they converge, where they diverge
 
 Converge:
@@ -162,4 +164,5 @@ Human-rights and international law are no longer absent, but coverage is thin an
 - the Australian repository continued as liubosdzl33/lean4-au-law (logged 16 Dec); the Hungarian citation resolver (citation-kane, no findings on real law yet);
 - Lean code behind the AI Act × Platform Work Directive thread (apolmig); ProvenGMP beyond its first public draft;
 - a Canadian monorepo (leancanada) with a plan but no Lean projects yet; Ecuador's 123 findings still awaiting an official check;
-- code for Uruguay's Lexigrafo audit (site only); a lawyer review of the Belgian bilingual findings; whether the Shulchan Aruch reading layer is reused for state law.
+- code for Uruguay's Lexigrafo audit (site only); a lawyer review of the Belgian bilingual findings; whether the Shulchan Aruch reading layer is reused for state law;
+- the external Légifrance review of 30 CGI Lean findings; how the Israeli project brings case law in after its request for comments; whether any project takes up L4 embedded in Lean.

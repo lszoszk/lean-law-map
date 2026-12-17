@@ -1,33 +1,6 @@
 {
- "checked": "2026-12-17T17:20:04Z",
+ "checked": "2026-12-17T23:20:04Z",
  "repos": [
-  {
-   "created": "2026-12-17",
-   "description": "Lean-checked audit of UK legislation: citations, wording, commencement and territorial extent",
-   "language": "Lean",
-   "name": "Calcutatator/uk-law-lean",
-   "pushed": "2026-12-17",
-   "stars": 0,
-   "url": "https://github.com/Calcutatator/uk-law-lean"
-  },
-  {
-   "created": "2026-12-17",
-   "description": "A mathematical study of law, morality and conventions, with examples and proofs in Lean.",
-   "language": "Lean",
-   "name": "elazarg/normative-metatheory",
-   "pushed": "2026-12-17",
-   "stars": 0,
-   "url": "https://github.com/elazarg/normative-metatheory"
-  },
-  {
-   "created": "2026-12-17",
-   "description": "India's Income-tax Act 2025 in Lean 4: tax engine, cross-reference checks, regime break-even, Rules check. Not tax advice.",
-   "language": "Lean",
-   "name": "akhil-619/taxlean",
-   "pushed": "2026-12-17",
-   "stars": 0,
-   "url": "https://github.com/akhil-619/taxlean"
-  },
   {
    "created": "2026-12-12",
    "description": "",

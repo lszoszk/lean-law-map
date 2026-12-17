@@ -339,7 +339,17 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@RyanYanBuilds, 2026-12-08](https://x.com/RyanYanBuilds/status/2130339122674008226) – Summary thread with repo and blog links.
 - Post: [@mlemoglie, 2026-12-16](https://x.com/mlemoglie/status/2133193276245053459) – Economist's newsletter post presents the project as checking whether law contradicts itself and cites 65,000+ faults.
 - Post: [@mjbommar, 2026-12-16](https://x.com/mjbommar/status/2133226022338253115) – Reply: the project checks that citations resolve; it does not implement the law in Lean. Links his essay on compiling the law.
-- First seen 2026-12-09, last checked 2026-12-16.
+- Post: [@tobi, 2026-12-08](https://x.com/tobi/status/2130152925787734173) – Shopify CEO calls the US federal law project a brilliant idea.
+- Post: [@WillRinehart, 2026-12-07](https://x.com/WillRinehart/status/2130056948133544276) – Policy analyst: putting the CFR into Lean is a first step to cleaning up and rationalising the code.
+- Post: [@ats, 2026-12-08](https://x.com/ats/status/2130241291304734762) – Japanese explainer of the US project and its roughly 65,000 reported errors.
+- Post: [@YavarB, 2026-12-08](https://x.com/YavarB/status/2130094993960317249) – Lawyer: statutes are indeterminate and so are the decisions interpreting them; the project misunderstands common law.
+- Post: [@zanyfen, 2026-12-08](https://x.com/zanyfen/status/2130285414007066995) – Defends a tool that catches typos and inconsistencies against the flexibility objection.
+- Post: [@matthew_d_white, 2026-12-08](https://x.com/matthew_d_white/status/2130146758823129379) – A formal representation can be deterministic; that does not make law deterministic once interpretive terms are abstracted.
+- Post: [@krismicinski, 2026-12-08](https://x.com/krismicinski/status/2130368230195634347) – Finds it notable that the inconsistencies found seem already known rather than new loopholes.
+- Post: [@moarbugs, 2026-12-08](https://x.com/moarbugs/status/2130377285555360249) – Earlier work on tax law with property-based testing found that taxable income can be negative.
+- Post: [@MBarczentewicz, 2026-12-08](https://x.com/MBarczentewicz/status/2130246978240221523) – Some will overstate it, but checks for manifest logical errors should be table stakes for legislators.
+- Post: [@mjbommar, 2026-12-08](https://x.com/mjbommar/status/2130338942054510915) – Only a small subset of what verifying law needs; Lean cannot express law as it is executed.
+- First seen 2026-12-09, last checked 2026-12-17.
 
 <a id="lexifina-global-law"></a>
 ### Lexifina global-law: the world's law in git (with Lean proofs folder)
@@ -356,7 +366,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Source: [lean-brazil-law (6 Dec 2026)](https://github.com/lexifina/lean-brazil-law)
 - Source: [lean-romania-law (6 Dec 2026)](https://github.com/lexifina/lean-romania-law)
 - Post: [@GodIsVoluntary, 2026-12-09](https://x.com/GodIsVoluntary/status/2130742964100194310) – Points to the open repos.
-- First seen 2026-12-09, last checked 2026-12-11.
+- Post: [@lexifinadotcom, 2026-11-16](https://x.com/lexifinadotcom/status/2122117535315402797) – Lexifina says it is rolling out formalisation across every jurisdiction, linking global-law.
+- First seen 2026-12-09, last checked 2026-12-17.
 
 <a id="canada-federal"></a>
 ### Lean Canadian Law (federal Acts and regulations, EN/FR)
@@ -403,6 +414,10 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@RichardsonDx, 2026-12-15](https://x.com/RichardsonDx/status/2132910410265399785) – Correction after a reader report: a provision flagged in the audit had been repealed in 2005; repeal checks added and a public corrections record started.
 - Post: [@RichardsonDx, 2026-12-16](https://x.com/RichardsonDx/status/2133288713090441508) – Bills added to the site: users test scenarios against Bill C-22 to see which provisions apply.
 - Post: [@RichardsonDx, 2026-12-16](https://x.com/RichardsonDx/status/2133273618104594829) – Layer 4 (Meaning) opened to contributors: a checker tests whether code matches a stated interpretation of Canadian law.
+- Post: [@harleyf, 2026-12-09](https://x.com/harleyf/status/2130641133063840215) – Shopify president praises finding thousands of long-standing errors in Canadian federal law with Lean.
+- Post: [@allanmacgregor, 2026-12-09](https://x.com/allanmacgregor/status/2130658088692719757) – Reply: the idea may be legitimate but the repository is unvalidated AI output built in a day (23 commits).
+- Post: [@RichardsonDx, 2026-12-08](https://x.com/RichardsonDx/status/2130387056509726827) – Author: purely structural for now (sections and pointers); meaning to come later, starting with the Criminal Code and income tax.
+- Post: [@RichardsonDx, 2026-12-17](https://x.com/RichardsonDx/status/2133602115507691611) – Semantica Diff: browser playground to test rules, find counterexamples and prove properties in Lean; bring your own rules.
 - First seen 2026-12-09, last checked 2026-12-17.
 
 <a id="ontario"></a>
@@ -645,7 +660,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Source: [Further Swiss repositories, not reviewed (three-language comparison)](https://github.com/apapez/swiss-law-lean)
 - Source: [Outside recheck by VLRS (Checkable Law), trial run under no annex, not reviewed: the 304 reference faults, read in German (11 Dec 2026): 218 resolved at another date, 33 dangling, 53 undetermined](https://github.com/checkablelaw/vlrs/blob/main/runs/ch/REPORT.md)
 - Post: [@_DBrugger, 2026-12-13](https://x.com/_DBrugger/status/2132191540671893913) – X article by a Swiss legal-tech lawyer: cites the Italian-version sentence and ceiling/floor errors and argues for language-version checks in drafting.
-- First seen 2026-12-09, last checked 2026-12-14.
+- Post: [@swissspidy, 2026-12-11](https://x.com/swissspidy/status/2131421525505143080) – Blog post: 2,000+ Swiss federal acts checked with Lean and AI, 365 confirmed errors, 51 substantive.
+- First seen 2026-12-09, last checked 2026-12-17.
 
 <a id="uk-social-security"></a>
 ### uk-law-as-lean: UK social security legislation, structure plus LLM rule extraction
@@ -701,7 +717,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Techniques:** ref-resolve (7,467 cross-references proved sound in kernel); in-force (repealed-law findings and repeal bill linter); deontic-types (typed Hohfeld Norm kernel for a few rules); conflicts (Hohfeldian semantic conflict theorems across national laws); proved-vs-read (532 kernel faults triaged to 206 judged genuine)
 - **Approach (A, L1 (a few small Hohfeldian and arithmetic theorems)):** Lexifina method applied to the national corpus: structure, proved cross-references, kernel-checked structural faults (532, of which 206 judged genuine after triage). A small kernel of typed Hohfeld norms covers a few rules; a bill linter runs on a repeal bill; web explorer with source quotes.
 - **To do:** Licence absent; the web explorer on GitHub Pages was not opened.
-- First seen 2026-12-09, last checked 2026-12-09.
+- Post: [@nicolasburtey, 2026-12-08](https://x.com/nicolasburtey/status/2130367921410957609) – Ran the approach on El Salvador banking laws and lists the laws with logic errors.
+- First seen 2026-12-09, last checked 2026-12-17.
 
 <a id="japan-jp-law-verification"></a>
 ### jp-law-verification-: Japanese law archive analysis with Lean certificates
@@ -757,7 +774,10 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Approach (A, L1):** Lexifina-style reference layer; focus on references to repealed provisions. Each published fault has a Lean theorem; "certain" faults are confirmed against the official text, "probable" ones still pending. Version 2 (12 Dec 2026) checks all 116,748 state subsections and adds 3,034 theorems (repealed references, wrong or impossible dates, missing articles or acts, repeated words). Separate data licence (CC BY 4.0).
 - Source: [Outside recheck by VLRS (Checkable Law), trial run under no annex, not reviewed: the 682 flagged references in state law in force (8 Dec 2026): 670 resolved at another date, 9 resolved, 2 dangling, 1 undetermined](https://github.com/checkablelaw/vlrs/blob/main/runs/it/REPORT.md)
 - Post: [@betterhn20, 2026-12-10](https://x.com/betterhn20/status/2131133863715815544) – Hacker News front-page bot: "We formalized the Italian law using Lean and found 1,658 errors".
-- First seen 2026-12-10, last checked 2026-12-13.
+- Post: [@v2Dark, 2026-12-09](https://x.com/v2Dark/status/2130727953621192905) – Dismisses the Italian claim as computing ignorance.
+- Post: [@mazzettam2, 2026-12-09](https://x.com/mazzettam2/status/2130767972415291775) – On close reading the Italian findings are trivia or references to dead provisions.
+- Post: [@PhilippaSigl, 2026-12-09](https://x.com/PhilippaSigl/status/2130767409258651756) – Asks who is doing this for German and EU law, quoting the Italian project.
+- First seen 2026-12-10, last checked 2026-12-17.
 
 <a id="netherlands-dutch-law"></a>
 ### lean-dutch-law: every Dutch national regeling in force
@@ -1025,7 +1045,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Techniques:** versions (Every reform since 1980 replayed byte for byte); proved-vs-read (Contradictions marked Lean or Read); conflicts (Lists rules in force that cannot both be followed)
 - **Approach (A, L1):** Replays every reform as an edit and checks the result; measures spent text (48% of words in force regulate past events) and lists 15 contradictions between rules in force, of which 2 are proved in Lean (both quotes present) and 13 rest on reading. Separate from the existing Chile entry.
 - **Copied by:** mexico-leanstitucion
-- First seen 2026-12-10, last checked 2026-12-10.
+- Post: [@maria_rcks, 2026-12-10](https://x.com/maria_rcks/status/2131153183351455833) – Chilean Constitution rewritten in Lean; quips that 48% of it is dead code.
+- First seen 2026-12-10, last checked 2026-12-17.
 
 <a id="argentina-lucasputer"></a>
 ### Derecho argentino en Lean (lucasputer): references across InfoLEG versions
@@ -1066,7 +1087,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Techniques:** llm-extraction (Two AI readers triage flagged citations, a third checks raw text); ref-resolve (Lean re-checks each citation lookup); in-force (Citations to repealed or missing provisions kept as faults); proved-vs-read (Critique file says which criticisms of copied projects apply)
 - **Approach (A, L1):** A script flags suspect citations, two independent AI readings triage them, and a third AI check against the raw e-Laws text keeps the survivors; Lean re-checks each lookup. A critique file lists which criticisms of the projects it copies also apply to it. Separate from the richardsondx Ontario entry.
 - Source: [Found via the Legalese list (legal-formalization-resources)](https://github.com/legalese/legal-formalization-resources)
-- First seen 2026-12-10, last checked 2026-12-12.
+- Post: [@jaxson, 2026-12-09](https://x.com/jaxson/status/2130662134329536571) – Launch: 3,084 Ontario statutes and regulations, 198,760 references kernel-checked, 1,390 flagged, 412 confirmed by two AI readers.
+- First seen 2026-12-10, last checked 2026-12-17.
 
 <a id="russia-zakonlean"></a>
 ### zakonlean: the Constitution of the Russian Federation replayed through 157 edits and 20 laws
@@ -1133,6 +1155,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Approach (A, L1):** Structural, arithmetic and textual facts about a pinned snapshot, plus a public observatory site. The README states the theorems are not legal advice and cites a preregistration.
 - Post: [@CrafterStation, 2026-12-12](https://x.com/CrafterStation/status/2131569807854100565) – Says everything is public under MIT on official SPIJ/SPLey texts, with a public observatory site; certifies textual facts, not legal advice.
 - Post: [@RaillyHugo, 2026-12-12](https://x.com/RaillyHugo/status/2131570655560925205) – Quote of the Crafter Research launch: a statute whose minimum fine exceeds its maximum, 17 collisions in pending bills, 453 theorems, open source observatory.
+- Post: [@CrafterStation, 2026-12-12](https://x.com/CrafterStation/status/2131742366679630321) – v0.3.0: Congress bill tracker, Obsidian vault with 2,817 citations, legal hierarchy in Lean (401 theorems), web linter.
 - First seen 2026-12-11, last checked 2026-12-17.
 
 <a id="south-africa-rsa-lean"></a>
@@ -1653,7 +1676,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Approach (A, L1):** Three stages: parse each norm to a structure file, run checks as compiled Lean, then prove each candidate as a small theorem. Findings stay candidates until a person or second model confirms them; checks that fail hand review are withheld.
 - **To do:** No run of the whole collection yet: the evidence store that serves raw copies does not exist. README reports 168-norm sample results only; reference-to-nothing held back (0 of 12 candidates held).
 - Source: [Open World Laws (main repository of the same author)](https://github.com/lefttocodify/open-world-laws)
-- First seen 2026-12-12, last checked 2026-12-12.
+- Post: [@karlasuarr, 2026-12-12](https://x.com/karlasuarr/status/2131556269714735244) – Open World Laws thread: a Lean-verified repository of written laws, starting with 43 questions about Spain.
+- First seen 2026-12-12, last checked 2026-12-17.
 
 <a id="pakistan-bharara"></a>
 ### lean-pakistan-constitution: every Article as data, fault lists proved exact, and arithmetic models of elections, seats and amendment votes
@@ -2019,7 +2043,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Approach (A, L1):** Route A run over Spanish national law, following Lexifina's method: references to articles that no longer exist are traced to the reform that moved or repealed them. Examples in the thread: a February 2026 decree moved the workplace-accident insurance rates into the Social Security Act and 24 regulations still point to the repealed table (91 references); Law 30/1992 on administrative procedure, repealed in 2016, is still cited 1,753 times, and 8,816 references point to laws repealed in full. The author's caveat: these are outdated references, not always legal gaps, since repealing laws sometimes redirect old citations. No repository has been published.
 - **To do:** On 13 Dec a separate repository over the same 8,878 BOE state norms appeared (spain-boe-references-quiquealfa, 506 dangling references); nothing links it to this author, so it is kept apart.
 - Post: [@HGongra, 2026-12-13](https://x.com/HGongra/status/2132124491589583346) – Author, quoting Lexifina's launch: all 8,878 national laws, 271,033 cross-references, 1,382 pointing to articles that no longer exist, each traced to the reform that broke it and proved in Lean.
-- First seen 2026-12-13, last checked 2026-12-14.
+- Post: [@ohernandezdev, 2026-12-13](https://x.com/ohernandezdev/status/2132147549419024416) – Summary of the Spanish run: 1,382 references to articles that no longer exist across 8,878 laws.
+- First seen 2026-12-13, last checked 2026-12-17.
 
 <a id="brazil-brlaw-caarlos0"></a>
 ### lean-brlaw: Lean 4 audits of municipal legislation in Paraná, Brazil
@@ -2258,6 +2283,10 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@QuetzalRG, 2026-12-10](https://x.com/QuetzalRG/status/2131075408863101010) – Thread on tax cliffs: a floor in art. 93 LISR proved in Lean to avoid them; site with 25 reform proposals.
 - Post: [@QuetzalRG, 2026-12-12](https://x.com/QuetzalRG/status/2131885686500246012) – Cross-check in Lean of a Mexican Senate bill for a general AI law against the EU AI Act, using the eu-law-lean repository: six sample startups run through both; the answer to "stricter than the EU" depends on the product (fines, timing of obligations, certification routes and prohibitions differ).
 - Post: [@QuetzalRG, 2026-12-13](https://x.com/QuetzalRG/status/2131827013967024587) – Thread: the General Law on Artificial Intelligence bill (240 articles) checked before the vote; two points to correct, 144 internal citations resolve.
+- Post: [@QuetzalRG, 2026-12-09](https://x.com/QuetzalRG/status/2130564884538486922) – Thread start: 587 Mexican laws and codes in Lean, 91 confirmed live bugs and points on the 2027 labour reform.
+- Post: [@QuetzalRG, 2026-12-09](https://x.com/QuetzalRG/status/2130589716907217219) – First result shown: a one-cent gross raise can cut monthly net pay by about 535 pesos in 2026.
+- Post: [@QuetzalRG, 2026-12-09](https://x.com/QuetzalRG/status/2130566493783887902) – Work in progress; invites comments and law proposals; links site and repository; not legal advice.
+- Post: [@QuetzalRG, 2026-12-10](https://x.com/QuetzalRG/status/2131074477480165866) – 260 laws that mention the minimum wage (938 articles): a one-cent rise above the minimum triggers four cliffs at once.
 - First seen 2026-12-09, last checked 2026-12-17.
 
 <a id="sweden"></a>
@@ -2287,7 +2316,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Techniques:** versions (tax-year statute versions each modelled); differential (disagreements with other engines traced back to statute); proved-vs-read (recomputation witnesses versus AI review and missing human sign-off)
 - **Approach (A+B, L3 (partial)):** Inspired by a Lexifina post on the US tax code. Section-level modelling plus an executable calculator whose results come with Lean witnesses. Only about a quarter of versions have a recomputation entry and none has external human sign-off, so the proved rung is partial. Disagreements with other engines are traced back to statute.
 - Source: [Lexifina: Formalizing the US tax code (cited as inspiration)](https://lexifina.com/blog/formalizing-the-us-tax-code)
-- First seen 2026-12-09, last checked 2026-12-09.
+- Post: [@introsp3ctor, 2026-12-05](https://x.com/introsp3ctor/status/2129000888006025362) – Points to the California tax code in Lean.
+- First seen 2026-12-09, last checked 2026-12-17.
 
 <a id="brazil-leis-formais"></a>
 ### leis-formais: Brazilian Constitution with proved procedure rules
@@ -2330,7 +2360,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **To do:** Live explorer at derleme.mfurkan.dev not opened.
 - Source: [Project note (Turkish)](https://mfurkan.dev/projeler/mevzuat-derlemesi/)
 - Post: [@mfurkan_akinci, 2026-12-10](https://x.com/mfurkan_akinci/status/2131076082879418438) – Adds citation scans of 382 data-protection and 10,358 competition authority decisions, and models of enforcement, pensions and inheritance law.
-- First seen 2026-12-09, last checked 2026-12-16.
+- Post: [@mfurkan_akinci, 2026-12-09](https://x.com/mfurkan_akinci/status/2130678777747292576) – Launch: lean-turkish-law, to see how far formal verification goes on Turkish legislation and where it stops.
+- First seen 2026-12-09, last checked 2026-12-17.
 
 <a id="france-impots"></a>
 ### impots-lean: French tax law (CGI) with calculators, cliff proofs and a defect audit
@@ -2381,7 +2412,12 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@deadbee0, 2026-12-10](https://x.com/deadbee0/status/2130958386107965707) – Critique: the 2,955 errors are injected mutations (Mutation.lean); text replay is a verified git blame, not formalised law.
 - Post: [@0xSushant, 2026-12-10](https://x.com/0xSushant/status/2131063520452333718) – X article arguing the Constitution has not been turned into code; questions the project's claims.
 - Post: [@srajagopalan, 2026-12-10](https://x.com/srajagopalan/status/2131035727731233210) – Limitation: provisions still in the text can be obsolete because of court rulings (e.g. appointment of judges by memorandum).
-- First seen 2026-12-10, last checked 2026-12-14.
+- Post: [@Fintech03, 2026-12-10](https://x.com/Fintech03/status/2130992245587493066) – Explains the replay of 710 amendment operations from 1949 reproducing the official text, with errors in the printed copy.
+- Post: [@akashjana__, 2026-12-10](https://x.com/akashjana__/status/2131029314900771143) – Calls it string matching and quote verification; Lean unnecessary.
+- Post: [@kuberwastaken, 2026-12-11](https://x.com/kuberwastaken/status/2131298909108777446) – Author: full semantics would mean making interpretive calls courts make; the project aims to ease work instead.
+- Post: [@pranesh, 2026-12-10](https://x.com/pranesh/status/2131053420828332334) – Apart from toy cases there is no semantic formalisation, yet the project speaks of formalisation.
+- Post: [@Shreekar_11, 2026-12-10](https://x.com/Shreekar_11/status/2131025989232955806) – Likes the site but most articles are raw text; Lean not used for what it is best at.
+- First seen 2026-12-10, last checked 2026-12-17.
 
 <a id="eu-law-lean"></a>
 ### eu-law-lean: EU regulations and directives as executable rules in Lean
@@ -2407,6 +2443,7 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@val_strch, 2026-12-14](https://x.com/val_strch/status/2132586143950721469) – Progress note: 10,000 articles reached.
 - Post: [@val_strch, 2026-12-15](https://x.com/val_strch/status/2132948048435425776) – Progress note: 60% threshold reached.
 - Post: [@val_strch, 2026-12-17](https://x.com/val_strch/status/2133460638668111918) – Short progress update from the author with a repo link.
+- Post: [@val_strch, 2026-12-11](https://x.com/val_strch/status/2131378178568376610) – VLRS re-read 879 EU references from CELLAR and found the same stale ones; hand check found a bug in VLRS.
 - First seen 2026-12-10, last checked 2026-12-17.
 
 <a id="austria-offenes-recht"></a>
@@ -2759,7 +2796,10 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@sanjaygsub, 2026-12-10](https://x.com/sanjaygsub/status/2131104876138750244) – Pramaana formalised 97 US federal and state tax forms over 3,775 statutory sections; Prameya back-translates Lean to English; vetted by tax experts.
 - Post: [@PramaanaLabs, 2026-12-10](https://x.com/PramaanaLabs/status/2131119068396785842) – Company post: claims 100% verified accuracy on tax computation vs about 60% for frontier models, with a proof per step.
 - Post: [@vkhosla, 2026-12-11](https://x.com/vkhosla/status/2131189864574210419) – Investor post: Pramaana scored 100% on a tax benchmark, and formalising it exposed 40 of 820 benchmark cells that are unsolvable or contradict tax law.
-- First seen 2026-12-09, last checked 2026-12-11.
+- Post: [@KanuGulati, 2026-12-10](https://x.com/KanuGulati/status/2131144987412996098) – Investor: the tax-law translation and back-translation were audited by tax experts; TaxCalcBench saturated.
+- Post: [@ashpande18, 2026-12-10](https://x.com/ashpande18/status/2131019869600858180) – Points to Pramaana as doing the work carefully, unlike quick LLM-plus-Lean runs.
+- Post: [@ankushpd, 2026-12-11](https://x.com/ankushpd/status/2131413007120970205) – Asks why this translation is more accurate than others; back-translation reviewed by humans does not remove errors.
+- First seen 2026-12-09, last checked 2026-12-17.
 
 <a id="uk-tax-household"></a>
 ### uk-tax-lean: UK tax and benefit system for one household, 2026-27
@@ -4481,6 +4521,14 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Post: [@mengwong, 2026-12-17](https://x.com/mengwong/status/2133367143723065354) – L4 author proposes embedding L4 in Lean as an upgrade path for law-in-Lean projects, keeping Lean as the brand while adding formal semantics.
 - Post: [@mengwong, 2026-12-17](https://x.com/mengwong/status/2133371743385583974) – Notes that the Canadian project, criticised for lacking formal semantics, is now working on semantics; shares a history of legal formalisation.
 - Post: [@nikogrupen, 2026-12-14](https://x.com/nikogrupen/status/2132318090809709028) – Short video post: a legal agent benchmark said to be compiled in Lean, shown as a visualisation; no code or method linked. Replies are mostly mocking.
+- Post: [@hackerdocc, 2026-12-10](https://x.com/hackerdocc/status/2131062845450404081) – Lean used as a marketing word for magically correct; most law projects are string reference trackers doable in Python.
+- Post: [@tlehman, 2026-12-10](https://x.com/tlehman/status/2131077509613777254) – Lean proofs are only as good as their semantics; legal semantics are checked by judges, not machines.
+- Post: [@digitaldutta, 2026-12-10](https://x.com/digitaldutta/status/2130910046158778557) – Replacing law with code makes law too rigid; dangerous to suggest formal implementation in Lean.
+- Post: [@provisionalidea, 2026-12-09](https://x.com/provisionalidea/status/2130775402486628512) – The wave reinvents the 1980s push to formalise law in logic engines.
+- Post: [@lex_node, 2026-12-12](https://x.com/lex_node/status/2131543308061004136) – Recommends Diver's Digisprudence as a counterpoint while disagreeing with its anti-computational stance.
+- Post: [@lablegal101, 2026-12-14](https://x.com/lablegal101/status/2132539157515780591) – Lean adds nothing beyond spotting antinomies; lists what would add value (sources, conflict rules, competence).
+- Post: [@ashwinraghav, 2026-12-11](https://x.com/ashwinraghav/status/2131348343242760602) – "Proven in Lean" only says the checker passed, not that the code matches what the claim means.
+- Post: [@xamgore, 2026-12-08](https://x.com/xamgore/status/2130134658142851573) – Tried one paragraph of the Russian tax code in Catala, then considered Lean; explains why neither fits literally.
 - First seen 2026-12-09, last checked 2026-12-17.
 
 <a id="china-criminal-formalization"></a>
@@ -4594,7 +4642,8 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - Source: [Combined audit of both codes](https://github.com/renoirvieir4/lean-brazilian-federal-constitution/blob/d4d2abea7153ea15ce5eb27e16b20f50167cf454/CROSSCHECK.md)
 - Source: [Joint package lean-brazilian-law (13 Dec 2026): Constitution, Civil Code and criminal laws in one Lean build with joint checks and an agent skill; 163 instruments, 3,783 articles, 2,832 executable catalog entries (README)](https://github.com/renoirvieir4/lean-brazilian-law)
 - Post: [@renoirvieira, 2026-12-13](https://x.com/renoirvieira/status/2132172416638193916) – Author notes that the map now lists his three Brazilian projects by route (reference, executable, reasoning, logic).
-- First seen 2026-12-10, last checked 2026-12-13.
+- Post: [@renoirvieira, 2026-12-12](https://x.com/renoirvieira/status/2131863968096600215) – Author adds the Constitution repository as the base against which the other Brazilian codes are tested.
+- First seen 2026-12-10, last checked 2026-12-17.
 
 ## A+C. Combined approaches
 

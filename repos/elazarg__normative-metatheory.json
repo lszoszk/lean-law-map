@@ -1,0 +1,163 @@
+{
+ "repo": "elazarg/normative-metatheory",
+ "url": "https://github.com/elazarg/normative-metatheory",
+ "checked_at": "2026-12-17T19:22+00:00",
+ "description": "A mathematical study of law, morality and conventions, with examples and proofs in Lean.",
+ "homepage": "",
+ "licence": null,
+ "created_at": "2026-12-17T11:59:53Z",
+ "pushed_at": "2026-12-17T19:06:41Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 467,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-17T19:06:39Z",
+  "message": "Verify finite generation and row deletion for the hidden recognition test"
+ },
+ "commit_count": 23,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CONTRIBUTING.md",
+  "Normative.lean",
+  "Normative",
+  "README.md",
+  "REFERENCES.md",
+  "experiment",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "research",
+  "theory"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"metatheory\"\nversion = \"0.1.0\"\ndefaultTargets = [\"Normative\"]\n\n[leanOptions]\nautoImplicit = false\n\n[[require]]\nname = \"mathlib\"\nscope = \"leanprover-community\"\nrev = \"v4.37.0\"\n\n[[lean_lib]]\nname = \"Normative\"",
+ "lake_deps": [
+  {
+   "name": "mathlib",
+   "rev": "b19a33db3379",
+   "inputRev": "v4.37.0",
+   "url": "https://github.com/leanprover-community/mathlib4"
+  },
+  {
+   "name": "plausible",
+   "rev": "a8bf4891aaf6",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/plausible"
+  },
+  {
+   "name": "LeanSearchClient",
+   "rev": "bb1df0f7eae8",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/LeanSearchClient"
+  },
+  {
+   "name": "importGraph",
+   "rev": "f0ec96a5dd1e",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/import-graph"
+  },
+  {
+   "name": "proofwidgets",
+   "rev": "b73b2425e20b",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/ProofWidgets4"
+  },
+  {
+   "name": "aesop",
+   "rev": "ca855b22e68c",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/aesop"
+  },
+  {
+   "name": "Qq",
+   "rev": "18f91fdfbd84",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/quote4"
+  },
+  {
+   "name": "batteries",
+   "rev": "18769424d1fb",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/batteries"
+  },
+  {
+   "name": "Cli",
+   "rev": "34f029c3662d",
+   "inputRev": "v4.37.0",
+   "url": "https://github.com/leanprover/lean4-cli"
+  }
+ ],
+ "uses_mathlib": true,
+ "readme_head": "# Normative metatheory Laws, moral codes and conventions guide conduct. They can also give people the power to change what others may or must do. A promise can create a duty, a creditor can release a debtor, and a court can settle a dispute even when its ruling is mistaken. This project studies math",
+ "tree_truncated": false,
+ "n_files": 125,
+ "n_lean_files": 42,
+ "lean_bytes": 284960,
+ "ext_counts": {
+  ".md": 54,
+  ".lean": 42,
+  ".txt": 18,
+  ".py": 4,
+  ".yml": 2,
+  "(none)": 2,
+  ".json": 2,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "Normative.lean",
+  "Normative/Alignment.lean",
+  "Normative/AlignmentEvidence.lean",
+  "Normative/Authority.lean",
+  "Normative/BudgetInterval.lean",
+  "Normative/Causality.lean",
+  "Normative/Channel.lean",
+  "Normative/ClaimChoice.lean",
+  "Normative/CommonWitness.lean",
+  "Normative/Dispatch.lean",
+  "Normative/Dynamics.lean",
+  "Normative/Evidence.lean",
+  "Normative/Examples.lean",
+  "Normative/Explanation.lean",
+  "Normative/Guidance.lean"
+ ],
+ "workflows": [
+  "Check the proofs"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Check the proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-17T19:06:43Z"
+  },
+  {
+   "name": "Check the proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-17T18:40:02Z"
+  },
+  {
+   "name": "Check the proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-17T16:52:27Z"
+  },
+  {
+   "name": "Check the proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-17T13:03:07Z"
+  },
+  {
+   "name": "Check the proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-17T12:19:25Z"
+  }
+ ]
+}

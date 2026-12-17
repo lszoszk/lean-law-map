@@ -1,0 +1,108 @@
+{
+ "repo": "akhil-619/taxlean",
+ "url": "https://github.com/akhil-619/taxlean",
+ "checked_at": "2026-12-17T19:22+00:00",
+ "description": "India's Income-tax Act 2025 in Lean 4: tax engine, cross-reference checks, regime break-even, Rules check. Not tax advice.",
+ "homepage": null,
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-17T13:08:52Z",
+ "pushed_at": "2026-12-17T15:00:58Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 756,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-17T15:00:07Z",
+  "message": "Wording: surcharge-tier dips, scope of proofs"
+ },
+ "commit_count": 5,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "SOURCES.md",
+  "STATUS.md",
+  "TaxLean.lean",
+  "TaxLean",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "reports",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"taxlean\"\nversion = \"0.1.0\"\ndefaultTargets = [\"TaxLean\"]\n\n[[lean_lib]]\nname = \"TaxLean\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "![build](https://github.com/akhil-619/taxlean/actions/workflows/build.yml/badge.svg) # TaxLean: India's Income-tax Act, 2025 in Lean 4 We put India's new **Income-tax Act, 2025** (as amended by the **Finance Act, 2026**) and the **Income-tax Rules, 2026** into [Lean 4](https://lean-lang.org/), a pro",
+ "tree_truncated": false,
+ "n_files": 48,
+ "n_lean_files": 12,
+ "lean_bytes": 444014,
+ "ext_counts": {
+  ".lean": 12,
+  ".py": 12,
+  ".md": 7,
+  ".csv": 6,
+  "(none)": 4,
+  ".json": 4,
+  ".yml": 1,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "TaxLean.lean",
+  "TaxLean/Act/Data.lean",
+  "TaxLean/Act/Resolve.lean",
+  "TaxLean/CapitalGains.lean",
+  "TaxLean/Model.lean",
+  "TaxLean/Monotone.lean",
+  "TaxLean/Proofs.lean",
+  "TaxLean/Regime.lean",
+  "TaxLean/RegimeTable.lean",
+  "TaxLean/Surcharge.lean",
+  "TaxLean/Theorems.lean",
+  "tools/work3/breakeven_scan.lean"
+ ],
+ "workflows": [
+  "build"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-17T15:01:00Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-17T14:58:28Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-17T14:05:54Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-17T13:40:00Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-17T13:11:24Z"
+  }
+ ]
+}

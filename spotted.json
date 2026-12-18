@@ -1,32 +1,32 @@
 {
- "checked": "2026-12-18T17:20:04Z",
+ "checked": "2026-12-18T23:20:04Z",
  "repos": [
-  {
-   "created": "2026-12-18",
-   "description": "多法域形式化法律推理 | Lean 4 models for comparative law, legal versioning, counterexamples and legislative reform",
-   "language": "Lean",
-   "name": "renjie22122-maker/Multi_Jurisdictional_Formal_Legal_Reasoning",
-   "pushed": "2026-12-18",
-   "stars": 0,
-   "url": "https://github.com/renjie22122-maker/Multi_Jurisdictional_Formal_Legal_Reasoning"
-  },
   {
    "created": "2026-12-18",
    "description": "",
    "language": "Lean",
-   "name": "zharia/legal-za-uniform-rules-of-court",
+   "name": "zharia/legal-za-domestic-violence-act",
    "pushed": "2026-12-18",
    "stars": 0,
-   "url": "https://github.com/zharia/legal-za-uniform-rules-of-court"
+   "url": "https://github.com/zharia/legal-za-domestic-violence-act"
   },
   {
    "created": "2026-12-18",
-   "description": "The UK's constitutional Acts, and every change to them, as code a computer can check (Lean 4).",
+   "description": "Open-source, educational Lean 4 seed for auditing Kerala Police Manual citations (not legal advice)",
    "language": "Lean",
-   "name": "vishakhaytwork-beep/leancharta",
+   "name": "rkever2000/kerala-police-manual-lean",
    "pushed": "2026-12-18",
    "stars": 0,
-   "url": "https://github.com/vishakhaytwork-beep/leancharta"
+   "url": "https://github.com/rkever2000/kerala-police-manual-lean"
+  },
+  {
+   "created": "2026-12-18",
+   "description": "Toronto municipal by-laws in Lean 4, starting with a scoped Chapter 813 pilot",
+   "language": "Python",
+   "name": "richardsondx/lean-toronto-law",
+   "pushed": "2026-12-18",
+   "stars": 0,
+   "url": "https://github.com/richardsondx/lean-toronto-law"
   },
   {
    "created": "2026-12-12",

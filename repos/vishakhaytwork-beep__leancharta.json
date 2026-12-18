@@ -1,0 +1,96 @@
+{
+ "repo": "vishakhaytwork-beep/leancharta",
+ "url": "https://github.com/vishakhaytwork-beep/leancharta",
+ "checked_at": "2026-12-18T18:00+00:00",
+ "description": "The UK's constitutional Acts, and every change to them, as code a computer can check (Lean 4).",
+ "homepage": null,
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-18T17:15:21Z",
+ "pushed_at": "2026-12-18T17:39:58Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 0,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-18T17:37:34Z",
+  "message": "Check every inserted passage against the Act or order that made it"
+ },
+ "commit_count": 3,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Audit.lean",
+  "LICENSE",
+  "Leancharta.lean",
+  "Leancharta",
+  "NOTICE",
+  "README.md",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "site",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"Leancharta\"\ndefaultTargets = [\"Leancharta\"]\n\n[[lean_lib]]\nname = \"Leancharta\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<h1 align=\"center\">Leancharta</h1> <p align=\"center\"><i>The UK's constitutional Acts, and every change to them, as code a computer can check.</i></p> --- The UK has no single written constitution. Its rules are spread across Acts of Parliament, each amended many times by later Acts and by orders mad",
+ "tree_truncated": false,
+ "n_files": 43,
+ "n_lean_files": 12,
+ "lean_bytes": 267693,
+ "ext_counts": {
+  ".lean": 12,
+  ".json": 12,
+  ".py": 8,
+  "(none)": 4,
+  ".js": 2,
+  ".yml": 1,
+  ".md": 1,
+  ".toml": 1,
+  ".html": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "Audit.lean",
+  "Leancharta.lean",
+  "Leancharta/Acts/HRA1998.lean",
+  "Leancharta/Acts/PA1911.lean",
+  "Leancharta/Acts/PA1949.lean",
+  "Leancharta/Examples.lean",
+  "Leancharta/Findings.lean",
+  "Leancharta/Kernel/History.lean",
+  "Leancharta/Kernel/Quote.lean",
+  "Leancharta/Kernel/Syntax.lean",
+  "Leancharta/Kernel/Text.lean",
+  "Leancharta/Quotations.lean"
+ ],
+ "workflows": [
+  "build"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-18T17:40:00Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-18T17:27:30Z"
+  },
+  {
+   "name": "build",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-18T17:15:33Z"
+  }
+ ]
+}

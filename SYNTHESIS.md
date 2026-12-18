@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 19 (17 December 2026, evening). 309 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 20 (18 December 2026, morning). 311 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -145,6 +145,8 @@ Human-rights and international law are no longer absent, but coverage is thin an
 
 **What run 19 (17 Dec, evening) changed.** Three entries were added, all from GitHub (X was not searched in this run). A new UK audit (Calcutatator) works on commencement and territorial extent rather than citations alone: each question of whether a provision is in force in England and Wales, Scotland or Northern Ireland on a date is recorded in Lean as established, ruled out or unverified, and 732,532 of 2,748,440 such questions for 2010–2025 remain open; 64 wording defects in 48 Acts and instruments are documented against dated XML editions and original texts. Its README says a count of theorems or references does not measure how much UK law is formalised. TaxLean (India) models the Income-tax Act, 2025 as a tax engine with proofs over every income (tax never falls as income rises), exact break-even points between the old and new regimes, and a phrase in s.156(2)(b) computed under both readings; a cross-reference check found four citation slips, confirmed in the Gazette, none of which changes the tax due. Its CI builds every proof and rejects sorry and native_decide. Route D gained a third project: the author of the Law rule language published a Mathlib library on preference, permission and power in normative systems, with a worked example of a forbidden ruling that still binds. Romania's coerent now counts as Checked (CI builds its Lean rules on every push). Reported figures moved in three audits: the CPR project for England and Wales now lists 177 defects in the official text (was 140) and 40 editorial issues on legislation.gov.uk, without an overall total; Canada's tax project re-derived its 63 faults from the official XML as raw records not yet checked by hand; and Portugal's all-acts run now gives 2,496 candidates, with AI readers confirming 401 of 902 sampled.
 
+**What run 20 (18 Dec, morning) changed.** Two entries were added from GitHub (X was not searched: the browser was not connected), and one announced project became public. Japan's Law as Code is the first route-B project here whose engine is not in Lean: 36 narrow rules run in TypeScript in the browser, and Lean holds small arithmetic specifications (57 theorems on thresholds, minimality and monotonicity) whose outputs are diffed against the engine over 547,046 rows; questions with contested facts return "individual review" instead of a number. A Croatian gazette crawler (nn-ingest) holds one act, the 2002 special tax on motor vehicles, written in Lean, Catala and L4 side by side; the Lean version proves where three readings of one surcharge rule disagree and that the tax never fell across the 2000–2002 tables. It is the first logged case of the same statute in all three languages in one folder. The Belgian sigmadelta repository, announced on 10 Dec, is now public: the Vlaamse Codex, Justel and Gallilex relations as Lean data in the Dutch method, with 1 dangling document relation, 6 article relations pointing at missing articles and 14 with a mismatched article number proved in the Codex.
+
 ## Watch list for next runs
 
 - repos for Dao (UNFCCC) and Seferu (Brazil); Anno's repository (team-mirai/jp-law-lean) was found in run 2;
@@ -166,5 +168,6 @@ Human-rights and international law are no longer absent, but coverage is thin an
 - the Australian repository continued as liubosdzl33/lean4-au-law (logged 16 Dec); the Hungarian citation resolver (citation-kane, no findings on real law yet);
 - Lean code behind the AI Act × Platform Work Directive thread (apolmig); ProvenGMP beyond its first public draft;
 - a Canadian monorepo (leancanada) with a plan but no Lean projects yet; Ecuador's 123 findings still awaiting an official check;
-- code for Uruguay's Lexigrafo audit (site only); a lawyer review of the Belgian bilingual findings; whether the Shulchan Aruch reading layer is reused for state law;
+- code for Uruguay's Lexigrafo audit (site only); a lawyer review of the Belgian bilingual findings; whether the Belgian Codex check (sigmadelta) gets CI; whether the Shulchan Aruch reading layer is reused for state law;
 - the UK commencement and extent audit (Calcutatator): whether its open questions shrink and CI is added; the external Légifrance review of 30 CGI Lean findings; how the Israeli project brings case law in after its request for comments; whether any project takes up L4 embedded in Lean.
+- whether the Croatian Lean, Catala and L4 versions of the 2002 vehicle tax are compared in writing; whether Japan's Law as Code moves rules from TypeScript into Lean.

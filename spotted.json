@@ -1,14 +1,23 @@
 {
- "checked": "2026-12-18T05:20:03Z",
+ "checked": "2026-12-18T11:20:04Z",
  "repos": [
   {
-   "created": "2026-12-16",
-   "description": "日本法の条文と判定を結ぶ、検証可能な Rules as Code。根拠・境界事例・形式証明・再現ログを公開。",
-   "language": "TypeScript",
-   "name": "muratataturo/japan-law-as-code",
+   "created": "2026-12-18",
+   "description": "多法域形式化法律推理 | Lean 4 models for comparative law, legal versioning, counterexamples and legislative reform",
+   "language": "Lean",
+   "name": "renjie22122-maker/Multi_Jurisdictional_Formal_Legal_Reasoning",
    "pushed": "2026-12-18",
    "stars": 0,
-   "url": "https://github.com/muratataturo/japan-law-as-code"
+   "url": "https://github.com/renjie22122-maker/Multi_Jurisdictional_Formal_Legal_Reasoning"
+  },
+  {
+   "created": "2026-12-18",
+   "description": "",
+   "language": "Lean",
+   "name": "zharia/legal-za-uniform-rules-of-court",
+   "pushed": "2026-12-18",
+   "stars": 0,
+   "url": "https://github.com/zharia/legal-za-uniform-rules-of-court"
   },
   {
    "created": "2026-12-12",

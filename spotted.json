@@ -1,33 +1,6 @@
 {
- "checked": "2026-12-19T11:20:03Z",
+ "checked": "2026-12-19T17:20:03Z",
  "repos": [
-  {
-   "created": "2026-12-18",
-   "description": "",
-   "language": "Lean",
-   "name": "zharia/legal-za-domestic-violence-act",
-   "pushed": "2026-12-19",
-   "stars": 0,
-   "url": "https://github.com/zharia/legal-za-domestic-violence-act"
-  },
-  {
-   "created": "2026-12-18",
-   "description": "Open-source, educational Lean 4 seed for auditing Kerala Police Manual citations (not legal advice)",
-   "language": "Lean",
-   "name": "rkever2000/kerala-police-manual-lean",
-   "pushed": "2026-12-18",
-   "stars": 0,
-   "url": "https://github.com/rkever2000/kerala-police-manual-lean"
-  },
-  {
-   "created": "2026-12-18",
-   "description": "Toronto municipal by-laws in Lean 4, starting with a scoped Chapter 813 pilot",
-   "language": "Python",
-   "name": "richardsondx/lean-toronto-law",
-   "pushed": "2026-12-18",
-   "stars": 0,
-   "url": "https://github.com/richardsondx/lean-toronto-law"
-  },
   {
    "created": "2026-12-12",
    "description": "",

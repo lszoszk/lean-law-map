@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 22 (19 December 2026, morning). 318 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 23 (19 December 2026, evening). 319 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -152,6 +152,8 @@ Human-rights and international law are no longer absent, but coverage is thin an
 
 **What run 22 (19 Dec, morning) changed.** Four entries were added. The Lean model of Canada's Bill C-22 claimed on X (none found in run 21) is public: it checks two widely shared posts about the bill against its text, and a theorem shows that the 180-day start of Part 1 does not by itself start metadata retention, while cabinet can still require it by that day; the constitutional part proves which court findings would decide the outcome and who bears the burden, not how a court will rule. The author of the South African Rules of Court model published a second corpus, the Domestic Violence Act and its 2022 Regulations, with CI. A Kerala Police Manual seed flags citations to the repealed IPC, CrPC and 1960 Police Act through a repeal map, but on synthetic sample orders only. Brazil's Licitei, a corpus of 232,863 norms long listed as non-Lean, now holds a separate Lean layer; its 706 confirmed errors (impossible dates, amounts in words that disagree with figures, wrong citation dates) come from Rust detection checked against the official text, and the README states that this detection is not a formal proof. The Canadian corpus author announced expansion to seven provinces and six cities, starting with a Toronto by-law pilot that has no Lean files yet. On X, the L4 author argued that Lean is too heavy for writing law and that lawyers need a readable controlled language, while planning to make L4 embeddable in Lean; a drafting experiment (Melke) proposed Lean as a spellcheck for inconsistencies while drafting rather than for formalising all law.
 
+**What run 23 (19 Dec, evening) changed.** One entry was added, from GitHub: a Danish student sketch (Lawlib) writes a few provisions of the Criminal Code, the Road Traffic Act and the Copyright Act as small decidable rules, with the Copyright Act overriding the Criminal Code's default fault standard, and records an AI agent's wrong answer to a legal question as a proof attempt that Lean rejects at the faulty step; its CI fails. Four repositories of one author (the pan-Latin American corpus, Mexico's tax rules, the USMCA and the Lean-lex framework) added a Lean build on every push and now count as Checked. On X, critique repeated two points: Catala already exists for rules that can be computed, and much of law cannot be proved; a reply added that XML standards for legislation (Akoma Ntoso, LegalDocML) are prior art the projects rarely cite. Reported figures moved in four audits: Bosnia and Herzegovina to 319 certified findings, China's lean-cn-law to 513 proved, Italy's to 33,840 references to dead text among 892,637, and one Hungarian statute-book audit to 245,497 references checked.
+
 ## Watch list for next runs
 
 - repos for Dao (UNFCCC) and Seferu (Brazil); Anno's repository (team-mirai/jp-law-lean) was found in run 2;
@@ -178,3 +180,4 @@ Human-rights and international law are no longer absent, but coverage is thin an
 - whether the Croatian Lean, Catala and L4 versions of the 2002 vehicle tax are compared in writing; whether Japan's Law as Code moves rules from TypeScript into Lean.
 - whether other route A projects answer the trusted-resolver critique (negative controls, published resolvers); Leancharta beyond its first three Acts; Bill C-22 after royal assent.
 - whether Licitei's Lean layer gets a CI run on its main branch; Lean files in the Toronto by-law pilot and the other announced provinces and cities; real Manual orders in the Kerala seed; code for the Melke drafting experiment; L4 embedded in Lean (announced by its author on 19 Dec).
+- whether the Danish Lawlib sketch gets a passing build and a README; the tax experiment announced on X by a critic of the prenup-in-Lean trend.

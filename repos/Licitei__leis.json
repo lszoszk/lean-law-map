@@ -1,0 +1,104 @@
+{
+ "repo": "Licitei/leis",
+ "url": "https://github.com/Licitei/leis",
+ "checked_at": "2026-12-19T08:44+00:00",
+ "description": "Leis brasileiras em Markdown.",
+ "homepage": "https://www.licitei.com.br",
+ "licence": "MIT",
+ "created_at": "2026-10-20T22:50:10Z",
+ "pushed_at": "2026-12-17T18:53:26Z",
+ "stars": 66,
+ "forks": 9,
+ "size_kb": 991168,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-17T18:53:26Z",
+  "message": "docs(irpf): documenta escopo, limites, documentos sintéticos IN 2.060/2021 e o que cada modo mede (#220)"
+ },
+ "commit_count": 786,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "COBERTURA.md",
+  "DIVULGACAO.md",
+  "ERROS.md",
+  "LICENSE",
+  "NIVEIS.md",
+  "README.en.md",
+  "README.md",
+  "REVISAO.md",
+  "assets",
+  "benchmark",
+  "estaduais",
+  "federal",
+  "municipais",
+  "provas",
+  "results",
+  "scripts",
+  "site"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Leis brasileiras em Markdown A [Lei Complementar nº 214/2025](federal/br-federal-lei-complementar-2025-01-16-214.md), da reforma tributária, mandava o Comitê Gestor do IBS enviar uma metodologia ao Tribunal de Contas da União \"até 31 de junho de 2026\". Junho só tem 30 dias: a data não existe. O er",
+ "tree_truncated": true,
+ "n_files": 71134,
+ "n_lean_files": 0,
+ "lean_bytes": 0,
+ "ext_counts": {
+  ".md": 70492,
+  ".png": 580,
+  ".jpg": 37,
+  ".py": 9,
+  ".yml": 5,
+  ".json": 5,
+  "(none)": 2,
+  ".jsonl": 2,
+  ".csv": 1,
+  ".java": 1
+ },
+ "sample_lean_paths": [],
+ "workflows": [
+  "Texto do acervo",
+  "Benchmark IRPF (documentos realistas e diferencial Rust)",
+  "Refinamento Rust → Lean (Aeneas)",
+  "Provas semânticas em Lean",
+  "Verificação formal"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Identidade federal",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-11-05T14:34:08Z"
+  },
+  {
+   "name": "Federal prioridade 5000–11999",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-11-05T14:34:08Z"
+  },
+  {
+   "name": "Integridade dos fac-símiles publicados",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-11-05T14:34:08Z"
+  },
+  {
+   "name": "Cobertura nacional e metadados BM25",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-11-05T14:34:08Z"
+  },
+  {
+   "name": "Integração do acervo",
+   "status": "completed",
+   "conclusion": "cancelled",
+   "date": "2026-11-05T14:34:08Z"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "repo": "MikeChongCan/lean-bill-c22",
+ "url": "https://github.com/MikeChongCan/lean-bill-c22",
+ "checked_at": "2026-12-19T08:43+00:00",
+ "description": "Bill C-22 (Lawful Access Act, 2026) in short: a sourced brief",
+ "homepage": "https://lean-bill-c22.realmikechong.com",
+ "licence": null,
+ "created_at": "2026-12-16T12:41:20Z",
+ "pushed_at": "2026-12-16T21:44:58Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 227,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-16T21:44:58Z",
+  "message": "Merge pull request #3 from MikeChongCan/review-fixes"
+ },
+ "commit_count": 18,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "C22.lean",
+  "C22",
+  "README-TLDR.md",
+  "README.es.md",
+  "README.fr.md",
+  "README.md",
+  "README.zh-Hant.md",
+  "README.zh.md",
+  "assets",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "site"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"c22\"\ndefaultTargets = [\"C22\"]\nmoreLeanArgs = [\"-DwarningAsError=true\"]\n\n[[lean_lib]]\nname = \"C22\"\nroots = [\"C22\", \"C22.Audit\"]\nglobs = [\"C22\", \"C22.+\"]",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Bill C-22 in short [TL;DR](README-TLDR.md) | **English** | [Español](README.es.md) | [Français](README.fr.md) | [繁體中文](README.zh-Hant.md) | [简体中文](README.zh.md) A short, sourced brief on Canada's Bill C-22, the *Lawful Access Act, 2026*. It starts from two X posts and checks them against the recor",
+ "tree_truncated": false,
+ "n_files": 30,
+ "n_lean_files": 12,
+ "lean_bytes": 90570,
+ "ext_counts": {
+  ".lean": 12,
+  ".md": 6,
+  ".jpg": 4,
+  "(none)": 3,
+  ".yml": 2,
+  ".json": 1,
+  ".toml": 1,
+  ".html": 1
+ },
+ "sample_lean_paths": [
+  "C22.lean",
+  "C22/Administrative.lean",
+  "C22/Analysis.lean",
+  "C22/Audit.lean",
+  "C22/Authorities.lean",
+  "C22/Bill.lean",
+  "C22/Challenge.lean",
+  "C22/Expression.lean",
+  "C22/Federalism.lean",
+  "C22/OtherRights.lean",
+  "C22/Remedy.lean",
+  "C22/SectionEight.lean"
+ ],
+ "workflows": [
+  "Lean",
+  "Pages"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T21:45:01Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T15:45:40Z"
+  },
+  {
+   "name": "Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T14:39:10Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T14:39:10Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-16T14:36:42Z"
+  }
+ ]
+}

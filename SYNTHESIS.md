@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 23 (19 December 2026, evening). 319 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 24 (20 December 2026, morning). 321 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -47,7 +47,7 @@ The sweep added constitutional and interpretive models to this route:
 
 Run 2 added three reasoning projects of a different kind: SeldenLean formalises Horty's factor model of precedent and replays an ECtHR Article 6 cutoff from existing annotations; a canon-law project combines a citation graph, Z3 checks, contrary-to-duty logic and a benchmark of 36 decided tribunal cases; H-KM3 types Hohfeldian relations with three-valued answers (its CI is failing).
 
-**D. Deontic logic metatheory.** Kjos-Hanssen's Lean/Mathlib classification for contrary-to-duty obligations, which DeepMind also formalised. It is about the logic, not any statute. Since 13 December a second project has such proofs: Brazil's constitutional library characterises seriality by axiom D and proves a finite consistency test sound and complete, and the Civil and Criminal Code projects of the same author import it. A third (17 December) proves when permissions and rankings can be generated from binding standards and separates permission from institutional power.
+**D. Deontic logic metatheory.** Kjos-Hanssen's Lean/Mathlib classification for contrary-to-duty obligations, which DeepMind also formalised. It is about the logic, not any statute. Since 13 December a second project has such proofs: Brazil's constitutional library characterises seriality by axiom D and proves a finite consistency test sound and complete, and the Civil and Criminal Code projects of the same author import it. A third (17 December) proves when permissions and rankings can be generated from binding standards and separates permission from institutional power. A fourth (20 December, archived after two days) transcribes a published defeasible deontic logic, proves its evaluator correct, and finds that one proposition of the source paper fails as printed.
 
 **What run 2 (10 Dec) changed.** The copying wave continued: about 50 more law repositories appeared on GitHub on 9–10 December, 15 were reviewed and the rest wait in the queue. New jurisdictions include Italy (1,658 faults, each confirmed on the official text), the Netherlands (1,079 dangling links among 581,242 officially tagged ones), Malaysia, Taiwan, Denmark, Czechia, New Zealand, Alberta and British Columbia, and Lexifina added six African countries. Three things are new rather than more of the same:
 - references now cross legal orders: Denmark resolves links into EU acts, Czechia adds checks against EU law and treaties, Brazil checks ordinary law against its Constitution;
@@ -154,6 +154,8 @@ Human-rights and international law are no longer absent, but coverage is thin an
 
 **What run 23 (19 Dec, evening) changed.** One entry was added, from GitHub: a Danish student sketch (Lawlib) writes a few provisions of the Criminal Code, the Road Traffic Act and the Copyright Act as small decidable rules, with the Copyright Act overriding the Criminal Code's default fault standard, and records an AI agent's wrong answer to a legal question as a proof attempt that Lean rejects at the faulty step; its CI fails. Four repositories of one author (the pan-Latin American corpus, Mexico's tax rules, the USMCA and the Lean-lex framework) added a Lean build on every push and now count as Checked. On X, critique repeated two points: Catala already exists for rules that can be computed, and much of law cannot be proved; a reply added that XML standards for legislation (Akoma Ntoso, LegalDocML) are prior art the projects rarely cite. Reported figures moved in four audits: Bosnia and Herzegovina to 319 certified findings, China's lean-cn-law to 513 proved, Italy's to 33,840 references to dead text among 892,637, and one Hungarian statute-book audit to 245,497 references checked.
 
+**What run 24 (20 Dec, morning) changed.** Two entries were added from GitHub. deodeflog writes the proof conditions of Governatori and colleagues' defeasible deontic logic once, proves that they match the papers, and gives an evaluator proved correct for every rulebook, with a tax-withholding example; a four-rule theory shows that one proposition of the 2013 paper does not hold as printed, and holds once only an obligation can answer an attack on an obligation. An Italian observatory of municipal finances turns the accounting identities of D.Lgs. 118/2011 and TUEL limits into decidable checks on each published statement, in exact cents. Lexifina published global-law-compiler, which puts legislation and court decisions into one syntax tree with Z3 and Lean layers and an errors ledger of 52,974 counted errors outside tax acts. Malaysia's corpus now counts as Checked (its CI builds the Lean project on every push). On X, the Mexican project reported 868 articles still printed although the Supreme Court invalidated them, with 551 live citations pointing at them; Lexigrafo now runs its Lean audit on bills before the Uruguayan chambers (still without public code); and a reply argued that open standards such as due care will not be formalised but contract deadlines, amounts and definitions can be checked.
+
 ## Watch list for next runs
 
 - repos for Dao (UNFCCC) and Seferu (Brazil); Anno's repository (team-mirai/jp-law-lean) was found in run 2;
@@ -173,6 +175,7 @@ Human-rights and international law are no longer absent, but coverage is thin an
 - religious and customary law: a Hanbali kernel on a deontic algebra (13 Dec) joins the ketubah model; inheritance models for the Quran and the Torah and Mishnah Kinnim added 14 Dec;
 - one project's corpus used as another's base layer (Oregon on the US federal corpus): whether vendoring spreads;
 - the Australian repository continued as liubosdzl33/lean4-au-law (logged 16 Dec); the Hungarian citation resolver (citation-kane, no findings on real law yet);
+- lexifina/global-law-compiler (20 Dec): whether its syntax tree for court decisions and international law gets Lean content;
 - Lean code behind the AI Act × Platform Work Directive thread (apolmig); ProvenGMP beyond its first public draft;
 - a Canadian monorepo (leancanada) with a plan but no Lean projects yet; Ecuador's 123 findings still awaiting an official check;
 - code for Uruguay's Lexigrafo audit (site only); a lawyer review of the Belgian bilingual findings; whether the Belgian Codex check (sigmadelta) gets CI; whether the Shulchan Aruch reading layer is reused for state law;

@@ -1,6 +1,15 @@
 {
- "checked": "2026-12-19T23:20:04Z",
+ "checked": "2026-12-20T05:20:03Z",
  "repos": [
+  {
+   "created": "2026-12-20",
+   "description": "Defeasible deontic logic in Lean 4: proof conditions, a verified evaluator, a bridge to well-founded semantics, and an XOR-AND arithmetization. Archived experiment.",
+   "language": "Lean",
+   "name": "emberian/deodeflog",
+   "pushed": "2026-12-20",
+   "stars": 0,
+   "url": "https://github.com/emberian/deodeflog"
+  },
   {
    "created": "2026-12-19",
    "description": "Lean 4 formalization of Samuelson efficiency, Bergstrom-Blume-Varian neutrality, and sharp Clarke pivotal tax-burn/free-riding frontiers",

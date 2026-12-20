@@ -1,33 +1,6 @@
 {
- "checked": "2026-12-20T05:20:03Z",
+ "checked": "2026-12-20T11:20:04Z",
  "repos": [
-  {
-   "created": "2026-12-20",
-   "description": "Defeasible deontic logic in Lean 4: proof conditions, a verified evaluator, a bridge to well-founded semantics, and an XOR-AND arithmetization. Archived experiment.",
-   "language": "Lean",
-   "name": "emberian/deodeflog",
-   "pushed": "2026-12-20",
-   "stars": 0,
-   "url": "https://github.com/emberian/deodeflog"
-  },
-  {
-   "created": "2026-12-19",
-   "description": "Lean 4 formalization of Samuelson efficiency, Bergstrom-Blume-Varian neutrality, and sharp Clarke pivotal tax-burn/free-riding frontiers",
-   "language": "Lean",
-   "name": "ronak14p/avon-fe-public-goods-pivotal-lean4",
-   "pushed": "2026-12-19",
-   "stars": 0,
-   "url": "https://github.com/ronak14p/avon-fe-public-goods-pivotal-lean4"
-  },
-  {
-   "created": "2026-12-19",
-   "description": "Interactive open-data observatory for Italian public spending: 7,896 municipal budgets (SIOPE 2017-2025), MEF-RGS PCC supplier debts, 3M ANAC BDNCP contracts across 25,691 public authorities, and Lean",
-   "language": "Lean",
-   "name": "Jacoposchenetti/osservatorio-spesa-pubblica",
-   "pushed": "2026-12-19",
-   "stars": 0,
-   "url": "https://github.com/Jacoposchenetti/osservatorio-spesa-pubblica"
-  },
   {
    "created": "2026-12-12",
    "description": "",

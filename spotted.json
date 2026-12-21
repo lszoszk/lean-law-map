@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T17:20:04Z",
+ "checked": "2026-12-21T23:20:04Z",
  "repos": [
   {
    "created": "2026-12-21",
@@ -20,13 +20,22 @@
    "url": "https://github.com/sntntHb/hlth-20050-global-health-law-lean4"
   },
   {
-   "created": "2026-12-12",
-   "description": "",
-   "language": null,
-   "name": "J0Ss3/lean-honduran-law",
-   "pushed": "2026-12-12",
+   "created": "2026-12-17",
+   "description": "An audit of the errors three Lean projects reported in US, Canadian and Italian law: which ones survive once the law is read by its own rules about rules.",
+   "language": "Python",
+   "name": "alkindus-labs/rules-about-rules",
+   "pushed": "2026-12-21",
    "stars": 0,
-   "url": "https://github.com/J0Ss3/lean-honduran-law"
+   "url": "https://github.com/alkindus-labs/rules-about-rules"
+  },
+  {
+   "created": "2026-12-15",
+   "description": "An experimental language for writing and testing legal rules in Lean 4, with readable clauses, disputed evidence and reproducible trials.",
+   "language": "Lean",
+   "name": "elazarg/hereby",
+   "pushed": "2026-12-21",
+   "stars": 0,
+   "url": "https://github.com/elazarg/hereby"
   }
  ],
  "window_days": 60

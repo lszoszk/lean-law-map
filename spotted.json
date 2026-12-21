@@ -1,41 +1,14 @@
 {
- "checked": "2026-12-21T05:20:03Z",
+ "checked": "2026-12-21T11:20:04Z",
  "repos": [
   {
    "created": "2026-12-21",
-   "description": "Statewide Lean 4 formalization of the Massachusetts Constitution, General Laws and regulations. 1,395 of 2,336 units have a registered proof. Includes source links, assumptions and reproducible checks",
-   "language": null,
-   "name": "reaganm99/Massachusetts-Law-in-Lean",
+   "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20050: Global Health Law (Gostin & Taylor, Public Health Ethics 2008)",
+   "language": "Lean",
+   "name": "sntntHb/hlth-20050-global-health-law-lean4",
    "pushed": "2026-12-21",
    "stars": 0,
-   "url": "https://github.com/reaganm99/Massachusetts-Law-in-Lean"
-  },
-  {
-   "created": "2026-12-20",
-   "description": "The Overlap Trap. Lean proofs of worst-case lower bounds for greedy shortest superstrings, with two legal runs on the same inputs.",
-   "language": "Lean",
-   "name": "ae-hackathons/longest-overlap",
-   "pushed": "2026-12-20",
-   "stars": 0,
-   "url": "https://github.com/ae-hackathons/longest-overlap"
-  },
-  {
-   "created": "2026-12-20",
-   "description": "Dutch income tax 2026 (boxes 1, 2 and 3) and the toeslagen as a Lean 4 model, with machine-checked theorems about cliffs and marginal rates. Not tax advice.",
-   "language": "Lean",
-   "name": "Evgastap/nl-tax-lean",
-   "pushed": "2026-12-20",
-   "stars": 0,
-   "url": "https://github.com/Evgastap/nl-tax-lean"
-  },
-  {
-   "created": "2026-12-12",
-   "description": "New Zealand legislation formalized in Lean 4 (inspired by richardsondx/lean-canadian-law)",
-   "language": "Python",
-   "name": "dj-booth/lean-nz-law",
-   "pushed": "2026-12-20",
-   "stars": 0,
-   "url": "https://github.com/dj-booth/lean-nz-law"
+   "url": "https://github.com/sntntHb/hlth-20050-global-health-law-lean4"
   },
   {
    "created": "2026-12-12",
@@ -45,15 +18,6 @@
    "pushed": "2026-12-12",
    "stars": 0,
    "url": "https://github.com/J0Ss3/lean-honduran-law"
-  },
-  {
-   "created": "2026-12-11",
-   "description": "",
-   "language": null,
-   "name": "linas-p/lean-lithuanian-law",
-   "pushed": "2026-12-12",
-   "stars": 0,
-   "url": "https://github.com/linas-p/lean-lithuanian-law"
   }
  ],
  "window_days": 60

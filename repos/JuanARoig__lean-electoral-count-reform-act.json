@@ -1,0 +1,80 @@
+{
+ "repo": "JuanARoig/lean-electoral-count-reform-act",
+ "url": "https://github.com/JuanARoig/lean-electoral-count-reform-act",
+ "checked_at": "2026-12-21T07:51+00:00",
+ "description": "An executable Lean 4 model of the Electoral Count Reform Act of 2022, with proofs about objections, certification, and electoral majorities and a replay of the 2024 count.",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-20T18:17:38Z",
+ "pushed_at": "2026-12-20T18:19:25Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 34,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-20T18:19:25Z",
+  "message": "Run the Lean proof audit and electoral count tests on GitHub Actions"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Audit.lean",
+  "Count.lean",
+  "ECRA.lean",
+  "LICENSE",
+  "Main.lean",
+  "Procedure.lean",
+  "README.md",
+  "Replay.lean",
+  "STATUTE.md",
+  "Session.lean",
+  "Tests.lean",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "verify.sh"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"electoral-count-reform-act\"\nversion = \"0.1.0\"\nlicense = \"LicenseRef-MITNC-1.0\"\ndefaultTargets = [\"ECRA\", \"ecra\"]\ntestDriver = \"Tests\"\n\n[leanOptions]\nautoImplicit = false\nwarningAsError = true\n\n[[lean_lib]]\nname = \"ECRA\"\nroots = [\"Procedure\", \"Count\", \"Session\", \"ECRA\", \"Replay\"]\n\n[[lean_exe]]\nname = \"ecra\"\nroot = \"Main\"\n\n[[lean_exe]]\nname = \"Tests\"\nroot = \"Tests\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Electoral Count Reform Act in Lean 4 [![Verify](https://github.com/JuanARoig/lean-electoral-count-reform-act/actions/workflows/ci.yml/badge.svg)](https://github.com/JuanARoig/lean-electoral-count-reform-act/actions/workflows/ci.yml) [![Lean 4.37.1](https://img.shields.io/badge/Lean-4.37.1-315c83)]",
+ "tree_truncated": false,
+ "n_files": 17,
+ "n_lean_files": 8,
+ "lean_bytes": 53446,
+ "ext_counts": {
+  ".lean": 8,
+  "(none)": 3,
+  ".md": 2,
+  ".yml": 1,
+  ".json": 1,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "Audit.lean",
+  "Count.lean",
+  "ECRA.lean",
+  "Main.lean",
+  "Procedure.lean",
+  "Replay.lean",
+  "Session.lean",
+  "Tests.lean"
+ ],
+ "workflows": [
+  "Verify"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-20T18:19:31Z"
+  }
+ ]
+}

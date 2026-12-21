@@ -1,0 +1,127 @@
+{
+ "repo": "Evgastap/nl-tax-lean",
+ "url": "https://github.com/Evgastap/nl-tax-lean",
+ "checked_at": "2026-12-21T07:51+00:00",
+ "description": "Dutch income tax 2026 (boxes 1, 2 and 3) and the toeslagen as a Lean 4 model, with machine-checked theorems about cliffs and marginal rates. Not tax advice.",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-20T13:09:30Z",
+ "pushed_at": "2026-12-20T13:09:44Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 1618,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-20T13:07:56Z",
+  "message": "Rewrite the README for readers who do not know Lean and update the coverage table"
+ },
+ "commit_count": 21,
+ "root_files": [
+  ".gitignore",
+  "LICENSE",
+  "NlTax.lean",
+  "NlTax",
+  "README.md",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "scripts"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"nl-tax-lean\"\nversion = \"0.1.0\"\ndefaultTargets = [\"NlTax\"]\n\n[leanOptions]\npp.unicode.fun = true\nautoImplicit = false\n\n[[require]]\nname = \"mathlib\"\nscope = \"leanprover-community\"\ngit = \"https://github.com/leanprover-community/mathlib4\"\nrev = \"v4.37.1\"\n\n[[lean_lib]]\nname = \"NlTax\"\nallowNonModules = true",
+ "lake_deps": [
+  {
+   "name": "mathlib",
+   "rev": "58f6e1abecd1",
+   "inputRev": "v4.37.1",
+   "url": "https://github.com/leanprover-community/mathlib4"
+  },
+  {
+   "name": "plausible",
+   "rev": "a8bf4891aaf6",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/plausible"
+  },
+  {
+   "name": "LeanSearchClient",
+   "rev": "bb1df0f7eae8",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/LeanSearchClient"
+  },
+  {
+   "name": "importGraph",
+   "rev": "f0ec96a5dd1e",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/import-graph"
+  },
+  {
+   "name": "proofwidgets",
+   "rev": "b73b2425e20b",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/ProofWidgets4"
+  },
+  {
+   "name": "aesop",
+   "rev": "ca855b22e68c",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/aesop"
+  },
+  {
+   "name": "Qq",
+   "rev": "18f91fdfbd84",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/quote4"
+  },
+  {
+   "name": "batteries",
+   "rev": "18769424d1fb",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/batteries"
+  },
+  {
+   "name": "Cli",
+   "rev": "34f029c3662d",
+   "inputRev": "v4.37.0",
+   "url": "https://github.com/leanprover/lean4-cli"
+  }
+ ],
+ "uses_mathlib": true,
+ "readme_head": "# nl-tax-lean A model of Dutch income tax for 2026 (boxes 1, 2 and 3) and the four toeslagen, written in Lean 4, with machine-checked proofs about its cliffs and edge cases. Wages, pensions, dividends and the yearly profit of a business go in as amounts. This is not tax advice. No tax adviser or law",
+ "tree_truncated": false,
+ "n_files": 62,
+ "n_lean_files": 52,
+ "lean_bytes": 1660396,
+ "ext_counts": {
+  ".lean": 52,
+  "(none)": 3,
+  ".md": 2,
+  ".html": 1,
+  ".json": 1,
+  ".toml": 1,
+  ".sh": 1,
+  ".py": 1
+ },
+ "sample_lean_paths": [
+  "NlTax.lean",
+  "NlTax/Audit.lean",
+  "NlTax/Basic.lean",
+  "NlTax/Box1/EigenWoning.lean",
+  "NlTax/Box1/Inkomensvoorzieningen.lean",
+  "NlTax/Box1/Tarief.lean",
+  "NlTax/Box1/Verliezen.lean",
+  "NlTax/Box1/Winst.lean",
+  "NlTax/Box2/AanmerkelijkBelang.lean",
+  "NlTax/Box3/Forfaitair.lean",
+  "NlTax/Box3/Tegenbewijs.lean",
+  "NlTax/Box3/WerkelijkRendement.lean",
+  "NlTax/Heffingskortingen.lean",
+  "NlTax/Inkomstenbelasting.lean",
+  "NlTax/Meta/Artikel.lean"
+ ],
+ "workflows": [],
+ "recent_ci_runs": []
+}

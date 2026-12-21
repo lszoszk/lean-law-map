@@ -1,6 +1,24 @@
 {
- "checked": "2026-12-20T17:20:03Z",
+ "checked": "2026-12-21T05:20:03Z",
  "repos": [
+  {
+   "created": "2026-12-21",
+   "description": "Statewide Lean 4 formalization of the Massachusetts Constitution, General Laws and regulations. 1,395 of 2,336 units have a registered proof. Includes source links, assumptions and reproducible checks",
+   "language": null,
+   "name": "reaganm99/Massachusetts-Law-in-Lean",
+   "pushed": "2026-12-21",
+   "stars": 0,
+   "url": "https://github.com/reaganm99/Massachusetts-Law-in-Lean"
+  },
+  {
+   "created": "2026-12-20",
+   "description": "The Overlap Trap. Lean proofs of worst-case lower bounds for greedy shortest superstrings, with two legal runs on the same inputs.",
+   "language": "Lean",
+   "name": "ae-hackathons/longest-overlap",
+   "pushed": "2026-12-20",
+   "stars": 0,
+   "url": "https://github.com/ae-hackathons/longest-overlap"
+  },
   {
    "created": "2026-12-20",
    "description": "Dutch income tax 2026 (boxes 1, 2 and 3) and the toeslagen as a Lean 4 model, with machine-checked theorems about cliffs and marginal rates. Not tax advice.",

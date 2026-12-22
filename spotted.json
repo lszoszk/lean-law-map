@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T23:20:04Z",
+ "checked": "2026-12-22T05:20:03Z",
  "repos": [
   {
    "created": "2026-12-21",
@@ -20,6 +20,15 @@
    "url": "https://github.com/sntntHb/hlth-20050-global-health-law-lean4"
   },
   {
+   "created": "2026-12-21",
+   "description": "Formalización y verificación de la legislación chilena en Lean 4",
+   "language": "Lean",
+   "name": "Transmigrado/leyes-chile-lean",
+   "pushed": "2026-12-22",
+   "stars": 0,
+   "url": "https://github.com/Transmigrado/leyes-chile-lean"
+  },
+  {
    "created": "2026-12-17",
    "description": "An audit of the errors three Lean projects reported in US, Canadian and Italian law: which ones survive once the law is read by its own rules about rules.",
    "language": "Python",
@@ -33,7 +42,7 @@
    "description": "An experimental language for writing and testing legal rules in Lean 4, with readable clauses, disputed evidence and reproducible trials.",
    "language": "Lean",
    "name": "elazarg/hereby",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "stars": 0,
    "url": "https://github.com/elazarg/hereby"
   }

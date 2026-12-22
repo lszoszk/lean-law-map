@@ -1,51 +1,5 @@
 {
- "checked": "2026-12-22T05:20:03Z",
- "repos": [
-  {
-   "created": "2026-12-21",
-   "description": "Minimum State-Retention Laws, Product Duality, and Fault-Tolerant Shared-Bus Capacities in Pure-Core Lean 4 (v1.0.0)",
-   "language": "Lean",
-   "name": "Keven-Crick/shared-bus-msr-laws-lean4",
-   "pushed": "2026-12-21",
-   "stars": 0,
-   "url": "https://github.com/Keven-Crick/shared-bus-msr-laws-lean4"
-  },
-  {
-   "created": "2026-12-21",
-   "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20050: Global Health Law (Gostin & Taylor, Public Health Ethics 2008)",
-   "language": "Lean",
-   "name": "sntntHb/hlth-20050-global-health-law-lean4",
-   "pushed": "2026-12-21",
-   "stars": 0,
-   "url": "https://github.com/sntntHb/hlth-20050-global-health-law-lean4"
-  },
-  {
-   "created": "2026-12-21",
-   "description": "Formalización y verificación de la legislación chilena en Lean 4",
-   "language": "Lean",
-   "name": "Transmigrado/leyes-chile-lean",
-   "pushed": "2026-12-22",
-   "stars": 0,
-   "url": "https://github.com/Transmigrado/leyes-chile-lean"
-  },
-  {
-   "created": "2026-12-17",
-   "description": "An audit of the errors three Lean projects reported in US, Canadian and Italian law: which ones survive once the law is read by its own rules about rules.",
-   "language": "Python",
-   "name": "alkindus-labs/rules-about-rules",
-   "pushed": "2026-12-21",
-   "stars": 0,
-   "url": "https://github.com/alkindus-labs/rules-about-rules"
-  },
-  {
-   "created": "2026-12-15",
-   "description": "An experimental language for writing and testing legal rules in Lean 4, with readable clauses, disputed evidence and reproducible trials.",
-   "language": "Lean",
-   "name": "elazarg/hereby",
-   "pushed": "2026-12-22",
-   "stars": 0,
-   "url": "https://github.com/elazarg/hereby"
-  }
- ],
+ "checked": "2026-12-22T11:20:04Z",
+ "repos": [],
  "window_days": 60
 }

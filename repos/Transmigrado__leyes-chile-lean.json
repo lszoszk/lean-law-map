@@ -1,0 +1,115 @@
+{
+ "repo": "Transmigrado/leyes-chile-lean",
+ "url": "https://github.com/Transmigrado/leyes-chile-lean",
+ "checked_at": "2026-12-22T10:16+00:00",
+ "description": "Formalización y verificación de la legislación chilena en Lean 4",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-21T13:21:11Z",
+ "pushed_at": "2026-12-22T04:45:49Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 4007,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-22T04:45:48Z",
+  "message": "Importación BCN y cobertura (2026-12-22)"
+ },
+ "commit_count": 115,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "COBERTURA.md",
+  "LeyesChile.lean",
+  "LeyesChile",
+  "README.md",
+  "ROADMAP.md",
+  "docs",
+  "experimento",
+  "fuentes",
+  "lakefile.toml",
+  "lean-toolchain",
+  "scripts",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.15.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"leyes-chile\"\nversion = \"0.1.0\"\ndefaultTargets = [\"LeyesChile\"]\n\n[[lean_lib]]\nname = \"LeyesChile\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p align=\"center\"><img src=\"docs/img/logo.png\" alt=\"Leyes de Chile · Lean 4\" width=\"260\"></p> # Leyes de Chile en Lean 4 Formalización de la legislación chilena en [Lean 4](https://lean-lang.org) para **construir las leyes axiomáticamente y verificarlas mecánicamente**: encontrar contradicciones, la",
+ "tree_truncated": false,
+ "n_files": 195,
+ "n_lean_files": 48,
+ "lean_bytes": 786072,
+ "ext_counts": {
+  ".txt": 74,
+  ".lean": 48,
+  ".json": 26,
+  ".xml": 14,
+  ".md": 10,
+  ".py": 6,
+  ".mjs": 4,
+  ".yml": 3,
+  ".html": 3,
+  "(none)": 2,
+  ".pyc": 2,
+  ".png": 1
+ },
+ "sample_lean_paths": [
+  "LeyesChile.lean",
+  "LeyesChile/CodigoCivil/Sucesion.lean",
+  "LeyesChile/Constitucion/Quorums.lean",
+  "LeyesChile/Consumidor/Garantia.lean",
+  "LeyesChile/Cruces/Constitucion.lean",
+  "LeyesChile/Cruces/JornadasEspeciales.lean",
+  "LeyesChile/Cruces/KarinFuero.lean",
+  "LeyesChile/Cruces/LicenciaDespido.lean",
+  "LeyesChile/Cruces/Nacionalidad.lean",
+  "LeyesChile/Cruces/SeguroCesantia.lean",
+  "LeyesChile/Cruces/SeguroCesantia52.lean",
+  "LeyesChile/Documentos/Finiquito.lean",
+  "LeyesChile/Estructura/CodigoTrabajo.lean",
+  "LeyesChile/Estructura/CodigoTrabajo/Libro1.lean",
+  "LeyesChile/Estructura/CodigoTrabajo/Libro2.lean"
+ ],
+ "workflows": [
+  "Verificación Lean",
+  "Experimento IA vs Lean",
+  "Importar BCN y medir cobertura"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verificación Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-22T04:44:33Z"
+  },
+  {
+   "name": "Importar BCN y medir cobertura",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-22T04:44:33Z"
+  },
+  {
+   "name": "Importar BCN y medir cobertura",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-22T04:28:37Z"
+  },
+  {
+   "name": "Verificación Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-22T04:28:37Z"
+  },
+  {
+   "name": "Verificación Lean",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-22T04:23:57Z"
+  }
+ ]
+}

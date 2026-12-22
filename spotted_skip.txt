@@ -55,3 +55,6 @@ richardsondx/lean-canadian-law-site
 haibo18/doubao-nobel-llsv-legal-origin-investor-protection-corporate-finance-skill
 ronak14p/avon-fe-public-goods-pivotal-lean4
 ae-hackathons/longest-overlap
+sntntHb/hlth-20050-global-health-law-lean4
+sntntHb/hlth-20607-telemedicine-legal-regulation-lean4
+Keven-Crick/shared-bus-msr-laws-lean4

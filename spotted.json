@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T11:20:03Z",
+ "checked": "2026-12-23T17:20:03Z",
  "repos": [
   {
    "created": "2026-12-23",
@@ -30,7 +30,7 @@
   },
   {
    "created": "2026-12-09",
-   "description": "Il diritto italiano in Lean 4: rinvii a norme abrogate ed errori formali, provati con Lean. Esperimento di Dove Vanno I Nostri Soldi.",
+   "description": "Il diritto italiano in Lean 4: rinvii a norme abrogate ed errori formali, provati con Lean. Esperimento con i dati di Dove Vanno I Nostri Soldi.",
    "language": "Lean",
    "name": "domgag96/dvns-law",
    "pushed": "2026-12-23",

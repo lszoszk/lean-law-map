@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T05:20:03Z",
+ "checked": "2026-12-23T11:20:03Z",
  "entries": {
   "alberta": {
    "c": {
@@ -13,7 +13,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "argentina-lucasputer": {
    "c": {
@@ -25,7 +25,7 @@
     "stars": 3,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "argentina-tax": {
    "c": {
@@ -37,7 +37,7 @@
     "stars": 1,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "australia-45ck": {
    "c": {
@@ -49,7 +49,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "australia-conflicts-matteomekhail": {
    "c": {
@@ -62,7 +62,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "australia-federal": {
    "c": {
@@ -75,7 +75,7 @@
     "watchers": 0
    },
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "australia-l0cka": {
    "c": {
@@ -89,7 +89,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "australia-liubosdzl33": {
    "c": {
@@ -102,34 +102,34 @@
     "watchers": 0
    },
    "ci": "failing",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "austria": {
    "c": {
-    "commits": 4766,
+    "commits": 4957,
     "contributors": 9,
     "forks": 6,
-    "issues": 604,
+    "issues": 601,
     "last": "2026-12-23",
     "stars": 9,
     "watchers": 1
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "austria-devskale-bvergg": {
    "c": {
-    "commits": 57,
+    "commits": 60,
     "contributors": 1,
     "forks": 0,
     "issues": 1,
-    "last": "2026-12-22",
-    "stars": 0,
+    "last": "2026-12-23",
+    "stars": 1,
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "axeyum-bommarito": {
    "c": {
@@ -142,7 +142,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "bangladesh-songbidhan-dhrupo": {
    "c": {
@@ -154,7 +154,7 @@
     "stars": 1,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "bangladesh-statemachinebd": {
    "c": {
@@ -167,7 +167,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "belgium-guustgoossens": {
    "c": {
@@ -180,7 +180,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "belgium-sigmadelta": {
    "c": {
@@ -193,21 +193,21 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "bosnia-bih-law-lean-herdic": {
    "c": {
-    "commits": 760,
+    "commits": 802,
     "contributors": 2,
     "forks": 0,
-    "issues": 4,
+    "issues": 6,
     "last": "2026-12-23",
     "stars": 0,
     "watchers": 0
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-br-law": {
    "c": {
@@ -220,7 +220,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-brlaw-caarlos0": {
    "c": {
@@ -234,7 +234,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-cendar-lab-cf88": {
    "c": {
@@ -247,7 +247,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-civil": {
    "c": {
@@ -261,7 +261,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-compilalei": {
    "c": {
@@ -274,7 +274,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-constitution": {
    "c": {
@@ -288,7 +288,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-criminal": {
    "c": {
@@ -302,7 +302,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-direito-em-lean": {
    "c": {
@@ -315,7 +315,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-erros-logicos-cf88": {
    "c": {
@@ -329,7 +329,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-lean-br-law-leolca": {
    "c": {
@@ -341,7 +341,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-leandro": {
    "c": {
@@ -354,7 +354,7 @@
     "watchers": 1
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-lei-br-schneider": {
    "c": {
@@ -367,7 +367,7 @@
     "watchers": 0
    },
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-leis-formais": {
    "c": {
@@ -380,7 +380,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-licitei-leis": {
    "c": {
@@ -393,7 +393,7 @@
     "watchers": 1
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "brazil-tax-reform-kalbornoz": {
    "c": {
@@ -406,7 +406,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "british-columbia": {
    "c": {
@@ -420,11 +420,11 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "bulgaria-alethia": {
    "c": {
-    "commits": 1370,
+    "commits": 1406,
     "contributors": 2,
     "forks": 0,
     "issues": 44,
@@ -432,7 +432,7 @@
     "stars": 1,
     "watchers": 1
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "cameroon-payroll": {
    "c": {
@@ -445,7 +445,7 @@
     "watchers": 0
    },
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "canada-bill-c22-mikechong": {
    "c": {
@@ -458,7 +458,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "canada-constitution-blair": {
    "c": {
@@ -470,7 +470,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "canada-evengrey-tax": {
    "c": {
@@ -484,20 +484,21 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "canada-federal": {
    "c": {
-    "commits": 3717,
+    "commits": 3726,
     "contributors": 33,
     "forks": 48,
-    "issues": 263,
+    "issues": 259,
     "last": "2026-12-23",
     "stars": 292,
     "watchers": 3
    },
+   "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "canada-federal-lean-law": {
    "c": {
@@ -509,7 +510,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "canon-law": {
    "c": {
@@ -522,7 +523,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "catala": {
    "c": {
@@ -530,12 +531,12 @@
     "contributors": 76,
     "forks": 135,
     "issues": 104,
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "stars": 2512,
     "watchers": 18
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "charter-institutions": {
    "c": {
@@ -549,7 +550,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "chile": {
    "c": {
@@ -562,7 +563,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "chile-chilean": {
    "c": {
@@ -575,7 +576,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "chile-transmigrado": {
    "c": {
@@ -588,7 +589,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "china-criminal-formalization": {
    "c": {
@@ -600,7 +601,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "china-ctf714": {
    "c": {
@@ -614,7 +615,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "china-futuremeng-openlaw-drug-reg": {
    "c": {
@@ -628,7 +629,7 @@
    },
    "ci_seen": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "china-laupinco-legal-math": {
    "c": {
@@ -641,7 +642,7 @@
     "watchers": 1
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "china-law-lean-atlas": {
    "c": {
@@ -653,20 +654,20 @@
     "stars": 1,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "china-lean-cn-law": {
    "c": {
     "commits": 3994,
     "contributors": 68,
     "forks": 105,
-    "issues": 158,
+    "issues": 165,
     "last": "2026-12-23",
-    "stars": 313,
+    "stars": 316,
     "watchers": 1
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "china-local-reaganm99": {
    "c": {
@@ -679,7 +680,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "china-mammut-law": {
    "c": {
@@ -692,11 +693,11 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "china-prclaw-ke": {
    "gone": true,
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "china-sinolex-fuyh314": {
    "c": {
@@ -710,7 +711,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "china-tax": {
    "c": {
@@ -723,7 +724,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "china-yezilong": {
    "c": {
@@ -736,13 +737,13 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "colombia-cgarciae": {
    "c": {
     "commits": 2,
     "contributors": 1,
-    "forks": 1,
+    "forks": 2,
     "issues": 1,
     "last": "2026-12-11",
     "stars": 8,
@@ -750,7 +751,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "colorado-law-atlas-sandsowkd": {
    "c": {
@@ -762,7 +763,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "commentary-slean-parody": {
    "c": {
@@ -774,7 +775,7 @@
     "stars": 20,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "comparative-five-jurisdictions-renjie": {
    "c": {
@@ -787,7 +788,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "contract-law-student": {
    "c": {
@@ -799,7 +800,7 @@
     "stars": 1,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "croatia-bylaws": {
    "c": {
@@ -812,7 +813,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "croatia-nn-ingest-nibzard": {
    "c": {
@@ -824,7 +825,7 @@
     "stars": 1,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "croatia-sime443": {
    "c": {
@@ -837,7 +838,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "croatia-srpnt-leanlaw": {
    "c": {
@@ -850,7 +851,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "cyprus-north-kktc": {
    "c": {
@@ -864,7 +865,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "czech-cz-law": {
    "c": {
@@ -876,20 +877,20 @@
     "stars": 1,
     "watchers": 1
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "czech-kudrna-esbirka": {
    "c": {
-    "commits": 46,
+    "commits": 47,
     "contributors": 1,
     "forks": 0,
     "issues": 0,
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "stars": 0,
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "czech-taxes-darwin": {
    "c": {
@@ -902,7 +903,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "denmark": {
    "c": {
@@ -914,7 +915,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "denmark-ainders": {
    "c": {
@@ -928,7 +929,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "denmark-sbf-grundloven": {
    "c": {
@@ -940,7 +941,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "denmark-simo-lawlib": {
    "c": {
@@ -953,7 +954,7 @@
     "watchers": 0
    },
    "ci": "failing",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "deontic-deodeflog-emberian": {
    "c": {
@@ -966,7 +967,7 @@
     "watchers": 0
    },
    "lic": "AGPL-3.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "deontic-flecart": {
    "c": {
@@ -978,7 +979,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "deontic-kjos-hanssen": {
    "c": {
@@ -990,7 +991,7 @@
     "stars": 2,
     "watchers": 1
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "echr-mfurkanakinci": {
    "c": {
@@ -1004,7 +1005,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "ecuador-constitution-ec-kaijin7": {
    "c": {
@@ -1016,7 +1017,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "ecuador-leyes-ec-intelemi": {
    "c": {
@@ -1030,7 +1031,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "ecuador-montecristi": {
    "c": {
@@ -1044,7 +1045,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "egypt-essamgouda97": {
    "c": {
@@ -1058,7 +1059,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "el-salvador": {
    "c": {
@@ -1070,7 +1071,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "el-salvador-tax-jnmarti": {
    "c": {
@@ -1083,7 +1084,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "eu-ai-act-gdpr": {
    "c": {
@@ -1097,21 +1098,21 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "eu-law-lean": {
    "c": {
-    "commits": 4446,
+    "commits": 4452,
     "contributors": 16,
     "forks": 14,
-    "issues": 9,
-    "last": "2026-12-22",
+    "issues": 11,
+    "last": "2026-12-23",
     "stars": 28,
     "watchers": 1
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "eu-law-pzauner": {
    "c": {
@@ -1125,21 +1126,21 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "eu-lean-eu-law": {
    "c": {
-    "commits": 17,
-    "contributors": 2,
+    "commits": 20,
+    "contributors": 4,
     "forks": 1,
-    "issues": 2,
-    "last": "2026-12-14",
+    "issues": 0,
+    "last": "2026-12-23",
     "stars": 0,
     "watchers": 0
    },
    "ci": "green",
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "finland-alakuijala": {
    "c": {
@@ -1152,7 +1153,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "finland-docceri": {
    "c": {
@@ -1164,7 +1165,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "france-bourgeois": {
    "c": {
@@ -1177,7 +1178,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "france-cgi-lean-seryn33": {
    "c": {
@@ -1190,7 +1191,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "france-codes-fr": {
    "c": {
@@ -1204,7 +1205,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "france-cotisations": {
    "c": {
@@ -1216,7 +1217,7 @@
     "stars": 1,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "france-dakotatexas-renvois": {
    "c": {
@@ -1230,7 +1231,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "france-frlean": {
    "c": {
@@ -1244,7 +1245,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "france-impots": {
    "c": {
@@ -1258,7 +1259,7 @@
    },
    "ci": "failing",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "france-legi-milei-v3": {
    "c": {
@@ -1271,7 +1272,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "france-loi-francaise": {
    "c": {
@@ -1285,7 +1286,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "france-ragbase-code-du-travail": {
    "c": {
@@ -1298,11 +1299,11 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "georgia-lint": {
    "gone": true,
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "germany-federal": {
    "c": {
@@ -1315,7 +1316,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "germany-julibd": {
    "c": {
@@ -1328,7 +1329,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "germany-kreh": {
    "c": {
@@ -1342,7 +1343,7 @@
    },
    "ci": "failing",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "germany-leanrecht-graeber": {
    "c": {
@@ -1355,7 +1356,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "germany-normvm": {
    "c": {
@@ -1368,7 +1369,7 @@
     "watchers": 0
    },
    "lic": "EUPL-1.2",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "germany-sy-d-arithmetic": {
    "c": {
@@ -1380,7 +1381,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "guatemala-lean-guatemalan-law-esnorki2008": {
    "c": {
@@ -1392,7 +1393,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "halifax": {
    "c": {
@@ -1406,7 +1407,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "hanbali-formal-kernel-larsbx": {
    "c": {
@@ -1419,11 +1420,11 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "hereby-elazarg": {
    "c": {
-    "commits": 352,
+    "commits": 355,
     "contributors": 1,
     "forks": 0,
     "issues": 0,
@@ -1431,7 +1432,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "hkm3-hohfeld": {
    "c": {
@@ -1445,7 +1446,7 @@
    },
    "ci": "failing",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "hong-kong-reowszer": {
    "c": {
@@ -1457,7 +1458,7 @@
     "stars": 23,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "hong-kong-salvaluslaw-education": {
    "c": {
@@ -1471,7 +1472,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "hungary": {
    "c": {
@@ -1484,7 +1485,7 @@
     "watchers": 0
    },
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "hungary-aranyi": {
    "c": {
@@ -1498,7 +1499,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "hungary-fundamental-law": {
    "c": {
@@ -1510,7 +1511,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "hungary-szilagyi": {
    "c": {
@@ -1524,7 +1525,7 @@
    },
    "ci_seen": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "iccpr-lean": {
    "c": {
@@ -1538,7 +1539,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "iceland-legalcode": {
    "c": {
@@ -1551,7 +1552,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-advocu-constitution": {
    "c": {
@@ -1564,7 +1565,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-bns": {
    "c": {
@@ -1577,7 +1578,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-dhaal": {
    "c": {
@@ -1591,7 +1592,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-evidence-explorer": {
    "c": {
@@ -1603,7 +1604,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-kerala-police-manual-rkever": {
    "c": {
@@ -1617,7 +1618,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-lean-indian-law": {
    "c": {
@@ -1630,7 +1631,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-leangst": {
    "c": {
@@ -1643,7 +1644,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-leanita": {
    "c": {
@@ -1656,7 +1657,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-leanvidhan": {
    "c": {
@@ -1670,7 +1671,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-parisiman": {
    "c": {
@@ -1683,7 +1684,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-pramana-satyam": {
    "c": {
@@ -1696,7 +1697,7 @@
     "watchers": 0
    },
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-sc-filing-scrutiny-yogkshem": {
    "c": {
@@ -1710,7 +1711,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-syedazeez-constitution": {
    "c": {
@@ -1724,7 +1725,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "india-taxlean-akhil": {
    "c": {
@@ -1738,7 +1739,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "indonesia": {
    "c": {
@@ -1752,7 +1753,7 @@
    },
    "ci_seen": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "ireland-kirwan": {
    "c": {
@@ -1766,7 +1767,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "ireland-seanc818": {
    "c": {
@@ -1780,7 +1781,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "islamic-law-quran-inheritance-solarity-ai": {
    "c": {
@@ -1793,21 +1794,21 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "israel-matanpaul": {
    "c": {
-    "commits": 3748,
+    "commits": 3800,
     "contributors": 27,
     "forks": 23,
-    "issues": 51,
+    "issues": 18,
     "last": "2026-12-23",
     "stars": 5,
     "watchers": 0
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "israel-open-law-book": {
    "c": {
@@ -1821,20 +1822,21 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "israel-pension-assafch": {
    "c": {
-    "commits": 121,
-    "contributors": 22,
+    "commits": 125,
+    "contributors": 23,
     "forks": 0,
     "issues": 1,
     "last": "2026-12-23",
     "stars": 0,
     "watchers": 0
    },
+   "ci_seen": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "italy-calculemus": {
    "c": {
@@ -1847,39 +1849,39 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "italy-dvns": {
    "c": {
     "commits": 37,
-    "contributors": 4,
+    "contributors": 5,
     "forks": 5,
     "issues": 5,
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "stars": 87,
     "watchers": 0
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "italy-lorenzo": {
    "c": {
-    "commits": 28,
+    "commits": 29,
     "contributors": 3,
     "forks": 1,
-    "issues": 15,
-    "last": "2026-12-22",
+    "issues": 14,
+    "last": "2026-12-23",
     "stars": 0,
     "watchers": 0
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "italy-lupo": {
    "gone": true,
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "italy-osservatorio-spesa": {
    "c": {
@@ -1891,7 +1893,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-activetk-hourei-lean": {
    "c": {
@@ -1903,7 +1905,7 @@
     "stars": 0,
     "watchers": 1
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-anno": {
    "c": {
@@ -1916,7 +1918,7 @@
     "watchers": 1
    },
    "lic": "AGPL-3.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-atlassupport-jp-law-lint": {
    "c": {
@@ -1928,7 +1930,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-conao3-lean-ritsuryo": {
    "c": {
@@ -1942,7 +1944,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-constitution-loophole-itaru": {
    "c": {
@@ -1955,7 +1957,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-hourei-baxter": {
    "c": {
@@ -1969,7 +1971,7 @@
    },
    "ci": "green",
    "lic": "0BSD",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-intensional-law": {
    "c": {
@@ -1983,7 +1985,7 @@
    },
    "ci": "failing",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-jp-law-lean": {
    "c": {
@@ -1996,11 +1998,11 @@
     "watchers": 1
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-jp-law-verification": {
    "gone": true,
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-law-jp-lean": {
    "c": {
@@ -2014,20 +2016,20 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-lawascode-muratataturo": {
    "c": {
-    "commits": 503,
+    "commits": 538,
     "contributors": 1,
     "forks": 0,
-    "issues": 1,
+    "issues": 3,
     "last": "2026-12-23",
     "stars": 0,
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-lawean": {
    "c": {
@@ -2041,7 +2043,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-ritsulint-conao3": {
    "c": {
@@ -2055,21 +2057,21 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "japan-tax": {
    "c": {
-    "commits": 2592,
+    "commits": 2598,
     "contributors": 1,
     "forks": 1,
-    "issues": 105,
+    "issues": 104,
     "last": "2026-12-23",
     "stars": 2,
     "watchers": 0
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "jewish-law-kinin": {
    "c": {
@@ -2083,7 +2085,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "jewish-law-shulchan-aruch-matanpaul": {
    "c": {
@@ -2096,7 +2098,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "jewish-law-torah-inheritance-solarity-ai": {
    "c": {
@@ -2110,7 +2112,7 @@
    },
    "ci_seen": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "kazakhstan-atazanlean": {
    "c": {
@@ -2122,7 +2124,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "kazakhstan-kz-law-lean": {
    "c": {
@@ -2134,7 +2136,7 @@
     "stars": 25,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "kenya-constitution": {
    "c": {
@@ -2146,7 +2148,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "ketubah-matanya": {
    "c": {
@@ -2160,7 +2162,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-constitution": {
    "c": {
@@ -2173,7 +2175,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-formalizelaw-kr": {
    "c": {
@@ -2186,7 +2188,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-impeachment-miyosep": {
    "c": {
@@ -2199,7 +2201,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-kds5601": {
    "c": {
@@ -2212,7 +2214,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-klaw": {
    "c": {
@@ -2226,7 +2228,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-kr-ip-law-lean-jyjung": {
    "c": {
@@ -2238,7 +2240,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-kr-law-atlas": {
    "c": {
@@ -2251,7 +2253,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-krlaw": {
    "c": {
@@ -2264,7 +2266,7 @@
     "watchers": 1
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-labour-ext": {
    "c": {
@@ -2276,7 +2278,7 @@
     "stars": 1,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-lawlean-kwon": {
    "c": {
@@ -2290,7 +2292,7 @@
    },
    "ci": "failing",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-lean-kr-law-yyw": {
    "c": {
@@ -2302,7 +2304,7 @@
     "stars": 1,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-lean-law-yeonwoo": {
    "c": {
@@ -2314,7 +2316,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-lexkernel": {
    "c": {
@@ -2327,7 +2329,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "korea-ntfa-krlaw-verify": {
    "c": {
@@ -2339,7 +2341,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "latam-santiberis": {
    "c": {
@@ -2353,7 +2355,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "law-dsl-delaware": {
    "c": {
@@ -2365,11 +2367,11 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "lawbook-elazarg": {
    "c": {
-    "commits": 352,
+    "commits": 355,
     "contributors": 1,
     "forks": 0,
     "issues": 0,
@@ -2377,7 +2379,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "lawdiff-hhr2449": {
    "c": {
@@ -2389,7 +2391,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "lawn-leonagel": {
    "c": {
@@ -2401,7 +2403,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "lean-law-core": {
    "c": {
@@ -2415,7 +2417,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "lean-lex": {
    "c": {
@@ -2429,7 +2431,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "lean4terms-cn-law": {
    "c": {
@@ -2443,7 +2445,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "legalean-preemption": {
    "c": {
@@ -2457,7 +2459,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "legallean": {
    "c": {
@@ -2466,12 +2468,12 @@
     "forks": 4,
     "issues": 3,
     "last": "2026-06-11",
-    "stars": 11,
+    "stars": 12,
     "watchers": 1
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "lexifina-global-law": {
    "c": {
@@ -2479,11 +2481,11 @@
     "forks": 245,
     "issues": 8,
     "last": "2026-12-23",
-    "stars": 2572,
+    "stars": 2574,
     "watchers": 9
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "lexifina-tax-models": {
    "c": {
@@ -2496,7 +2498,7 @@
     "watchers": 0
    },
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "lexifina-us-law": {
    "c": {
@@ -2509,7 +2511,7 @@
     "watchers": 4
    },
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "lithuania-friebay": {
    "c": {
@@ -2522,7 +2524,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "macau": {
    "c": {
@@ -2536,7 +2538,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "macau-kingsley1116": {
    "c": {
@@ -2549,7 +2551,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "malaysia": {
    "c": {
@@ -2563,7 +2565,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "manitoba-richardsondx": {
    "c": {
@@ -2577,7 +2579,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "mexico": {
    "c": {
@@ -2591,7 +2593,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "mexico-fiscalisto": {
    "c": {
@@ -2605,7 +2607,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "mexico-leanstitucion": {
    "c": {
@@ -2619,7 +2621,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "mexico-rmf-sat-santiberis": {
    "c": {
@@ -2633,7 +2635,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "montreal": {
    "c": {
@@ -2647,7 +2649,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "municipal-london-ont": {
    "c": {
@@ -2661,7 +2663,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "nepal-nepaleansambidhan": {
    "c": {
@@ -2675,7 +2677,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "nepal-sambidhancheck": {
    "c": {
@@ -2688,7 +2690,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "netherlands-dutch-law": {
    "c": {
@@ -2702,7 +2704,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "netherlands-nl-tax-evgastap": {
    "c": {
@@ -2715,7 +2717,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "new-zealand-djbooth": {
    "c": {
@@ -2728,7 +2730,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "new-zealand-employment": {
    "c": {
@@ -2740,7 +2742,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "nigeria-s134": {
    "c": {
@@ -2754,7 +2756,7 @@
    },
    "ci": "green",
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "normative-metatheory-elazarg": {
    "c": {
@@ -2767,7 +2769,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "norway": {
    "c": {
@@ -2781,7 +2783,7 @@
    },
    "ci": "green",
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "nyc-apartment-law": {
    "c": {
@@ -2795,7 +2797,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "ontario": {
    "c": {
@@ -2809,7 +2811,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "ontario-lean-on-law": {
    "c": {
@@ -2822,7 +2824,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "ontario-rta-simistern": {
    "c": {
@@ -2836,7 +2838,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "pakistan-bharara": {
    "c": {
@@ -2850,7 +2852,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "pakistan-constitution-rafay": {
    "c": {
@@ -2864,7 +2866,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "pakistan-lean": {
    "c": {
@@ -2877,7 +2879,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "paraguay-civil-code": {
    "c": {
@@ -2890,7 +2892,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "peru-leyes-pe": {
    "c": {
@@ -2903,7 +2905,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "philippines-lexifina-layer-aaronher": {
    "c": {
@@ -2916,7 +2918,7 @@
     "watchers": 0
    },
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "philippines-nirc-certificate-aaronher": {
    "c": {
@@ -2928,7 +2930,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "philippines-ph-compliance-raphaelmans": {
    "c": {
@@ -2941,7 +2943,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "philippines-rpc": {
    "c": {
@@ -2954,7 +2956,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "philippines-suri-batas": {
    "c": {
@@ -2967,7 +2969,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "poland-kardas": {
    "c": {
@@ -2980,7 +2982,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "poland-konstytucja": {
    "c": {
@@ -2994,7 +2996,7 @@
    },
    "ci": "green",
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "poland-mati0x-pl-law-verify": {
    "c": {
@@ -3006,19 +3008,19 @@
     "stars": 0,
     "watchers": 0
    },
-   "ci": "failing",
+   "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "poland-pllex": {
    "gone": true,
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "poland-polishlawlean": {
    "c": {
     "commits": 2,
     "contributors": 1,
-    "forks": 0,
+    "forks": 1,
     "issues": 0,
     "last": "2026-11-13",
     "stars": 0,
@@ -3026,7 +3028,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "poland-sobczak": {
    "c": {
@@ -3040,21 +3042,21 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "portugal-portugalean": {
    "c": {
-    "commits": 433,
+    "commits": 486,
     "contributors": 26,
     "forks": 34,
-    "issues": 15,
-    "last": "2026-12-22",
+    "issues": 3,
+    "last": "2026-12-23",
     "stars": 103,
     "watchers": 0
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "portugal-pt-lean-todobom": {
    "c": {
@@ -3067,7 +3069,7 @@
     "watchers": 1
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "quebec": {
    "c": {
@@ -3079,7 +3081,7 @@
     "stars": 12,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "romania-coerent-coerent-ro": {
    "c": {
@@ -3093,7 +3095,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "romania-lean-ro-law-raduuuuu": {
    "c": {
@@ -3107,7 +3109,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "rules-about-rules-alkindus": {
    "c": {
@@ -3120,7 +3122,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "russia-akulov": {
    "c": {
@@ -3133,7 +3135,7 @@
     "watchers": 0
    },
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "russia-constitution-festy23": {
    "c": {
@@ -3145,20 +3147,20 @@
     "stars": 1,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "russia-election-law-ovodilen": {
    "c": {
-    "commits": 1312,
+    "commits": 1322,
     "contributors": 3,
     "forks": 0,
     "issues": 0,
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "stars": 1,
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "russia-obligations": {
    "c": {
@@ -3170,7 +3172,7 @@
     "stars": 2,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "russia-rflaw": {
    "c": {
@@ -3184,7 +3186,7 @@
    },
    "ci": "failing",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "russia-zakonlean": {
    "c": {
@@ -3197,7 +3199,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "saskatchewan-richardsondx": {
    "c": {
@@ -3211,7 +3213,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "selden-precedent": {
    "c": {
@@ -3225,7 +3227,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "slovakia-mikusat": {
    "c": {
@@ -3238,7 +3240,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "slovenia-kkris0": {
    "c": {
@@ -3250,7 +3252,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "slovenia-kokelj": {
    "c": {
@@ -3263,11 +3265,11 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "south-africa-dva-zharia": {
    "c": {
-    "commits": 3906,
+    "commits": 4441,
     "contributors": 1,
     "forks": 0,
     "issues": 0,
@@ -3276,7 +3278,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "south-africa-rsa-lean": {
    "c": {
@@ -3290,7 +3292,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "south-africa-uniform-rules-zharia": {
    "c": {
@@ -3303,7 +3305,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "spain-boe-references-quiquealfa": {
    "c": {
@@ -3316,7 +3318,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "spain-constitution": {
    "c": {
@@ -3330,7 +3332,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "spain-constitution-78-checkers-aureliusf": {
    "c": {
@@ -3343,7 +3345,7 @@
     "watchers": 0
    },
    "ci_seen": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "spain-et": {
    "c": {
@@ -3355,7 +3357,7 @@
     "stars": 2,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "spain-ivanpayan": {
    "c": {
@@ -3369,7 +3371,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "spain-leyprobada": {
    "c": {
@@ -3383,7 +3385,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "spain-open-world-audits": {
    "c": {
@@ -3397,7 +3399,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "stone-lang-remorses": {
    "c": {
@@ -3410,7 +3412,7 @@
     "watchers": 1
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "sweden": {
    "c": {
@@ -3424,7 +3426,7 @@
    },
    "ci": "green",
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "sweden-agency-regulations-sirmacke": {
    "c": {
@@ -3438,7 +3440,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "switzerland-federal": {
    "c": {
@@ -3452,7 +3454,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "switzerland-finma-jyrki": {
    "c": {
@@ -3466,7 +3468,7 @@
    },
    "ci": "failing",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "switzerland-jessems": {
    "c": {
@@ -3480,7 +3482,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "switzerland-johnb": {
    "c": {
@@ -3494,7 +3496,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "switzerland-swiss-law-audit-mancap": {
    "c": {
@@ -3508,7 +3510,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "taiwan": {
    "c": {
@@ -3522,24 +3524,24 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "taiwan-constitution-hsiao": {
    "c": {
-    "commits": 18,
+    "commits": 19,
     "contributors": 5,
     "forks": 11,
-    "issues": 4,
-    "last": "2026-12-19",
-    "stars": 82,
+    "issues": 3,
+    "last": "2026-12-23",
+    "stars": 84,
     "watchers": 0
    },
    "lic": "Unlicense",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "taiwan-tw-law-lean-yanadsl": {
    "gone": true,
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "template-lean-corpus": {
    "c": {
@@ -3553,11 +3555,11 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "texas-cole": {
    "c": {
-    "commits": 70,
+    "commits": 72,
     "contributors": 2,
     "forks": 0,
     "issues": 2,
@@ -3567,7 +3569,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "thailand-phisite": {
    "c": {
@@ -3581,11 +3583,11 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "tollens": {
    "c": {
-    "commits": 74,
+    "commits": 84,
     "contributors": 1,
     "forks": 0,
     "issues": 0,
@@ -3595,7 +3597,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "toronto": {
    "c": {
@@ -3607,7 +3609,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "turkey-lean-turkish-law": {
    "c": {
@@ -3621,7 +3623,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "turkey-pcworm": {
    "c": {
@@ -3635,7 +3637,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "uk-calcutatator": {
    "c": {
@@ -3648,7 +3650,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "uk-cpr-lean-hughbe": {
    "c": {
@@ -3661,7 +3663,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "uk-leancharta": {
    "c": {
@@ -3675,7 +3677,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "uk-modikalch": {
    "c": {
@@ -3687,7 +3689,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "uk-odeenchang": {
    "c": {
@@ -3701,7 +3703,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "uk-social-security": {
    "c": {
@@ -3713,7 +3715,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "uk-tax-household": {
    "c": {
@@ -3726,7 +3728,7 @@
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "uk-tax-rules-checker": {
    "c": {
@@ -3739,7 +3741,7 @@
     "watchers": 0
    },
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "ukraine-criminal-sanctions-formalized-ua-law": {
    "c": {
@@ -3751,7 +3753,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "ukraine-tax-code-references-formalized-ua-law": {
    "c": {
@@ -3763,7 +3765,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "ukraine-vladknysh": {
    "c": {
@@ -3776,7 +3778,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "un-treaty-series": {
    "c": {
@@ -3789,7 +3791,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "us-ca-tax-trinkle": {
    "c": {
@@ -3802,7 +3804,7 @@
     "watchers": 0
    },
    "lic": "CC0-1.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "us-california-doomdag": {
    "c": {
@@ -3816,7 +3818,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "us-fda-gmp-provengmp": {
    "c": {
@@ -3829,7 +3831,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "us-food-law": {
    "c": {
@@ -3842,7 +3844,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "us-irc-platonicsocrates": {
    "c": {
@@ -3854,7 +3856,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "us-madison-law": {
    "c": {
@@ -3868,7 +3870,7 @@
    },
    "ci": "failing",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "us-oregon-lean": {
    "c": {
@@ -3881,7 +3883,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "us-parole-independence-darshan": {
    "c": {
@@ -3895,7 +3897,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "us-retirement-cliffs": {
    "c": {
@@ -3908,7 +3910,7 @@
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "us-san-francisco": {
    "c": {
@@ -3920,7 +3922,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "us-tax-351": {
    "c": {
@@ -3934,20 +3936,20 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "us-tax-craneq": {
    "c": {
-    "commits": 98,
+    "commits": 102,
     "contributors": 2,
     "forks": 0,
-    "issues": 6,
-    "last": "2026-12-21",
+    "issues": 4,
+    "last": "2026-12-23",
     "stars": 0,
     "watchers": 0
    },
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "usa-constitution-godeloop": {
    "c": {
@@ -3959,7 +3961,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "usa-constitution-hamley241": {
    "c": {
@@ -3973,7 +3975,7 @@
    },
    "ci": "green",
    "lic": "Apache-2.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "usa-ecra-juanaroig": {
    "c": {
@@ -3987,7 +3989,7 @@
    },
    "ci": "green",
    "lic": "NOASSERTION",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "usa-immigration-niw-tingrubato": {
    "c": {
@@ -3995,13 +3997,13 @@
     "contributors": 1,
     "forks": 0,
     "issues": 3,
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "stars": 0,
     "watchers": 0
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "usa-massachusetts-reaganm99": {
    "c": {
@@ -4013,7 +4015,7 @@
     "stars": 0,
     "watchers": 0
    },
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "usmca-santiberis": {
    "c": {
@@ -4027,7 +4029,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "ustax-2024": {
    "c": {
@@ -4041,7 +4043,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "venezuela-lean": {
    "c": {
@@ -4055,7 +4057,7 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "venezuela-venlean": {
    "c": {
@@ -4069,33 +4071,33 @@
    },
    "ci": "green",
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "vietnam-lexproof": {
    "c": {
-    "commits": 230,
+    "commits": 231,
     "contributors": 2,
     "forks": 0,
     "issues": 0,
-    "last": "2026-12-21",
+    "last": "2026-12-23",
     "stars": 1,
     "watchers": 0
    },
    "ci": "green",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "vlrs-checkablelaw": {
    "c": {
-    "commits": 50,
+    "commits": 62,
     "contributors": 1,
     "forks": 0,
     "issues": 1,
-    "last": "2026-12-22",
+    "last": "2026-12-23",
     "stars": 2,
     "watchers": 0
    },
    "lic": "CC-BY-4.0",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   },
   "wales": {
    "c": {
@@ -4108,7 +4110,7 @@
     "watchers": 0
    },
    "lic": "MIT",
-   "t": "2026-12-23T05:20:03Z"
+   "t": "2026-12-23T11:20:03Z"
   }
  }
 }

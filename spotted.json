@@ -1,6 +1,15 @@
 {
- "checked": "2026-12-23T05:20:03Z",
+ "checked": "2026-12-23T11:20:03Z",
  "repos": [
+  {
+   "created": "2026-12-23",
+   "description": "Singapore's Constitution and 551 more of its laws, formalized in Lean 4 and followed word for word.",
+   "language": "Lean",
+   "name": "pinchen147/singapore-law-lean",
+   "pushed": "2026-12-23",
+   "stars": 0,
+   "url": "https://github.com/pinchen147/singapore-law-lean"
+  },
   {
    "created": "2026-12-23",
    "description": "Canadian merger notification and Investment Canada Act rules, written in Lean 4. Personal project, not legal advice.",
@@ -18,6 +27,15 @@
    "pushed": "2026-12-22",
    "stars": 0,
    "url": "https://github.com/moise-daniel-sci/Universal-Law-Reentrant-Flutter-Lean4"
+  },
+  {
+   "created": "2026-12-09",
+   "description": "Il diritto italiano in Lean 4: rinvii a norme abrogate ed errori formali, provati con Lean. Esperimento di Dove Vanno I Nostri Soldi.",
+   "language": "Lean",
+   "name": "domgag96/dvns-law",
+   "pushed": "2026-12-23",
+   "stars": 87,
+   "url": "https://github.com/domgag96/dvns-law"
   }
  ],
  "window_days": 60

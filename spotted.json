@@ -1,41 +1,59 @@
 {
- "checked": "2026-12-23T17:20:03Z",
+ "checked": "2026-12-23T23:20:03Z",
  "repos": [
   {
    "created": "2026-12-23",
-   "description": "Singapore's Constitution and 551 more of its laws, formalized in Lean 4 and followed word for word.",
-   "language": "Lean",
-   "name": "pinchen147/singapore-law-lean",
+   "description": "Lean Canadian Law municipal source reviews for Edmonton",
+   "language": null,
+   "name": "richardsondx/lean-alberta-municipal-law",
    "pushed": "2026-12-23",
    "stars": 0,
-   "url": "https://github.com/pinchen147/singapore-law-lean"
+   "url": "https://github.com/richardsondx/lean-alberta-municipal-law"
   },
   {
    "created": "2026-12-23",
-   "description": "Canadian merger notification and Investment Canada Act rules, written in Lean 4. Personal project, not legal advice.",
-   "language": "Lean",
-   "name": "mohitsethi1/canada-merger-control-lean",
+   "description": "Lean Canadian Law municipal source reviews for Calgary",
+   "language": null,
+   "name": "richardsondx/lean-calgary-law",
    "pushed": "2026-12-23",
    "stars": 0,
-   "url": "https://github.com/mohitsethi1/canada-merger-control-lean"
+   "url": "https://github.com/richardsondx/lean-calgary-law"
   },
   {
-   "created": "2026-12-22",
-   "description": "Formal verification in Lean 4 of the reentrant flutter instability window and invariant spatial node in a 4th-order PDE.",
-   "language": "Lean",
-   "name": "moise-daniel-sci/Universal-Law-Reentrant-Flutter-Lean4",
-   "pushed": "2026-12-22",
-   "stars": 0,
-   "url": "https://github.com/moise-daniel-sci/Universal-Law-Reentrant-Flutter-Lean4"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "Il diritto italiano in Lean 4: rinvii a norme abrogate ed errori formali, provati con Lean. Esperimento con i dati di Dove Vanno I Nostri Soldi.",
-   "language": "Lean",
-   "name": "domgag96/dvns-law",
+   "created": "2026-12-23",
+   "description": "HTTP and MCP access to the Lean Canadian Law formalization",
+   "language": "Python",
+   "name": "richardsondx/lean-canadian-law-api",
    "pushed": "2026-12-23",
-   "stars": 87,
-   "url": "https://github.com/domgag96/dvns-law"
+   "stars": 0,
+   "url": "https://github.com/richardsondx/lean-canadian-law-api"
+  },
+  {
+   "created": "2026-12-17",
+   "description": "A mathematical study of law, morality and conventions, with examples and proofs in Lean.",
+   "language": "Lean",
+   "name": "formal-law/normative-metatheory",
+   "pushed": "2026-12-23",
+   "stars": 0,
+   "url": "https://github.com/formal-law/normative-metatheory"
+  },
+  {
+   "created": "2026-12-17",
+   "description": "Formal verification & code review of 29 Peruvian laws in Lean 4 (Legal CVEs) — Python/Pydantic ingestion pipeline & interactive web explorer",
+   "language": "TypeScript",
+   "name": "AlejandroPinedo/lexverify-pe",
+   "pushed": "2026-12-23",
+   "stars": 0,
+   "url": "https://github.com/AlejandroPinedo/lexverify-pe"
+  },
+  {
+   "created": "2026-12-15",
+   "description": "An experimental language for writing and testing legal rules in Lean 4, with readable clauses, disputed evidence and reproducible trials.",
+   "language": "Lean",
+   "name": "formal-law/hereby",
+   "pushed": "2026-12-23",
+   "stars": 0,
+   "url": "https://github.com/formal-law/hereby"
   }
  ],
  "window_days": 60

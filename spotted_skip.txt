@@ -58,3 +58,4 @@ ae-hackathons/longest-overlap
 sntntHb/hlth-20050-global-health-law-lean4
 sntntHb/hlth-20607-telemedicine-legal-regulation-lean4
 Keven-Crick/shared-bus-msr-laws-lean4
+moise-daniel-sci/Universal-Law-Reentrant-Flutter-Lean4

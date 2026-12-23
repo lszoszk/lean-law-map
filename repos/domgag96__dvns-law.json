@@ -1,0 +1,119 @@
+{
+ "repo": "domgag96/dvns-law",
+ "url": "https://github.com/domgag96/dvns-law",
+ "checked_at": "2026-12-23T17:06+00:00",
+ "description": "Il diritto italiano in Lean 4: rinvii a norme abrogate ed errori formali, provati con Lean. Esperimento con i dati di Dove Vanno I Nostri Soldi.",
+ "homepage": "https://dovevannoinostrisoldi.com/studi/dvns-law",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-09T12:24:06Z",
+ "pushed_at": "2026-12-23T16:41:11Z",
+ "stars": 87,
+ "forks": 5,
+ "size_kb": 2334,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-23T14:28:26Z",
+  "message": "Merge pull request #23 from domgag96/cursor/license-agpl-dvns-03ce"
+ },
+ "commit_count": 39,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "COMMERCIAL.md",
+  "CONTRIBUTING.md",
+  "DvnsLean.lean",
+  "DvnsLean",
+  "FONTI.md",
+  "LICENSE",
+  "LICENSE-DATI",
+  "METODO.md",
+  "README.md",
+  "RIPRODURRE.md",
+  "campione",
+  "contributi",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "risultati",
+  "scripts"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"DvnsLean\"\nversion = \"0.1.0\"\ndefaultTargets = [\"DvnsLean\", \"DvnsLeanEsempi\", \"DvnsLeanReperti\", \"DvnsLeanRepertiV2\"]\n\n[[lean_lib]]\nname = \"DvnsLean\"\n\n# Esempi piccoli, committati nel repo.\n[[lean_lib]]\nname = \"DvnsLeanEsempi\"\nroots = [\"DvnsLean.Esempi\"]\n\n# Corpus completo generato (non committato): python3 scripts/gen_lean.py, poi lake build DvnsLeanGen\n[[lean_lib]]\nname = \"DvnsLeanGen\"\nroots = [\"DvnsLean.Gen\"]\n\n# Un teorema per ogni reperto pubblicato (generato da pipeline, committato).\n[[lean_lib]]\nname = \"DvnsLeanReperti\"\nroots = [\"DvnsLean.Reperti\"]\n\n# Un teorema per ogni errore v2 che una regola formale può certificare\n# (python3 contributi/v2/scripts/gen_lean_v2.py, committato).\n[[lean_lib]]\nname = \"DvnsLeanRepertiV2\"\nroots = [\"DvnsLean.RepertiV2\"]",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# DVNS Law DVNS Law rappresenta in Lean 4 il diritto italiano statale e regionale, in vigore e storico, e cerca gli errori nei testi di legge: rinvii a norme che non esistono più, date e atti citati in modo sbagliato, parole ripetute. Ogni errore pubblicato è confermato sul testo ufficiale e provato",
+ "tree_truncated": false,
+ "n_files": 386,
+ "n_lean_files": 20,
+ "lean_bytes": 1231851,
+ "ext_counts": {
+  ".json": 164,
+  ".py": 95,
+  ".tsv": 61,
+  ".lean": 20,
+  ".md": 18,
+  ".csv": 7,
+  ".err": 7,
+  "(none)": 5,
+  ".sh": 4,
+  ".txt": 3,
+  ".yml": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "DvnsLean.lean",
+  "DvnsLean/Esempi.lean",
+  "DvnsLean/Gen/Bersagli/B0007.lean",
+  "DvnsLean/Gen/Numerazione.lean",
+  "DvnsLean/Model.lean",
+  "DvnsLean/Reperti.lean",
+  "DvnsLean/Reperti/Abrogati.lean",
+  "DvnsLean/Reperti/Numerazione.lean",
+  "DvnsLean/Reperti/Regioni.lean",
+  "DvnsLean/Reperti/StatoVigente.lean",
+  "DvnsLean/Reperti/Testo.lean",
+  "DvnsLean/RepertiV2.lean",
+  "DvnsLean/RepertiV2/Atti.lean",
+  "DvnsLean/RepertiV2/Date.lean",
+  "DvnsLean/RepertiV2/Inesistenti.lean"
+ ],
+ "workflows": [
+  "Lean"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-23T16:41:19Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-23T14:28:29Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-23T10:21:27Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-23T07:55:56Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-23T07:16:20Z"
+  }
+ ]
+}

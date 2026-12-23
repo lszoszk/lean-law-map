@@ -117,7 +117,7 @@
    "what": "An LLM or parser extracts rules or structure, and the extraction is tied back to verified offsets or quotes in the source."
   }
  ],
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "entries": [
   {
    "id": "lexifina-us-law",
@@ -689,8 +689,8 @@
       "reposts": 0,
       "likes": 1,
       "bookmarks": 0,
-      "views": 47,
-      "checked": "2026-12-22"
+      "views": 51,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -724,6 +724,14 @@
        "likes": 1,
        "bookmarks": 0,
        "views": 47
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 1,
+       "bookmarks": 0,
+       "views": 51
       }
      ]
     }
@@ -749,12 +757,12 @@
     "created": "2026-12-05",
     "last_commit": "2026-12-19",
     "commits": 99,
-    "stars": 414,
+    "stars": 417,
     "forks": 43,
     "watchers": 4,
     "open_issues": 3,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-09T23:49Z",
@@ -899,6 +907,14 @@
      [
       "2026-12-20T11:20Z",
       414
+     ],
+     [
+      "2026-12-22T23:20Z",
+      416
+     ],
+     [
+      "2026-12-23T17:26Z",
+      417
      ]
     ]
    },
@@ -1116,14 +1132,14 @@
     "url": "https://github.com/lexifina/global-law",
     "licence": "CC0-1.0 for tools and structure; law text under each country repo's own terms",
     "created": "2026-10-28",
-    "last_commit": "2026-12-21",
-    "commits": 348674,
-    "stars": 2571,
+    "last_commit": "2026-12-23",
+    "commits": 348677,
+    "stars": 2574,
     "forks": 245,
     "watchers": 9,
     "open_issues": 8,
     "contributors": null,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T01:20Z",
@@ -1316,6 +1332,14 @@
      [
       "2026-12-22T10:27Z",
       2571
+     ],
+     [
+      "2026-12-22T23:20Z",
+      2572
+     ],
+     [
+      "2026-12-23T11:20Z",
+      2574
      ]
     ]
    },
@@ -1392,7 +1416,7 @@
     "watchers": 0,
     "open_issues": 3,
     "contributors": 6,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T02:20Z",
@@ -2649,8 +2673,8 @@
       "reposts": 5,
       "likes": 27,
       "bookmarks": 13,
-      "views": 6532,
-      "checked": "2026-12-21"
+      "views": 6567,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -2692,6 +2716,14 @@
        "likes": 27,
        "bookmarks": 13,
        "views": 6532
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 5,
+       "likes": 27,
+       "bookmarks": 13,
+       "views": 6567
       }
      ]
     },
@@ -2703,10 +2735,10 @@
      "metrics": {
       "replies": 3,
       "reposts": 3,
-      "likes": 16,
-      "bookmarks": 24,
-      "views": 921,
-      "checked": "2026-12-21"
+      "likes": 17,
+      "bookmarks": 25,
+      "views": 932,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -2748,6 +2780,14 @@
        "likes": 16,
        "bookmarks": 24,
        "views": 921
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 3,
+       "reposts": 3,
+       "likes": 17,
+       "bookmarks": 25,
+       "views": 932
       }
      ]
     },
@@ -2833,8 +2873,8 @@
       "reposts": 7,
       "likes": 17,
       "bookmarks": 19,
-      "views": 821,
-      "checked": "2026-12-22"
+      "views": 824,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -2876,6 +2916,14 @@
        "likes": 17,
        "bookmarks": 19,
        "views": 821
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 3,
+       "reposts": 7,
+       "likes": 17,
+       "bookmarks": 19,
+       "views": 824
       }
      ]
     },
@@ -2913,8 +2961,8 @@
       "reposts": 5,
       "likes": 46,
       "bookmarks": 23,
-      "views": 1772,
-      "checked": "2026-12-22"
+      "views": 1797,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -2940,6 +2988,14 @@
        "likes": 46,
        "bookmarks": 23,
        "views": 1772
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 7,
+       "reposts": 5,
+       "likes": 46,
+       "bookmarks": 23,
+       "views": 1797
       }
      ]
     }
@@ -2995,14 +3051,14 @@
     "url": "https://github.com/richardsondx/lean-canadian-law",
     "licence": "MIT",
     "created": "2026-12-08",
-    "last_commit": "2026-12-22",
-    "commits": 3621,
+    "last_commit": "2026-12-23",
+    "commits": 3776,
     "stars": 292,
     "forks": 48,
     "watchers": 3,
-    "open_issues": 252,
+    "open_issues": 269,
     "contributors": 33,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T03:20Z",
@@ -3118,7 +3174,7 @@
     "template-lean-corpus"
    ],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "geo": {
     "lat": 45.42,
     "lon": -75.7,
@@ -3271,14 +3327,14 @@
     "url": "https://github.com/richardsondx/lean-ontario-law",
     "licence": "MIT",
     "created": "2026-12-09",
-    "last_commit": "2026-12-21",
-    "commits": 22,
+    "last_commit": "2026-12-23",
+    "commits": 83,
     "stars": 18,
     "forks": 1,
     "watchers": 0,
-    "open_issues": 1,
+    "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T04:20Z",
@@ -3317,7 +3373,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-23",
    "geo": {
     "lat": 43.65,
     "lon": -79.38,
@@ -3518,7 +3574,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T05:20Z",
@@ -3675,7 +3731,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-09T23:49Z",
@@ -3838,7 +3894,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T01:20Z",
@@ -4144,8 +4200,8 @@
       "reposts": 2,
       "likes": 2,
       "bookmarks": 0,
-      "views": 120,
-      "checked": "2026-12-22"
+      "views": 122,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -4195,6 +4251,14 @@
        "likes": 2,
        "bookmarks": 0,
        "views": 120
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 2,
+       "likes": 2,
+       "bookmarks": 0,
+       "views": 122
       }
      ]
     }
@@ -4222,14 +4286,14 @@
     "url": "https://github.com/lean-cn-law/lean-cn-law",
     "licence": "Apache-2.0",
     "created": "2026-12-08",
-    "last_commit": "2026-12-22",
-    "commits": 3823,
-    "stars": 312,
-    "forks": 104,
+    "last_commit": "2026-12-23",
+    "commits": 3994,
+    "stars": 317,
+    "forks": 105,
     "watchers": 1,
-    "open_issues": 516,
-    "contributors": 65,
-    "stats_checked": "2026-12-22",
+    "open_issues": 149,
+    "contributors": 68,
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T02:20Z",
@@ -4442,6 +4506,18 @@
      [
       "2026-12-22T10:27Z",
       312
+     ],
+     [
+      "2026-12-22T23:20Z",
+      313
+     ],
+     [
+      "2026-12-23T11:20Z",
+      316
+     ],
+     [
+      "2026-12-23T17:26Z",
+      317
      ]
     ]
    },
@@ -4523,7 +4599,7 @@
     "watchers": 0,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T03:20Z",
@@ -4653,7 +4729,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T04:20Z",
@@ -4793,7 +4869,7 @@
     "watchers": 1,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T05:20Z",
@@ -5100,7 +5176,7 @@
     "watchers": 0,
     "open_issues": 2,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-09T23:49Z",
@@ -5493,14 +5569,14 @@
     "url": "https://github.com/haraldschilly/austrian-law-lean",
     "licence": "Apache-2.0",
     "created": "2026-12-03",
-    "last_commit": "2026-12-22",
-    "commits": 4196,
+    "last_commit": "2026-12-23",
+    "commits": 5147,
     "stars": 9,
     "forks": 6,
     "watchers": 1,
-    "open_issues": 608,
+    "open_issues": 595,
     "contributors": 9,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T01:20Z",
@@ -5543,7 +5619,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "geo": {
     "lat": 48.21,
     "lon": 16.37,
@@ -5677,7 +5753,7 @@
     "watchers": 1,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T02:20Z",
@@ -5776,7 +5852,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T03:20Z",
@@ -5912,8 +5988,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 433,
-      "checked": "2026-12-22"
+      "views": 434,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -5947,6 +6023,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 433
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 434
       }
      ]
     },
@@ -5960,8 +6044,8 @@
       "reposts": 0,
       "likes": 1,
       "bookmarks": 0,
-      "views": 314,
-      "checked": "2026-12-22"
+      "views": 316,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -5995,6 +6079,14 @@
        "likes": 1,
        "bookmarks": 0,
        "views": 314
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 1,
+       "bookmarks": 0,
+       "views": 316
       }
      ]
     }
@@ -6025,7 +6117,7 @@
     "watchers": 1,
     "open_issues": 6,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T10:20Z",
@@ -6142,14 +6234,14 @@
     "url": "https://github.com/Unjuno/japan-tax-law-lean",
     "licence": "MIT",
     "created": "2026-11-14",
-    "last_commit": "2026-12-22",
-    "commits": 2563,
+    "last_commit": "2026-12-23",
+    "commits": 2602,
     "stars": 2,
     "forks": 1,
     "watchers": 0,
     "open_issues": 104,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T04:20Z",
@@ -6172,7 +6264,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "geo": {
     "lat": 35.68,
     "lon": 139.69,
@@ -6552,7 +6644,7 @@
       "likes": 0,
       "bookmarks": 0,
       "views": 38,
-      "checked": "2026-12-21"
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -6606,9 +6698,9 @@
       "replies": 4,
       "reposts": 1,
       "likes": 15,
-      "bookmarks": 1,
-      "views": 694,
-      "checked": "2026-12-22"
+      "bookmarks": 2,
+      "views": 733,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -6626,6 +6718,14 @@
        "likes": 15,
        "bookmarks": 1,
        "views": 694
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 4,
+       "reposts": 1,
+       "likes": 15,
+       "bookmarks": 2,
+       "views": 733
       }
      ]
     },
@@ -6640,7 +6740,7 @@
       "likes": 1,
       "bookmarks": 0,
       "views": 13,
-      "checked": "2026-12-22"
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -6667,12 +6767,12 @@
      "date": "2026-12-22",
      "note": "Progress (in Polish): more than 500 faulty cross-references in statutes and almost 3,000 problems confirmed by a second round of analysis; notes the objection that case law already resolves them.",
      "metrics": {
-      "replies": 1,
-      "reposts": 0,
-      "likes": 3,
-      "bookmarks": 2,
-      "views": 93,
-      "checked": "2026-12-22"
+      "replies": 5,
+      "reposts": 1,
+      "likes": 13,
+      "bookmarks": 7,
+      "views": 711,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -6682,6 +6782,14 @@
        "likes": 3,
        "bookmarks": 2,
        "views": 93
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 5,
+       "reposts": 1,
+       "likes": 13,
+       "bookmarks": 7,
+       "views": 711
       }
      ]
     },
@@ -6691,12 +6799,12 @@
      "date": "2026-12-22",
      "note": "Reply to Meng Wong: the aim is to improve quality checks of new regulation, since formal drafting requirements are not precise enough.",
      "metrics": {
-      "replies": 0,
+      "replies": 1,
       "reposts": 0,
-      "likes": 0,
+      "likes": 1,
       "bookmarks": 0,
-      "views": 5,
-      "checked": "2026-12-22"
+      "views": 46,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -6706,6 +6814,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 5
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 1,
+       "bookmarks": 0,
+       "views": 46
       }
      ]
     }
@@ -6720,14 +6836,14 @@
     "url": "https://github.com/michalasobczak/nomystria-polskie-prawo-lean",
     "licence": "MIT",
     "created": "2026-12-08",
-    "last_commit": "2026-12-22",
+    "last_commit": "2026-12-23",
     "stars": 21,
     "forks": 5,
     "watchers": 1,
     "open_issues": 2,
-    "commits": 1418,
+    "commits": 1535,
     "contributors": 3,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T05:20Z",
@@ -6790,7 +6906,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "todo": "Counts are the author's; not re-run. AI-analysis totals change hourly.",
    "geo": {
     "lat": 52.23,
@@ -6804,8 +6920,8 @@
     "refs_checked": 393659,
     "faults_proved": 585,
     "confirmed": 515,
-    "basis": "README of 2026-12-20 (commit 132cee1)",
-    "note": "585 dead-reference targets flagged by Lean; a second AI (GPT) confirmed 515 of them in 204 statutes. The README says these are not 515 proven legislative defects; Lean checks structure only. Separately, AI analysis of acts (no lawyer review) reached 846 of 1,176 acts with 2,246 problems; a Gemini cross-check assessed 2,079 of 2,166 problems as confirmed. A later full review of 6,186 doubtful dead references (S008) reports 1,017 hits. These AI figures change often.",
+    "basis": "README of 2026-12-23",
+    "note": "585 dead-reference targets flagged by Lean; a second AI (GPT) confirmed 515 of them in 204 statutes. The README says these are not 515 proven legislative defects; Lean checks structure only. Separately, AI analysis of the acts (no lawyer review) gives 2,990 assessed problems, of which a cross-check by a second model confirmed 2,876. A final AI control of all 986 acts with problems rates 1,474 as worth considering, 1,381 as minor, 59 as needing sources outside the corpus and 76 as rejected.",
     "fault_types": {
      "dead_refs": {
       "quote": "585 w 232 ustawach (wskazania z kategorii pewne przed przeglądem AI)",
@@ -6861,11 +6977,11 @@
     "last_commit": "2026-11-13",
     "commits": 2,
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-09T23:49Z",
@@ -6971,12 +7087,12 @@
     "created": "2026-03-24",
     "last_commit": "2026-06-11",
     "commits": 12,
-    "stars": 11,
+    "stars": 12,
     "forks": 4,
     "watchers": 1,
     "open_issues": 3,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T01:20Z",
@@ -6993,6 +7109,10 @@
      [
       "2026-12-22T10:27Z",
       11
+     ],
+     [
+      "2026-12-23T11:20Z",
+      12
      ]
     ]
    },
@@ -7065,7 +7185,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T02:20Z",
@@ -7160,7 +7280,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T03:20Z",
@@ -7306,7 +7426,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T04:20Z",
@@ -7369,14 +7489,14 @@
     "url": "https://github.com/nlaanait/us-tax-lean",
     "licence": "CC0-1.0",
     "created": "2026-12-06",
-    "last_commit": "2026-12-22",
-    "commits": 135,
+    "last_commit": "2026-12-23",
+    "commits": 138,
     "stars": 1,
     "forks": 0,
     "watchers": 0,
-    "open_issues": 12,
+    "open_issues": 10,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T05:20Z",
@@ -7873,7 +7993,7 @@
     "watchers": 1,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-09T23:49Z",
@@ -7930,7 +8050,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T01:20Z",
@@ -8142,14 +8262,14 @@
     "url": "https://github.com/CatalaLang/catala",
     "licence": "Apache-2.0",
     "created": "2020-04-17",
-    "last_commit": "2026-12-21",
+    "last_commit": "2026-12-23",
     "commits": 5950,
-    "stars": 2511,
+    "stars": 2512,
     "forks": 135,
     "watchers": 18,
     "open_issues": 104,
     "contributors": 76,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T02:20Z",
@@ -8222,6 +8342,10 @@
      [
       "2026-12-22T10:27Z",
       2511
+     ],
+     [
+      "2026-12-23T05:20Z",
+      2512
      ]
     ]
    },
@@ -8282,7 +8406,7 @@
     "watchers": 0,
     "open_issues": 9,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -10411,10 +10535,10 @@
      "metrics": {
       "replies": 1,
       "reposts": 0,
-      "likes": 1,
+      "likes": 2,
       "bookmarks": 1,
-      "views": 52,
-      "checked": "2026-12-22"
+      "views": 53,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -10456,6 +10580,14 @@
        "likes": 1,
        "bookmarks": 1,
        "views": 52
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 2,
+       "bookmarks": 1,
+       "views": 53
       }
      ]
     },
@@ -10469,8 +10601,8 @@
       "reposts": 0,
       "likes": 1,
       "bookmarks": 0,
-      "views": 44,
-      "checked": "2026-12-22"
+      "views": 46,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -10512,6 +10644,14 @@
        "likes": 1,
        "bookmarks": 0,
        "views": 44
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 1,
+       "bookmarks": 0,
+       "views": 46
       }
      ]
     },
@@ -10781,8 +10921,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 7,
-      "checked": "2026-12-22"
+      "views": 8,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -10808,6 +10948,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 7
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 8
       }
      ]
     },
@@ -10821,8 +10969,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 187,
-      "checked": "2026-12-22"
+      "views": 190,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -10856,6 +11004,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 187
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 190
       }
      ]
     },
@@ -10869,8 +11025,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 49,
-      "checked": "2026-12-22"
+      "views": 50,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -10904,6 +11060,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 49
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 50
       }
      ]
     },
@@ -10917,8 +11081,8 @@
       "reposts": 11,
       "likes": 52,
       "bookmarks": 43,
-      "views": 7197,
-      "checked": "2026-12-22"
+      "views": 7254,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -10944,6 +11108,14 @@
        "likes": 52,
        "bookmarks": 43,
        "views": 7197
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 8,
+       "reposts": 11,
+       "likes": 52,
+       "bookmarks": 43,
+       "views": 7254
       }
      ]
     },
@@ -10957,8 +11129,8 @@
       "reposts": 0,
       "likes": 5,
       "bookmarks": 2,
-      "views": 404,
-      "checked": "2026-12-22"
+      "views": 411,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -10984,6 +11156,14 @@
        "likes": 5,
        "bookmarks": 2,
        "views": 404
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 5,
+       "bookmarks": 2,
+       "views": 411
       }
      ]
     },
@@ -10997,8 +11177,8 @@
       "reposts": 0,
       "likes": 2,
       "bookmarks": 0,
-      "views": 87,
-      "checked": "2026-12-22"
+      "views": 89,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -11024,6 +11204,14 @@
        "likes": 2,
        "bookmarks": 0,
        "views": 87
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 2,
+       "bookmarks": 0,
+       "views": 89
       }
      ]
     },
@@ -11037,8 +11225,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 266,
-      "checked": "2026-12-22"
+      "views": 270,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -11064,6 +11252,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 266
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 270
       }
      ]
     },
@@ -11077,8 +11273,8 @@
       "reposts": 7,
       "likes": 56,
       "bookmarks": 24,
-      "views": 2582,
-      "checked": "2026-12-22"
+      "views": 2616,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -11104,6 +11300,14 @@
        "likes": 56,
        "bookmarks": 24,
        "views": 2582
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 5,
+       "reposts": 7,
+       "likes": 56,
+       "bookmarks": 24,
+       "views": 2616
       }
      ]
     },
@@ -11117,8 +11321,8 @@
       "reposts": 1,
       "likes": 6,
       "bookmarks": 0,
-      "views": 453,
-      "checked": "2026-12-22"
+      "views": 462,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -11136,6 +11340,14 @@
        "likes": 6,
        "bookmarks": 0,
        "views": 453
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 1,
+       "likes": 6,
+       "bookmarks": 0,
+       "views": 462
       }
      ]
     },
@@ -11149,8 +11361,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 43,
-      "checked": "2026-12-22"
+      "views": 44,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -11176,6 +11388,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 43
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 2,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 44
       }
      ]
     },
@@ -11189,8 +11409,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 27,
-      "checked": "2026-12-22"
+      "views": 29,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -11216,6 +11436,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 27
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 29
       }
      ]
     },
@@ -11229,8 +11457,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 40,
-      "checked": "2026-12-22"
+      "views": 43,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -11256,6 +11484,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 40
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 43
       }
      ]
     },
@@ -11269,8 +11505,8 @@
       "reposts": 0,
       "likes": 1,
       "bookmarks": 0,
-      "views": 32,
-      "checked": "2026-12-22"
+      "views": 34,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -11296,6 +11532,14 @@
        "likes": 1,
        "bookmarks": 0,
        "views": 32
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 1,
+       "bookmarks": 0,
+       "views": 34
       }
      ]
     },
@@ -11309,8 +11553,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 73,
-      "checked": "2026-12-22"
+      "views": 75,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -11328,6 +11572,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 73
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 75
       }
      ]
     },
@@ -11341,8 +11593,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 50,
-      "checked": "2026-12-22"
+      "views": 53,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -11360,6 +11612,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 50
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 53
       }
      ]
     },
@@ -11371,10 +11631,10 @@
      "metrics": {
       "replies": 0,
       "reposts": 10,
-      "likes": 16,
-      "bookmarks": 8,
-      "views": 1063,
-      "checked": "2026-12-22"
+      "likes": 17,
+      "bookmarks": 10,
+      "views": 1278,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -11384,6 +11644,14 @@
        "likes": 16,
        "bookmarks": 8,
        "views": 1063
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 10,
+       "likes": 17,
+       "bookmarks": 10,
+       "views": 1278
       }
      ]
     },
@@ -11397,8 +11665,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 37,
-      "checked": "2026-12-22"
+      "views": 112,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -11408,6 +11676,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 37
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 112
       }
      ]
     },
@@ -11421,8 +11697,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 17,
-      "checked": "2026-12-22"
+      "views": 19,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -11432,6 +11708,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 17
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 19
       }
      ]
     }
@@ -11571,7 +11855,7 @@
     "open_issues": 18,
     "commits": 34,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T04:20Z",
@@ -11645,7 +11929,7 @@
     "open_issues": 0,
     "commits": 22,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T05:20Z",
@@ -11725,7 +12009,7 @@
     "open_issues": 0,
     "commits": 125,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-09T23:49Z",
@@ -11795,13 +12079,13 @@
     "licence": "MIT",
     "created": "2026-09-24",
     "last_commit": "2026-12-10",
-    "stars": 6,
+    "stars": 7,
     "forks": 0,
     "watchers": 1,
     "open_issues": 7,
     "commits": 18,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T01:20Z",
@@ -11818,6 +12102,10 @@
      [
       "2026-12-21T05:20Z",
       6
+     ],
+     [
+      "2026-12-23T05:20Z",
+      7
      ]
     ]
    },
@@ -11881,7 +12169,7 @@
     "open_issues": 96,
     "commits": 36,
     "contributors": 3,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T02:20Z",
@@ -11967,7 +12255,7 @@
     "open_issues": 0,
     "commits": 112,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T03:20Z",
@@ -12055,7 +12343,7 @@
     "open_issues": 1,
     "commits": 4,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T04:20Z",
@@ -12153,7 +12441,7 @@
     "open_issues": 0,
     "commits": 30,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T05:20Z",
@@ -12260,7 +12548,7 @@
     "open_issues": 0,
     "commits": 2,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-09T23:49Z",
@@ -12336,7 +12624,7 @@
     "open_issues": 0,
     "commits": 122,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T01:20Z",
@@ -12448,7 +12736,7 @@
     "open_issues": 0,
     "commits": 82,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T02:20Z",
@@ -12898,10 +13186,10 @@
      "metrics": {
       "replies": 2,
       "reposts": 21,
-      "likes": 63,
-      "bookmarks": 30,
-      "views": 1872,
-      "checked": "2026-12-22"
+      "likes": 64,
+      "bookmarks": 31,
+      "views": 1936,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -12927,6 +13215,14 @@
        "likes": 63,
        "bookmarks": 30,
        "views": 1872
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 2,
+       "reposts": 21,
+       "likes": 64,
+       "bookmarks": 31,
+       "views": 1936
       }
      ]
     },
@@ -12940,8 +13236,8 @@
       "reposts": 5,
       "likes": 12,
       "bookmarks": 3,
-      "views": 811,
-      "checked": "2026-12-22"
+      "views": 866,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -12959,6 +13255,14 @@
        "likes": 12,
        "bookmarks": 3,
        "views": 811
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 5,
+       "likes": 12,
+       "bookmarks": 3,
+       "views": 866
       }
      ]
     }
@@ -12985,7 +13289,7 @@
     "open_issues": 2,
     "commits": 76,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T03:20Z",
@@ -13153,7 +13457,7 @@
     "open_issues": 0,
     "commits": 35,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T04:20Z",
@@ -13253,7 +13557,7 @@
     "open_issues": 3,
     "commits": 67,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T05:20Z",
@@ -13471,7 +13775,7 @@
     "open_issues": 0,
     "commits": 73,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-09T23:49Z",
@@ -13632,7 +13936,7 @@
     "open_issues": 0,
     "commits": 39,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T01:20Z",
@@ -13709,7 +14013,7 @@
     "open_issues": 8,
     "commits": 130,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T02:20Z",
@@ -13781,7 +14085,7 @@
     "open_issues": 2,
     "commits": 68,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T03:20Z",
@@ -13859,7 +14163,7 @@
     "open_issues": 0,
     "commits": 20,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T04:20Z",
@@ -13941,7 +14245,7 @@
     "open_issues": 0,
     "commits": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T05:20Z",
@@ -14004,7 +14308,7 @@
     "open_issues": 0,
     "commits": 32,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-09T23:49Z",
@@ -14065,14 +14369,14 @@
     "url": "https://github.com/muahahaha55/LexProof",
     "licence": null,
     "created": "2026-10-22",
-    "last_commit": "2026-12-21",
+    "last_commit": "2026-12-23",
     "stars": 1,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "commits": 230,
+    "commits": 231,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T01:20Z",
@@ -14095,7 +14399,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-23",
    "todo": "No licence file; Level 2 (several documents, hierarchy) not done; one reviewer only. Notes in the repo are in Vietnamese.",
    "geo": {
     "lat": 21.03,
@@ -14158,7 +14462,7 @@
     "open_issues": 1,
     "commits": 3,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T02:20Z",
@@ -14226,7 +14530,7 @@
     "open_issues": 0,
     "commits": 18,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T03:20Z",
@@ -14304,7 +14608,7 @@
     "open_issues": 0,
     "commits": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T04:20Z",
@@ -14396,7 +14700,7 @@
     "open_issues": 0,
     "commits": 10,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T05:20Z",
@@ -14476,7 +14780,7 @@
     "open_issues": 0,
     "commits": 17,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-09T23:49Z",
@@ -14561,14 +14865,14 @@
     "url": "https://github.com/craneq-io/engine",
     "licence": "Apache-2.0",
     "created": "2026-11-25",
-    "last_commit": "2026-12-21",
+    "last_commit": "2026-12-23",
     "stars": 0,
     "forks": 0,
     "watchers": 0,
-    "open_issues": 6,
-    "commits": 98,
+    "open_issues": 4,
+    "commits": 116,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T01:20Z",
@@ -14636,7 +14940,7 @@
     "open_issues": 0,
     "commits": 22,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T02:20Z",
@@ -14722,7 +15026,7 @@
     "open_issues": 0,
     "commits": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T03:20Z",
@@ -14847,7 +15151,7 @@
     "open_issues": 0,
     "commits": 37,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T04:20Z",
@@ -14996,7 +15300,7 @@
     "open_issues": 0,
     "commits": 7,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T05:20Z",
@@ -15084,7 +15388,7 @@
     "open_issues": 0,
     "commits": 191,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-09T23:49Z",
@@ -15164,7 +15468,7 @@
     "open_issues": 0,
     "commits": 10,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T01:20Z",
@@ -15358,7 +15662,7 @@
     "open_issues": 0,
     "commits": 6,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T03:20Z",
@@ -15430,7 +15734,7 @@
     "open_issues": 0,
     "commits": 8,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T04:20Z",
@@ -15512,7 +15816,7 @@
     "open_issues": 0,
     "commits": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T05:20Z",
@@ -15610,7 +15914,7 @@
     "open_issues": 0,
     "commits": 47,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T06:20Z",
@@ -15706,7 +16010,7 @@
     "open_issues": 0,
     "commits": 3,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T01:20Z",
@@ -15817,7 +16121,7 @@
     "open_issues": 0,
     "commits": 123,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T02:20Z",
@@ -15884,7 +16188,7 @@
     "open_issues": 0,
     "commits": 4,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T03:20Z",
@@ -15960,7 +16264,7 @@
     "open_issues": 1,
     "commits": 4,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T04:20Z",
@@ -16011,6 +16315,10 @@
     {
      "url": "https://doi.org/10.5281/zenodo.25011865",
      "title": "Tollens, Zenodo record (repo homepage)"
+    },
+    {
+     "url": "https://github.com/marcodelpin/tollens-debates",
+     "title": "tollens-debates: the topic files, split into their own repository on 23 Dec 2026 (63 arguments, with Italian Constitutional Court rulings on aid to suicide)"
     }
    ],
    "corpus": {
@@ -16022,18 +16330,22 @@
     "url": "https://github.com/marcodelpin/tollens",
     "licence": "MIT (code) + CC BY 4.0 (texts, LICENSE-CONTENT); GitHub shows NOASSERTION",
     "created": "2026-12-09",
-    "last_commit": "2026-12-22",
-    "stars": 0,
+    "last_commit": "2026-12-23",
+    "stars": 1,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "commits": 41,
+    "commits": 92,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T05:20Z",
       0
+     ],
+     [
+      "2026-12-23T17:26Z",
+      1
      ]
     ]
    },
@@ -16052,7 +16364,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
+   "last_checked": "2026-12-23",
    "todo": "Not statute-based, so it sits outside the strict ladder. Level-2 premise grading is partial per the README.",
    "geo": null,
    "techniques": [
@@ -16164,7 +16476,7 @@
     "open_issues": 0,
     "commits": 2,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T01:20Z",
@@ -16232,7 +16544,7 @@
     "open_issues": 0,
     "commits": 14,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T02:20Z",
@@ -16296,7 +16608,7 @@
     "open_issues": 0,
     "commits": 2,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T03:20Z",
@@ -16485,17 +16797,17 @@
     "official_source": "yes"
    },
    "repo": {
-    "url": "https://github.com/dg996/dvns-law",
-    "licence": "MIT (code); CC BY 4.0 (data)",
+    "url": "https://github.com/domgag96/dvns-law",
+    "licence": "AGPL-3.0 with additional terms (code), commercial licence offered; data terms in the README",
     "created": "2026-12-09",
-    "last_commit": "2026-12-13",
-    "commits": 37,
-    "stars": 84,
+    "last_commit": "2026-12-23",
+    "commits": 39,
+    "stars": 87,
     "forks": 5,
     "watchers": 0,
-    "open_issues": 3,
-    "contributors": 4,
-    "stats_checked": "2026-12-22",
+    "open_issues": 5,
+    "contributors": 5,
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T11:20Z",
@@ -16556,6 +16868,10 @@
      [
       "2026-12-19T17:20Z",
       84
+     ],
+     [
+      "2026-12-22T17:20Z",
+      87
      ]
     ]
    },
@@ -16574,7 +16890,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-23",
    "geo": {
     "lat": 41.9,
     "lon": 12.5,
@@ -16855,7 +17171,7 @@
     "watchers": 1,
     "open_issues": 5,
     "contributors": 3,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T12:20Z",
@@ -17023,14 +17339,14 @@
     "url": "https://github.com/checkablelaw/vlrs",
     "licence": "CC BY 4.0 (standard; Checkable CLI and vcrs-php under Apache-2.0)",
     "created": "2026-12-11",
-    "last_commit": "2026-12-20",
-    "commits": 47,
+    "last_commit": "2026-12-23",
+    "commits": 62,
     "stars": 2,
     "forks": 0,
     "watchers": 0,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T19:40Z",
@@ -17128,7 +17444,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T13:20Z",
@@ -17208,14 +17524,14 @@
     "url": "https://github.com/klaw-lean4/klaw-lean4",
     "licence": "Apache-2.0",
     "created": "2026-12-09",
-    "last_commit": "2026-12-22",
+    "last_commit": "2026-12-23",
     "commits": 1196,
     "stars": 3,
     "forks": 0,
     "watchers": 0,
-    "open_issues": 26,
+    "open_issues": 35,
     "contributors": 7,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -17306,7 +17622,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T09:20Z",
@@ -17378,7 +17694,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T10:20Z",
@@ -17433,8 +17749,8 @@
       "reposts": 0,
       "likes": 3,
       "bookmarks": 0,
-      "views": 23,
-      "checked": "2026-12-22"
+      "views": 25,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -17444,6 +17760,14 @@
        "likes": 3,
        "bookmarks": 0,
        "views": 23
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 3,
+       "bookmarks": 0,
+       "views": 25
       }
      ]
     }
@@ -17465,7 +17789,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T11:20Z",
@@ -17686,7 +18010,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T12:20Z",
@@ -17888,7 +18212,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T13:20Z",
@@ -17981,7 +18305,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -18047,7 +18371,7 @@
     "watchers": 1,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T09:20Z",
@@ -18119,7 +18443,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T10:20Z",
@@ -18187,16 +18511,16 @@
    },
    "repo": {
     "url": "https://github.com/yu2001-s/lean-tw-law",
-    "licence": "none stated (no LICENSE file)",
+    "licence": "MITNC-1.0 (custom: MIT terms plus a no-Claude clause; GitHub reports NOASSERTION)",
     "created": "2026-12-09",
-    "last_commit": "2026-12-09",
-    "commits": 2,
+    "last_commit": "2026-12-22",
+    "commits": 3,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T11:20Z",
@@ -18219,7 +18543,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-23",
    "geo": {
     "lat": 25.03,
     "lon": 121.57,
@@ -18289,7 +18613,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T12:20Z",
@@ -18360,7 +18684,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T13:20Z",
@@ -18517,7 +18841,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -18993,10 +19317,10 @@
      "metrics": {
       "replies": 0,
       "reposts": 0,
-      "likes": 0,
+      "likes": 1,
       "bookmarks": 0,
-      "views": 21,
-      "checked": "2026-12-22"
+      "views": 31,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -19006,6 +19330,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 21
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 1,
+       "bookmarks": 0,
+       "views": 31
       }
      ]
     }
@@ -19026,13 +19358,13 @@
     "licence": "Apache-2.0",
     "created": "2026-12-08",
     "last_commit": "2026-12-14",
-    "stars": 245,
+    "stars": 246,
     "forks": 42,
     "watchers": 1,
     "open_issues": 7,
     "commits": 133,
     "contributors": 3,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -19141,6 +19473,10 @@
      [
       "2026-12-22T10:27Z",
       245
+     ],
+     [
+      "2026-12-22T17:20Z",
+      246
      ]
     ]
    },
@@ -19279,7 +19615,7 @@
     "open_issues": 0,
     "commits": 2,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T23:20Z",
@@ -19981,8 +20317,8 @@
       "reposts": 7,
       "likes": 23,
       "bookmarks": 1,
-      "views": 1099,
-      "checked": "2026-12-22"
+      "views": 1107,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -20024,6 +20360,14 @@
        "likes": 23,
        "bookmarks": 1,
        "views": 1099
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 7,
+       "likes": 23,
+       "bookmarks": 1,
+       "views": 1107
       }
      ]
     },
@@ -20061,8 +20405,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 12,
-      "checked": "2026-12-22"
+      "views": 14,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -20096,6 +20440,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 12
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 14
       }
      ]
     },
@@ -20109,8 +20461,8 @@
       "reposts": 1,
       "likes": 11,
       "bookmarks": 1,
-      "views": 692,
-      "checked": "2026-12-22"
+      "views": 708,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -20128,6 +20480,14 @@
        "likes": 11,
        "bookmarks": 1,
        "views": 692
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 1,
+       "likes": 11,
+       "bookmarks": 1,
+       "views": 708
       }
      ]
     }
@@ -20147,14 +20507,14 @@
     "url": "https://github.com/ValentinStrach/eu-law-lean",
     "licence": "Apache-2.0",
     "created": "2026-12-10",
-    "last_commit": "2026-12-22",
+    "last_commit": "2026-12-23",
     "stars": 28,
     "forks": 14,
     "watchers": 1,
-    "open_issues": 9,
-    "commits": 4440,
+    "open_issues": 11,
+    "commits": 4452,
     "contributors": 16,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -20388,7 +20748,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-18T11:20Z",
@@ -20591,7 +20951,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T01:20Z",
@@ -20686,7 +21046,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -20744,7 +21104,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -20814,7 +21174,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -20949,7 +21309,7 @@
    "sources": [],
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "id": "portugal-portugalean",
    "title": "portugalean: Portuguese Constitution and eight codes in Lean 4",
    "short": "Portugal",
@@ -20965,14 +21325,14 @@
     "url": "https://github.com/microchipgnu/portugalean",
     "licence": "MIT",
     "created": "2026-12-10",
-    "last_commit": "2026-12-22",
-    "commits": 405,
+    "last_commit": "2026-12-23",
+    "commits": 486,
     "stars": 103,
     "forks": 34,
     "watchers": 0,
-    "open_issues": 8,
+    "open_issues": 6,
     "contributors": 26,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-10T23:20Z",
@@ -21079,8 +21439,8 @@
     "refs_checked": 12809,
     "faults_proved": 22,
     "faults_read": 12,
-    "basis": "README of 2026-12-20 (commit 4840b1f)",
-    "note": "22 verified structural defects and 12 left for legal review; the cross-check was by AI agents, and no lawyer has reviewed it. A separate run over all consolidated acts (6,068 instruments, 1,094,953 provisions, 405,756 references) gives 2,496 candidates, read by AI agents and none by people; in thirteen samples of 952 candidates in all, AI readers confirmed 423, found 141 uncertain and rejected 388. The README says chosen or second-reading samples do not give a rate and to expect false alarms. This run is reported apart. Headline figures are unchanged; the separate all-acts run now reads 405,447 references and 2,418 candidates (stored note said 405,756 and 2,496), still read only by AI agents, with the same 13 samples of 952.",
+    "basis": "README of 2026-12-23",
+    "note": "22 verified structural defects and 12 left for legal review; the cross-check was by AI agents, and no lawyer has reviewed it. A separate run over all consolidated acts, reported apart, now has 2,410 candidates, all read by AI agents and none by people; the README says to expect false alarms.",
     "fault_types": {
      "dead_refs": {
       "quote": "Verified structural defects | 22",
@@ -21172,7 +21532,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -21304,7 +21664,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -21389,7 +21749,7 @@
    "sources": [],
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-23",
    "id": "hungary-szilagyi",
    "title": "lean-hungarian-law: structure of the Hungarian statute book (Szilágyi)",
    "short": "Hungary (Szilágyi)",
@@ -21412,7 +21772,7 @@
     "watchers": 0,
     "open_issues": 3,
     "contributors": 5,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -21432,14 +21792,14 @@
     "lean": "leanprover/lean4:v4.23.0",
     "mathlib": "no",
     "build": "lake build",
-    "builds": "no CI runs on GitHub",
-    "verdict": "structure only, said plainly; adapts lean-canadian-law and follows the Legalese encoding guide",
-    "ci": "none"
+    "builds": "Workflow 'Lean build' (lean-build.yml), on push to main and pull_request, runs leanprover/lean-action with build: true; latest run on main 22 Dec 2026 08:41 UTC succeeded (judged by hand, 23 Dec 2026)",
+    "verdict": "CI green; structure layer plus a pilot layer of competition-law tests, described as a pilot",
+    "ci": "green"
    },
    "approach": {
-    "route": "A",
-    "bommarito_level": "L1",
-    "summary": "Each provision gets a definition and each kept cross-reference is checked against the snapshot; each Act's theorem states its unresolved references exactly. Unresolved references are not headlined as defects. Separate from the tomzorz Hungary entry."
+    "route": "A+B",
+    "bommarito_level": "L3",
+    "summary": "Each provision gets a definition and each kept cross-reference is checked against the snapshot; each Act's theorem states its unresolved references exactly. Unresolved references are not headlined as defects. Separate from the tomzorz Hungary entry. Since 22 Dec a second layer models selected tests of Hungarian competition law (Tpvt.) with Articles 101 and 102 TFEU, Regulation 1/2003 and the vertical block exemption; market definition, control and effects stay with the reviewer."
    },
    "audit": {
     "units": 2048,
@@ -21487,14 +21847,14 @@
     "url": "https://github.com/DorianSternVukotic/hr-tax-formal",
     "licence": "MIT",
     "created": "2026-12-10",
-    "last_commit": "2026-12-22",
-    "commits": 1794,
+    "last_commit": "2026-12-23",
+    "commits": 1843,
     "stars": 1,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 5,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -21570,7 +21930,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 6,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -21620,7 +21980,7 @@
    "sources": [],
    "derived_projects": [],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-23",
    "id": "eu-lean-eu-law",
    "title": "lean-eu-law (Fredrikson): cross-references across all EUR-Lex acts",
    "short": "EU law (Fredrikson)",
@@ -21636,14 +21996,14 @@
     "url": "https://github.com/GustavFredrikson/lean-eu-law",
     "licence": "CC0-1.0",
     "created": "2026-12-10",
-    "last_commit": "2026-12-14",
-    "commits": 17,
+    "last_commit": "2026-12-23",
+    "commits": 20,
     "stars": 0,
     "forks": 1,
     "watchers": 0,
-    "open_issues": 2,
-    "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "open_issues": 0,
+    "contributors": 4,
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -21719,7 +22079,7 @@
     "watchers": 0,
     "open_issues": 1,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -21827,7 +22187,7 @@
     "watchers": 0,
     "open_issues": 1,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -21945,7 +22305,7 @@
     "watchers": 0,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -22077,7 +22437,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 3,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -22160,7 +22520,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -22268,7 +22628,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -22404,7 +22764,7 @@
     "open_issues": 0,
     "commits": 38,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -22515,7 +22875,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -22596,7 +22956,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -22710,7 +23070,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -22784,7 +23144,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -22907,7 +23267,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -23099,7 +23459,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -23206,7 +23566,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -23298,7 +23658,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -23399,7 +23759,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -23466,7 +23826,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -23530,14 +23890,14 @@
     "url": "https://github.com/darwin/lean-cz-taxes",
     "licence": "MIT",
     "created": "2026-12-11",
-    "last_commit": "2026-12-22",
-    "commits": 475,
+    "last_commit": "2026-12-23",
+    "commits": 540,
     "stars": 2,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -23621,7 +23981,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -24029,7 +24389,7 @@
     "watchers": 1,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:42Z",
@@ -24203,11 +24563,11 @@
     "last_commit": "2026-12-11",
     "commits": 2,
     "stars": 8,
-    "forks": 1,
+    "forks": 2,
     "watchers": 0,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -24638,7 +24998,7 @@
     "watchers": 1,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -24840,7 +25200,7 @@
     "watchers": 0,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -24988,7 +25348,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -25074,7 +25434,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -25140,7 +25500,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -25210,7 +25570,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -25276,7 +25636,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -25342,7 +25702,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -25430,7 +25790,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -25517,7 +25877,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -25583,7 +25943,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -25649,7 +26009,7 @@
     "watchers": 0,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -25800,7 +26160,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -25866,7 +26226,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-11T09:56Z",
@@ -26018,11 +26378,11 @@
     "url": "https://github.com/mateuszkardas/polish-law-lean",
     "licence": "MIT",
     "created": "2026-12-11",
-    "last_commit": "2026-12-13",
+    "last_commit": "2026-12-22",
     "commits": 5,
     "stars": 38,
     "forks": 5,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -26298,7 +26658,7 @@
     "commits": 1,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -26412,7 +26772,7 @@
     "commits": 3,
     "stars": 1,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -26654,13 +27014,13 @@
     "url": "https://github.com/ls-lorenzo97/lean-italian-law",
     "licence": "MIT",
     "created": "2026-12-11",
-    "last_commit": "2026-12-19",
-    "commits": 25,
+    "last_commit": "2026-12-23",
+    "commits": 30,
     "stars": 0,
     "forks": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
-    "open_issues": 12,
+    "open_issues": 20,
     "contributors": 3,
     "star_series": [
      [
@@ -26684,7 +27044,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "geo": {
     "lat": 41.9,
     "lon": 12.5,
@@ -26708,10 +27068,10 @@
    "audit": {
     "units": 97951,
     "unit": "acts in force",
-    "refs_checked": 892637,
-    "faults_proved": 33840,
-    "basis": "README of 2026-12-19 (commit 4851f91)",
-    "note": "33,840 references to repealed or absent text (22,804 state, 11,036 regional); a further 664 impossible dates, past deadlines or doubled words; 33,401 cases reported apart and not counted, 11,503 of them covered by a redirect clause. A separate random sample of 200 state references read by Claude found 93 broken references in a rule that still has legal effect (52.6% of the state count, 95% interval 44.9%-60.4%); the regional references are not sampled.",
+    "refs_checked": 905409,
+    "faults_proved": 34198,
+    "basis": "README of 2026-12-23",
+    "note": "34,198 references to repealed or absent text (23,133 state, 11,065 regional); 33,559 cases reported apart and not counted, 11,565 of them covered by a redirect clause. A separate random sample of 200 state references read by Claude found 93 broken references in a rule that still has legal effect (51.8% of the state count, 95% interval 44.3%-59.5%); the regional references are not sampled.",
     "sample": {
      "checked": 40,
      "correct": 38,
@@ -26744,7 +27104,7 @@
     "commits": 344,
     "stars": 2,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -26853,7 +27213,7 @@
     "commits": 44,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -27135,13 +27495,13 @@
     "url": "https://github.com/neopunisher/texas-law-lean",
     "licence": "MIT",
     "created": "2026-12-11",
-    "last_commit": "2026-12-19",
-    "commits": 58,
+    "last_commit": "2026-12-23",
+    "commits": 72,
     "stars": 1,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
-    "open_issues": 0,
+    "open_issues": 3,
     "contributors": 2,
     "star_series": [
      [
@@ -27169,7 +27529,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "geo": {
     "lat": 30.27,
     "lon": -97.74,
@@ -27212,7 +27572,7 @@
     "refs_checked": 125739,
     "faults_proved": 19,
     "basis": "README of 2026-12-12 (commit e4f2769)",
-    "note": "State codes: 19 references name no section or chapter of the cited code; each is read against the text in the README. Houston: 186 Code section citations, 2 Charter citations and 19 state-code citations name nothing (proved by the kernel). Harris County: 9 links into the state codes name no section or chapter (proved), and 41 internal links name an anchor the code does not have. Blocks and norm readings are machine-written and not reviewed by a lawyer. Update 17 Dec: the README states that 994 of 15,463 rule theorems depend on sorryAx (case-law stubs) and the rule blocks are model-written, not lawyer-reviewed.",
+    "note": "State codes: 19 references name no section or chapter of the cited code; each is read against the text in the README. Houston: 186 Code section citations, 2 Charter citations and 19 state-code citations name nothing (proved by the kernel). Harris County: 9 links into the state codes name no section or chapter (proved), and 41 internal links name an anchor the code does not have. Blocks and norm readings are machine-written and not reviewed by a lawyer. Update 17 Dec: the README states that 994 of 15,463 rule theorems depend on sorryAx (case-law stubs) and the rule blocks are model-written, not lawyer-reviewed. Update 23 Dec: 109 ladders of bands checked, 12 with a gap or overlap (was 106 checked).",
     "fault_types": {
      "dead_refs": {
       "quote": "So the text has five stale citations and one mis-tagged one.",
@@ -27253,7 +27613,7 @@
     "commits": 6,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -27324,7 +27684,7 @@
     "commits": 2,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -27415,7 +27775,7 @@
     "commits": 14,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -27500,7 +27860,7 @@
     "commits": 472,
     "stars": 0,
     "forks": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 1185,
     "contributors": 3,
@@ -27575,7 +27935,7 @@
     "commits": 223,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -27777,11 +28137,11 @@
     "url": "https://github.com/madeyexz/taiwan-law-lean",
     "licence": "Unlicense (LICENSE file)",
     "created": "2026-12-11",
-    "last_commit": "2026-12-19",
-    "commits": 18,
-    "stars": 82,
+    "last_commit": "2026-12-23",
+    "commits": 19,
+    "stars": 84,
     "forks": 11,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 3,
     "contributors": 5,
@@ -27873,6 +28233,10 @@
      [
       "2026-12-19T11:20Z",
       82
+     ],
+     [
+      "2026-12-23T11:20Z",
+      84
      ]
     ]
    },
@@ -27891,7 +28255,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-23",
    "geo": {
     "lat": 25.03,
     "lon": 121.56,
@@ -28060,7 +28424,7 @@
     "commits": 36,
     "stars": 25,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -28178,7 +28542,7 @@
     "commits": 4,
     "stars": 0,
     "forks": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 1,
     "contributors": 1,
@@ -28277,7 +28641,7 @@
     "commits": 15,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
@@ -28352,7 +28716,7 @@
     "commits": 419,
     "stars": 10,
     "forks": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 2,
     "contributors": 3,
@@ -28443,9 +28807,9 @@
     "stars": 63,
     "forks": 7,
     "watchers": 1,
-    "open_issues": 2,
+    "open_issues": 3,
     "contributors": 4,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T07:37Z",
@@ -28625,7 +28989,7 @@
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "contributors": 1,
     "star_series": [
      [
@@ -28713,14 +29077,14 @@
     "url": "https://github.com/RYucel/lean-kktc-law",
     "licence": "MIT",
     "created": "2026-12-10",
-    "last_commit": "2026-12-21",
-    "commits": 203,
+    "last_commit": "2026-12-22",
+    "commits": 206,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 3,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T07:37Z",
@@ -28864,9 +29228,9 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
     "build": "lake build && lake exe italian-law (author: 141/141 targets green; tools/CheckAxioms.lean audits axioms)",
-    "builds": "Workflow 'Lean 4 CI' (lean.yml) on push and pull_request uses leanprover/lean-action, runs lake exe italian-law and an axiom check; latest run on main 14 Dec 2026 13:41 UTC succeeded (run 49299909734) (CI judge, 14 Dec 2026)",
-    "verdict": "not built; author claims 0 sorry, 0 native_decide",
-    "ci": "green"
+    "builds": "Repository returns HTTP 404 since 23 Dec 2026 at the latest. Workflow 'Lean 4 CI' (lean.yml) on push and pull_request uses leanprover/lean-action, runs lake exe italian-law and an axiom check; latest run on main 14 Dec 2026 13:41 UTC succeeded (run 49299909734) (CI judge, 14 Dec 2026)",
+    "verdict": "repository no longer public (404 on 23 Dec 2026); before that: not built; author claims 0 sorry, 0 native_decide",
+    "ci": "no_repo"
    },
    "audit": {
     "units": 2028,
@@ -28892,7 +29256,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-23",
    "geo": {
     "lat": 41.9,
     "lon": 12.5,
@@ -28924,7 +29288,8 @@
      "id": "source-fidelity",
      "evidence": "SHA-256 Normattiva AKN manifest and verbatim quote fields"
     }
-   ]
+   ],
+   "todo": "Repository returned 404 on 23 Dec 2026 (deleted, private or moved); re-check. "
   },
   {
    "id": "hungary-aranyi",
@@ -28951,7 +29316,7 @@
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "contributors": 1,
     "star_series": [
      [
@@ -29045,7 +29410,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T07:37Z",
@@ -29146,7 +29511,7 @@
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "contributors": 1,
     "star_series": [
      [
@@ -29255,7 +29620,7 @@
     "forks": 0,
     "watchers": 0,
     "open_issues": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "contributors": 1,
     "star_series": [
      [
@@ -29334,7 +29699,7 @@
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "contributors": 1,
     "star_series": [
      [
@@ -29405,7 +29770,7 @@
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "contributors": 1,
     "star_series": [
      [
@@ -29522,7 +29887,7 @@
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "contributors": 1,
     "star_series": [
      [
@@ -29599,7 +29964,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -29795,14 +30160,14 @@
     "url": "https://github.com/matanpaul/lean-israel-law",
     "licence": "MIT",
     "created": "2026-12-12",
-    "last_commit": "2026-12-22",
-    "commits": 3726,
+    "last_commit": "2026-12-23",
+    "commits": 3800,
     "stars": 5,
-    "forks": 23,
+    "forks": 24,
     "watchers": 0,
-    "open_issues": 51,
+    "open_issues": 403,
     "contributors": 27,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -29869,6 +30234,10 @@
     {
      "id": "numbering",
      "evidence": "repeated section numbers under one heading reported"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "Z3 searches rule pairs for opposite outcomes; Lean checks the examples"
     }
    ],
    "audit": {
@@ -29876,13 +30245,17 @@
     "unit": "instruments",
     "refs_checked": 185252,
     "basis": "README of 2026-12-16 (commit 1743472)",
-    "note": "Of 88,795 internal and 96,457 title lookups, Lean flags 87 unmatched sections and 4,610 unresolved citations; Python-checked lists add other counts. The README calls failed lookups leads for review, not confirmed errors; 811 ambiguous references are excluded."
+    "note": "Of 88,795 internal and 96,457 title lookups, Lean flags 87 unmatched sections and 4,610 unresolved citations; Python-checked lists add other counts. The README calls failed lookups leads for review, not confirmed errors; 811 ambiguous references are excluded. Update 23 Dec: a separate Z3 search leaves 13 rule pairs open as possible conflicts; the author does not call them confirmed."
    },
    "todo": "Old-age pension model is an AI-written draft awaiting human review (per README). Text source is Wikisource, not the official database.",
    "sources": [
     {
      "url": "https://matanpaul.github.io/lean-israel-law/",
      "title": "Project site (Hebrew and English)"
+    },
+    {
+     "url": "https://matanpaul.github.io/lean-israel-law/discovery.html",
+     "title": "Z3 rule-discovery report"
     }
    ],
    "posts": [
@@ -30080,8 +30453,8 @@
       "reposts": 1,
       "likes": 42,
       "bookmarks": 9,
-      "views": 2404,
-      "checked": "2026-12-22"
+      "views": 2416,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -30123,6 +30496,14 @@
        "likes": 42,
        "bookmarks": 9,
        "views": 2404
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 1,
+       "likes": 42,
+       "bookmarks": 9,
+       "views": 2416
       }
      ]
     },
@@ -30136,8 +30517,8 @@
       "reposts": 0,
       "likes": 14,
       "bookmarks": 0,
-      "views": 1645,
-      "checked": "2026-12-22"
+      "views": 1654,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -30179,6 +30560,14 @@
        "likes": 14,
        "bookmarks": 0,
        "views": 1645
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 2,
+       "reposts": 0,
+       "likes": 14,
+       "bookmarks": 0,
+       "views": 1654
       }
      ]
     },
@@ -30192,8 +30581,8 @@
       "reposts": 1,
       "likes": 46,
       "bookmarks": 3,
-      "views": 1487,
-      "checked": "2026-12-22"
+      "views": 1503,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -30227,6 +30616,14 @@
        "likes": 46,
        "bookmarks": 3,
        "views": 1487
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 3,
+       "reposts": 1,
+       "likes": 46,
+       "bookmarks": 3,
+       "views": 1503
       }
      ]
     },
@@ -30240,8 +30637,8 @@
       "reposts": 0,
       "likes": 12,
       "bookmarks": 0,
-      "views": 753,
-      "checked": "2026-12-22"
+      "views": 780,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -30259,6 +30656,14 @@
        "likes": 12,
        "bookmarks": 0,
        "views": 753
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 2,
+       "reposts": 0,
+       "likes": 12,
+       "bookmarks": 0,
+       "views": 780
       }
      ]
     },
@@ -30272,8 +30677,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 68,
-      "checked": "2026-12-22"
+      "views": 82,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -30291,6 +30696,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 68
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 82
       }
      ]
     },
@@ -30302,10 +30715,10 @@
      "metrics": {
       "replies": 1,
       "reposts": 0,
-      "likes": 4,
+      "likes": 10,
       "bookmarks": 1,
-      "views": 350,
-      "checked": "2026-12-22"
+      "views": 576,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -30315,13 +30728,45 @@
        "likes": 4,
        "bookmarks": 1,
        "views": 350
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 10,
+       "bookmarks": 1,
+       "views": 576
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/MatanPaul/status/2135588751900639664",
+     "author": "@MatanPaul",
+     "date": "2026-12-23",
+     "note": "Thread (in Hebrew): a web workspace lets volunteers contribute without Git, and a Z3 search over 1,958 section drafts found 83 rule pairs with opposite outcomes: 38 cannot apply together, 32 are settled by coded priority rules, 13 stay open on 7 legal questions. The author asks lawyers whether these are real contradictions or modelling errors.",
+     "metrics": {
+      "replies": 4,
+      "reposts": 1,
+      "likes": 35,
+      "bookmarks": 5,
+      "views": 2384,
+      "checked": "2026-12-23"
+     },
+     "history": [
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 4,
+       "reposts": 1,
+       "likes": 35,
+       "bookmarks": 5,
+       "views": 2384
       }
      ]
     }
    ],
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "kind": "project"
   },
   {
@@ -30340,14 +30785,14 @@
     "url": "https://github.com/reowszer/hong-kong-law-lean",
     "licence": "none stated",
     "created": "2026-12-12",
-    "last_commit": "2026-12-21",
-    "commits": 4,
+    "last_commit": "2026-12-23",
+    "commits": 11,
     "stars": 23,
     "forks": 2,
     "watchers": 0,
-    "open_issues": 7,
-    "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "open_issues": 2,
+    "contributors": 2,
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -30428,7 +30873,7 @@
    "sources": [],
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-23",
    "kind": "project"
   },
   {
@@ -30454,7 +30899,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -30546,7 +30991,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -30638,7 +31083,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -30726,7 +31171,7 @@
     "watchers": 0,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -30898,7 +31343,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -30994,7 +31439,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -31099,7 +31544,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -31186,7 +31631,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -31294,7 +31739,7 @@
     "watchers": 0,
     "open_issues": 2,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -31386,7 +31831,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -31457,14 +31902,14 @@
     "url": "https://github.com/SirMacke/sweden-agency-regulations",
     "licence": "MIT",
     "created": "2026-12-09",
-    "last_commit": "2026-12-12",
-    "commits": 225,
+    "last_commit": "2026-12-22",
+    "commits": 226,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -31520,8 +31965,8 @@
     "refs_checked": 20175,
     "faults_proved": 429,
     "confirmed": 429,
-    "basis": "README of 2026-12-12 (commit f61aa65)",
-    "note": "README reports 429 references to law no longer in force in 264 regulations (279 in provisions still applied), plus 50 misprinted SFS numbers and 5 places where an agency's consolidated version differs from the printed regulation. Each published agency finding is proved and matched to the printed text. Pilot with partial coverage: no lawyer has reviewed the results. A separate municipal audit (289 of 290 municipalities: 574 confirmed live references, 88 misprints, 1,029 candidates held) has passed independent second review but has no Lean proofs and is excluded from the agency totals.",
+    "basis": "README of 2026-12-22",
+    "note": "README reports 429 references to law no longer in force in 264 regulations (279 in provisions still applied), plus 50 misprinted SFS numbers and 5 places where an agency's consolidated version differs from the printed regulation. Each published agency finding is proved and matched to the printed text. Pilot with partial coverage: no lawyer has reviewed the results. A separate municipal audit (289 of 290 municipalities: 574 confirmed live references, 88 misprints, 1,029 candidates held) has passed independent second review and is excluded from the agency totals. Update 22 Dec: Lean now checks 557 of the 574 municipal findings; the other 17 are marked unproved. They stay outside the agency totals.",
     "fault_types": {
      "dead_refs": {
       "n": 429,
@@ -31543,7 +31988,7 @@
    "posts": [],
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "philippines-lexifina-layer-aaronher",
@@ -31568,7 +32013,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -31657,7 +32102,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -31733,7 +32178,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -31813,7 +32258,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -31923,7 +32368,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -32042,7 +32487,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -32134,7 +32579,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -32228,14 +32673,14 @@
     "url": "https://github.com/alethialabs-io/koigonapisa",
     "licence": "mixed: Apache-2.0 (kernel, pipeline), AGPL-3.0-only (web app), CC0-1.0 (data, docs)",
     "created": "2026-12-10",
-    "last_commit": "2026-12-22",
-    "commits": 1227,
+    "last_commit": "2026-12-23",
+    "commits": 1406,
     "stars": 1,
     "forks": 0,
     "watchers": 1,
-    "open_issues": 48,
+    "open_issues": 45,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -32334,7 +32779,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -32414,7 +32859,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -32518,7 +32963,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -32619,18 +33064,22 @@
     "url": "https://github.com/devskale/lean4austrianlaw",
     "licence": "Apache-2.0",
     "created": "2026-12-10",
-    "last_commit": "2026-12-21",
-    "commits": 42,
-    "stars": 0,
+    "last_commit": "2026-12-23",
+    "commits": 61,
+    "stars": 1,
     "forks": 0,
     "watchers": 0,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
       0
+     ],
+     [
+      "2026-12-23T11:20Z",
+      1
      ]
     ]
    },
@@ -32677,17 +33126,17 @@
     }
    ],
    "audit": {
-    "units": 4,
+    "units": 15,
     "unit": "laws checked for structure and references",
-    "refs_checked": 3724,
-    "faults_proved": 3,
-    "basis": "README of 2026-12-16 (commit b40da3e)",
-    "note": "3,724 inner references in four laws checked; all resolve except three in the Civil Code (sections 870, 904 and 953), proved; the targets are repealed. A separate check of 2,445 inner references to paragraphs, numbers and letters found 17 without a valid target (6 in BVergG 2018, 11 in BVergGVS 2012), checked in Lean. Content modelled covers 5 of 382 sections of BVergG 2018.",
+    "refs_checked": 4518,
+    "faults_proved": 6,
+    "basis": "README of 2026-12-23",
+    "note": "4,518 inner references in 15 laws checked; six have no target in force, proved: three in the Civil Code (sections 870, 904, 953), two in the Tenancy Act (37, 59) and one in the Carinthian building code (7). Of 180 recorded statements on procurement and tenancy law, 147 are modelled and 33 only documented.",
     "fault_types": {
      "dead_refs": {
-      "quote": "alle lösen sich auf bis auf zwei im ABGB (§ 870 → § 55, § 904 → § 704), bewiesen",
-      "n": 3,
-      "of": "proved"
+      "n": 6,
+      "of": "proved",
+      "quote": "ohne geltendes Ziel sind sechs"
      }
     }
    },
@@ -32696,7 +33145,7 @@
    "posts": [],
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-21"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "india-leangst",
@@ -32721,7 +33170,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -32810,7 +33259,7 @@
     "watchers": 1,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -32888,7 +33337,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -32961,14 +33410,14 @@
     "url": "https://github.com/ovodilen/RF-Election-Law-Lean",
     "licence": null,
     "created": "2026-12-10",
-    "last_commit": "2026-12-22",
-    "commits": 1299,
+    "last_commit": "2026-12-23",
+    "commits": 1347,
     "stars": 1,
     "forks": 0,
     "watchers": 0,
-    "open_issues": 0,
-    "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "open_issues": 1,
+    "contributors": 3,
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -33049,7 +33498,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -33197,7 +33646,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -33289,7 +33738,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 4,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -33420,7 +33869,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -33506,7 +33955,7 @@
     "watchers": 0,
     "open_issues": 1,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T08:07Z",
@@ -33956,7 +34405,7 @@
     "watchers": 0,
     "open_issues": 1,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T13:38Z",
@@ -34201,7 +34650,7 @@
     "open_issues": 0,
     "commits": 84,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T13:38Z",
@@ -34308,7 +34757,7 @@
     "open_issues": 0,
     "commits": 60,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T13:38Z",
@@ -34425,7 +34874,7 @@
     "open_issues": 0,
     "commits": 10,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -34494,8 +34943,8 @@
       "reposts": 0,
       "likes": 1,
       "bookmarks": 0,
-      "views": 149,
-      "checked": "2026-12-22"
+      "views": 152,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -34537,6 +34986,14 @@
        "likes": 1,
        "bookmarks": 0,
        "views": 149
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 1,
+       "bookmarks": 0,
+       "views": 152
       }
      ]
     },
@@ -34550,8 +35007,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 27,
-      "checked": "2026-12-22"
+      "views": 30,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -34585,6 +35042,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 27
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 30
       }
      ]
     }
@@ -34611,7 +35076,7 @@
     "open_issues": 1,
     "commits": 33,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -34862,7 +35327,7 @@
     "open_issues": 0,
     "commits": 43,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -34936,7 +35401,7 @@
     "open_issues": 0,
     "commits": 15,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -35017,7 +35482,7 @@
     "open_issues": 1,
     "commits": 21,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -35110,7 +35575,7 @@
     "open_issues": 0,
     "commits": 80,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -35186,7 +35651,7 @@
     "open_issues": 0,
     "commits": 2,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -35258,7 +35723,7 @@
     "open_issues": 0,
     "commits": 13,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -35343,7 +35808,7 @@
     "open_issues": 3,
     "commits": 29,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -35423,7 +35888,7 @@
     "open_issues": 0,
     "commits": 6,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -35574,10 +36039,10 @@
     "stars": 0,
     "forks": 0,
     "watchers": 0,
-    "open_issues": 2,
-    "commits": 74,
+    "open_issues": 1,
+    "commits": 96,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -35600,7 +36065,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-23",
    "todo": "No X post found yet. No LICENSE file and no CI. Check whether the later Criminal Code tranches land and whether the M3-F findings are reviewed. Complements canada-federal (federal Acts and regulations); this repo covers the constitutional documents.",
    "geo": {
     "lat": 45.42,
@@ -35613,7 +36078,7 @@
     "unit": "provision and structural nodes in 32 document identities",
     "refs_checked": 1715,
     "basis": "README read 2026-12-18",
-    "note": "1,715 is the number of checked target edges in the joined reference layer of the constitutional documents. A separate Criminal Code layer (Parts I-IV, 4,578 nodes, 2,020 internal edges) is reported apart, and FAULTS.md now lists findings M3-F001 to M3-F154."
+    "note": "1,715 is the number of checked target edges in the joined reference layer of the constitutional documents. A separate Criminal Code layer (Parts I-IV, 4,578 nodes, 2,020 internal edges) is reported apart, and FAULTS.md now lists findings M3-F001 to M3-F154. Update 22 Dec: the Criminal Code layer now runs to Part XIII plus Parts VIII and VIII.1 (10,085 nodes in the joined catalogue), with findings numbered to M3-F235."
    },
    "techniques": [
     {
@@ -35666,14 +36131,14 @@
     "url": "https://github.com/Isaac-Kwon/lawlean",
     "licence": "Apache-2.0",
     "created": "2026-12-09",
-    "last_commit": "2026-12-22",
+    "last_commit": "2026-12-23",
     "stars": 16,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "commits": 1069,
+    "commits": 1111,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -35766,7 +36231,7 @@
     "open_issues": 0,
     "commits": 86,
     "contributors": 3,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -35849,9 +36314,9 @@
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "commits": 58,
+    "commits": 66,
     "contributors": 3,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -35874,7 +36339,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-23",
    "todo": "No X post found yet. Same author has conao3/lean-ritsuryo (now entry japan-conao3-lean-ritsuryo) (Japanese period and age computations in Lean with proofs) and the tools leanfran and leanassay; lean-ritsuryo (now entry japan-conao3-lean-ritsuryo) is not on the map and should be triaged next.",
    "geo": {
     "lat": 35.68,
@@ -35938,14 +36403,14 @@
     "url": "https://github.com/Mati46p/pl-law-verify",
     "licence": "MIT (code); CC BY 4.0 (data, LICENSE-DATA)",
     "created": "2026-12-09",
-    "last_commit": "2026-12-22",
+    "last_commit": "2026-12-23",
     "stars": 0,
     "forks": 0,
     "watchers": 0,
-    "open_issues": 35,
-    "commits": 360,
+    "open_issues": 37,
+    "commits": 409,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -36030,7 +36495,7 @@
     "open_issues": 0,
     "commits": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -36118,7 +36583,7 @@
     "open_issues": 6,
     "commits": 1655,
     "contributors": 4,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -36198,7 +36663,7 @@
     "open_issues": 0,
     "commits": 347,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -36276,14 +36741,14 @@
     "url": "https://github.com/themrzmaster/compilalei",
     "licence": "MIT",
     "created": "2026-12-08",
-    "last_commit": "2026-12-21",
+    "last_commit": "2026-12-23",
     "stars": 0,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "commits": 13,
+    "commits": 15,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -36306,7 +36771,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-23",
    "todo": "Seven commits, very new. The README also contains a claim about a Riemann Hypothesis proof that is not about this project; ignore. Check the daily sync workflow (failed once on 2026-12-09) and look for an X post. Brazil already has other entries by different authors.",
    "geo": {
     "lat": -15.79,
@@ -36369,14 +36834,14 @@
     "url": "https://github.com/conao3/lean-ritsuryo",
     "licence": "Apache-2.0",
     "created": "2026-11-02",
-    "last_commit": "2026-12-22",
+    "last_commit": "2026-12-23",
     "stars": 7,
     "forks": 0,
     "watchers": 1,
     "open_issues": 0,
-    "commits": 56,
+    "commits": 65,
     "contributors": 3,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -36452,7 +36917,7 @@
     "open_issues": 0,
     "commits": 5,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -36529,14 +36994,14 @@
     "url": "https://github.com/Cendar-Lab/constituicao-1988-lean",
     "licence": "MIT",
     "created": "2026-12-09",
-    "last_commit": "2026-12-15",
+    "last_commit": "2026-12-22",
     "stars": 1,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
-    "commits": 24,
+    "commits": 26,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -36625,7 +37090,7 @@
     "open_issues": 0,
     "commits": 9,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -36723,7 +37188,7 @@
     "open_issues": 0,
     "commits": 31,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -36803,7 +37268,7 @@
     "open_issues": 6,
     "commits": 17,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -36899,7 +37364,7 @@
     "open_issues": 0,
     "commits": 10,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -36976,7 +37441,7 @@
     "open_issues": 0,
     "commits": 67,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -37062,7 +37527,7 @@
     "open_issues": 0,
     "commits": 14,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -37139,7 +37604,7 @@
     "open_issues": 0,
     "commits": 10,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-12T17:20Z",
@@ -37218,7 +37683,7 @@
     "commits": 1,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -37309,9 +37774,9 @@
     "lean": "leanprover/lean4:v4.27.0",
     "mathlib": "no",
     "build": "python3 -m tw_law_lean fetch / generate / verify (standard library only), then lean on the generated files",
-    "builds": "no CI runs; README says 99 of 99 Lean files compile and 74 of 74 Python tests pass",
-    "verdict": "not built; generated Lean files are not in the default branch tree (results ZIP on an artifacts branch)",
-    "ci": "none"
+    "builds": "Repository returns HTTP 404 since 23 Dec 2026 at the latest. no CI runs; README says 99 of 99 Lean files compile and 74 of 74 Python tests pass",
+    "verdict": "repository no longer public (404 on 23 Dec 2026); before that: not built; generated Lean files are not in the default branch tree (results ZIP on an artifacts branch)",
+    "ci": "no_repo"
    },
    "approach": {
     "route": "A",
@@ -37320,8 +37785,8 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-12",
-   "last_checked": "2026-12-12",
-   "todo": "Generated .lean files not visible in the tree; confirm where they are kept. Other Taiwan entries: taiwan, taiwan-constitution-hsiao.",
+   "last_checked": "2026-12-23",
+   "todo": "Repository returned 404 on 23 Dec 2026 (deleted, private or moved); re-check. Generated .lean files not visible in the tree; confirm where they are kept. Other Taiwan entries: taiwan, taiwan-constitution-hsiao.",
    "geo": {
     "lat": 25.03,
     "lon": 121.56,
@@ -37379,7 +37844,7 @@
     "commits": 2,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -37476,7 +37941,7 @@
     "commits": 7,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -37551,7 +38016,7 @@
     "commits": 20,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -37846,7 +38311,7 @@
     "commits": 3,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -37914,7 +38379,7 @@
     "commits": 2,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -37993,7 +38458,7 @@
     "commits": 557,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -38073,7 +38538,7 @@
     "commits": 5,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -38099,7 +38564,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-23",
    "todo": "No LICENSE; no CI. This is version 1.1; version 1.0 is kept as release v1.0.0. Re-check the figures on the next edition.",
    "geo": {
     "lat": 37.57,
@@ -38127,7 +38592,7 @@
     "refs_checked": 10365,
     "confirmed": 4,
     "basis": "README of 2026-12-13 (commit 4ba0331), version 1.1",
-    "note": "10,365 domestic references were compared; 145 PCT references were checked separately. Four citation issues at five places are stated as confirmed against the provisions; five warnings about Copyright Act art. 105-4 were dropped after reading the amending text. The 22 logic issues are items reviewed, not faults, and the firm says it found no case where two incompatible decisions must follow."
+    "note": "10,365 domestic references were compared; 145 PCT references were checked separately. Four citation issues at five places are stated as confirmed against the provisions; five warnings about Copyright Act art. 105-4 were dropped after reading the amending text. The 22 logic issues are items reviewed, not faults, and the firm says it found no case where two incompatible decisions must follow. Update 22 Dec: two further reviews dated 22 December list 11 domestic provisions that do not fit each other and 15 types of drafting correction as candidates; not counted here."
    }
   },
   {
@@ -38156,7 +38621,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-13T16:40Z",
@@ -38253,7 +38718,7 @@
     "commits": 11,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 1,
     "contributors": 1,
@@ -38417,7 +38882,7 @@
     "commits": 15,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 5,
     "contributors": 1,
@@ -38694,7 +39159,7 @@
     "commits": 236,
     "stars": 2,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 1,
     "contributors": 2,
@@ -38791,7 +39256,7 @@
     "commits": 5,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -38894,7 +39359,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-13T17:20Z",
@@ -38973,7 +39438,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-13T21:13Z",
@@ -39031,7 +39496,32 @@
    "who": "Yogkshem Technology (nyave.in)",
    "jurisdiction": "India",
    "legal_domain": "Supreme Court of India Registry scrutiny of Special Leave Petitions: Supreme Court Rules 2013, Registry check lists and circulars, Limitation Act 1963 s. 5",
-   "posts": [],
+   "posts": [
+    {
+     "url": "https://x.com/nyave_in/status/2135728252996243464",
+     "author": "@nyave_in",
+     "date": "2026-12-23",
+     "note": "The firm announces the repository: 49 of 55 comparisons with its production engine agreed, the other six showed the engine being more cautious, and the exercise exposed an inconsistency in one of its own rules.",
+     "metrics": {
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "bookmarks": 0,
+      "views": 8,
+      "checked": "2026-12-23"
+     },
+     "history": [
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 8
+      }
+     ]
+    }
+   ],
    "sources": [],
    "corpus": {
     "description": "Five scrutiny rules (vernacular documents, custody certificate, Advocate-on-Record checklist, vakalatnama, condonation of delay) with excerpts of the rules and circulars shipped in sources/",
@@ -39042,14 +39532,14 @@
     "url": "https://github.com/yogkshem-technology/filing-scrutiny-formalisation",
     "licence": "Apache-2.0",
     "created": "2026-12-13",
-    "last_commit": "2026-12-16",
+    "last_commit": "2026-12-23",
     "stars": 0,
     "forks": 0,
-    "commits": 3,
+    "commits": 9,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-13T21:13Z",
@@ -39072,8 +39562,8 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-13",
-   "last_checked": "2026-12-13",
-   "todo": "No X post found yet. Exhibits (public defect sheets) announced, not yet added.",
+   "last_checked": "2026-12-23",
+   "todo": "Exhibits (public defect sheets) announced, not yet added.",
    "geo": {
     "lat": 28.61,
     "lon": 77.21,
@@ -39125,7 +39615,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-13T21:13Z",
@@ -39254,7 +39744,7 @@
     "commits": 11,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -39330,7 +39820,7 @@
     "commits": 12,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -39410,7 +39900,7 @@
     "commits": 2,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -39493,11 +39983,11 @@
     "url": "https://github.com/Solarity-AI/quran-in-lean",
     "licence": "Solarity AI Use License (proprietary: free use, no redistribution or modified versions)",
     "created": "2026-12-13",
-    "last_commit": "2026-12-22",
-    "commits": 22,
+    "last_commit": "2026-12-23",
+    "commits": 23,
     "stars": 2,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
@@ -39568,11 +40058,11 @@
     "url": "https://github.com/Solarity-AI/torah-in-lean",
     "licence": "Solarity AI Use License (proprietary: free use, no redistribution or modified versions)",
     "created": "2026-12-13",
-    "last_commit": "2026-12-22",
-    "commits": 8,
+    "last_commit": "2026-12-23",
+    "commits": 10,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 1,
     "contributors": 2,
@@ -39587,7 +40077,7 @@
     "lean": "leanprover/lean4:v4.35.0",
     "mathlib": "no",
     "build": "lake build; bash tools/ci.sh",
-    "builds": "Workflow 'Lean proofs' (lean-action): only a manual run on main; workflow triggers on pull_request and manual dispatch, no push run on main; re-judged 22 Dec 2026 after a workflow change: still only manual runs on main (pull_request runs are on feature branches), stays none",
+    "builds": "Workflow 'Lean proofs' (lean-action): only a manual run on main; workflow triggers on pull_request and manual dispatch, no push run on main; re-judged 22 Dec 2026 after a workflow change: still only manual runs on main (pull_request runs are on feature branches), stays none; 23 Dec 2026: unchanged",
     "verdict": "not built; no qualifying CI run on main",
     "ci": "none"
    },
@@ -39639,11 +40129,11 @@
     "url": "https://github.com/TingRubato/lean-us-immigration",
     "licence": "MIT",
     "created": "2026-12-13",
-    "last_commit": "2026-12-22",
+    "last_commit": "2026-12-23",
     "commits": 21,
     "stars": 0,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 3,
     "contributors": 1,
@@ -39723,7 +40213,7 @@
     "commits": 19,
     "stars": 4,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -39827,7 +40317,7 @@
     "commits": 21,
     "stars": 3,
     "forks": 0,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -39907,7 +40397,7 @@
     "commits": 25,
     "stars": 2,
     "forks": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
@@ -40092,11 +40582,11 @@
      "note": "Launch thread: Residential Tenancies Act (725 sections, 10 instruments) with 1,329 cross-references kernel-checked; the author reports 24 unresolved internal references and a regulation citing a repealed section, and a plain-English query site (ontario-rta.codes) with 27 typed rules and 12 proved theorems. A reply argues that a proof cannot show an interpretation is legally authoritative.",
      "metrics": {
       "replies": 10,
-      "reposts": 4,
-      "likes": 66,
-      "bookmarks": 43,
-      "views": 7407,
-      "checked": "2026-12-22"
+      "reposts": 7,
+      "likes": 83,
+      "bookmarks": 66,
+      "views": 11200,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -40106,6 +40596,14 @@
        "likes": 66,
        "bookmarks": 43,
        "views": 7407
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 10,
+       "reposts": 7,
+       "likes": 83,
+       "bookmarks": 66,
+       "views": 11200
       }
      ]
     }
@@ -40127,7 +40625,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-14T19:48Z",
@@ -40242,7 +40740,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-14T19:48Z",
@@ -40318,14 +40816,14 @@
     "url": "https://github.com/assafch/lean-israel-pension",
     "licence": "MIT",
     "created": "2026-12-14",
-    "last_commit": "2026-12-22",
-    "commits": 110,
+    "last_commit": "2026-12-23",
+    "commits": 126,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
-    "open_issues": 2,
-    "contributors": 20,
-    "stats_checked": "2026-12-22",
+    "open_issues": 1,
+    "contributors": 23,
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-14T19:48Z",
@@ -40337,7 +40835,7 @@
     "lean": "leanprover/lean4:v4.23.0",
     "mathlib": "no (core only)",
     "build": "lake build; tools/make-site.py builds the static site",
-    "builds": "only GitHub Pages deployments and a 'daily-growth-bot' workflow; no Lean step (14 Dec 2026)",
+    "builds": "only Pages, sitemap-check and daily-growth-bot workflows; no Lean step (23 Dec 2026)",
     "verdict": "small (15 .lean files); executable rules with concrete figures",
     "ci": "none"
    },
@@ -40395,7 +40893,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-14T19:48Z",
@@ -40469,7 +40967,7 @@
     "watchers": 0,
     "open_issues": 3,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-14T19:48Z",
@@ -40539,16 +41037,16 @@
    },
    "repo": {
     "url": "https://github.com/mirzaherdic/bih-law-lean",
-    "licence": "none",
+    "licence": "MIT",
     "created": "2026-12-13",
-    "last_commit": "2026-12-22",
-    "commits": 637,
+    "last_commit": "2026-12-23",
+    "commits": 850,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
-    "open_issues": 1,
+    "open_issues": 8,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-14T23:20Z",
@@ -40632,7 +41130,7 @@
     "watchers": 0,
     "open_issues": 3,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-14T23:20Z",
@@ -40709,7 +41207,7 @@
     "watchers": 0,
     "open_issues": 203,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-15T07:19Z",
@@ -40774,7 +41272,7 @@
    "sources": [],
    "derived_projects": [],
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "id": "uk-cpr-lean-hughbe",
    "title": "cpr-lean: the Civil Procedure Rules 1998 (England and Wales) in Lean 4, with a QA note",
    "short": "England & Wales CPR",
@@ -40797,7 +41295,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-15T07:19Z",
@@ -40823,7 +41321,7 @@
     "unit": "Parts of the CPR",
     "faults_read": null,
     "basis": "QA page (qa/entries.json, site) of 2026-12-18",
-    "note": "The QA page now gives 840 places where the text is wrong, out of date or unclear: 674 in the official text (381 drafting slips, 237 stale references, 56 anomalies in effect), 40 editorial issues on legislation.gov.uk and 126 on justice.gov.uk (46 out of date, 80 errors). Rules checked 14-15 December, practice directions on justice.gov.uk 17-18 December. Entries carry a confidence rating; a Lean definition is named only where the model shows the point.",
+    "note": "The QA page now gives 840 places where the text is wrong, out of date or unclear: 674 in the official text (381 drafting slips, 237 stale references, 56 anomalies in effect), 40 editorial issues on legislation.gov.uk and 126 on justice.gov.uk (46 out of date, 80 errors). Rules checked 14-15 December, practice directions on justice.gov.uk 17-18 December. Entries carry a confidence rating; a Lean definition is named only where the model shows the point. README of 22 Dec: 3,634 theorems and 2,697 worked examples; no change to the findings total stated there.",
     "fault_types": {
      "textual": {
       "n": 99,
@@ -40896,7 +41394,7 @@
     "watchers": 1,
     "open_issues": 2,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-15T07:19Z",
@@ -40972,7 +41470,7 @@
    "sources": [],
    "derived_projects": [],
    "first_seen": "2026-12-15",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-23",
    "id": "czech-kudrna-esbirka",
    "title": "Kontrola konzistence českého práva: Czech Collection of Laws checked against e-Sbírka open data, findings certified in Lean",
    "short": "Czechia (e-Sbírka check)",
@@ -40988,14 +41486,14 @@
     "url": "https://github.com/pavelkudrna83/lean-czech-law",
     "licence": "MIT",
     "created": "2026-12-11",
-    "last_commit": "2026-12-22",
-    "commits": 44,
+    "last_commit": "2026-12-23",
+    "commits": 48,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-15T15:46Z",
@@ -41071,14 +41569,14 @@
     "url": "https://github.com/elazarg/law",
     "licence": "none (no LICENSE file)",
     "created": "2026-12-15",
-    "last_commit": "2026-12-22",
-    "commits": 317,
+    "last_commit": "2026-12-23",
+    "commits": 355,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-15T15:46Z",
@@ -41145,16 +41643,20 @@
     "created": "2026-12-11",
     "last_commit": "2026-12-22",
     "commits": 85,
-    "stars": 1,
+    "stars": 2,
     "forks": 1,
     "watchers": 0,
-    "open_issues": 9,
+    "open_issues": 10,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-15T15:46Z",
       1
+     ],
+     [
+      "2026-12-22T23:20Z",
+      2
      ]
     ]
    },
@@ -41216,7 +41718,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-16T09:02Z",
@@ -41288,7 +41790,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 3,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-16T09:02Z",
@@ -41364,7 +41866,7 @@
     "watchers": 0,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-16T09:02Z",
@@ -41436,7 +41938,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-16T09:02Z",
@@ -41512,7 +42014,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-16T09:02Z",
@@ -41832,7 +42334,7 @@
     "watchers": 1,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-16T09:02Z",
@@ -42151,8 +42653,8 @@
       "reposts": 13,
       "likes": 30,
       "bookmarks": 8,
-      "views": 1347,
-      "checked": "2026-12-22"
+      "views": 1367,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -42178,6 +42680,14 @@
        "likes": 30,
        "bookmarks": 8,
        "views": 1347
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 3,
+       "reposts": 13,
+       "likes": 30,
+       "bookmarks": 8,
+       "views": 1367
       }
      ]
     }
@@ -42216,7 +42726,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-16T16:05Z",
@@ -42304,7 +42814,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-16T16:05Z",
@@ -42389,7 +42899,7 @@
     "watchers": 0,
     "open_issues": 2,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-16T16:05Z",
@@ -42596,8 +43106,8 @@
       "reposts": 2,
       "likes": 38,
       "bookmarks": 2,
-      "views": 1996,
-      "checked": "2026-12-22"
+      "views": 2014,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -42631,6 +43141,14 @@
        "likes": 38,
        "bookmarks": 2,
        "views": 1996
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 2,
+       "reposts": 2,
+       "likes": 38,
+       "bookmarks": 2,
+       "views": 2014
       }
      ]
     },
@@ -42644,8 +43162,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 70,
-      "checked": "2026-12-22"
+      "views": 82,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -42671,6 +43189,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 70
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 82
       }
      ]
     },
@@ -42684,8 +43210,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 112,
-      "checked": "2026-12-22"
+      "views": 128,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -42695,6 +43221,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 112
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 128
       }
      ]
     },
@@ -42708,8 +43242,8 @@
       "reposts": 0,
       "likes": 0,
       "bookmarks": 0,
-      "views": 30,
-      "checked": "2026-12-22"
+      "views": 72,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -42719,6 +43253,14 @@
        "likes": 0,
        "bookmarks": 0,
        "views": 30
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 0,
+       "bookmarks": 0,
+       "views": 72
       }
      ]
     }
@@ -42760,7 +43302,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-17T08:15Z",
@@ -42855,7 +43397,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-17T08:15Z",
@@ -42979,7 +43521,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-17T19:32Z",
@@ -43060,7 +43602,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-17T19:32Z",
@@ -43139,7 +43681,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-17T19:32Z",
@@ -43191,14 +43733,14 @@
     "url": "https://github.com/muratataturo/japan-law-as-code",
     "licence": "none",
     "created": "2026-12-16",
-    "last_commit": "2026-12-22",
-    "commits": 393,
+    "last_commit": "2026-12-23",
+    "commits": 573,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
-    "open_issues": 3,
+    "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-18T07:56Z",
@@ -43273,7 +43815,7 @@
     "watchers": 0,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-18T07:56Z",
@@ -43353,7 +43895,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-18T19:01Z",
@@ -43425,7 +43967,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-18T19:01Z",
@@ -43497,7 +44039,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-18T19:01Z",
@@ -43561,14 +44103,14 @@
     "url": "https://github.com/zharia/legal-za-domestic-violence-act",
     "licence": "none",
     "created": "2026-12-18",
-    "last_commit": "2026-12-22",
-    "commits": 3106,
+    "last_commit": "2026-12-23",
+    "commits": 5261,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-19T11:26Z",
@@ -43640,7 +44182,7 @@
     "watchers": 0,
     "open_issues": 3,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-19T11:26Z",
@@ -43753,7 +44295,7 @@
     "watchers": 0,
     "open_issues": 1,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-19T11:26Z",
@@ -43825,12 +44367,12 @@
     "created": "2026-10-20",
     "last_commit": "2026-12-19",
     "commits": 787,
-    "stars": 69,
+    "stars": 70,
     "forks": 10,
     "watchers": 1,
     "open_issues": 0,
     "contributors": 5,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-19T11:26Z",
@@ -43847,6 +44389,10 @@
      [
       "2026-12-22T10:27Z",
       69
+     ],
+     [
+      "2026-12-23T17:26Z",
+      70
      ]
     ]
    },
@@ -43921,7 +44467,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 3,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-19T20:06Z",
@@ -43998,7 +44544,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-20T08:59Z",
@@ -44066,14 +44612,14 @@
     "url": "https://github.com/Jacoposchenetti/osservatorio-spesa-pubblica",
     "licence": "none stated",
     "created": "2026-12-19",
-    "last_commit": "2026-12-21",
-    "commits": 10,
+    "last_commit": "2026-12-23",
+    "commits": 14,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-20T08:59Z",
@@ -44135,14 +44681,14 @@
     "url": "https://github.com/reaganm99/Massachusetts-Law-in-Lean",
     "licence": "none stated",
     "created": "2026-12-21",
-    "last_commit": "2026-12-21",
-    "commits": 2,
+    "last_commit": "2026-12-23",
+    "commits": 13,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-21T08:06Z",
@@ -44219,7 +44765,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-21T08:06Z",
@@ -44300,7 +44846,7 @@
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-21T08:06Z",
@@ -44374,13 +44920,13 @@
     "licence": "MIT (upstream parts CC0 1.0 and MIT, see NOTICE)",
     "created": "2026-12-21",
     "last_commit": "2026-12-22",
-    "commits": 62,
+    "commits": 72,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-21T08:06Z",
@@ -44433,8 +44979,8 @@
       "reposts": 0,
       "likes": 3,
       "bookmarks": 1,
-      "views": 213,
-      "checked": "2026-12-22"
+      "views": 237,
+      "checked": "2026-12-23"
      },
      "history": [
       {
@@ -44452,6 +44998,14 @@
        "likes": 3,
        "bookmarks": 1,
        "views": 213
+      },
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 3,
+       "bookmarks": 1,
+       "views": 237
       }
      ]
     }
@@ -44483,14 +45037,14 @@
     "url": "https://github.com/dj-booth/lean-nz-law",
     "licence": "none stated",
     "created": "2026-12-12",
-    "last_commit": "2026-12-20",
-    "commits": 214,
+    "last_commit": "2026-12-23",
+    "commits": 215,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-21T08:06Z",
@@ -44578,7 +45132,7 @@
    "posts": [],
    "derived_projects": [],
    "first_seen": "2026-12-21",
-   "last_checked": "2026-12-21"
+   "last_checked": "2026-12-23"
   },
   {
    "id": "chile-transmigrado",
@@ -44600,17 +45154,21 @@
     "licence": "none stated (no LICENSE file)",
     "created": "2026-12-21",
     "last_commit": "2026-12-22",
-    "commits": 115,
-    "stars": 0,
+    "commits": 162,
+    "stars": 1,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 2,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-22T10:27Z",
       0
+     ],
+     [
+      "2026-12-22T23:20Z",
+      1
      ]
     ]
    },
@@ -44678,14 +45236,14 @@
     "url": "https://github.com/elazarg/hereby",
     "licence": "none stated (no LICENSE file)",
     "created": "2026-12-15",
-    "last_commit": "2026-12-22",
-    "commits": 317,
+    "last_commit": "2026-12-23",
+    "commits": 355,
     "stars": 0,
     "forks": 0,
     "watchers": 0,
     "open_issues": 0,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-22T10:27Z",
@@ -44752,7 +45310,7 @@
     "watchers": 0,
     "open_issues": 1,
     "contributors": 1,
-    "stats_checked": "2026-12-22",
+    "stats_checked": "2026-12-23",
     "star_series": [
      [
       "2026-12-22T10:27Z",
@@ -44777,6 +45335,369 @@
    "first_seen": "2026-12-22",
    "last_checked": "2026-12-22",
    "geo": null
+  },
+  {
+   "id": "singapore-pinchen",
+   "kind": "project",
+   "title": "singapore-law-lean: Singapore's Constitution and 551 other laws, with proofs of what follows if they are read word for word",
+   "short": "Singapore (pinchen147)",
+   "who": "Pin Chen Chong (pinchen147, GitHub; @pinchenchong)",
+   "jurisdiction": "Singapore",
+   "legal_domain": "Constitution and 551 Acts (among them the Penal Code, Income Tax Act, Companies Act, CPF Act and Employment Act)",
+   "posts": [
+    {
+     "url": "https://x.com/pinchenchong/status/2135647134766825695",
+     "author": "@pinchenchong",
+     "date": "2026-12-23",
+     "note": "Launch thread: 552 laws, 29 broken references in 12 of them (21 to repealed or deleted provisions, 8 to absent ones), 344 odd results kept after a second reading, 314 with a Lean theorem; lists inverted penalties, sudden cut-offs, contradictions, gaps and circular definitions.",
+     "metrics": {
+      "replies": 12,
+      "reposts": 19,
+      "likes": 139,
+      "bookmarks": 83,
+      "views": 7262,
+      "checked": "2026-12-23"
+     },
+     "history": [
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 12,
+       "reposts": 19,
+       "likes": 139,
+       "bookmarks": 83,
+       "views": 7262
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/fleetingbits/status/2135650003364520112",
+     "author": "@fleetingbits",
+     "date": "2026-12-23",
+     "note": "Critique: the legal interpretation ends up hard-coded in such exercises. The author agrees that Lean cannot say whether the law was read correctly, only what follows once a rule is written down.",
+     "metrics": {
+      "replies": 1,
+      "reposts": 0,
+      "likes": 14,
+      "bookmarks": 2,
+      "views": 504,
+      "checked": "2026-12-23"
+     },
+     "history": [
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 14,
+       "bookmarks": 2,
+       "views": 504
+      }
+     ]
+    },
+    {
+     "url": "https://x.com/chiajy2000/status/2135712104451891427",
+     "author": "@chiajy2000",
+     "date": "2026-12-23",
+     "note": "Disputes the reported contradiction in the Constitution. The author concedes the word was wrong: Articles 5A and 5B were passed in 2016 but never brought into force.",
+     "metrics": {
+      "replies": 1,
+      "reposts": 0,
+      "likes": 1,
+      "bookmarks": 0,
+      "views": 224,
+      "checked": "2026-12-23"
+     },
+     "history": [
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 1,
+       "reposts": 0,
+       "likes": 1,
+       "bookmarks": 0,
+       "views": 224
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://singapore-law-lean.pinchen.me",
+     "title": "Project site (English, Chinese, Malay, Tamil)"
+    }
+   ],
+   "corpus": {
+    "description": "2020 Revised Edition as at 31 December 2021, from the eGazette; Acts passed 2022-2026 checked only for changes to each finding. Regulations and case law are not covered, and the README says at least 23 Acts are missing",
+    "size": "552 laws; 1,106 .lean files for structure and 372 for cases",
+    "official_source": "yes (eGazette; not an official product)"
+   },
+   "repo": {
+    "url": "https://github.com/pinchen147/singapore-law-lean",
+    "licence": "MIT (code, proofs, notes); statute text is Government of Singapore copyright",
+    "created": "2026-12-23",
+    "last_commit": "2026-12-23",
+    "commits": 24,
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "contributors": 1,
+    "stats_checked": "2026-12-23",
+    "star_series": [
+     [
+      "2026-12-23T17:26Z",
+      0
+     ]
+    ]
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.37.1",
+    "mathlib": "no",
+    "build": "./check.sh cases/*.lean and scripts/check_acts.sh (about two minutes, per the script); no lakefile",
+    "builds": "no GitHub Actions workflow (23 Dec 2026)",
+    "verdict": "not built; scripts reject sorry, native_decide and extra axioms and compile with warnings as errors",
+    "ci": "none"
+   },
+   "approach": {
+    "route": "A+B",
+    "bommarito_level": "L3",
+    "summary": "Two layers. For every law, provisions and cross-references are data, and Lean proves that each reference has a target except the listed ones, which are proved absent. For selected findings, a short hand-sized model states the rule as propositions with its assumptions listed, and proves the odd result, sometimes with a repaired wording that removes it. The README says a result is not a mistake, that many are deliberate, that courts read for purpose (Interpretation Act s. 9A), and that no lawyer has reviewed the work."
+   },
+   "geo": {
+    "lat": 1.29,
+    "lon": 103.85,
+    "place": "Singapore",
+    "iso3": "SGP"
+   },
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "each reference proved to have a target; 29 listed ones proved absent"
+    },
+    {
+     "id": "conflicts",
+     "evidence": "export and re-export definitions proved to admit no consistent answer"
+    },
+    {
+     "id": "proved-vs-read",
+     "evidence": "314 of 344 findings have a proof; rejected candidates kept with reasons"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "law text hash-pinned; script rebuilds the Lean files from it"
+    }
+   ],
+   "audit": {
+    "units": 552,
+    "unit": "laws",
+    "refs_checked": 117945,
+    "faults_proved": 29,
+    "basis": "README of 2026-12-23",
+    "note": "29 broken references in 12 laws, proved absent from the 2021 text. After a reply on X the author said two of the targets, Articles 5A and 5B of the Constitution, were enacted but never brought into force. The 344 odd results (314 with a Lean proof) are not counted as faults: the README says many are deliberate.",
+    "fault_types": {
+     "dead_refs": {
+      "n": 29,
+      "of": "proved",
+      "quote": "117,945, of which 29 are broken, in 12 laws"
+     }
+    }
+   },
+   "derived_projects": [],
+   "todo": "No CI; check whether a workflow, the missing Acts or a lawyer's review appear, and whether the count of 29 changes after the Article 5A/5B correction.",
+   "first_seen": "2026-12-23",
+   "last_checked": "2026-12-23"
+  },
+  {
+   "id": "canada-merger-control-mohitsethi",
+   "kind": "project",
+   "title": "canada-merger-control-lean: Canadian merger notification and Investment Canada Act review rules",
+   "short": "Canada (merger control)",
+   "who": "Mohit Sethi (mohitsethi1, GitHub; @_MohitSethi)",
+   "jurisdiction": "Canada",
+   "legal_domain": "Competition Act Parts VIII and IX, Notifiable Transactions Regulations, Investment Canada Act and its regulations, national security review periods",
+   "posts": [
+    {
+     "url": "https://x.com/_MohitSethi/status/2135530448914964533",
+     "author": "@_MohitSethi",
+     "date": "2026-12-23",
+     "note": "Launch: after seeing others put law into Lean, the author did it for their own area, merger notification and foreign investment review.",
+     "metrics": {
+      "replies": 0,
+      "reposts": 1,
+      "likes": 1,
+      "bookmarks": 0,
+      "views": 123,
+      "checked": "2026-12-23"
+     },
+     "history": [
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 1,
+       "likes": 1,
+       "bookmarks": 0,
+       "views": 123
+      }
+     ]
+    }
+   ],
+   "sources": [],
+   "corpus": {
+    "description": "Selected provisions of two Acts and four regulations, quoted in source/ and compared with the Justice Department's XML",
+    "size": "30 .lean files; 345 worked examples",
+    "official_source": "yes (Justice Laws XML; Investment Canada Act current to 2026-12-07, the rest to 2026-11-29)"
+   },
+   "repo": {
+    "url": "https://github.com/mohitsethi1/canada-merger-control-lean",
+    "licence": "MIT (code); statute text under the Reproduction of Federal Law Order",
+    "created": "2026-12-23",
+    "last_commit": "2026-12-23",
+    "commits": 13,
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "contributors": 1,
+    "stats_checked": "2026-12-23",
+    "star_series": [
+     [
+      "2026-12-23T17:26Z",
+      0
+     ]
+    ]
+   },
+   "replication": {
+    "lean": "leanprover/lean4:v4.23.0",
+    "mathlib": "no",
+    "build": "lake build; lake env lean Local.lean for own facts",
+    "builds": "Workflow 'build' (build.yml), on push and pull_request, runs leanprover/lean-action with build: true and an index check; latest run on main 23 Dec 2026 00:12 UTC succeeded (judged by hand, 23 Dec 2026)",
+    "verdict": "CI green; worked examples fail the build if an answer changes; usable as a library",
+    "ci": "green"
+   },
+   "approach": {
+    "route": "B",
+    "bommarito_level": "L3",
+    "summary": "Facts of a deal go in; the code says whether it must be notified or reviewed, when it may close, and which sections it used. Tests that need judgment (substantial lessening of competition, control in fact) are supplied by the user as met, not met or undetermined. A separate file lists the reading chosen where the wording is open. The checks are mainly worked examples rather than theorems over all inputs."
+   },
+   "geo": {
+    "lat": 45.42,
+    "lon": -75.7,
+    "place": "Ottawa",
+    "iso3": "CAN"
+   },
+   "techniques": [
+    {
+     "id": "procedure",
+     "evidence": "waiting periods, holiday rules and review timelines computed from dates"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "judgment tests entered as met, not met or undetermined"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "chosen readings of open wording listed in a separate file"
+    },
+    {
+     "id": "source-fidelity",
+     "evidence": "index quotations checked word for word against official XML"
+    }
+   ],
+   "derived_projects": [],
+   "todo": "No outside review; check for theorems over all inputs and new yearly thresholds in 2027.",
+   "first_seen": "2026-12-23",
+   "last_checked": "2026-12-23"
+  },
+  {
+   "id": "jewish-law-talmud-aceituno",
+   "kind": "project",
+   "title": "Formalizing the Babylonian Talmud: two-layer Lean check of the whole corpus (Aceituno, arXiv 2612.35870)",
+   "short": "Babylonian Talmud (Aceituno)",
+   "who": "Bernardo Aceituno",
+   "jurisdiction": "Jewish law (Babylonian Talmud)",
+   "legal_domain": "All 37 tractates: page structure and cross-references; doctrines with competing rabbinic opinions as parameters",
+   "posts": [
+    {
+     "url": "https://x.com/gastronomy/status/2135621111672947041",
+     "author": "@gastronomy",
+     "date": "2026-12-23",
+     "note": "Shares the arXiv abstract; no comment of their own.",
+     "metrics": {
+      "replies": 0,
+      "reposts": 0,
+      "likes": 2,
+      "bookmarks": 0,
+      "views": 35,
+      "checked": "2026-12-23"
+     },
+     "history": [
+      {
+       "t": "2026-12-23T18:17+01:00",
+       "replies": 0,
+       "reposts": 0,
+       "likes": 2,
+       "bookmarks": 0,
+       "views": 35
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://arxiv.org/abs/2612.35870",
+     "title": "Paper (arXiv, December 2026)"
+    }
+   ],
+   "corpus": {
+    "description": "Sefaria's open edition of the Talmud and its citation link graph, with the Mishnah and Tanakh as targets",
+    "size": "5,349 pages (amudim), 81,793 segments",
+    "official_source": "n/a (classical text from Sefaria)"
+   },
+   "repo": null,
+   "replication": {
+    "lean": "Lean 4.36.0 (per the paper)",
+    "mathlib": "not stated",
+    "build": "no code link found in the paper",
+    "builds": "no public repository found (23 Dec 2026)",
+    "verdict": "paper only; the reported counts cannot be checked",
+    "ci": "no_repo"
+   },
+   "approach": {
+    "route": "A+C",
+    "bommarito_level": "L3",
+    "summary": "One layer proves page order and whether cross-references land. The other has a language model read each page three times; a statement is kept when at least two readings agree, the quotation is verbatim and it compiles inside one of 14 small finite models. Competing authorities are parameters, so Lean can prove that opinions differ or agree. A query tool tries both a claim and its negation. The paper says compiling and matching quotations does not show faithfulness to the medieval commentaries."
+   },
+   "geo": null,
+   "techniques": [
+    {
+     "id": "ref-resolve",
+     "evidence": "valid and dangling links in the Sefaria graph proved by the kernel"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "rabbinic opinions kept as explicit parameters"
+    },
+    {
+     "id": "llm-extraction",
+     "evidence": "three model readings, verbatim quote gate, agreement of two required"
+    }
+   ],
+   "audit": {
+    "units": 5349,
+    "unit": "pages (amudim)",
+    "faults_proved": 52,
+    "basis": "arXiv 2612.35870v1",
+    "note": "52 dangling citations proved in Sefaria's link graph, against 55,548 valid ones; these are faults of the digital edition's links, not of the Talmud. 3,184 statements passed the three-reading filter.",
+    "fault_types": {
+     "dead_refs": {
+      "n": 52,
+      "of": "proved",
+      "quote": "fifty-two kernel-proved dangling citations"
+     }
+    }
+   },
+   "derived_projects": [],
+   "todo": "Watch for a public repository.",
+   "first_seen": "2026-12-23",
+   "last_checked": "2026-12-23"
   }
  ]
 }

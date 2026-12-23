@@ -512,17 +512,17 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 <a id="brazil-seferu"></a>
 ### Seferu: Brazilian law cites articles that do not exist
 
-- **Who:** Seferu (@SeferuLabs)
+- **Who:** Seferu (@SeferuLabs, now @SeferuTrust)
 - **Jurisdiction / domain:** Brazil – Cross-references in Brazilian legislation
 - **Corpus:** unknown. Size: unknown. Official source: unknown.
 - **Repository:** none found
-- **Replication:** Lean unknown; Mathlib: unknown. Build: no public repo found. Status: n/a. Verdict: not replicable.
+- **Replication:** Lean unknown; Mathlib: unknown. Build: no public repo found; the project site was offline on 23 Dec 2026. Status: n/a. Verdict: not replicable.
 - **Techniques:** ref-resolve (Dangling-reference audit (summary only, no repo))
 - **Approach (A, L1 (probably)):** Dangling-reference audit; details to read.
-- **To do:** Read the seferu.com write-up; check for a repo.
-- Source: [A lei brasileira cita artigos que não existem (seferu.com) – not yet read](https://t.co/0IzigfxYhQ)
+- **To do:** Site returned an error (hosting paused) on 23 Dec 2026; re-check the research page and look for a repository or dataset.
+- Source: [A lei brasileira cita artigos que não existem (research page; site offline on 23 Dec 2026, not read)](https://seferu.com/research/brazilian-law-in-lean/)
 - Post: [@SeferuLabs, 2026-12-08](https://x.com/SeferuLabs/status/2130409029428293673) – Links to research write-up on seferu.com.
-- First seen 2026-12-09, last checked 2026-12-09.
+- First seen 2026-12-09, last checked 2026-12-23.
 
 <a id="japan-jp-law-lean"></a>
 ### jp-law-lean: reference checks over nearly all Japanese statutes
@@ -560,15 +560,19 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Corpus:** e-Gov law data, laws in force on 8 Dec 2026. Size: 8,999 laws. Official source: yes.
 - **Repository:** https://github.com/team-mirai/jp-law-lean – licence AGPL-3.0, created 2026-12-08, last commit 2026-12-10, 83 commits, 3 stars
 - **Replication:** Lean leanprover/lean4:v4.36.0; Mathlib: no. Build: lake build (48 reference modules in about 3 minutes, 29 evidence modules in 1 to 1.5 minutes, on the author's 16-core 48 GB machine); REPORT.md, docs/LEAN4.md, docs/full/RUNBOOK.md. Status: only CodeQL in Actions; no Lean CI. Verdict: replicable in principle; large (about 105 MB of Lean); axioms of all 45,051 theorems audited, none from native_decide.
-- **Corpus and faults (as reported):** 8,999 laws in force; 557,667 references checked; 609 faults proved in Lean; n/a confirmed genuine; 3,414 found by reading. Basis: README of 2026-12-12 (commit 6ccc542, pushed 2026-12-10); docs/FULL.md, docs/LEAN4.md. 4,239 confirmed inconsistencies in 1,665 laws (3,414 errors in current text, 825 left in spent provisions); 3,197 after removing suspected e-Gov update lags; sampled precision 97.9% on 246 checks. By how they were found: 609 proved by Lean (target absent or deleted), 216 found by mechanical checks, 3,414 found by reading; the README says all judgments are by LLMs, not legal opinions. 557,667 references were proved to exist.
+- **Corpus and faults (as reported):** 8,999 laws in force; 557,667 references checked; 609 faults proved in Lean; n/a confirmed genuine; 3,414 found by reading. Basis: README of 2026-12-12 (commit 6ccc542, pushed 2026-12-10); docs/FULL.md, docs/LEAN4.md. 4,239 confirmed inconsistencies in 1,665 laws (3,414 errors in current text, 825 left in spent provisions); 3,197 after removing suspected e-Gov update lags; sampled precision 97.9% on 246 checks. By how they were found: 609 proved by Lean (target absent or deleted), 216 found by mechanical checks, 3,414 found by reading; the README says all judgments are by LLMs, not legal opinions. 557,667 references were proved to exist. Six outside issues are open (23 Dec 2026): one reports seven confirmed findings already corrected by enacted amendments not yet in force, others question single findings or evidence positions. No commit since 10 Dec.
 - **Techniques:** ref-resolve (557,667 reference-existence proofs as kernel-checked theorems (decide +kernel)); llm-extraction (several models judge failed references and wording); proved-vs-read (each fault labelled proved, mechanical or reading; spot-check of 246 verdicts reports precision); source-fidelity (quotes of all confirmed faults found verbatim in the source text)
 - **Approach (A, L1 + LLM reading):** Team Mirai repo: references extracted into Lean values and checked to exist; failed references and wording candidates judged by several LLMs, and the README says all judgments are by LLMs. Since phase 4, all 557,667 reference-existence proofs are kernel-checked theorems (decide +kernel, no native_decide), and each of the 4,239 confirmed inconsistencies carries a Lean evidence value; for 779 of them Lean checks a mechanical fact against the source text and tree, for the rest it checks that the quoted place and words match the source (not a proof of the error).
+- **To do:** Check whether the open outside issues change the confirmed count.
 - Source: [Earlier (Sept 2026) LLM-only refactoring of 2,100 laws / 96,780 articles (no Lean)](https://github.com/takahiroanno/ai-law-refactoring)
 - Source: [Showcase pull requests on a fork (16 Dec 2026): resolver changes that keep the Lean check green (critique of the trusted Python step)](https://github.com/pandaman64/jp-law-lean/pull/1)
+- Source: [Article of 18 Dec 2026 (Japanese): AI review of outdated rules; repeats that the Lean work covers references, not meaning, and doubts that Lean adds much over the model's reading](https://note.com/takahiroanno/n/n0da28954c536)
+- Source: [Outside check against e-Gov: seven confirmed findings are already corrected by enacted amendments not yet in force (10 Dec 2026)](https://github.com/team-mirai/jp-law-lean/issues/9)
+- Source: [Outside note: a provision the Supreme Court held unconstitutional in 2023 is still printed, which a text-only check cannot see (10 Dec 2026)](https://github.com/team-mirai/jp-law-lean/issues/10)
 - Post: [@takahiroanno, 2026-12-09](https://x.com/takahiroanno/status/2130527865645195349) – Tried the US experiment on Japanese law; preliminary errors found.
 - Post: [@__pandaman64__, 2026-12-17](https://x.com/__pandaman64__/status/2133557281778495598) – Showcase pull request on a fork: five lines in the Python resolver redirect every broken reference to one consumer-law provision, and the Lean check still passes with zero failures.
 - Post: [@__pandaman64__, 2026-12-17](https://x.com/__pandaman64__/status/2133557342637793756) – Second showcase: shifting every cited article number makes Lean prove that all references fail. Point made: Lean only checks what the trusted Python step hands it.
-- First seen 2026-12-09, last checked 2026-12-18.
+- First seen 2026-12-09, last checked 2026-12-23.
 
 <a id="poland-sobczak"></a>
 ### Michal Sobczak: complete Polish law (1,176 acts) in Lean
@@ -616,12 +620,12 @@ Levels follow Bommarito: L0 source text, L1 outline and cross-references, L2 typ
 - **Jurisdiction / domain:** International (UN climate regime) – All adopted COP, CMP and CMA decisions since 1995
 - **Corpus:** UNFCCC decisions converted to XML. Size: 953 decisions. Official source: UNFCCC decision texts (presumably).
 - **Repository:** none found
-- **Replication:** Lean unknown; Mathlib: unknown. Build: no public repo found (GitHub user daviddao has none on this). Status: n/a. Verdict: not replicable yet.
+- **Replication:** Lean unknown; Mathlib: unknown. Build: no public repo found (author's GitHub account, the GainForest organisation and code search checked 23 Dec 2026). Status: n/a. Verdict: not replicable yet.
 - **Corpus and faults (as reported):** 953 decisions; n/a references checked; n/a faults proved in Lean; n/a confirmed genuine; n/a found by reading. Basis: input notes only (no repo).
 - **Approach (A, L1):** Reference layer over decisions of treaty bodies (COP/CMP/CMA).
-- **To do:** Watch for a repo; check his later posts.
+- **To do:** Still no repository on 23 Dec 2026 and no later post on it; keep watching.
 - Post: [@dwddao, 2026-12-09](https://x.com/dwddao/status/2130652289471758531) – After COP31 (Türkiye): 953 decisions converted to XML, Lean found 12 slips and wrong references.
-- First seen 2026-12-09, last checked 2026-12-09.
+- First seen 2026-12-09, last checked 2026-12-23.
 
 <a id="georgia-lint"></a>
 ### lean-ge-law: Georgian Law Lint, reference and numbering faults in all laws in force

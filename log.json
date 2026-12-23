@@ -5015,7 +5015,7 @@
    "id": "brazil-seferu",
    "kind": "project",
    "title": "Seferu: Brazilian law cites articles that do not exist",
-   "who": "Seferu (@SeferuLabs)",
+   "who": "Seferu (@SeferuLabs, now @SeferuTrust)",
    "jurisdiction": "Brazil",
    "legal_domain": "Cross-references in Brazilian legislation",
    "posts": [
@@ -5070,8 +5070,8 @@
    ],
    "sources": [
     {
-     "url": "https://t.co/0IzigfxYhQ",
-     "title": "A lei brasileira cita artigos que não existem (seferu.com) – not yet read"
+     "url": "https://seferu.com/research/brazilian-law-in-lean/",
+     "title": "A lei brasileira cita artigos que não existem (research page; site offline on 23 Dec 2026, not read)"
     }
    ],
    "corpus": {
@@ -5083,7 +5083,7 @@
    "replication": {
     "lean": "unknown",
     "mathlib": "unknown",
-    "build": "no public repo found",
+    "build": "no public repo found; the project site was offline on 23 Dec 2026",
     "builds": "n/a",
     "verdict": "not replicable",
     "ci": "no_repo"
@@ -5095,8 +5095,8 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
-   "todo": "Read the seferu.com write-up; check for a repo.",
+   "last_checked": "2026-12-23",
+   "todo": "Site returned an error (hosting paused) on 23 Dec 2026; re-check the research page and look for a repository or dataset.",
    "geo": {
     "lat": -15.79,
     "lon": -47.88,
@@ -6099,6 +6099,18 @@
     {
      "url": "https://github.com/pandaman64/jp-law-lean/pull/1",
      "title": "Showcase pull requests on a fork (16 Dec 2026): resolver changes that keep the Lean check green (critique of the trusted Python step)"
+    },
+    {
+     "url": "https://note.com/takahiroanno/n/n0da28954c536",
+     "title": "Article of 18 Dec 2026 (Japanese): AI review of outdated rules; repeats that the Lean work covers references, not meaning, and doubts that Lean adds much over the model's reading"
+    },
+    {
+     "url": "https://github.com/team-mirai/jp-law-lean/issues/9",
+     "title": "Outside check against e-Gov: seven confirmed findings are already corrected by enacted amendments not yet in force (10 Dec 2026)"
+    },
+    {
+     "url": "https://github.com/team-mirai/jp-law-lean/issues/10",
+     "title": "Outside note: a provision the Supreme Court held unconstitutional in 2023 is still printed, which a text-only check cannot see (10 Dec 2026)"
     }
    ],
    "corpus": {
@@ -6148,7 +6160,7 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-18",
+   "last_checked": "2026-12-23",
    "geo": {
     "lat": 35.68,
     "lon": 139.69,
@@ -6160,7 +6172,7 @@
     "unit": "laws in force",
     "faults_read": 3414,
     "basis": "README of 2026-12-12 (commit 6ccc542, pushed 2026-12-10); docs/FULL.md, docs/LEAN4.md",
-    "note": "4,239 confirmed inconsistencies in 1,665 laws (3,414 errors in current text, 825 left in spent provisions); 3,197 after removing suspected e-Gov update lags; sampled precision 97.9% on 246 checks. By how they were found: 609 proved by Lean (target absent or deleted), 216 found by mechanical checks, 3,414 found by reading; the README says all judgments are by LLMs, not legal opinions. 557,667 references were proved to exist.",
+    "note": "4,239 confirmed inconsistencies in 1,665 laws (3,414 errors in current text, 825 left in spent provisions); 3,197 after removing suspected e-Gov update lags; sampled precision 97.9% on 246 checks. By how they were found: 609 proved by Lean (target absent or deleted), 216 found by mechanical checks, 3,414 found by reading; the README says all judgments are by LLMs, not legal opinions. 557,667 references were proved to exist. Six outside issues are open (23 Dec 2026): one reports seven confirmed findings already corrected by enacted amendments not yet in force, others question single findings or evidence positions. No commit since 10 Dec.",
     "refs_checked": 557667,
     "faults_proved": 609,
     "fault_types": {
@@ -6214,7 +6226,8 @@
      "id": "source-fidelity",
      "evidence": "quotes of all confirmed faults found verbatim in the source text"
     }
-   ]
+   ],
+   "todo": "Check whether the open outside issues change the confirmed count."
   },
   {
    "id": "japan-tax",
@@ -7906,7 +7919,7 @@
    "replication": {
     "lean": "unknown",
     "mathlib": "unknown",
-    "build": "no public repo found (GitHub user daviddao has none on this)",
+    "build": "no public repo found (author's GitHub account, the GainForest organisation and code search checked 23 Dec 2026)",
     "builds": "n/a",
     "verdict": "not replicable yet",
     "ci": "no_repo"
@@ -7918,8 +7931,8 @@
    },
    "derived_projects": [],
    "first_seen": "2026-12-09",
-   "last_checked": "2026-12-09",
-   "todo": "Watch for a repo; check his later posts.",
+   "last_checked": "2026-12-23",
+   "todo": "Still no repository on 23 Dec 2026 and no later post on it; keep watching.",
    "geo": null,
    "audit": {
     "units": 953,

@@ -1,0 +1,163 @@
+{
+ "repo": "formal-law/normative-metatheory",
+ "url": "https://github.com/formal-law/normative-metatheory",
+ "checked_at": "2026-12-24T07:50+00:00",
+ "description": "A mathematical study of law, morality and conventions, with examples and proofs in Lean.",
+ "homepage": "",
+ "licence": null,
+ "created_at": "2026-12-17T11:59:53Z",
+ "pushed_at": "2026-12-23T19:31:52Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 827,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-23T19:31:50Z",
+  "message": "Use the addresses under formal-law"
+ },
+ "commit_count": 34,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CONTRIBUTING.md",
+  "Normative.lean",
+  "Normative",
+  "README.md",
+  "REFERENCES.md",
+  "experiment",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "research",
+  "theory"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"metatheory\"\nversion = \"0.1.0\"\ndefaultTargets = [\"Normative\"]\n\nlintDriver = \"batteries/runLinter\"\nlintDriverArgs = [\"Normative\"]\nbuiltinLint = true\n\n[leanOptions]\nautoImplicit = false\npp.unicode.fun = true\nmaxSynthPendingDepth = 3\nweak.linter.mathlibStandardSet = true\nweak.linter.missingDocs = true\n# The copyright and license header checked by Mathlib is specific to that project.\nweak.linter.style.header = false\n\n[[require]]\nname = \"mathlib\"\nscope = \"leanprover-community\"\nrev = \"v4.37.1\"\n\n[[lean_lib]]\nname = \"Normative\"",
+ "lake_deps": [
+  {
+   "name": "mathlib",
+   "rev": "58f6e1abecd1",
+   "inputRev": "v4.37.1",
+   "url": "https://github.com/leanprover-community/mathlib4"
+  },
+  {
+   "name": "plausible",
+   "rev": "a8bf4891aaf6",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/plausible"
+  },
+  {
+   "name": "LeanSearchClient",
+   "rev": "bb1df0f7eae8",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/LeanSearchClient"
+  },
+  {
+   "name": "importGraph",
+   "rev": "f0ec96a5dd1e",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/import-graph"
+  },
+  {
+   "name": "proofwidgets",
+   "rev": "b73b2425e20b",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/ProofWidgets4"
+  },
+  {
+   "name": "aesop",
+   "rev": "ca855b22e68c",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/aesop"
+  },
+  {
+   "name": "Qq",
+   "rev": "18f91fdfbd84",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/quote4"
+  },
+  {
+   "name": "batteries",
+   "rev": "18769424d1fb",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/batteries"
+  },
+  {
+   "name": "Cli",
+   "rev": "34f029c3662d",
+   "inputRev": "v4.37.0",
+   "url": "https://github.com/leanprover/lean4-cli"
+  }
+ ],
+ "uses_mathlib": true,
+ "readme_head": "# Normative metatheory We use the Lean 4 proof assistant to formalize **normative systems** such as legal systems, moral codes and conventions. These systems govern what people may or must do and who has the power to change those obligations. A **theory** makes assumptions about how a system works. ",
+ "tree_truncated": false,
+ "n_files": 129,
+ "n_lean_files": 45,
+ "lean_bytes": 325566,
+ "ext_counts": {
+  ".md": 55,
+  ".lean": 45,
+  ".txt": 18,
+  ".py": 4,
+  ".yml": 2,
+  "(none)": 2,
+  ".json": 2,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "Normative.lean",
+  "Normative/Alignment.lean",
+  "Normative/AlignmentEvidence.lean",
+  "Normative/Authority.lean",
+  "Normative/BudgetInterval.lean",
+  "Normative/Causality.lean",
+  "Normative/Channel.lean",
+  "Normative/ClaimChoice.lean",
+  "Normative/CommonWitness.lean",
+  "Normative/Dispatch.lean",
+  "Normative/Dynamics.lean",
+  "Normative/Evidence.lean",
+  "Normative/Examples.lean",
+  "Normative/Explanation.lean",
+  "Normative/Guidance.lean"
+ ],
+ "workflows": [
+  "Check the proofs"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Check the proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-23T19:31:54Z"
+  },
+  {
+   "name": "Check the proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-19T19:34:05Z"
+  },
+  {
+   "name": "Check the proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-19T16:06:21Z"
+  },
+  {
+   "name": "Check the proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-19T15:55:40Z"
+  },
+  {
+   "name": "Check the proofs",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-18T00:42:18Z"
+  }
+ ]
+}

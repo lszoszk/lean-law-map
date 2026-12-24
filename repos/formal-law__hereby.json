@@ -1,0 +1,126 @@
+{
+ "repo": "formal-law/hereby",
+ "url": "https://github.com/formal-law/hereby",
+ "checked_at": "2026-12-24T07:58+00:00",
+ "description": "An experimental language for writing and testing legal rules in Lean 4, with readable clauses, disputed evidence and reproducible trials.",
+ "homepage": "https://formal-law.github.io/hereby/",
+ "licence": null,
+ "created_at": "2026-12-15T09:22:46Z",
+ "pushed_at": "2026-12-24T00:11:07Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 13853,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-24T00:11:05Z",
+  "message": "Name the largest clauses in an estimate, and say what a trial revision taught"
+ },
+ "commit_count": 366,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Law.lean",
+  "Law",
+  "LawCLI",
+  "LawSearch.lean",
+  "LawSearch",
+  "Main.lean",
+  "README.md",
+  "Tests.lean",
+  "Tests",
+  "archive",
+  "books",
+  "cases",
+  "checks",
+  "docs",
+  "examples",
+  "experiments",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lawbooks",
+  "lean-toolchain",
+  "lexicons",
+  "library",
+  "runtime",
+  "views"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"law\"\nversion = \"0.2.0\"\ndefaultTargets = [\"Law\", \"law\"]\ntestDriver = \"tests\"\n\n[[lean_lib]]\nname = \"Law\"\n\n[[input_file]]\nname = \"grammar\"\npath = \"lexicons/grammar\"\n\n[[lean_lib]]\nname = \"LawCLI\"\nglobs = [\"LawCLI.+\"]\nneeds = [\"grammar\"]\nleanOptions.warningAsError = true\n\n[[lean_exe]]\nname = \"law\"\nroot = \"Main\"\n\n[[lean_lib]]\nname = \"Tests\"\n\n[[lean_exe]]\nname = \"tests\"\nroot = \"Tests\"\n\n# The bridge is built only for differential testing.\n[[lean_lib]]\nname = \"Exchange\"\nsrcDir = \"checks\"\n\n[[lean_exe]]\nname = \"compare\"\nroot = \"Compare\"\nsrcDir = \"checks\"\n\n# Keep the search implementations out of the language library.\n[[lean_lib]]\nname = \"LawSearch\"\nleanOptions.warningAsError = true\n\n# Native runners for the repeatable experiments.\n[[lean_lib]]\nname = \"ScaleChecks\"\nroots = [\"experiments.scale.DiagramTest\", \"experiments.scale.PairTest\",\n         \"experiments.scale.SolverTest\", \"experiments.scale.Portable\"]\nleanOptions.warningAsError = true\n\n[[lean_exe]]\nname = \"scale\"\nroot = \"experiments.scale.Run\"\nleanOptions.warningAsError = true\n\n[[lean_exe]]\nname = \"scaleTests\"\nroot = \"experiments.scale.Check\"\nleanOptions.warningAsError = true",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Hereby Write a finite set of rules. Ask what follows, which facts or provisions the answer turns on, and what someone can do with the information available to them. The starting point is an ordinary question about a tuple. The answer is a condition. A clause application has its own condition, so t",
+ "tree_truncated": false,
+ "n_files": 2395,
+ "n_lean_files": 402,
+ "lean_bytes": 2533525,
+ "ext_counts": {
+  ".lean": 402,
+  ".law": 310,
+  ".md": 270,
+  ".json": 176,
+  ".orig": 140,
+  ".parts": 140,
+  ".py": 132,
+  ".book": 122,
+  ".txt": 99,
+  ".mjs": 61,
+  "(none)": 60,
+  ".sha256": 53
+ },
+ "sample_lean_paths": [
+  "Law.lean",
+  "Law/Alignment.lean",
+  "Law/Alternatives.lean",
+  "Law/Book.lean",
+  "Law/Choice.lean",
+  "Law/Compose.lean",
+  "Law/Context.lean",
+  "Law/Contract.lean",
+  "Law/Contrast.lean",
+  "Law/Decision.lean",
+  "Law/Estimate.lean",
+  "Law/Evidence.lean",
+  "Law/Examples/Quorum.lean",
+  "Law/Examples/Survivorship.lean",
+  "Law/Expansion.lean"
+ ],
+ "workflows": [
+  "Stability",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Stability",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-24T00:11:09Z"
+  },
+  {
+   "name": "Stability",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-23T22:07:50Z"
+  },
+  {
+   "name": "Stability",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-23T21:52:11Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-23T21:52:09Z"
+  },
+  {
+   "name": "Stability",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-23T21:47:28Z"
+  }
+ ]
+}

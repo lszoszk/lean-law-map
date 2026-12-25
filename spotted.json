@@ -1,6 +1,15 @@
 {
- "checked": "2026-12-24T17:20:03Z",
+ "checked": "2026-12-25T05:20:04Z",
  "repos": [
+  {
+   "created": "2026-12-25",
+   "description": "台灣交通法規 Lean 4 形式化驗證與互動式教學網站（22 項形式化證明瑕疵）",
+   "language": "TypeScript",
+   "name": "Xunhaoz/taiwan-traffic-law-lean",
+   "pushed": "2026-12-25",
+   "stars": 0,
+   "url": "https://github.com/Xunhaoz/taiwan-traffic-law-lean"
+  },
   {
    "created": "2026-12-24",
    "description": "Machine-checked Lean 4 formal verification of Indonesian legislation (starting with KUHP UU 1/2023 + UU 1/2026), by Pasal.id",

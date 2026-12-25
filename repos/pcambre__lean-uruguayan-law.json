@@ -1,0 +1,106 @@
+{
+ "repo": "pcambre/lean-uruguayan-law",
+ "url": "https://github.com/pcambre/lean-uruguayan-law",
+ "checked_at": "2026-12-25T13:06+00:00",
+ "description": null,
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-24T13:33:29Z",
+ "pushed_at": "2026-12-24T14:56:19Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 25064,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-24T13:39:12Z",
+  "message": "UyLaw: corpus de 4.807 normas uruguayas verificado en Lean 4"
+ },
+ "commit_count": 1,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "LICENSE",
+  "PLAN.md",
+  "README.en.md",
+  "README.md",
+  "SECURITY.md",
+  "UyLaw.lean",
+  "UyLaw",
+  "auditoria",
+  "catalog",
+  "docs",
+  "golden",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"UyLaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"UyLaw\"]\n\n# Core Lean 4 only: no Mathlib, no external dependencies.\n\n[[lean_lib]]\nname = \"UyLaw\"\n\n[[lean_exe]]\nname = \"uylaw-rules\"\nroot = \"UyLaw.Rules.Cli\"",
+ "lake_deps": [],
+ "uses_mathlib": true,
+ "readme_head": "<!-- Generado desde tools/README.template.md por tools/render_readme.py. Editá la plantilla, no este archivo. --> # lean-uruguayan-law (`UyLaw`) 🌐 **Español** | **[Read in English](README.en.md)** UyLaw toma **4.807 normas uruguayas** (la Constitución, los códigos, leyes, decretos-ley y 3.210 decret",
+ "tree_truncated": false,
+ "n_files": 6321,
+ "n_lean_files": 1320,
+ "lean_bytes": 21551714,
+ "ext_counts": {
+  ".gz": 4822,
+  ".lean": 1320,
+  ".json": 57,
+  ".py": 53,
+  ".csv": 39,
+  ".md": 17,
+  "(none)": 3,
+  ".yml": 2,
+  ".txt": 2,
+  ".tsv": 2,
+  ".html": 1,
+  ".sha256": 1
+ },
+ "sample_lean_paths": [
+  "UyLaw.lean",
+  "UyLaw/Basic.lean",
+  "UyLaw/C/C00000.lean",
+  "UyLaw/C/C00001.lean",
+  "UyLaw/C/C00002.lean",
+  "UyLaw/C/C00003.lean",
+  "UyLaw/C/C00004.lean",
+  "UyLaw/C/C00005.lean",
+  "UyLaw/C/C00006.lean",
+  "UyLaw/C/C00007.lean",
+  "UyLaw/C/C00008.lean",
+  "UyLaw/C/C00009.lean",
+  "UyLaw/C/C00010.lean",
+  "UyLaw/C/C00011.lean",
+  "UyLaw/C/C00012.lean"
+ ],
+ "workflows": [
+  "Lean",
+  "Release Export Bundle"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-24T14:56:22Z"
+  },
+  {
+   "name": "Release Export Bundle",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-24T14:56:22Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-24T13:39:34Z"
+  }
+ ]
+}

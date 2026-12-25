@@ -1,0 +1,83 @@
+{
+ "repo": "Xunhaoz/taiwan-traffic-law-lean",
+ "url": "https://github.com/Xunhaoz/taiwan-traffic-law-lean",
+ "checked_at": "2026-12-25T13:06+00:00",
+ "description": "台灣交通法規 Lean 4 形式化驗證與互動式教學網站（22 項形式化證明瑕疵）",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-25T03:30:33Z",
+ "pushed_at": "2026-12-25T04:32:18Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 718,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-25T04:32:05Z",
+  "message": "Wave 2: Full-statute 626-article audit (53 flaws, 192 Lean 4 theorems) & v2 interactive web app"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".gitignore",
+  "README.md",
+  "REPORT.md",
+  "TaiwanTraffic.lean",
+  "TaiwanTraffic",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"TaiwanTraffic\"\nversion = \"0.1.0\"\ndefaultTargets = [\"TaiwanTraffic\"]\n\n[[lean_lib]]\nname = \"TaiwanTraffic\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Taiwan Traffic Law — Lean 4 Formal Verification (`台灣交通法規 Lean 4 形式化驗證`) > **Live Interactive Visual Demo:** [https://xunhaoz.github.io/taiwan-traffic-law-lean/](https://xunhaoz.github.io/taiwan-traffic-law-lean/) A pure Lean 4 formalization and **100% full-statute legal-flaw verification suite** c",
+ "tree_truncated": false,
+ "n_files": 59,
+ "n_lean_files": 10,
+ "lean_bytes": 443093,
+ "ext_counts": {
+  ".tsx": 20,
+  ".md": 13,
+  ".lean": 10,
+  ".ts": 7,
+  ".json": 4,
+  "(none)": 2,
+  ".toml": 1,
+  ".html": 1,
+  ".css": 1
+ },
+ "sample_lean_paths": [
+  "TaiwanTraffic.lean",
+  "TaiwanTraffic/Core.lean",
+  "TaiwanTraffic/FreewayAndSpeed.lean",
+  "TaiwanTraffic/PedestriansAndParking.lean",
+  "TaiwanTraffic/PenaltiesAndEnforcement.lean",
+  "TaiwanTraffic/PenaltyActFull.lean",
+  "TaiwanTraffic/SafetyRulesFull.lean",
+  "TaiwanTraffic/SignalsAndRightOfWay.lean",
+  "TaiwanTraffic/SignsRulesFull.lean",
+  "TaiwanTraffic/VehiclesAndLanes.lean"
+ ],
+ "workflows": [
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-25T04:32:20Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-25T03:30:49Z"
+  }
+ ]
+}

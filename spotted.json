@@ -1,15 +1,6 @@
 {
- "checked": "2026-12-26T05:20:03Z",
+ "checked": "2026-12-26T11:20:04Z",
  "repos": [
-  {
-   "created": "2026-12-26",
-   "description": "Exact stationary analysis of the M/G/k queue by a positive series with uniform error bounds",
-   "language": "Lean",
-   "name": "ad-he-nx/mgk-stationary-law-lean",
-   "pushed": "2026-12-26",
-   "stars": 0,
-   "url": "https://github.com/ad-he-nx/mgk-stationary-law-lean"
-  },
   {
    "created": "2026-12-26",
    "description": "Customary international humanitarian law mapped to the war crimes in the Rome Statute, with the gaps checked in Lean 4",
@@ -18,6 +9,15 @@
    "pushed": "2026-12-26",
    "stars": 0,
    "url": "https://github.com/kaloorfali/lean-ihl"
+  },
+  {
+   "created": "2026-12-26",
+   "description": "Exact stationary analysis of the M/G/k queue by a positive series with uniform error bounds",
+   "language": "Lean",
+   "name": "ad-he-nx/mgk-stationary-law-lean",
+   "pushed": "2026-12-26",
+   "stars": 0,
+   "url": "https://github.com/ad-he-nx/mgk-stationary-law-lean"
   },
   {
    "created": "2026-12-26",
@@ -33,7 +33,7 @@
    "description": "司直 Sizhi：法律判断与断案 Agent 的本地核验工作台（法条原文逐字核验 + Lean 模型真值 + Z3）",
    "language": "TypeScript",
    "name": "King-ty/sizhi",
-   "pushed": "2026-12-25",
+   "pushed": "2026-12-26",
    "stars": 0,
    "url": "https://github.com/King-ty/sizhi"
   },

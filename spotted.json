@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26T11:20:04Z",
+ "checked": "2026-12-26T17:20:03Z",
  "repos": [
   {
    "created": "2026-12-26",
@@ -31,7 +31,7 @@
   {
    "created": "2026-12-25",
    "description": "司直 Sizhi：法律判断与断案 Agent 的本地核验工作台（法条原文逐字核验 + Lean 模型真值 + Z3）",
-   "language": "TypeScript",
+   "language": "JavaScript",
    "name": "King-ty/sizhi",
    "pushed": "2026-12-26",
    "stars": 0,
@@ -45,6 +45,15 @@
    "pushed": "2026-12-26",
    "stars": 0,
    "url": "https://github.com/goodvernance/govlean"
+  },
+  {
+   "created": "2026-12-10",
+   "description": "Къде води законът? Lean 4 verification of every cross-reference in Bulgarian law. By Borislav Borisov, in partnership with Alethia Labs.",
+   "language": "Python",
+   "name": "bobikenobi12/koigonapisa",
+   "pushed": "2026-12-26",
+   "stars": 1,
+   "url": "https://github.com/bobikenobi12/koigonapisa"
   }
  ],
  "window_days": 60

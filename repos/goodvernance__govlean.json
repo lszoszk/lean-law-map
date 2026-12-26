@@ -1,0 +1,124 @@
+{
+ "repo": "goodvernance/govlean",
+ "url": "https://github.com/goodvernance/govlean",
+ "checked_at": "2026-12-26T21:13+00:00",
+ "description": "Delaware corporate law (DGCL) formalized in Lean 4. Machine-checkable rules for board and stockholder actions, with a Python API and an MCP server so AI assistants can check a governance action against the statute and cite the section. Open source, Apache-2.0. Not legal advice.",
+ "homepage": "https://pypi.org/project/govlean/",
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-24T23:24:52Z",
+ "pushed_at": "2026-12-26T02:39:17Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 1453,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-26T02:38:46Z",
+  "message": "README: add our mission (#1)"
+ },
+ "commit_count": 5,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "Audit.lean",
+  "CONTRIBUTING.md",
+  "COVERAGE.md",
+  "Check.lean",
+  "Compare.lean",
+  "CorporateQuestions.lean",
+  "GovLean.lean",
+  "GovLean",
+  "LICENSE",
+  "README.md",
+  "SPEC.md",
+  "Tests",
+  "bank",
+  "cases",
+  "docs",
+  "examples",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "python",
+  "scripts",
+  "sources"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"govlean\"\nversion = \"0.1.0\"\ndefaultTargets = [\"GovLean\", \"audit\"]\ntestDriver = \"Tests\"\n\n[leanOptions]\nautoImplicit = false\nrelaxedAutoImplicit = false\n\n[[lean_lib]]\nname = \"GovLean\"\n\n[[lean_lib]]\nname = \"Tests\"\nroots = [\"Tests.Unit\"]\n\n[[lean_exe]]\nname = \"audit\"\nroot = \"Audit\"\n\n[[lean_exe]]\nname = \"compare\"\nroot = \"Compare\"\n\n[[lean_exe]]\nname = \"corporate-questions\"\nroot = \"CorporateQuestions\"\n\n[[lean_exe]]\nname = \"check\"\nroot = \"Check\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# GovLean GovLean is Delaware corporate law, codified as rules that a computer can check. You describe what a company did, or wants to do: grant options, remove a director, change its charter, sell itself. GovLean answers **yes**, **no** or **open**, and shows the words of the law behind every \"no\" ",
+ "tree_truncated": false,
+ "n_files": 175,
+ "n_lean_files": 71,
+ "lean_bytes": 2040367,
+ "ext_counts": {
+  ".lean": 71,
+  ".py": 36,
+  ".txt": 25,
+  ".md": 16,
+  ".jsonl": 10,
+  ".json": 5,
+  ".yml": 3,
+  "(none)": 3,
+  ".toml": 2,
+  ".sh": 2,
+  ".typed": 1,
+  ".tsv": 1
+ },
+ "sample_lean_paths": [
+  "Audit.lean",
+  "Check.lean",
+  "Compare.lean",
+  "CorporateQuestions.lean",
+  "GovLean.lean",
+  "GovLean/Checks.lean",
+  "GovLean/Core/Audit.lean",
+  "GovLean/Core/Day.lean",
+  "GovLean/Core/Event.lean",
+  "GovLean/Core/Rule.lean",
+  "GovLean/Core/Source.lean",
+  "GovLean/Core/Vote.lean",
+  "GovLean/CorporateQuestions.lean",
+  "GovLean/Json.lean",
+  "GovLean/Registry.lean"
+ ],
+ "workflows": [
+  "Release",
+  "Tests"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T02:38:49Z"
+  },
+  {
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T02:37:17Z"
+  },
+  {
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T01:02:28Z"
+  },
+  {
+   "name": "Tests",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T00:17:43Z"
+  },
+  {
+   "name": "Release",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T00:08:21Z"
+  }
+ ]
+}

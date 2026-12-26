@@ -1,0 +1,100 @@
+{
+ "repo": "kaloorfali/lean-ihl",
+ "url": "https://github.com/kaloorfali/lean-ihl",
+ "checked_at": "2026-12-26T21:13+00:00",
+ "description": "Customary international humanitarian law mapped to the war crimes in the Rome Statute, with the gaps checked in Lean 4",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-26T00:05:16Z",
+ "pushed_at": "2026-12-26T08:29:57Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 75,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-26T08:29:53Z",
+  "message": "Review the rest of the coverage table"
+ },
+ "commit_count": 4,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "CITATION.cff",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "LeanIHL.lean",
+  "LeanIHL",
+  "README.md",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-ihl\"\nversion = \"0.1.0\"\ndefaultTargets = [\"LeanIHL\"]\n\n[[lean_lib]]\nname = \"LeanIHL\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-ihl International humanitarian law (IHL) as data that [Lean 4](https://lean-lang.org/) can check. The project maps the prohibitions in customary IHL to the war crimes in Art. 8(2) of the Rome Statute, separately for international and non-international armed conflict. Lean then works out where",
+ "tree_truncated": false,
+ "n_files": 30,
+ "n_lean_files": 12,
+ "lean_bytes": 111860,
+ "ext_counts": {
+  ".lean": 12,
+  ".json": 6,
+  "(none)": 4,
+  ".py": 3,
+  ".md": 2,
+  ".yml": 1,
+  ".cff": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "LeanIHL.lean",
+  "LeanIHL/Applicability.lean",
+  "LeanIHL/Basic.lean",
+  "LeanIHL/Checks.lean",
+  "LeanIHL/Data/Coverage.lean",
+  "LeanIHL/Data/CustomaryRules.lean",
+  "LeanIHL/Data/States.lean",
+  "LeanIHL/Data/Treaties.lean",
+  "LeanIHL/Data/WarCrimes.lean",
+  "LeanIHL/Gaps.lean",
+  "LeanIHL/States.lean",
+  "LeanIHL/Status.lean"
+ ],
+ "workflows": [
+  "CI"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T08:29:59Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T08:23:31Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T00:12:03Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T00:05:50Z"
+  }
+ ]
+}

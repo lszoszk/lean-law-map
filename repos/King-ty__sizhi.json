@@ -1,0 +1,114 @@
+{
+ "repo": "King-ty/sizhi",
+ "url": "https://github.com/King-ty/sizhi",
+ "checked_at": "2026-12-26T21:13+00:00",
+ "description": "司直 Sizhi：法律判断与断案 Agent 的本地核验工作台（法条原文逐字核验 + Lean 模型真值 + Z3）",
+ "homepage": "https://king-ty.github.io/sizhi/",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-25T15:40:32Z",
+ "pushed_at": "2026-12-26T15:17:26Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 501,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-26T15:17:24Z",
+  "message": "feat: extend bridge type support to 23,984 models and add spec-pack lazy loading"
+ },
+ "commit_count": 21,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  ".gitmodules",
+  ".oxfmtrc.json",
+  ".oxlintrc.json",
+  "AGENTS.md",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "README.md",
+  "SECURITY.md",
+  "THIRD_PARTY_NOTICES.md",
+  "bridge",
+  "cli",
+  "config",
+  "docs",
+  "lean-toolchain",
+  "lib",
+  "package-lock.json",
+  "package.json",
+  "playwright.config.ts",
+  "scripts",
+  "skills",
+  "tests",
+  "third_party",
+  "tsconfig.json",
+  "vite.config.ts",
+  "web"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# sizhi（司直）— Agent 法律论据自证与规则对撞工作台 > **许可证与边界（先读）** > - 许可证为 **MITNC-1.1**（`LicenseRef-MITNC-1.1`，源码可见许可，非 OSI 开源定义），版权 `Copyright (c) 2026 King-ty`，详见 `LICENSE` 与 `THIRD_PARTY_NOTICES.md`。上游模型库 `lean-cn-law` 以 git submodule 固定版本引用并保持其 Apache-2.0 授权，不把上游源码复制进本仓库。 > - 司直**不是断案大模型**，也不靠关键词猜中文。它让法律 Agen",
+ "tree_truncated": false,
+ "n_files": 118,
+ "n_lean_files": 3,
+ "lean_bytes": 65937,
+ "ext_counts": {
+  ".ts": 37,
+  ".mjs": 33,
+  ".json": 12,
+  ".md": 11,
+  ".tsx": 9,
+  "(none)": 4,
+  ".lean": 3,
+  ".yml": 2,
+  ".cpp": 2,
+  ".txt": 1,
+  ".c": 1,
+  ".mts": 1
+ },
+ "sample_lean_paths": [
+  "bridge/lean/BJson.lean",
+  "bridge/lean/BridgeMeta.lean",
+  "bridge/lean/BridgeRuntime.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Deploy static web app to GitHub Pages"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Deploy static web app to GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T15:17:41Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T15:17:28Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T12:13:13Z"
+  },
+  {
+   "name": "Deploy static web app to GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T12:11:24Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-26T11:50:55Z"
+  }
+ ]
+}

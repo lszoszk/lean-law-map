@@ -63,3 +63,5 @@ jinyuanlu/the-coexistence-accord
 richardsondx/lean-alberta-municipal-law
 richardsondx/lean-calgary-law
 richardsondx/lean-canadian-law-api
+ad-he-nx/mgk-stationary-law-lean
+Fierthraix/rectangular-rook-mobility

@@ -1,6 +1,33 @@
 {
- "checked": "2026-12-25T17:20:03Z",
+ "checked": "2026-12-26T05:20:03Z",
  "repos": [
+  {
+   "created": "2026-12-26",
+   "description": "Exact stationary analysis of the M/G/k queue by a positive series with uniform error bounds",
+   "language": "Lean",
+   "name": "ad-he-nx/mgk-stationary-law-lean",
+   "pushed": "2026-12-26",
+   "stars": 0,
+   "url": "https://github.com/ad-he-nx/mgk-stationary-law-lean"
+  },
+  {
+   "created": "2026-12-26",
+   "description": "Customary international humanitarian law mapped to the war crimes in the Rome Statute, with the gaps checked in Lean 4",
+   "language": "Lean",
+   "name": "kaloorfali/lean-ihl",
+   "pushed": "2026-12-26",
+   "stars": 0,
+   "url": "https://github.com/kaloorfali/lean-ihl"
+  },
+  {
+   "created": "2026-12-26",
+   "description": "Exact maximum number of legal same-color rook moves on every rectangle. Formalized in Lean 4 with OpenAI Codex.",
+   "language": "Lean",
+   "name": "Fierthraix/rectangular-rook-mobility",
+   "pushed": "2026-12-26",
+   "stars": 0,
+   "url": "https://github.com/Fierthraix/rectangular-rook-mobility"
+  },
   {
    "created": "2026-12-25",
    "description": "司直 Sizhi：法律判断与断案 Agent 的本地核验工作台（法条原文逐字核验 + Lean 模型真值 + Z3）",
@@ -9,6 +36,15 @@
    "pushed": "2026-12-25",
    "stars": 0,
    "url": "https://github.com/King-ty/sizhi"
+  },
+  {
+   "created": "2026-12-24",
+   "description": "Delaware corporate law (DGCL) formalized in Lean 4. Machine-checkable rules for board and stockholder actions, with a Python API and an MCP server so AI assistants can check a governance action agains",
+   "language": "Lean",
+   "name": "goodvernance/govlean",
+   "pushed": "2026-12-26",
+   "stars": 0,
+   "url": "https://github.com/goodvernance/govlean"
   }
  ],
  "window_days": 60

@@ -1,15 +1,5 @@
 {
- "checked": "2026-12-27T05:20:03Z",
- "repos": [
-  {
-   "created": "2026-12-27",
-   "description": "Lean 4 line-by-line formalization of Ecuador's entire Código del Trabajo (all 663 articles, May 2026) & quasi-experimental cost quantification on INEC 2006–2026 microdata.",
-   "language": "Lean",
-   "name": "vaguiarl/ecu_lean-law",
-   "pushed": "2026-12-27",
-   "stars": 0,
-   "url": "https://github.com/vaguiarl/ecu_lean-law"
-  }
- ],
+ "checked": "2026-12-27T11:20:04Z",
+ "repos": [],
  "window_days": 60
 }

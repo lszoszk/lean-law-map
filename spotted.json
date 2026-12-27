@@ -1,5 +1,24 @@
 {
- "checked": "2026-12-27T11:20:04Z",
- "repos": [],
+ "checked": "2026-12-27T23:20:03Z",
+ "repos": [
+  {
+   "created": "2026-12-27",
+   "description": "Axiom-free Lean 4 formalization of U.S. constitutional hierarchy, judicial interpretation, and Article V self-modifying governance.",
+   "language": "Lean",
+   "name": "danome/us-constitution-lean",
+   "pushed": "2026-12-27",
+   "stars": 0,
+   "url": "https://github.com/danome/us-constitution-lean"
+  },
+  {
+   "created": "2026-12-13",
+   "description": "Auditing citations to repealed articles in Turkish statutes, with results checked in Lean 4",
+   "language": "Lean",
+   "name": "hasanimer/mevzuatlean",
+   "pushed": "2026-12-27",
+   "stars": 0,
+   "url": "https://github.com/hasanimer/mevzuatlean"
+  }
+ ],
  "window_days": 60
 }

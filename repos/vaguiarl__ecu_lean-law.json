@@ -1,0 +1,110 @@
+{
+ "repo": "vaguiarl/ecu_lean-law",
+ "url": "https://github.com/vaguiarl/ecu_lean-law",
+ "checked_at": "2026-12-27T09:10+00:00",
+ "description": "Lean 4 line-by-line formalization of Ecuador's entire Código del Trabajo (all 663 articles, May 2026) & quasi-experimental cost quantification on INEC 2006–2026 microdata.",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-27T02:54:43Z",
+ "pushed_at": "2026-12-27T03:47:44Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 7660,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-27T03:47:42Z",
+  "message": "Add interactive 663-article GitHub Pages Lean explorer and EN/ES Substack posts"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "EcuadorLaborLaw.lean",
+  "EcuadorLaborLaw",
+  "LICENSE",
+  "Main.lean",
+  "README.md",
+  "docs",
+  "empirical",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "paper",
+  "scripts",
+  "site",
+  "substack"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"ecuador-labor-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"EcuadorLaborLaw\", \"ecuador-labor-law\"]\n\n[[lean_lib]]\nname = \"EcuadorLaborLaw\"\n\n[[lean_exe]]\nname = \"ecuador-labor-law\"\nroot = \"Main\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# `ecu_lean-law` — Debugging Ecuador's Labor Law in Lean 4 [![Lean 4 Verification CI](https://github.com/vaguiarl/ecu_lean-law/actions/workflows/lean_ci.yml/badge.svg)](https://github.com/vaguiarl/ecu_lean-law/actions/workflows/lean_ci.yml) ![Lean 4](https://img.shields.io/badge/Lean-4.37.1-blue) ![",
+ "tree_truncated": false,
+ "n_files": 94,
+ "n_lean_files": 31,
+ "lean_bytes": 736758,
+ "ext_counts": {
+  ".lean": 31,
+  ".csv": 24,
+  ".R": 9,
+  ".md": 8,
+  ".png": 8,
+  ".py": 5,
+  "(none)": 3,
+  ".yml": 2,
+  ".json": 1,
+  ".toml": 1,
+  ".docx": 1,
+  ".html": 1
+ },
+ "sample_lean_paths": [
+  "EcuadorLaborLaw.lean",
+  "EcuadorLaborLaw/Constitution.lean",
+  "EcuadorLaborLaw/Contracts.lean",
+  "EcuadorLaborLaw/Core.lean",
+  "EcuadorLaborLaw/Corpus/AllArticles.lean",
+  "EcuadorLaborLaw/Corpus/Schema.lean",
+  "EcuadorLaborLaw/Corpus/TituloIII_Part1.lean",
+  "EcuadorLaborLaw/Corpus/TituloIII_Part2.lean",
+  "EcuadorLaborLaw/Corpus/TituloII_Colectivo.lean",
+  "EcuadorLaborLaw/Corpus/TituloIV_Part1.lean",
+  "EcuadorLaborLaw/Corpus/TituloIV_Part2.lean",
+  "EcuadorLaborLaw/Corpus/TituloI_Cap1_3.lean",
+  "EcuadorLaborLaw/Corpus/TituloI_Cap4_5.lean",
+  "EcuadorLaborLaw/Corpus/TituloI_Cap6.lean",
+  "EcuadorLaborLaw/Corpus/TituloI_Cap7_8.lean"
+ ],
+ "workflows": [
+  "Lean 4 Verification CI",
+  "Deploy Online Lean 4 Explorer (GitHub Pages)"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Deploy Online Lean 4 Explorer (GitHub Pages)",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-27T03:47:47Z"
+  },
+  {
+   "name": "Deploy Online Lean 4 Explorer (GitHub Pages)",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-27T03:47:47Z"
+  },
+  {
+   "name": "Lean 4 Verification CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-27T03:47:47Z"
+  },
+  {
+   "name": "Lean 4 Verification CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-27T02:55:19Z"
+  }
+ ]
+}

@@ -2774,6 +2774,8 @@ if (byId(startHash)) state.sel = startHash;
 renderMap(); renderInfo(); renderTable(); renderGrowth();
 route();
 initWelcome();
+/* a link to one project: on a phone its panel lies under the map, so go to it */
+if (state.sel) requestAnimationFrame(() => { const i = $('info'); const top = i.getBoundingClientRect().top; if (top > innerHeight * 0.6) scrollTo(0, scrollY + top - document.querySelector('.masthead').offsetHeight - 8); });
 loadLive();
 /* Live layer: a server refreshes stats.json (GitHub counters, CI, repositories gone) and spotted.json (new repositories
    not yet reviewed) every 6 hours. Missing files (local preview) leave the page as built. */

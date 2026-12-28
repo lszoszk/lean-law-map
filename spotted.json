@@ -1,6 +1,24 @@
 {
- "checked": "2026-12-28T05:20:04Z",
+ "checked": "2026-12-28T17:20:04Z",
  "repos": [
+  {
+   "created": "2026-12-28",
+   "description": "Ghana's 1992 Constitution in Lean 4: checked data, references, amendment rules and findings. Unofficial.",
+   "language": "Lean",
+   "name": "dotaziz/lean-ghana-constitution",
+   "pushed": "2026-12-28",
+   "stars": 0,
+   "url": "https://github.com/dotaziz/lean-ghana-constitution"
+  },
+  {
+   "created": "2026-12-28",
+   "description": "Andorran statutory verification & Lean 4 formalization (348/881 instruments, 18,605 theorems, 83 BOPA-confirmed defects, 19/19 tax treaties) — companion extension of IvanPayan/lean-dret-andorra",
+   "language": "Lean",
+   "name": "l3wi/lean-ad",
+   "pushed": "2026-12-28",
+   "stars": 0,
+   "url": "https://github.com/l3wi/lean-ad"
+  },
   {
    "created": "2026-12-27",
    "description": "Axiom-free Lean 4 formalization of U.S. constitutional hierarchy, judicial interpretation, and Article V self-modifying governance.",

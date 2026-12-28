@@ -1,23 +1,23 @@
 {
  "repo": "pCwOrM/lean-tr-law",
  "url": "https://github.com/pCwOrM/lean-tr-law",
- "checked_at": "2026-12-13T19:54+00:00",
+ "checked_at": "2026-12-28T11:48+00:00",
  "description": "Machine-checked formal verification of Turkish legislation in Core Lean 4 (zero Mathlib, 0 sorry) with Gunes Dili deterministic parser, Kelsen hierarchy, AYM m.153/3 engine, and WERR architecture.",
  "homepage": "https://pcworm.github.io/lean-tr-law/",
  "licence": "NOASSERTION",
  "created_at": "2026-12-10T23:49:42Z",
- "pushed_at": "2026-12-13T12:43:10Z",
- "stars": 6,
- "forks": 2,
- "size_kb": 8044,
+ "pushed_at": "2026-12-22T07:27:16Z",
+ "stars": 12,
+ "forks": 3,
+ "size_kb": 7064,
  "archived": false,
  "is_fork_of": null,
  "default_branch": "main",
  "last_commit": {
-  "date": "2026-12-13T12:43:09Z",
-  "message": "docs(corpus): update Sun Language v2.0 Zenodo DOI to 10.5281/zenodo.25154049"
+  "date": "2026-12-22T07:27:09Z",
+  "message": "chore(seo): add v0.6.0 cache-busting query to og:image and twitter:image"
  },
- "commit_count": 39,
+ "commit_count": 49,
  "root_files": [
   ".github",
   ".gitignore",
@@ -47,19 +47,19 @@
  "uses_mathlib": false,
  "readme_head": "# lean-tr-law **Machine-Checked Formal Models of Selected Turkish Legislation in Core Lean 4** [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE) [![Lean 4.21.0](https://img.shields.io/badge/Lean-v4.21.0_(Zero_Mathlib)-purple.svg)](lean-toolchain) [![Theorems",
  "tree_truncated": false,
- "n_files": 122,
- "n_lean_files": 69,
- "lean_bytes": 588865,
+ "n_files": 129,
+ "n_lean_files": 72,
+ "lean_bytes": 603278,
  "ext_counts": {
-  ".lean": 69,
-  ".py": 14,
-  ".json": 13,
+  ".lean": 72,
+  ".json": 15,
+  ".py": 15,
   ".md": 6,
   ".html": 6,
   "(none)": 4,
   ".js": 3,
+  ".yml": 2,
   ".png": 2,
-  ".yml": 1,
   ".cff": 1,
   ".mp4": 1,
   ".css": 1
@@ -83,38 +83,39 @@
  ],
  "workflows": [
   "Lean 4 & Python CI",
+  "Daily Official Gazette & Temporal Delta CI",
   "pages-build-deployment"
  ],
  "recent_ci_runs": [
   {
-   "name": "Lean 4 & Python CI",
+   "name": "Daily Official Gazette & Temporal Delta CI",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-13T12:43:12Z"
+   "date": "2026-12-27T13:16:58Z"
   },
   {
-   "name": "pages build and deployment",
+   "name": "Daily Official Gazette & Temporal Delta CI",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-13T12:43:11Z"
+   "date": "2026-12-26T13:03:20Z"
   },
   {
-   "name": "Lean 4 & Python CI",
+   "name": "Daily Official Gazette & Temporal Delta CI",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-13T11:34:10Z"
+   "date": "2026-12-25T13:47:38Z"
   },
   {
-   "name": "pages build and deployment",
+   "name": "Daily Official Gazette & Temporal Delta CI",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-13T11:34:09Z"
+   "date": "2026-12-24T13:53:05Z"
   },
   {
-   "name": "Lean 4 & Python CI",
+   "name": "Daily Official Gazette & Temporal Delta CI",
    "status": "completed",
    "conclusion": "success",
-   "date": "2026-12-13T08:27:10Z"
+   "date": "2026-12-23T13:49:45Z"
   }
  ]
 }

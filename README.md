@@ -12,7 +12,7 @@ A map of who formalises law, legal rules or legal reasoning in [Lean 4](https://
 
 **Browse it: <https://lszoszk.github.io/lean-law-map/>** (map, filters, search, one panel per project, and the synthesis).
 
-**Last update: 27 December 2026.** 342 entries, 71 countries, 326 repositories, 353 X threads.
+**Last update: 28 December 2026.** 342 entries, 71 countries, 326 repositories, 354 X threads.
 
 ## Where to start
 
@@ -58,7 +58,7 @@ jq -r '.entries[] | select(.approach.route == "A") | .title' log.json
 - **How fast it grew**: a cumulative line of projects by the date their repository was created (or their first post), from September 2026, with a hover for the projects added each day. It follows the filters, so it can show, for example, when one technique took off.
 - **Techniques tab**: 16 techniques in four families (structure and references, executable rules, legal reasoning, trust and evidence), each with what it does and the projects that use it (326 tagged from their README and code; hover a project for the evidence). A technique filter sits on the main filter bar.
 - **Quality bars** (since 12 December 2026): the map shows by default only *Checked* projects (an open licence and a verified Lean build: a build that passes in GitHub Actions or, for builds too large for CI, a documented full build of the current version). Nothing is removed: the Projects table keeps every entry and lists the rest in a waiting room, each with what it still needs. Other bars: *Everything*, *Open and active*, and the *Lean registry rule* of [Reservoir](https://reservoir.lean-lang.org/inclusion-criteria). Licences, stars and builds are re-read every six hours, so projects move up by themselves; a newly found CI run is checked against the CI rules before it counts.
-- **Faults tab** (audits of 174 entries): corpus size, cross-references checked, faults the project says Lean proves, faults it confirmed as genuine, and faults found only by reading, copied from each project's README and not re-run. The rate per 1,000 references is given only for route A. It mostly reflects how each project parses and counts (Hungary's 326 and Ontario's 134 are largely extraction artefacts, by the projects' own account), not the quality of the law. Grouping by country shows the range of rates, never a total, because several projects cover the same law.
+- **Faults tab** (audits of 175 entries): corpus size, cross-references checked, faults the project says Lean proves, faults it confirmed as genuine, and faults found only by reading, copied from each project's README and not re-run. The rate per 1,000 references is given only for route A. It mostly reflects how each project parses and counts (Hungary's 326 and Ontario's 134 are largely extraction artefacts, by the projects' own account), not the quality of the law. Grouping by country shows the range of rates, never a total, because several projects cover the same law.
 - **Licence** is read from the repository's LICENSE file.
 
 </details>

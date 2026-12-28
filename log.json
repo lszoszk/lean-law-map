@@ -117,7 +117,7 @@
    "what": "An LLM or parser extracts rules or structure, and the extraction is tied back to verified offsets or quotes in the source."
   }
  ],
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "entries": [
   {
    "id": "lexifina-us-law",
@@ -17989,7 +17989,7 @@
     },
     {
      "title": "VLRS run NL: the 1,079 rechecked (draft Verified Legal Reference Standard, Steddle / Checkable Law)",
-     "url": "https://vlrs.org/runs/nl"
+     "url": "https://checkablelaw.org/runs/nl"
     },
     {
      "title": "Correction proposed by the author of the recheck (issue #10)",
@@ -18152,11 +18152,11 @@
    "sources": [
     {
      "title": "VLRS website",
-     "url": "https://vlrs.org"
+     "url": "https://checkablelaw.org"
     },
     {
      "title": "VLRS run NL: the 1,079 rechecked",
-     "url": "https://vlrs.org/runs/nl"
+     "url": "https://checkablelaw.org/runs/nl"
     },
     {
      "title": "Lexifina, shared standards for formal-law projects, draft 0.1 (9 Dec 2026), which VLRS extends",
@@ -18168,7 +18168,7 @@
     },
     {
      "title": "VLRS runs: the NL run and the trial runs on five Lean projects",
-     "url": "https://vlrs.org/runs"
+     "url": "https://checkablelaw.org/runs"
     },
     {
      "title": "Proposed for the map by a person connected to VLRS (issue #9)",
@@ -24868,23 +24868,23 @@
   },
   {
    "id": "czech-taxes-darwin",
-   "title": "lean-cz-taxes: Czech personal income tax and self-employed contributions",
+   "title": "lean-cz-taxes (Alenka): Czech taxes and insurance contributions, 2020–2027",
    "short": "Czech taxes",
    "who": "darwin (GitHub)",
    "jurisdiction": "Czechia",
-   "legal_domain": "Personal income tax, health and pension insurance for the self-employed, flat-rate regime, and VAT registration date; tax years 2025 to 2027",
+   "legal_domain": "Personal income tax, health and pension insurance for the self-employed, flat-rate regime, payroll and work agreements, corporate income tax, real estate tax and domestic VAT (registration, deductions, control statement); annual calculation for tax years 2020 to 2027",
    "posts": [],
    "corpus": {
     "description": "Executable model with statutory quotations checked against open data of the e-Sbírka; results compared line by line with the electronic tax return (EPO), a ČSSZ overview and official examples; separate comparisons with OECD scenarios, Lexifina's Czech model and open calculators",
-    "size": "57 .lean files; 222 commits",
+    "size": "191 .lean files; 879 public theorems by the project’s count (406 with parameters, 473 about concrete cases); 834 rules with a quotation; 664 outside cases",
     "official_source": "e-Sbírka open data; official tax return and pension forms"
    },
    "repo": {
     "url": "https://github.com/darwin/lean-cz-taxes",
     "licence": "MIT",
     "created": "2026-12-11",
-    "last_commit": "2026-12-27",
-    "commits": 781,
+    "last_commit": "2026-12-28",
+    "commits": 807,
     "stars": 2,
     "forks": 0,
     "watchers": 0,
@@ -24909,15 +24909,15 @@
    "replication": {
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
-    "build": "lake build; CLI to compare JSON scenarios",
-    "builds": "GitHub Actions model check: success (all 14 runs on main, latest 12 Dec)",
+    "build": "lake build in model/ (the Lake project moved there on 20 December); ./alenka build and ./alenka diff for scenarios",
+    "builds": "Workflow 'Kontrola modelu' (check.yml) on push and pull_request builds model/ with leanprover/lean-action; latest run on main 28 Dec 2026 succeeded (run 52226922877)",
     "verdict": "CI green",
     "ci": "green"
    },
    "approach": {
     "route": "B",
     "bommarito_level": "L3",
-    "summary": "Tax and premium calculations for 2025-2027 with proofs for selected rules and thresholds; also the VAT registration date (Act 235/2004). A script checks each quoted amount against the e-Sbírka text and reference scenarios against rows of the official forms. By default the annual calculation applies corrections observed in the 2025 and 2026 electronic tax returns (library CzFixes) and marks them unverified for other years; a setting runs the pure legal model. Sister to the Czech cross-reference project and cites Catala and the Canadian work."
+    "summary": "Tax and insurance rules as executable functions, with theorems about the same functions that compute the result. A script compares each quotation with the e-Sbírka text, and results are compared with official forms and published examples. Corrections observed in the electronic tax returns for 2020–2026 are kept in a separate library (CzFixes) that depends on the legal model and never the other way round. Another library (CzViews) computes competing readings side by side. A Lean program decides whether each cross-reference has a target in the same version of the statute, while the references are parsed in Python. The project says that language models write the model and its proofs, and that a proof does not show that the statute was read correctly. It also publishes 24 trials with AI agents on invented cases, graded by the project itself. Sister to the Czech cross-reference project; cites Catala and the Canadian work."
    },
    "geo": {
     "lat": 50.08,
@@ -24937,18 +24937,44 @@
     {
      "id": "source-fidelity",
      "evidence": "Each amount carries a verbatim citation checked against e-Sbírka"
+    },
+    {
+     "id": "three-valued",
+     "evidence": "dividend exemption returns unknown while a deciding fact is missing"
+    },
+    {
+     "id": "open-texture",
+     "evidence": "CzViews computes competing readings; a theorem states when two agree"
+    },
+    {
+     "id": "ref-resolve",
+     "evidence": "Lean program lists references without a target, proved exact (orphans_eq_nil)"
+    },
+    {
+     "id": "procedure",
+     "evidence": "filing and payment deadlines moved to the next working day"
     }
    ],
    "kind": "project",
    "first_seen": "2026-12-11",
-   "last_checked": "2026-12-12",
+   "last_checked": "2026-12-28",
    "derived_projects": [],
    "sources": [
     {
      "url": "https://github.com/darwin/lean-czech-law",
      "title": "Archived earlier repository (development moved to darwin/lean-cz-taxes)."
+    },
+    {
+     "title": "Correction by the author (issue #17)",
+     "url": "https://github.com/lszoszk/lean-law-map/issues/17"
     }
-   ]
+   ],
+   "audit": {
+    "units": 834,
+    "unit": "rules with a quotation",
+    "basis": "README of 2026-12-28 (commit 7c786ff)",
+    "note": "The project models rules and does not look for faults in the law, so no fault count is given. 3,047 quotations are compared with the official text and 664 outside cases with a published result, including explained differences."
+   }
   },
   {
    "id": "pakistan-lean",
@@ -25364,11 +25390,17 @@
        "views": 1762
       }
      ]
+    },
+    {
+     "url": "https://x.com/pCwOrM/status/2135061094292934993",
+     "author": "@pCwOrM",
+     "date": "2026-12-21",
+     "note": "Release v0.6.0, as linked by the author in issue #16."
     }
    ],
    "corpus": {
     "description": "Hand-written models of selected provisions from 16 statutory and treaty modules; 42 verbatim excerpts pinned by SHA-256 to mevzuat.gov.tr, resmigazete.gov.tr, OHCHR and the ECHR text. Parser audits: Official Gazette 2022–2026 (250 laws, 700 Constitutional Court norm-review decisions, annulment candidates marked for legal review) and six pinned UN and Council of Europe PDFs (ICCPR, OP-ICCPR, ECHR in English and Turkish, General Comments 29, 32 and 34). v0.5.0 adds a layer over the citation graph of eonurk/TR-law (a Python project under MIT: 5,144 acts and 59,783 citations from mevzuat.gov.tr, snapshot of 8 Dec 2026)",
-    "size": "40 Lean files in TrLaw (v0.5.0); docs/verified_metrics.json: 516 theorems (441 original, 75 adapted from CC0 code), 28 negative controls, 387 golden vectors against Python, 42 pinned sources",
+    "size": "41 Lean files in TrLaw (v0.6.0); docs/verified_metrics.json: 527 theorems (452 original, 75 adapted from CC0 code), 30 negative controls, 387 golden vectors against Python, 42 pinned sources",
     "official_source": "yes (42 pinned excerpts)"
    },
    "repo": {
@@ -25423,13 +25455,13 @@
     "mathlib": "no",
     "build": "lake build; lake env lean TrLaw/Verify.lean",
     "builds": "GitHub Actions Lean 4 and Python CI: success",
-    "verdict": "CI green (v0.5.0, commit dd9464b; latest run on main, 13 Dec 2026, also passed). In v0.4.1, after issue #1 the treaty cross-reference audit was rebuilt: each ICCPR, ECHR and General Comment reference now carries the quoted phrase and its position in the source text (e.g., article 4(2) names articles 6, 7, 8, 11, 15, 16 and 18), and reservations printed after the Covenant are no longer read as treaty text",
+    "verdict": "CI green (v0.6.0; latest Lean run on main 22 Dec 2026, commit e35dccd, passed). In v0.4.1, after issue #1 the treaty cross-reference audit was rebuilt: each ICCPR, ECHR and General Comment reference now carries the quoted phrase and its position in the source text (e.g., article 4(2) names articles 6, 7, 8, 11, 15, 16 and 18), and reservations printed after the Covenant are no longer read as treaty text",
     "ci": "green"
    },
    "approach": {
     "route": "B",
     "bommarito_level": "L3",
-    "summary": "Models selected Turkish provisions as executable rules (age brackets, notice periods, lease caps, inheritance shares, VAT rates, deadlines) with properties proved for all inputs, a four-valued verdict that keeps open texture apart from violation, and a norm hierarchy. A treaty-body module encodes a few rules from HRC General Comments 29, 32 and 34, OP-ICCPR admissibility and ECHR Arts. 35 and 46 as hand-written Boolean evaluators. New parser audits count laws, decisions and articles in the Official Gazette and in six treaty PDFs; treaty cross-references are tied to quoted phrases in the source (see Replication). An algebra module (order properties, divisibility by 3 presented as a Z/9Z ideal) is not tied to any provision. v0.5.0 adds a maritime module (liability limits by tonnage under Book 5 of the Commercial Code, general average, cabotage) and proofs about the size of its own open-texture summaries. Over the citation graph of eonurk/TR-law, it sorts the broken references by rank in the hierarchy of norms and splits the 70 references to provisions annulled by the Constitutional Court into 59 still operative and 11 historical, as the project reports. The broken-reference findings themselves (1,174) come from the upstream project and are not counted here."
+    "summary": "Models selected Turkish provisions as executable rules (age brackets, notice periods, lease caps, inheritance shares, VAT rates, deadlines) with properties proved for all inputs, a four-valued verdict that keeps open texture apart from violation, and a norm hierarchy. A treaty-body module encodes a few rules from HRC General Comments 29, 32 and 34, OP-ICCPR admissibility and ECHR Arts. 35 and 46 as hand-written Boolean evaluators. New parser audits count laws, decisions and articles in the Official Gazette and in six treaty PDFs; treaty cross-references are tied to quoted phrases in the source (see Replication). An algebra module (order properties, divisibility by 3 presented as a Z/9Z ideal) is not tied to any provision. v0.5.0 adds a maritime module (liability limits by tonnage under Book 5 of the Commercial Code, general average, cabotage) and proofs about the size of its own open-texture summaries. Over the citation graph of eonurk/TR-law, it sorts the broken references by rank in the hierarchy of norms and splits the 70 references to provisions annulled by the Constitutional Court into 59 still operative and 11 historical, as the project reports. The broken-reference findings themselves (1,174) come from the upstream project and are not counted here. v0.6.0 adds a temporal module: theorems about gaps between the expiry of a rule and its extension, retroactive bridging and same-day amendments, and a proved gap of 85 days for provisional Art. 7 of Law No. 5307. The 8,998 temporal flags it accounts for come from lexifina/turkey-law and are not counted here."
    },
    "geo": {
     "lat": 39.93,
@@ -25460,7 +25492,7 @@
     },
     {
      "id": "versions",
-     "evidence": "point-in-time replay of the 1982 Constitution through 2026"
+     "evidence": "replay of the 1982 Constitution; theorems on gaps between effective dates"
     },
     {
      "id": "deontic-types",
@@ -25469,7 +25501,7 @@
    ],
    "kind": "project",
    "first_seen": "2026-12-11",
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-28",
    "derived_projects": [],
    "sources": [
     {
@@ -25495,6 +25527,14 @@
     {
      "url": "https://github.com/pCwOrM/mutalai",
      "title": "Mütalai (21 Dec 2026): Turkish legal RAG studio using lean-tr-law v0.6.0 as its citation-check engine (Python/TypeScript, no Lean in the repo)"
+    },
+    {
+     "title": "Release v0.6.0",
+     "url": "https://github.com/pCwOrM/lean-tr-law/releases/tag/v0.6.0"
+    },
+    {
+     "title": "Update requested by the author (issue #16: v0.6.0)",
+     "url": "https://github.com/lszoszk/lean-law-map/issues/16"
     }
    ]
   },
@@ -44233,14 +44273,14 @@
   },
   {
    "id": "hong-kong-salvaluslaw-education",
-   "title": "Hong Kong education law in Lean 4 (Lean4HK_Law): bilingual checks and executable rules",
+   "title": "Lean4HK_Law: Hong Kong education and privacy legislation, bilingual checks and executable rules",
    "short": "Hong Kong SAR, China (salvaluslaw)",
    "who": "salvaluslaw (GitHub)",
    "jurisdiction": "China, Hong Kong Special Administrative Region",
-   "legal_domain": "Education ordinances (Cap. 279 and subsidiary legislation, Cap. 221 fine levels, Cap. 1): English/Chinese alignment, references, numeric rules",
+   "legal_domain": "Education ordinances (Cap. 279 and 279A–279F, Cap. 1, Cap. 221 fine levels) and the Personal Data (Privacy) Ordinance (Cap. 486): English/Chinese alignment, references, numeric rules",
    "corpus": {
     "description": "Hong Kong e-Legislation open-data XML (English and Traditional Chinese), verified against official hashes and file sizes",
-    "size": "9 chapters (phase 1); 7 .lean files",
+    "size": "10 chapters (phase 1); 7 .lean files; 88 theorems",
     "official_source": "yes (Department of Justice open data)"
    },
    "repo": {
@@ -44266,14 +44306,14 @@
     "lean": "leanprover/lean4:v4.36.0",
     "mathlib": "no",
     "build": "lake build (14 jobs per README); scripts regenerate Lean files from XML",
-    "builds": "CI green: lean.yml on push (path filter) and pull_request, leanprover/lean-action plus regeneration diff and axiom audit; latest main run 16 Dec 2026 success (judged by hand)",
+    "builds": "CI green: lean.yml on push (path filter) and pull_request, leanprover/lean-action plus regeneration diff and axiom audit; latest main run 21 Dec 2026 success (run 50737507211) (judged by hand)",
     "verdict": "small, reproducible pipeline; generated files must match committed ones in CI",
     "ci": "green"
    },
    "approach": {
     "route": "A+B",
     "bommarito_level": "L3",
-    "summary": "Generated Lean data from the official XML with theorems over dates, status and English/Chinese alignment; hand-written rules for fine levels, deadlines and quorums in education law. Detectors report review candidates, not verdicts; 38 candidates (all language-version numeric or paragraph differences) after automatic triage. Design borrowed from earlier Polish, Korean, Mexican and Macau projects."
+    "summary": "Generated Lean data from the official XML with theorems over dates, status and English/Chinese alignment; hand-written rules for fine levels, deadlines and quorums in education law. Full section detail and the citation graph cover Cap. 279, 279A and 486, while the other chapters have section-count and status checks only. Detectors report review candidates, not verdicts: 282, with 102 more dismissed automatically. Design borrowed from earlier Polish, Korean, Mexican and Macau projects."
    },
    "geo": {
     "lat": 22.32,
@@ -44307,13 +44347,18 @@
     "units": 10,
     "unit": "chapters (phase 1)",
     "basis": "README of 2026-12-21 (commit 7fc0048)",
-    "note": "38 review candidates after automatic triage (279 dismissed with reasons); a hand sample of 15 left 4 of 12 numeric items as genuine text differences. The README calls them candidates, not legal findings. Scope is now 10 Caps (was 9 chapters). The status table gives 282 review candidates (279 + 3) and 102 more dismissed by automatic classification; the 38/279 figures stored earlier are no longer stated. All 51 candidates for Cap. 486 were reviewed item by item as translation style with no numeric difference; the README says candidates are not counts of legal defects."
+    "note": "282 review candidates (279 numeric, 3 reference-set) and 102 more dismissed by automatic classification; no confirmed legal defect. The 51 current candidates for Cap. 486 were reviewed one by one and are differences of translation style with no numeric difference. The project says the candidates were not reviewed by a lawyer and are not counts of legal defects. In an earlier hand sample 4 of 12 numeric items were genuine text differences."
    },
    "posts": [],
-   "sources": [],
+   "sources": [
+    {
+     "title": "Correction by the author (issue #15)",
+     "url": "https://github.com/lszoszk/lean-law-map/issues/15"
+    }
+   ],
    "derived_projects": [],
    "first_seen": "2026-12-16",
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "kind": "project"
   },
   {

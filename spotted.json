@@ -1,6 +1,15 @@
 {
- "checked": "2026-12-28T17:20:04Z",
+ "checked": "2026-12-28T23:20:03Z",
  "repos": [
+  {
+   "created": "2026-12-28",
+   "description": "Lean 4 (v4.34.1) pure-Mathlib formalization of Exact Variance and Refined Limit Laws for Two-Bridge Signatures (DOI: 10.5281/zenodo.22650250)",
+   "language": "Lean",
+   "name": "CrabResearch/two-bridge-signature-laws-lean4",
+   "pushed": "2026-12-28",
+   "stars": 0,
+   "url": "https://github.com/CrabResearch/two-bridge-signature-laws-lean4"
+  },
   {
    "created": "2026-12-28",
    "description": "Ghana's 1992 Constitution in Lean 4: checked data, references, amendment rules and findings. Unofficial.",
@@ -20,6 +29,15 @@
    "url": "https://github.com/l3wi/lean-ad"
   },
   {
+   "created": "2026-12-28",
+   "description": "Italian laws converted to lean",
+   "language": null,
+   "name": "jyrkialakuijala/italy-law-lean",
+   "pushed": "2026-12-28",
+   "stars": 0,
+   "url": "https://github.com/jyrkialakuijala/italy-law-lean"
+  },
+  {
    "created": "2026-12-27",
    "description": "Axiom-free Lean 4 formalization of U.S. constitutional hierarchy, judicial interpretation, and Article V self-modifying governance.",
    "language": "Lean",
@@ -36,6 +54,15 @@
    "pushed": "2026-12-28",
    "stars": 0,
    "url": "https://github.com/hasanimer/mevzuatlean"
+  },
+  {
+   "created": "2026-12-09",
+   "description": "",
+   "language": "Lean",
+   "name": "jyrkialakuijala/swiss-law-lean",
+   "pushed": "2026-12-15",
+   "stars": 4,
+   "url": "https://github.com/jyrkialakuijala/swiss-law-lean"
   }
  ],
  "window_days": 60

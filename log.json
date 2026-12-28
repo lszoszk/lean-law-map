@@ -17,7 +17,8 @@
   "audit.fault_types": "split of the reported faults by kind, only where the README gives the number: dead_refs (references to missing, repealed or not-in-force provisions), numeric (thresholds, dates, amounts: gaps, overlaps, impossible dates), conflicts (contradictions, incl. between language versions), textual (typos, numbering, drafting and amendment-instruction defects), other. Each {n | parts:[{n, kind, of?}], of: proved | read | confirmed (which audit figure it is part of), quote}. Parts are never summed.",
   "audit.sample": "the project's own re-reading of a sample of its findings: {checked, correct, of (which findings), by: hand | AI | null (not stated), quote}. Only when both numbers are stated; checks of the extraction step alone are left out (Bourgeois, 'Checked, not compiled', 10 Dec 2026).",
   "audit.standing": "{case, quote}: the project shows a real person or body falling into the fault (Bourgeois: 'can anyone stand in it?'); null for faults that matter only in principle",
-  "replication.build_evidence": "second path to the Checked bar for builds outside CI: {kind: author_log | reproduced, url, commit (the build covers this commit; no Lean file changed after it), checked, note}; set only on positive evidence (rules in the curator's CI rules), removed when Lean files change after the commit"
+  "replication.build_evidence": "second path to the Checked bar for builds outside CI: {kind: author_log | reproduced, url, commit (the build covers this commit; no Lean file changed after it), checked, note}; set only on positive evidence (rules in the curator's CI rules), removed when Lean files change after the commit",
+  "outside_recheck": "beside audit, which holds the project's own figures: rechecks of the project's findings made by someone outside it, open to anyone. List of {by, method, page, commit (what was read), as_of, rows, results (counts under the names of the recheck itself), review (who reviewed it, as stated), owner_agreed (URL showing that the owner of the project merged or accepted it), read_on (the day the curator read it)}. Filled by hand after reading, only when the owner agreed; figures are copied and not re-run."
  },
  "techniques": [
   {
@@ -17994,6 +17995,10 @@
     {
      "title": "Correction proposed by the author of the recheck (issue #10)",
      "url": "https://github.com/lszoszk/lean-law-map/issues/10"
+    },
+    {
+     "title": "Proposal for the outside_recheck key, by the author of the recheck (issue #14)",
+     "url": "https://github.com/lszoszk/lean-law-map/issues/14"
     }
    ],
    "corpus": {
@@ -18098,7 +18103,7 @@
     "hungary-aranyi"
    ],
    "first_seen": "2026-12-10",
-   "last_checked": "2026-12-13",
+   "last_checked": "2026-12-28",
    "geo": {
     "lat": 52.37,
     "lon": 4.9,
@@ -18137,6 +18142,25 @@
     {
      "id": "versions",
      "evidence": "recheck reads every register version since 2002, hash-pinned"
+    }
+   ],
+   "outside_recheck": [
+    {
+     "by": "Steddle (Mischa Sigtermans)",
+     "method": "VLRS 0.1.0-beta.1 (draft standard), outside Lean",
+     "page": "https://checkablelaw.org/runs/nl",
+     "commit": "dd815581d799ddf934276f546d05bf74c836448b",
+     "as_of": "2026-12-09",
+     "rows": 1079,
+     "results": {
+      "dangling": 137,
+      "resolved_at_other_date": 796,
+      "undetermined": 98,
+      "not_cited": 48
+     },
+     "review": "Every tag's words read by Grok 4.7 and Claude Opus 5.5, each alone; 150 sampled results read by both against the publisher's pages.",
+     "owner_agreed": "https://github.com/degrootruben/lean-dutch-law/pull/5",
+     "read_on": "2026-12-28"
     }
    ]
   },

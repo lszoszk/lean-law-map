@@ -1,6 +1,33 @@
 {
- "checked": "2026-12-28T23:20:03Z",
+ "checked": "2026-12-29T11:20:03Z",
  "repos": [
+  {
+   "created": "2026-12-29",
+   "description": "",
+   "language": "Lean",
+   "name": "jyrkialakuijala/spanish-law-lean",
+   "pushed": "2026-12-29",
+   "stars": 0,
+   "url": "https://github.com/jyrkialakuijala/spanish-law-lean"
+  },
+  {
+   "created": "2026-12-29",
+   "description": "A programming language for US law, built on Lean 4. AI agents ask about a case and get the answer, the clause that decides it and a formal proof. MCP server, CLI, Python and TypeScript.",
+   "language": "Lean",
+   "name": "naturalintell/eagle",
+   "pushed": "2026-12-29",
+   "stars": 0,
+   "url": "https://github.com/naturalintell/eagle"
+  },
+  {
+   "created": "2026-12-28",
+   "description": "Italian laws converted to lean",
+   "language": "Lean",
+   "name": "jyrkialakuijala/italian-law-lean",
+   "pushed": "2026-12-29",
+   "stars": 0,
+   "url": "https://github.com/jyrkialakuijala/italian-law-lean"
+  },
   {
    "created": "2026-12-28",
    "description": "Lean 4 (v4.34.1) pure-Mathlib formalization of Exact Variance and Refined Limit Laws for Two-Bridge Signatures (DOI: 10.5281/zenodo.22650250)",
@@ -27,15 +54,6 @@
    "pushed": "2026-12-28",
    "stars": 0,
    "url": "https://github.com/l3wi/lean-ad"
-  },
-  {
-   "created": "2026-12-28",
-   "description": "Italian laws converted to lean",
-   "language": null,
-   "name": "jyrkialakuijala/italy-law-lean",
-   "pushed": "2026-12-28",
-   "stars": 0,
-   "url": "https://github.com/jyrkialakuijala/italy-law-lean"
   },
   {
    "created": "2026-12-27",

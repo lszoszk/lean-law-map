@@ -65,3 +65,4 @@ richardsondx/lean-calgary-law
 richardsondx/lean-canadian-law-api
 ad-he-nx/mgk-stationary-law-lean
 Fierthraix/rectangular-rook-mobility
+CrabResearch/two-bridge-signature-laws-lean4

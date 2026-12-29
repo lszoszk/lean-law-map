@@ -1,0 +1,125 @@
+{
+ "repo": "jyrkialakuijala/swiss-law-lean",
+ "url": "https://github.com/jyrkialakuijala/swiss-law-lean",
+ "checked_at": "2026-12-29T11:39+00:00",
+ "description": null,
+ "homepage": "https://jyrkialakuijala.github.io/swiss-law-lean/",
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-09T10:19:38Z",
+ "pushed_at": "2026-12-15T02:18:06Z",
+ "stars": 4,
+ "forks": 0,
+ "size_kb": 21433,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-15T02:17:04Z",
+  "message": "Federal taxes added: VStG, StG and DBG with steps 2028 and 2032; partly quoted items merged; 1874-Constitution ingresses not checked against the BV"
+ },
+ "commit_count": 187,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CHANGELOG.md",
+  "CONTRIBUTING.md",
+  "CORRECTIONS.md",
+  "DECISIONS.md",
+  "HazardAnalysis.md",
+  "IMPROVEMENTS.md",
+  "LICENSE",
+  "README.md",
+  "REPRODUCE.md",
+  "ROADMAP.md",
+  "SwissLaw.lean",
+  "SwissLaw",
+  "VERIFICATION.md",
+  "assets",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "results",
+  "sources",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"SwissLaw\"\nversion = \"0.1.0\"\ndefaultTargets = [\"SwissLaw\"]\n\n[[lean_lib]]\nname = \"SwissLaw\"\n# Gen.Findings imports the whole library, so it is a root of its own.\nroots = [\"SwissLaw\", \"SwissLaw.Gen.Findings\"]\n\n[[lean_exe]]\nname = \"vectors\"\nroot = \"tools.Vectors\"\n\n[[lean_exe]]\nname = \"swisslaw\"\nroot = \"tools.Cli\"\n\n[[lean_exe]]\nname = \"api\"\nroot = \"tools.Api\"\nsupportInterpreter = true",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<p align=\"center\"><img src=\"assets/flag-ch.svg\" alt=\"Flag of Switzerland\" width=\"96\" height=\"96\"></p> # SwissLaw — Swiss federal law in Lean 4 > *Unus pro omnibus, omnes pro uno.* A formalization of Swiss federal law as executable definitions and proved theorems. It starts with the Federal Constitut",
+ "tree_truncated": false,
+ "n_files": 796,
+ "n_lean_files": 409,
+ "lean_bytes": 12143875,
+ "ext_counts": {
+  ".lean": 409,
+  ".json": 150,
+  ".txt": 82,
+  ".py": 73,
+  ".csv": 41,
+  ".md": 12,
+  ".svg": 5,
+  ".html": 4,
+  "(none)": 3,
+  ".png": 3,
+  ".sh": 3,
+  ".yml": 2
+ },
+ "sample_lean_paths": [
+  "SwissLaw.lean",
+  "SwissLaw/BEG/Custody.lean",
+  "SwissLaw/BV/Assembly.lean",
+  "SwissLaw/BV/Cantons.lean",
+  "SwissLaw/BV/Competences.lean",
+  "SwissLaw/BV/DebtBrake.lean",
+  "SwissLaw/BV/Examples.lean",
+  "SwissLaw/BV/FederalCouncil.lean",
+  "SwissLaw/BV/FundamentalRights.lean",
+  "SwissLaw/BV/Logic.lean",
+  "SwissLaw/BV/Majorities.lean",
+  "SwissLaw/BV/PoliticalRights.lean",
+  "SwissLaw/BV/Referendum.lean",
+  "SwissLaw/BV/Revision.lean",
+  "SwissLaw/BV/RevisionRoutes.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Fedlex watch",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-28T22:49:33Z"
+  },
+  {
+   "name": "Fedlex watch",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-28T14:23:38Z"
+  },
+  {
+   "name": "Fedlex watch",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-21T13:03:09Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-15T02:18:09Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T02:18:08Z"
+  }
+ ]
+}

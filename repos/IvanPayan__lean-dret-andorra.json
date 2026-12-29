@@ -1,0 +1,112 @@
+{
+ "repo": "IvanPayan/lean-dret-andorra",
+ "url": "https://github.com/IvanPayan/lean-dret-andorra",
+ "checked_at": "2026-12-29T11:39+00:00",
+ "description": "Auditoria en Lean 4 de les remissions internes de la legislació vigent del Principat d'Andorra",
+ "homepage": "https://ivanpayan.github.io/lean-dret-andorra/",
+ "licence": "MIT",
+ "created_at": "2026-12-17T12:54:18Z",
+ "pushed_at": "2026-12-17T13:18:44Z",
+ "stars": 1,
+ "forks": 1,
+ "size_kb": 2001,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-17T13:16:36Z",
+  "message": "Notes de la revisió en català"
+ },
+ "commit_count": 4,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  ".nojekyll",
+  "CITATION.cff",
+  "LICENSE",
+  "LICENSE-CC-BY-4.0",
+  "README.md",
+  "data",
+  "index.html",
+  "lean",
+  "reproducir.sh",
+  "results",
+  "tools"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# lean-dret-andorra [![lean](https://github.com/IvanPayan/lean-dret-andorra/actions/workflows/lean.yml/badge.svg)](https://github.com/IvanPayan/lean-dret-andorra/actions/workflows/lean.yml) Auditoria en Lean 4 de les remissions internes de la legislació vigent del Principat d'Andorra, a partir del t",
+ "tree_truncated": false,
+ "n_files": 921,
+ "n_lean_files": 882,
+ "lean_bytes": 2646056,
+ "ext_counts": {
+  ".lean": 882,
+  ".py": 11,
+  ".json": 7,
+  "(none)": 4,
+  ".html": 3,
+  ".csv": 3,
+  ".md": 2,
+  ".tsv": 2,
+  ".sh": 2,
+  ".yml": 1,
+  ".cff": 1,
+  ".0": 1
+ },
+ "sample_lean_paths": [
+  "lean/AdLaw.lean",
+  "lean/AdLaw/Normas/NA19691004A.lean",
+  "lean/AdLaw/Normas/NCONSTITUCIO.lean",
+  "lean/AdLaw/Normas/NL19840724A.lean",
+  "lean/AdLaw/Normas/NL19850731B.lean",
+  "lean/AdLaw/Normas/NL19851230C.lean",
+  "lean/AdLaw/Normas/NL19851230E.lean",
+  "lean/AdLaw/Normas/NL19861223F.lean",
+  "lean/AdLaw/Normas/NL19890320B.lean",
+  "lean/AdLaw/Normas/NL19890502A.lean",
+  "lean/AdLaw/Normas/NL19890511A.lean",
+  "lean/AdLaw/Normas/NL19891130C.lean",
+  "lean/AdLaw/Normas/NL19910907A.lean",
+  "lean/AdLaw/Normas/NL19911204A.lean",
+  "lean/AdLaw/Normas/NL19930903B.lean"
+ ],
+ "workflows": [
+  "lean",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "action_required",
+   "date": "2026-12-28T16:17:43Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "action_required",
+   "date": "2026-12-28T16:16:21Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-17T13:18:46Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-17T13:18:45Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-17T13:06:31Z"
+  }
+ ]
+}

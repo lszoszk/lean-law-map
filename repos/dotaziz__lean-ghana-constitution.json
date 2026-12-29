@@ -1,0 +1,109 @@
+{
+ "repo": "dotaziz/lean-ghana-constitution",
+ "url": "https://github.com/dotaziz/lean-ghana-constitution",
+ "checked_at": "2026-12-29T11:38+00:00",
+ "description": "Ghana's 1992 Constitution in Lean 4: checked data, references, amendment rules and findings. Unofficial.",
+ "homepage": null,
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-28T13:32:39Z",
+ "pushed_at": "2026-12-28T13:55:48Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 897,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-28T13:55:46Z",
+  "message": "docs: remove the table of bills checked"
+ },
+ "commit_count": 4,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "GhConst.lean",
+  "GhConst",
+  "LICENSE",
+  "README.md",
+  "data",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "sources",
+  "tests",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"gh-const\"\nversion = \"0.1.0\"\ndefaultTargets = [\"GhConst\"]\n\n[[lean_lib]]\nname = \"GhConst\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Ghana's 1992 Constitution in Lean 4 Checked data, Lean 4 proofs and tools. The website that shows the results is [Open Constitution Ghana](https://github.com/dotaziz/open-constitution-ghana), in its own repository. The text of the Constitution of Ghana, 1992 (as amended by Act 527 of 1996) as chec",
+ "tree_truncated": false,
+ "n_files": 130,
+ "n_lean_files": 40,
+ "lean_bytes": 1464146,
+ "ext_counts": {
+  ".json": 54,
+  ".lean": 40,
+  ".md": 16,
+  ".py": 13,
+  "(none)": 4,
+  ".yml": 1,
+  ".toml": 1,
+  ".sh": 1
+ },
+ "sample_lean_paths": [
+  "GhConst.lean",
+  "GhConst/Bill/Lint.lean",
+  "GhConst/Generated/Corpus.lean",
+  "GhConst/Generated/Corpus00.lean",
+  "GhConst/Generated/Corpus01.lean",
+  "GhConst/Generated/Corpus02.lean",
+  "GhConst/Generated/Corpus03.lean",
+  "GhConst/Generated/Corpus04.lean",
+  "GhConst/Generated/Corpus05.lean",
+  "GhConst/Generated/Corpus06.lean",
+  "GhConst/Generated/Corpus07.lean",
+  "GhConst/Generated/Corpus08.lean",
+  "GhConst/Generated/Corpus09.lean",
+  "GhConst/Generated/Corpus10.lean",
+  "GhConst/Generated/Corpus11.lean"
+ ],
+ "workflows": [
+  "Verify"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-28T13:55:50Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-28T13:54:09Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-28T13:52:50Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-28T13:50:03Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-28T13:32:53Z"
+  }
+ ]
+}

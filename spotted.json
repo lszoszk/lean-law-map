@@ -1,86 +1,23 @@
 {
- "checked": "2026-12-29T11:20:03Z",
+ "checked": "2026-12-29T17:20:05Z",
  "repos": [
   {
    "created": "2026-12-29",
-   "description": "",
-   "language": "Lean",
-   "name": "jyrkialakuijala/spanish-law-lean",
+   "description": "České zákony v Lean 4: od úředního textu přes formulář až po dopad na rozpočty. První: daň z nemovitých věcí 2027 (338/1992 Sb.)",
+   "language": "Python",
+   "name": "jan-zacek/lean-cz-law",
    "pushed": "2026-12-29",
    "stars": 0,
-   "url": "https://github.com/jyrkialakuijala/spanish-law-lean"
+   "url": "https://github.com/jan-zacek/lean-cz-law"
   },
   {
    "created": "2026-12-29",
-   "description": "A programming language for US law, built on Lean 4. AI agents ask about a case and get the answer, the clause that decides it and a formal proof. MCP server, CLI, Python and TypeScript.",
-   "language": "Lean",
-   "name": "naturalintell/eagle",
+   "description": "个人涉税法律分析助手。律师、法务和税务师可以用它整理待补材料，查找交易当时适用的规定，复算税款并起草书面意见。",
+   "language": null,
+   "name": "zqzqzq123-12/lean-law-agent",
    "pushed": "2026-12-29",
    "stars": 0,
-   "url": "https://github.com/naturalintell/eagle"
-  },
-  {
-   "created": "2026-12-28",
-   "description": "Italian laws converted to lean",
-   "language": "Lean",
-   "name": "jyrkialakuijala/italian-law-lean",
-   "pushed": "2026-12-29",
-   "stars": 0,
-   "url": "https://github.com/jyrkialakuijala/italian-law-lean"
-  },
-  {
-   "created": "2026-12-28",
-   "description": "Lean 4 (v4.34.1) pure-Mathlib formalization of Exact Variance and Refined Limit Laws for Two-Bridge Signatures (DOI: 10.5281/zenodo.22650250)",
-   "language": "Lean",
-   "name": "CrabResearch/two-bridge-signature-laws-lean4",
-   "pushed": "2026-12-28",
-   "stars": 0,
-   "url": "https://github.com/CrabResearch/two-bridge-signature-laws-lean4"
-  },
-  {
-   "created": "2026-12-28",
-   "description": "Ghana's 1992 Constitution in Lean 4: checked data, references, amendment rules and findings. Unofficial.",
-   "language": "Lean",
-   "name": "dotaziz/lean-ghana-constitution",
-   "pushed": "2026-12-28",
-   "stars": 0,
-   "url": "https://github.com/dotaziz/lean-ghana-constitution"
-  },
-  {
-   "created": "2026-12-28",
-   "description": "Andorran statutory verification & Lean 4 formalization (348/881 instruments, 18,605 theorems, 83 BOPA-confirmed defects, 19/19 tax treaties) — companion extension of IvanPayan/lean-dret-andorra",
-   "language": "Lean",
-   "name": "l3wi/lean-ad",
-   "pushed": "2026-12-28",
-   "stars": 0,
-   "url": "https://github.com/l3wi/lean-ad"
-  },
-  {
-   "created": "2026-12-27",
-   "description": "Axiom-free Lean 4 formalization of U.S. constitutional hierarchy, judicial interpretation, and Article V self-modifying governance.",
-   "language": "Lean",
-   "name": "danome/us-constitution-lean",
-   "pushed": "2026-12-27",
-   "stars": 0,
-   "url": "https://github.com/danome/us-constitution-lean"
-  },
-  {
-   "created": "2026-12-13",
-   "description": "Auditing citations to repealed articles in Turkish statutes, with results checked in Lean 4",
-   "language": "Lean",
-   "name": "hasanimer/mevzuatlean",
-   "pushed": "2026-12-28",
-   "stars": 0,
-   "url": "https://github.com/hasanimer/mevzuatlean"
-  },
-  {
-   "created": "2026-12-09",
-   "description": "",
-   "language": "Lean",
-   "name": "jyrkialakuijala/swiss-law-lean",
-   "pushed": "2026-12-15",
-   "stars": 4,
-   "url": "https://github.com/jyrkialakuijala/swiss-law-lean"
+   "url": "https://github.com/zqzqzq123-12/lean-law-agent"
   }
  ],
  "window_days": 60

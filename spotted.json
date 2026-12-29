@@ -1,9 +1,27 @@
 {
- "checked": "2026-12-29T17:20:05Z",
+ "checked": "2026-12-29T23:20:03Z",
  "repos": [
   {
    "created": "2026-12-29",
-   "description": "České zákony v Lean 4: od úředního textu přes formulář až po dopad na rozpočty. První: daň z nemovitých věcí 2027 (338/1992 Sb.)",
+   "description": "Lean Canadian Law Vancouver building-law source and rule review",
+   "language": "Lean",
+   "name": "richardsondx/lean-vancouver-law",
+   "pushed": "2026-12-29",
+   "stars": 0,
+   "url": "https://github.com/richardsondx/lean-vancouver-law"
+  },
+  {
+   "created": "2026-12-29",
+   "description": "Ley de los dos colores y ley de los anillos para números de Ramsey de libros · Two-colour law and law of rings for book Ramsey numbers · ES/EN · Lean 4",
+   "language": "Lean",
+   "name": "juanluislinares-coder/ramsey-books-two-colours-rings",
+   "pushed": "2026-12-29",
+   "stars": 0,
+   "url": "https://github.com/juanluislinares-coder/ramsey-books-two-colours-rings"
+  },
+  {
+   "created": "2026-12-29",
+   "description": "České zákony v Lean 4: od úředního textu přes formulář až po dopad na rozpočty",
    "language": "Python",
    "name": "jan-zacek/lean-cz-law",
    "pushed": "2026-12-29",

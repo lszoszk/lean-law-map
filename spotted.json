@@ -1,6 +1,15 @@
 {
- "checked": "2026-12-30T05:20:03Z",
+ "checked": "2026-12-31T05:20:04Z",
  "repos": [
+  {
+   "created": "2026-12-30",
+   "description": "Monadic and dyadic deontic logic and STIT semantics of agency",
+   "language": "Lean",
+   "name": "moenarch-research/deontic-logic",
+   "pushed": "2026-12-31",
+   "stars": 0,
+   "url": "https://github.com/moenarch-research/deontic-logic"
+  },
   {
    "created": "2026-12-29",
    "description": "Lean Canadian Law Vancouver building-law source and rule review",

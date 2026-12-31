@@ -1,0 +1,124 @@
+{
+ "repo": "captaincole/OpenReturn",
+ "url": "https://github.com/captaincole/OpenReturn",
+ "checked_at": "2026-12-31T08:16+00:00",
+ "description": "A Complete Tax Engine and AI CPA",
+ "homepage": "",
+ "licence": "AGPL-3.0",
+ "created_at": "2026-06-02T16:03:06Z",
+ "pushed_at": "2026-12-31T06:10:47Z",
+ "stars": 45,
+ "forks": 5,
+ "size_kb": 178792,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-31T06:10:32Z",
+  "message": "Docs: add root CONTRIBUTING.md, move workflows to .agents/workflows, add portable review skills (#1268)"
+ },
+ "commit_count": 4001,
+ "root_files": [
+  ".agents",
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  ".husky",
+  ".prettierignore",
+  ".prettierrc",
+  "AGENTS.md",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "README.md",
+  "cade",
+  "canon",
+  "desktop",
+  "docs",
+  "engine",
+  "eslint.config.mjs",
+  "formal",
+  "package-lock.json",
+  "package.json",
+  "scripts",
+  "sources",
+  "static"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<h1 align=\"center\">OpenReturn</h1> <p align=\"center\"> <strong>An open-source desktop app that prepares your taxes with AI agents. Cited facts in, a deterministic return out.</strong> </p> <p align=\"center\"> <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-AGPL--3.0-blue\" alt=\"License",
+ "tree_truncated": false,
+ "n_files": 12546,
+ "n_lean_files": 67,
+ "lean_bytes": 582259,
+ "ext_counts": {
+  ".ts": 6695,
+  ".pdf": 3102,
+  ".md": 1316,
+  ".json": 1112,
+  ".tsx": 95,
+  ".lean": 67,
+  ".png": 30,
+  "(none)": 29,
+  ".xml": 24,
+  ".mjs": 19,
+  ".txt": 19,
+  ".rs": 10
+ },
+ "sample_lean_paths": [
+  "formal/LemmaScript.lean",
+  "formal/generated/adjustmentsCore.types.lean",
+  "formal/generated/form2441Core.types.lean",
+  "formal/generated/form6251Core.types.lean",
+  "formal/generated/form8863Core.types.lean",
+  "formal/generated/form8880Core.types.lean",
+  "formal/generated/form8959Lines.types.lean",
+  "formal/generated/form8960Core.types.lean",
+  "formal/generated/form8962Core.types.lean",
+  "formal/generated/medicalCharityCore.types.lean",
+  "formal/generated/qbiCore.types.lean",
+  "formal/generated/qdcgCore.types.lean",
+  "formal/generated/rateScheduleCore.types.lean",
+  "formal/generated/saltCap.types.lean",
+  "formal/generated/schedule1ACore.types.lean"
+ ],
+ "workflows": [
+  "formal-catala",
+  "formal-lean4",
+  "formal-z3",
+  "gates"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "gates",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-31T06:10:53Z"
+  },
+  {
+   "name": "gates",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-31T05:52:20Z"
+  },
+  {
+   "name": "gates",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-31T05:47:16Z"
+  },
+  {
+   "name": "gates",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-30T23:59:50Z"
+  },
+  {
+   "name": "gates",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-30T23:56:29Z"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "repo": "jan-zacek/lean-cz-law",
+ "url": "https://github.com/jan-zacek/lean-cz-law",
+ "checked_at": "2026-12-31T08:15+00:00",
+ "description": "České zákony v Lean 4: od úředního textu přes formulář až po dopad na rozpočty",
+ "homepage": null,
+ "licence": "MIT",
+ "created_at": "2026-12-29T15:58:23Z",
+ "pushed_at": "2026-12-30T00:57:50Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 6339,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-30T00:57:50Z",
+  "message": "Prověrka zákona bez modelu ve více zněních, skill pro nový zákon a jednotná karta nálezu"
+ },
+ "commit_count": 22,
+ "root_files": [
+  ".agents",
+  ".claude",
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "AGENTS.md",
+  "CLAUDE.md",
+  "LICENSE",
+  "README.md",
+  "docs",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "nastroje",
+  "situace",
+  "zakony"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"lean-cz-law\"\nversion = \"0.1.0\"\ndefaultTargets = [\"CzechPropertyTax\", \"Audit\", \"Overeni\", \"VystavbaVhcn\", \"HospodareniObce\", \"VerejneZakazky\"]\n\n# Každý zákon má modely a důkazy ve vlastní složce pod zakony/.\n[[lean_lib]]\nname = \"CzechPropertyTax\"\n# Jádro zůstává beze změny z verze 4.19, jedna použitá věta má v novější knihovně jiný název.\nleanOptions = { linter.deprecated = false }\nsrcDir = \"zakony/338-1992-dan-z-nemovitych-veci/jadro\"\n\n[[lean_lib]]\nname = \"Audit\"\nsrcDir = \"zakony/338-1992-dan-z-nemovitych-veci/jadro\"\n\n[[lean_lib]]\nname = \"Overeni\"\nsrcDir = \"zakony/338-1992-dan-z-nemovitych-veci/P4\"\n\n# Životní situace mají důkazy ve vlastní složce pod situace/.\n[[lean_lib]]\nname = \"VystavbaVhcn\"\nsrcDir = \"situace/vystavba-vhcn/P4\"\n\n[[lean_lib]]\nname = \"HospodareniObce\"\nsrcDir = \"situace/hospodareni-obce/P4\"\n\n[[lean_lib]]\nname = \"VerejneZakazky\"\nsrcDir = \"situace/zadani-verejne-zakazky/P4\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Lean CZ Law **České zákony přepsané do Lean 4 a prověřené od úředního textu přes formulář až po dopad na rozpočty.** Zákon, vzor přiznání a elektronický formulář mají říkat totéž. Tento repozitář to kontroluje: výpočet ze zákona je zapsaný jako program, jeho vlastnosti dokazuje jádro Leanu a výsle",
+ "tree_truncated": false,
+ "n_files": 336,
+ "n_lean_files": 21,
+ "lean_bytes": 103927,
+ "ext_counts": {
+  ".csv": 87,
+  ".json": 71,
+  ".md": 59,
+  ".py": 43,
+  ".jsonl": 36,
+  ".lean": 21,
+  ".txt": 6,
+  "(none)": 5,
+  ".pdf": 3,
+  ".svg": 2,
+  ".yml": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "situace/hospodareni-obce/P4/HospodareniObce.lean",
+  "situace/hospodareni-obce/P4/HospodareniObce/DluhObce.lean",
+  "situace/hospodareni-obce/P4/HospodareniObce/RozdeleniDani.lean",
+  "situace/hospodareni-obce/P4/PrehraniObce.lean",
+  "situace/vystavba-vhcn/P4/Prehrani.lean",
+  "situace/vystavba-vhcn/P4/VystavbaVhcn.lean",
+  "situace/vystavba-vhcn/P4/VystavbaVhcn/Graf.lean",
+  "situace/vystavba-vhcn/P4/VystavbaVhcn/Lhuty.lean",
+  "situace/vystavba-vhcn/P4/VystavbaVhcn/Pravidla.lean",
+  "situace/vystavba-vhcn/P4/VystavbaVhcn/Protipriklad.lean",
+  "situace/zadani-verejne-zakazky/P4/PrehraniZakazky.lean",
+  "situace/zadani-verejne-zakazky/P4/VerejneZakazky.lean",
+  "situace/zadani-verejne-zakazky/P4/VerejneZakazky/RezimZakazky.lean",
+  "situace/zadani-verejne-zakazky/P4/VerejneZakazky/ZmenaZavazku.lean",
+  "zakony/338-1992-dan-z-nemovitych-veci/P2/Davka.lean"
+ ],
+ "workflows": [
+  "lean"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-30T00:57:53Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-30T00:55:52Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-30T00:53:11Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-30T00:49:40Z"
+  },
+  {
+   "name": "lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-30T00:35:34Z"
+  }
+ ]
+}

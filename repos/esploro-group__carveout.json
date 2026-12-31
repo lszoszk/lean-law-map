@@ -1,0 +1,126 @@
+{
+ "repo": "esploro-group/carveout",
+ "url": "https://github.com/esploro-group/carveout",
+ "checked_at": "2026-12-31T08:16+00:00",
+ "description": "Fail-closed regulation checks: verbatim, hash-pinned provisions, every carve-out handled or escalated, decisions checked by the Lean 4 kernel. MiCA, UK FSMA/FCA, US SEC rule packs.",
+ "homepage": "https://carveout.esploro.group",
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-14T16:11:29Z",
+ "pushed_at": "2026-12-30T17:20:30Z",
+ "stars": 1,
+ "forks": 17,
+ "size_kb": 6361,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-30T17:20:29Z",
+  "message": "Add @NirbhaySirsikar to the contributor wall"
+ },
+ "commit_count": 77,
+ "root_files": [
+  ".claude-plugin",
+  ".github",
+  ".gitignore",
+  ".mcp.json",
+  "AGENTS.md",
+  "CHANGELOG.md",
+  "CITATION.cff",
+  "CODE_OF_CONDUCT.md",
+  "CONTRIBUTING.md",
+  "LICENSE",
+  "NOTICE",
+  "README.md",
+  "SECURITY.md",
+  "SPEC.md",
+  "commands",
+  "docs",
+  "examples",
+  "llms.txt",
+  "packs",
+  "pyproject.toml",
+  "scripts",
+  "skills",
+  "src",
+  "tests",
+  "ui",
+  "uv.lock",
+  "vendor"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "<picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/readme/banner-dark.svg\"> <img src=\"docs/assets/readme/banner-light.svg\" width=\"100%\" alt=\"carveout: a rulebook your agent checks before it acts. Allowed, not allowed, or ask a person, with the exact clause of the regulation i",
+ "tree_truncated": false,
+ "n_files": 433,
+ "n_lean_files": 62,
+ "lean_bytes": 8791685,
+ "ext_counts": {
+  ".py": 119,
+  ".yaml": 81,
+  ".lean": 62,
+  ".jsonl": 56,
+  ".vue": 23,
+  ".md": 20,
+  ".png": 15,
+  ".json": 9,
+  "(none)": 8,
+  ".svg": 7,
+  ".yml": 6,
+  ".ts": 6
+ },
+ "sample_lean_paths": [
+  "packs/uk-financial-promotion/lean/LexcoreBridge.lean",
+  "packs/us-rule-144/lean/LexcoreBridge.lean",
+  "vendor/lexcore/Lexcore/AU/CorpAct/S911A.lean",
+  "vendor/lexcore/Lexcore/Audit.lean",
+  "vendor/lexcore/Lexcore/CA/BankAct/S413.lean",
+  "vendor/lexcore/Lexcore/Core.lean",
+  "vendor/lexcore/Lexcore/Corpus.lean",
+  "vendor/lexcore/Lexcore/Corpus/Ecfr/CFR17_230_144.lean",
+  "vendor/lexcore/Lexcore/Corpus/Ecfr/CFR17_230_500.lean",
+  "vendor/lexcore/Lexcore/Corpus/Ecfr/CFR17_230_501.lean",
+  "vendor/lexcore/Lexcore/Corpus/Ecfr/CFR17_230_502.lean",
+  "vendor/lexcore/Lexcore/Corpus/Ecfr/CFR17_230_503.lean",
+  "vendor/lexcore/Lexcore/Corpus/Ecfr/CFR17_230_504.lean",
+  "vendor/lexcore/Lexcore/Corpus/Ecfr/CFR17_230_506.lean",
+  "vendor/lexcore/Lexcore/Corpus/Ecfr/CFR17_230_507.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Dependency Graph"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-30T17:20:32Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-30T17:20:30Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-30T17:12:59Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "failure",
+   "date": "2026-12-30T17:12:26Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-30T16:10:45Z"
+  }
+ ]
+}

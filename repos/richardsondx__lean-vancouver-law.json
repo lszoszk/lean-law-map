@@ -1,0 +1,92 @@
+{
+ "repo": "richardsondx/lean-vancouver-law",
+ "url": "https://github.com/richardsondx/lean-vancouver-law",
+ "checked_at": "2026-12-31T08:15+00:00",
+ "description": "Lean Canadian Law Vancouver building-law source and rule review",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-29T19:59:06Z",
+ "pushed_at": "2026-12-29T20:46:38Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 61,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-29T20:46:36Z",
+  "message": "Merge pull request #1 from richardsondx/bc-instream-transition-20261229"
+ },
+ "commit_count": 5,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "README.md",
+  "VancouverReview.lean",
+  "check_reviews.py",
+  "contributions",
+  "docs",
+  "generate_reports.py",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "status.py"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.23.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"VancouverReview\"\nversion = \"0.1.0\"\n[[lean_lib]]\nname = \"VancouverReview\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Vancouver review work Lean Canadian Law Vancouver source and rule review artifacts for the registered Vancouver blocks and their national prerequisites. The source notes and selected Lean predicates were refreshed, including the provincial/municipal building-code date split, VBBL 14576, energy pat",
+ "tree_truncated": false,
+ "n_files": 45,
+ "n_lean_files": 1,
+ "lean_bytes": 19219,
+ "ext_counts": {
+  ".md": 33,
+  ".json": 4,
+  ".py": 3,
+  "(none)": 2,
+  ".yml": 1,
+  ".lean": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "VancouverReview.lean"
+ ],
+ "workflows": [
+  "Lean"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-29T20:46:39Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-29T20:46:04Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-29T20:46:01Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-29T20:44:01Z"
+  },
+  {
+   "name": "Lean",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-29T20:44:00Z"
+  }
+ ]
+}

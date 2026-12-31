@@ -1,0 +1,99 @@
+{
+ "repo": "nktkt/roppo-lean",
+ "url": "https://github.com/nktkt/roppo-lean",
+ "checked_at": "2026-12-31T08:16+00:00",
+ "description": "Roppo Lean ｜ 日本の法令の形式化と検証。六法を含む13法令の部分モデルと、8,999法令の施行日を検証する Lean 4 プロジェクト。",
+ "homepage": null,
+ "licence": null,
+ "created_at": "2026-12-12T13:11:44Z",
+ "pushed_at": "2026-12-12T13:53:55Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 101451,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-12T13:53:47Z",
+  "message": "各号の三値評価と反例の行番号を検証し、条文別の証明を192条・243定理に拡張"
+ },
+ "commit_count": 4,
+ "root_files": [
+  ".gitattributes",
+  ".github",
+  ".gitignore",
+  "ARTICLES.md",
+  "README.md",
+  "RoppoLean.lean",
+  "RoppoLean",
+  "SOURCES.md",
+  "Stream.lean",
+  "data",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "tests",
+  "tools"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.24.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"roppo-lean\"\nversion = \"0.2.0\"\ndefaultTargets = [\"RoppoLean\"]\n\n[leanOptions]\nwarningAsError = true\n\n[[lean_lib]]\nname = \"RoppoLean\"\n\n[[lean_exe]]\nname = \"roppo\"\nroot = \"Stream\"",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Roppo Lean ｜ 六法と日本の法令を Lean 4 で検証する [条文と定理の対応](ARTICLES.md) · [全法令の索引](data/laws.tsv) · [法令ごとの進捗](data/coverage.tsv) · [全件の集計](data/corpus.json) · [出典と再現手順](SOURCES.md) [lexifina/japan-law の固定版](https://github.com/lexifina/japan-law/tree/b4469f0c4b0a0aaf4b60d7bb9ce1b40783d3b02d) の **8,999法令に含まれる全4",
+ "tree_truncated": false,
+ "n_files": 116,
+ "n_lean_files": 49,
+ "lean_bytes": 3032495,
+ "ext_counts": {
+  ".lean": 49,
+  ".xz": 36,
+  ".py": 12,
+  ".tsv": 8,
+  "(none)": 3,
+  ".md": 3,
+  ".json": 3,
+  ".yml": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "RoppoLean.lean",
+  "RoppoLean/Commencement.lean",
+  "RoppoLean/Corpus.lean",
+  "RoppoLean/Enumeration.lean",
+  "RoppoLean/Generated/Bounds.lean",
+  "RoppoLean/Generated/Calendar.lean",
+  "RoppoLean/Generated/Part00.lean",
+  "RoppoLean/Generated/Part01.lean",
+  "RoppoLean/Generated/Part02.lean",
+  "RoppoLean/Generated/Part03.lean",
+  "RoppoLean/Generated/Part04.lean",
+  "RoppoLean/Generated/Part05.lean",
+  "RoppoLean/Generated/Part06.lean",
+  "RoppoLean/Generated/Part07.lean",
+  "RoppoLean/Generated/Part08.lean"
+ ],
+ "workflows": [
+  "Verify Lean and the full legal corpus"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify Lean and the full legal corpus",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T13:53:58Z"
+  },
+  {
+   "name": "Verify Lean and the full legal corpus",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T13:47:34Z"
+  },
+  {
+   "name": "Verify Lean and source index",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-12T13:14:40Z"
+  }
+ ]
+}

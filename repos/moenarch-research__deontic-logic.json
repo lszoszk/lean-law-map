@@ -1,0 +1,158 @@
+{
+ "repo": "moenarch-research/deontic-logic",
+ "url": "https://github.com/moenarch-research/deontic-logic",
+ "checked_at": "2026-12-31T08:15+00:00",
+ "description": "Monadic and dyadic deontic logic and STIT semantics of agency",
+ "homepage": null,
+ "licence": "Apache-2.0",
+ "created_at": "2026-12-30T23:56:45Z",
+ "pushed_at": "2026-12-31T01:41:59Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 17,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-31T01:41:58Z",
+  "message": "Verify with independent proof checkers (#1)"
+ },
+ "commit_count": 2,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "DeonticLogic.lean",
+  "DeonticLogic",
+  "DeonticLogicTest",
+  "LICENSE",
+  "README.md",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "renovate.json"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.37.1",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"DeonticLogic\"\nversion = \"0.1.0\"\ndescription = \"Monadic and dyadic deontic logic and STIT semantics of agency\"\nkeywords = [\"logic\", \"deontic logic\", \"STIT\"]\nhomepage = \"https://github.com/moenarch-research/deontic-logic\"\nlicense = \"Apache-2.0\"\nlicenseFiles = [\"LICENSE\"]\ndefaultTargets = [\"DeonticLogic\"]\ntestDriver = \"DeonticLogicTest\"\nlintDriver = \"batteries/runLinter\"\n\n[leanOptions]\nautoImplicit = false\nrelaxedAutoImplicit = false\n\n[[require]]\nname = \"ModalLogic\"\ngit = \"https://github.com/moenarch-research/modal-logic\"\nrev = \"v0.1.0\"\n\n[[lean_lib]]\nname = \"DeonticLogic\"\n\n[[lean_lib]]\nname = \"DeonticLogicTest\"\nglobs = [\"DeonticLogicTest.+\"]",
+ "lake_deps": [
+  {
+   "name": "ModalLogic",
+   "rev": "b97c6b8c872d",
+   "inputRev": "v0.1.0",
+   "url": "https://github.com/moenarch-research/modal-logic"
+  },
+  {
+   "name": "mathlib",
+   "rev": "58f6e1abecd1",
+   "inputRev": "v4.37.1",
+   "url": "https://github.com/leanprover-community/mathlib4"
+  },
+  {
+   "name": "plausible",
+   "rev": "a8bf4891aaf6",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/plausible"
+  },
+  {
+   "name": "LeanSearchClient",
+   "rev": "bb1df0f7eae8",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/LeanSearchClient"
+  },
+  {
+   "name": "importGraph",
+   "rev": "f0ec96a5dd1e",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/import-graph"
+  },
+  {
+   "name": "proofwidgets",
+   "rev": "b73b2425e20b",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/ProofWidgets4"
+  },
+  {
+   "name": "aesop",
+   "rev": "ca855b22e68c",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/aesop"
+  },
+  {
+   "name": "Qq",
+   "rev": "18f91fdfbd84",
+   "inputRev": "master",
+   "url": "https://github.com/leanprover-community/quote4"
+  },
+  {
+   "name": "batteries",
+   "rev": "18769424d1fb",
+   "inputRev": "main",
+   "url": "https://github.com/leanprover-community/batteries"
+  },
+  {
+   "name": "Cli",
+   "rev": "34f029c3662d",
+   "inputRev": "v4.37.0",
+   "url": "https://github.com/leanprover/lean4-cli"
+  }
+ ],
+ "uses_mathlib": true,
+ "readme_head": "# deontic-logic [![CI](https://github.com/moenarch-research/deontic-logic/actions/workflows/ci.yml/badge.svg)](https://github.com/moenarch-research/deontic-logic/actions/workflows/ci.yml) Deontic logic and the logic of agency in Lean 4, on top of [modal-logic](https://github.com/moenarch-research/mo",
+ "tree_truncated": false,
+ "n_files": 16,
+ "n_lean_files": 7,
+ "lean_bytes": 20921,
+ "ext_counts": {
+  ".lean": 7,
+  "(none)": 3,
+  ".yml": 2,
+  ".json": 2,
+  ".md": 1,
+  ".toml": 1
+ },
+ "sample_lean_paths": [
+  "DeonticLogic.lean",
+  "DeonticLogic/Chisholm.lean",
+  "DeonticLogic/Dyadic.lean",
+  "DeonticLogic/Monadic.lean",
+  "DeonticLogic/Stit.lean",
+  "DeonticLogicTest/Axioms.lean",
+  "DeonticLogicTest/Examples.lean"
+ ],
+ "workflows": [
+  "CI",
+  "Verify"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-31T01:42:00Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-31T01:42:00Z"
+  },
+  {
+   "name": "Verify",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-31T01:29:57Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-31T01:29:57Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-30T23:56:54Z"
+  }
+ ]
+}

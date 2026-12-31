@@ -1,6 +1,6 @@
 # Lean & law – synthesis
 
-State after run 32 (29 December 2026, midday). 351 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
+State after run 33 (31 December 2026, morning). 366 entries in [LOG.md](LOG.md). This file is rewritten, not appended, at each run; the date above says when.
 
 ## Short answer
 
@@ -176,6 +176,15 @@ Human-rights and international law are no longer absent, but coverage is thin an
 
 Reported figures moved again. Italy (lean-italian-law) now counts 39,652 references to dead text (36,243 at the last reading) and lowers its estimate of real errors in state law to 45.5% of the count. Bulgaria went down to 178 broken references (190 before), Portugal to 2,389 candidates (2,410), and Hungary to 19,927 references naming a missing provision (22,254). In Bosnia and Herzegovina the number of certified findings rose to 1,765 (1,405 two days before). Slovenia now has a passing Lean build in CI and says that between 1,300 and 2,800 internal references are missed by its patterns. On X, two re-tests pointed the same way: 7 of 25 Dutch references said to lead nowhere do lead somewhere, and the author of L4 reports that many claimed errors did not survive a first re-encoding, without giving figures.
 
+**What run 33 (31 Dec, morning) changed.** Fifteen entries were added. Four are new repositories; eleven are older ones that this map had missed and that Lexifina's index awesome-formal-law listed. No country is new. Three things stand out:
+- **Checking the steps around a law, not only its text.** A Czech project follows single acts from the official text through the tax form to the effect on budgets, and reports that the 2027 property-tax form still uses an older definition. Lovvask (Norway) proves how subsections move when an amendment inserts or deletes one, which is where many broken references begin. A Korean atlas follows a limit set by an Act down to municipal ordinances; its 1,369 mismatches are candidates, and no person has checked them yet.
+- **Lean behind a product.** OpenReturn, a tax app, proves that its core functions give the same result as a separate Lean model of US tax for every input; hk-rules-mcp compares its Hong Kong calculators with Lean on examples; carveout sends unknown facts and unhandled exceptions in EU, UK and US financial rules to a person, and none of its rules has had legal review. In each case Lean shows that two versions agree or that the rules were applied, not that the rules are those of the law.
+- **Constitutions and readings.** Grunnleanen models Norway's Constitution with rival readings one can switch (76, 57 or 43 votes may be enough for an amendment) and matches the seat allocation of five elections. A Japanese project types clauses in all 8,999 laws and lets no document count as fulfilled while one clause is unresolved. A small US project compares AI laws and bills with each other and finds two Californian bills with incompatible definitions.
+
+The others are a third Slovenian corpus (236 faults in 37,900 references), central Acts of India (119 faults kept of 878 candidates), a Portuguese audit that publishes candidates only, review notes for Vancouver, a Mathlib library of deontic logic, and an attempt of December 2025 at the whole US tax code, whose file counts say little about rules checked.
+
+Reported figures moved in several audits. Italy (lean-italian-law) now counts 42,826 references to dead text (39,652 two days before), mostly because of regional law. Peru went down to 78 certified inconsistencies (120 before): the 43 it had withheld came from a partial copy of the Criminal Code. The Philippine project lists 268 findings (243 before). On X, a Mexican severance calculator with formulas proved in Lean was viewed about 51,000 times, and readers found what the proofs could not: a missing ground of termination and a tax base that leaves out the month's salary. A widely shared trick proof of "0 = 1", which redefines a numeral, led one reader to ask what it means for projects that report thousands of proved faults.
+
 ## Watch list for next runs
 
 - repos for Dao (UNFCCC) and Seferu (Brazil): none on 29 Dec, and Seferu's page on the project is no longer on its site; whether Anno's project (team-mirai/jp-law-lean, no commits since 10 Dec) answers its six open outside issues;
@@ -212,3 +221,4 @@ Reported figures moved again. Italy (lean-italian-law) now counts 39,652 referen
 - whether a lawyer reviews the coverage readings in lean-ihl; an outside review of GovLean and its rules for other US states; whether other projects re-check LLM-triaged findings after a parser review, as the Brazilian tax project did.
 - whether a lawyer reviews the Ecuadorian Labour Code model, and whether its results agree with those of Montecristi, which covers the same code; whether other projects add data on how many people a defect affects.
 - whether lawyers in Ghana and Andorra answer the open findings; a licence and a Lean build in CI for lean-ad; a licence for Eagle and an outside test of its generated programs; whether other rule models adopt blind tests on fictional documents; whether the L4 re-test is published with figures.
+- the rest of the awesome-formal-law index (ten Lean projects queued, among them lexcore and a Norwegian, Indian and Peruvian set of small models); whether the Czech finding on the 2027 tax form is answered; whether Korean candidates get a check by a person; a licence for Roppo Lean; whether the Slovak repository, gone on 31 Dec, returns.

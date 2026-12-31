@@ -1,0 +1,121 @@
+{
+ "repo": "Kierkegaardist/Grunnleanen",
+ "url": "https://github.com/Kierkegaardist/Grunnleanen",
+ "checked_at": "2026-12-31T08:16+00:00",
+ "description": "Norges Grunnlov i Lean 4 med interaktive simulatorer og 156 spørsmål og svar",
+ "homepage": "https://kierkegaardist.github.io/Grunnleanen/",
+ "licence": "MIT",
+ "created_at": "2026-12-13T17:13:55Z",
+ "pushed_at": "2026-12-19T21:37:00Z",
+ "stars": 1,
+ "forks": 0,
+ "size_kb": 5335,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-19T21:35:33Z",
+  "message": "Legg til saksnotat om § 97 med eksempelsak, Lean-modell og frakoblet eksport"
+ },
+ "commit_count": 20,
+ "root_files": [
+  ".github",
+  ".gitignore",
+  "CC-BY-4.0.txt",
+  "FUNN.md",
+  "GJENNOMGANG.md",
+  "Grunnloven.lean",
+  "Grunnloven",
+  "KANDIDATER.md",
+  "LICENSE",
+  "MOTSTRID.md",
+  "README.md",
+  "RETTSKILDER.md",
+  "TOLKNINGER.md",
+  "kilder",
+  "lake-manifest.json",
+  "lakefile.toml",
+  "lean-toolchain",
+  "nettside",
+  "saker",
+  "tester"
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0",
+ "lakefile_name": "lakefile.toml",
+ "lakefile_head": "name = \"grunnleanen\"\ndefaultTargets = [\"Grunnloven\"]\n\n[[lean_lib]]\nname = \"Grunnloven\"\nleanOptions = { warningAsError = true }",
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# Grunnleanen [Åpne Grunnleanen på nett](https://kierkegaardist.github.io/Grunnleanen/) En norsk modell av Grunnloven i Lean 4. Åpne [forsiden](nettside/index.html), [Enkelt forklart for klasserom og nysgjerrige](nettside/enkelt.html) eller [funnene](nettside/funn.html) lokalt i en nettleser. [Parag",
+ "tree_truncated": false,
+ "n_files": 196,
+ "n_lean_files": 66,
+ "lean_bytes": 994667,
+ "ext_counts": {
+  ".lean": 66,
+  ".js": 43,
+  ".html": 19,
+  ".css": 17,
+  ".md": 13,
+  ".json": 7,
+  ".txt": 6,
+  ".py": 5,
+  ".cjs": 4,
+  ".svg": 4,
+  "(none)": 3,
+  ".yml": 2
+ },
+ "sample_lean_paths": [
+  "Grunnloven.lean",
+  "Grunnloven/Arv.lean",
+  "Grunnloven/Dokument12.lean",
+  "Grunnloven/Dommerbytte.lean",
+  "Grunnloven/Dommerkrav.lean",
+  "Grunnloven/Dommervalg.lean",
+  "Grunnloven/Domstoler.lean",
+  "Grunnloven/Fullmakter.lean",
+  "Grunnloven/Grunnlovsendring.lean",
+  "Grunnloven/Historikk.lean",
+  "Grunnloven/Kjerne.lean",
+  "Grunnloven/KjerneBro.lean",
+  "Grunnloven/Konsistenskart.lean",
+  "Grunnloven/Krise.lean",
+  "Grunnloven/Livlighet.lean"
+ ],
+ "workflows": [
+  "Kontroller Grunnleanen",
+  "Lovdata-overvåkning (Grunnloven)",
+  "pages-build-deployment"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "Lovdata-overvåkning (Grunnloven)",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-28T16:38:44Z"
+  },
+  {
+   "name": "Lovdata-overvåkning (Grunnloven)",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-21T15:20:14Z"
+  },
+  {
+   "name": "pages build and deployment",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-19T21:37:01Z"
+  },
+  {
+   "name": "Kontroller Grunnleanen",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-19T21:35:38Z"
+  },
+  {
+   "name": "Lovdata-overvåkning (Grunnloven)",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-15T01:42:48Z"
+  }
+ ]
+}

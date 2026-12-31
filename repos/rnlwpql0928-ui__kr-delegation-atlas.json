@@ -1,0 +1,115 @@
+{
+ "repo": "rnlwpql0928-ui/kr-delegation-atlas",
+ "url": "https://github.com/rnlwpql0928-ui/kr-delegation-atlas",
+ "checked_at": "2026-12-31T08:16+00:00",
+ "description": "Korean statutory delegation chains (Act -> Decree -> Rule -> Annex/HWP -> Municipal Ordinance) formalized in Lean 4 (core only) with a 2D study map.",
+ "homepage": "https://rnlwpql0928-ui.github.io/kr-delegation-atlas/",
+ "licence": "NOASSERTION",
+ "created_at": "2026-12-14T11:48:03Z",
+ "pushed_at": "2026-12-24T08:51:13Z",
+ "stars": 0,
+ "forks": 0,
+ "size_kb": 4231,
+ "archived": false,
+ "is_fork_of": null,
+ "default_branch": "main",
+ "last_commit": {
+  "date": "2026-12-24T06:02:58Z",
+  "message": "chore: sitegen의 Cargo.lock을 함께 둔다"
+ },
+ "commit_count": 5,
+ "root_files": [
+  ".gitattributes",
+  ".githooks",
+  ".github",
+  ".gitignore",
+  "CONTRIBUTING.md",
+  "LICENSE-CC0-1.0",
+  "LICENSE-MIT",
+  "README.md",
+  "docs",
+  "domains",
+  "lean",
+  "results",
+  "site",
+  "spec",
+  "tools"
+ ],
+ "lean_toolchain": null,
+ "lakefile_head": null,
+ "lake_deps": [],
+ "uses_mathlib": false,
+ "readme_head": "# kr-delegation-atlas 한국 전문 분야 법령을 법률 → 시행령 → 시행규칙 → 행정규칙(고시)·별표 → 자치법규(조례·규칙)까지 Lean 4(코어 전용, Mathlib 미사용)로 옮기는 비영리 오픈소스입니다. 기초(자치법규 위임 사슬 + HWP5/HWPX 별표)·세무·관세·건축·소방·주택·부동산(N1)·산업안전(N2)·환경·식품·중대재해(N3) 7개 Lean 라이브러리(8개 학습 지도 분야)와 정적 2D 학습 지도(`site/`)를 구축했습니다. 층 사이에서 숫자와 인용이 서로 맞지 않는 자리를 **불일치 후보**로",
+ "tree_truncated": false,
+ "n_files": 1404,
+ "n_lean_files": 167,
+ "lean_bytes": 2418073,
+ "ext_counts": {
+  ".json": 687,
+  ".jsonl": 234,
+  ".lean": 167,
+  ".rs": 145,
+  ".txt": 34,
+  ".html": 30,
+  ".md": 25,
+  ".toml": 23,
+  ".csv": 18,
+  "(none)": 12,
+  ".lock": 6,
+  ".tsv": 4
+ },
+ "sample_lean_paths": [
+  "lean/bldfire/BldFire.lean",
+  "lean/bldfire/BldFire/Core/Cmp.lean",
+  "lean/bldfire/BldFire/Core/Cond.lean",
+  "lean/bldfire/BldFire/Core/CondTest.lean",
+  "lean/bldfire/BldFire/Core/Threshold.lean",
+  "lean/bldfire/BldFire/Core/ThresholdTest.lean",
+  "lean/bldfire/BldFire/Fire/Install.lean",
+  "lean/bldfire/BldFire/Upper/Numbers.lean",
+  "lean/bldfire/BldFire/Use/Checks.lean",
+  "lean/bldfire/BldFire/Use/Classify.lean",
+  "lean/bldfire/BldFire/Use/Tables.lean",
+  "lean/common/LawKr.lean",
+  "lean/common/LawKr/Kernel/Basic.lean",
+  "lean/common/LawKr/Kernel/Examples.lean",
+  "lean/common/LawKr/Kernel/Fault.lean"
+ ],
+ "workflows": [
+  "boteye",
+  "CI",
+  "Deploy GitHub Pages"
+ ],
+ "recent_ci_runs": [
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-24T08:51:15Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-24T06:03:17Z"
+  },
+  {
+   "name": "Deploy GitHub Pages",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-20T16:44:50Z"
+  },
+  {
+   "name": "boteye",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-20T16:44:50Z"
+  },
+  {
+   "name": "CI",
+   "status": "completed",
+   "conclusion": "success",
+   "date": "2026-12-20T16:44:50Z"
+  }
+ ]
+}

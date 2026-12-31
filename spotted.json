@@ -1,42 +1,6 @@
 {
- "checked": "2026-12-31T05:20:04Z",
+ "checked": "2026-12-31T11:20:03Z",
  "repos": [
-  {
-   "created": "2026-12-30",
-   "description": "Monadic and dyadic deontic logic and STIT semantics of agency",
-   "language": "Lean",
-   "name": "moenarch-research/deontic-logic",
-   "pushed": "2026-12-31",
-   "stars": 0,
-   "url": "https://github.com/moenarch-research/deontic-logic"
-  },
-  {
-   "created": "2026-12-29",
-   "description": "Lean Canadian Law Vancouver building-law source and rule review",
-   "language": "Lean",
-   "name": "richardsondx/lean-vancouver-law",
-   "pushed": "2026-12-29",
-   "stars": 0,
-   "url": "https://github.com/richardsondx/lean-vancouver-law"
-  },
-  {
-   "created": "2026-12-29",
-   "description": "Ley de los dos colores y ley de los anillos para números de Ramsey de libros · Two-colour law and law of rings for book Ramsey numbers · ES/EN · Lean 4",
-   "language": "Lean",
-   "name": "juanluislinares-coder/ramsey-books-two-colours-rings",
-   "pushed": "2026-12-29",
-   "stars": 0,
-   "url": "https://github.com/juanluislinares-coder/ramsey-books-two-colours-rings"
-  },
-  {
-   "created": "2026-12-29",
-   "description": "České zákony v Lean 4: od úředního textu přes formulář až po dopad na rozpočty",
-   "language": "Python",
-   "name": "jan-zacek/lean-cz-law",
-   "pushed": "2026-12-30",
-   "stars": 0,
-   "url": "https://github.com/jan-zacek/lean-cz-law"
-  },
   {
    "created": "2026-12-29",
    "description": "个人涉税法律分析助手。律师、法务和税务师可以用它整理待补材料，查找交易当时适用的规定，复算税款并起草书面意见。",

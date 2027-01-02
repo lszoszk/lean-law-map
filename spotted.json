@@ -1,6 +1,15 @@
 {
- "checked": "2027-01-02T05:20:04Z",
+ "checked": "2027-01-02T11:20:04Z",
  "repos": [
+  {
+   "created": "2027-01-02",
+   "description": "Lean proof: in a reachable chess position with neither king in check, White's and Black's legal moves add up to at most 330",
+   "language": "Lean",
+   "name": "m-i-l-o/chess330",
+   "pushed": "2027-01-02",
+   "stars": 0,
+   "url": "https://github.com/m-i-l-o/chess330"
+  },
   {
    "created": "2027-01-01",
    "description": "",
